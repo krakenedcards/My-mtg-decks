@@ -153,3 +153,14 @@ Proposition v0.1, non testée. Les associations de commandants sont validées ; 
 - https://magic.wizards.com/en/news/feature/avatar-the-last-airbender-mechanics
 - https://edhrec.com/average-decks/toph-the-first-metalbender/sacrifice
 - https://edhrec.com/average-decks/hearthhull-the-worldseed/earthbending
+
+## Orientations du joueur — préparation v0.2
+
+- Inclure Nissa, Who Shakes the World.
+- Base de mana très majoritairement composée de forêts de base, peu de montagnes, une plaine ou un marais interchangeable.
+- Favoriser les fetchlands dans les emplacements de terrains non-base.
+- Augmenter le nombre de terrains par rapport à un deck classique, avec des terrains actifs, dont Zanarkand, Ancient Metropolis // Lasting Fayth et, sous réserve de confirmer la version de Kazandu, Kazandu Mammoth // Kazandu Valley.
+- Proposition à discuter : 44 véritables terrains dont 20 Forest, 2 Mountain, 1 Plains/Swamp ; 14 fetchlands ; 7 autres terrains (Command Tower, Mana Confluence, Stomping Ground, Cinder Glade, Yavimaya, Cradle of Growth, Boseiju, Who Endures, Zanarkand, Ancient Metropolis). 4 MDFC supplémentaires (Kazandu Mammoth, Bala Ged Recovery, Khalni Ambush, Shatterskull Smashing), soit 48 cartes jouables comme terrains. Ajuster le nombre de sources rouges et de la troisième couleur après test.
+- Augmenter la densité de poses supplémentaires de terrains et de récupération (Exploration, Azusa, Oracle of Mul Daya, etc.). Nissa anime sans earthbend : ces terrains ne reviennent pas automatiquement.
+
+La liste v0.1 ci-dessus reste inchangée en attendant l'arbitrage des emplacements de sorts et des terrains.
