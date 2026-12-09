@@ -31,7 +31,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les listes et la légalité des configurations restent à valider.
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
-- [Toph / Coquefoyer : v0.4](decks/01-toph-coquefoyer/v0.4.md) — zéro Game Changer, sans mana rocks, Baloths déchaînés à la place d’Omnath.
+- [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
 - Listes de cartes, inventaire et besoins d'impression : à établir.
 - Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
