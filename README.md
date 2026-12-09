@@ -17,14 +17,17 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 | Artefacts coûteux | T'Challa, la Panthère Noire | The Everforger |
 | Vol de cartes | Azula, usurpatrice rusée | Tasha, la reine-sorcière (à confirmer) |
 | Bibliothèque | Whtz, le Bibliophile | Yorion, nomade céleste (compagnon) |
-| Héroïsme et ciblage | Abrise, lauréate de poésie | Aucune |
+| Héroïsme, réplique et marqueurs +1/+1 | Abrise, lauréate de poésie | Breena, la démagogue |
 | Éphémères à X, contrôle et jetons | Zimone, analyste de l'infini | Tolabow, Loch Rascal (à tester, couleur supplémentaire : vert) |
 | Planeswalkers mono-blanc | Worzel, le Protecteur | Lae'zel, championne de Vlaakith |
+| Rats, crimes et marqueurs d'odeur | Olinda the Oblivious | Seigneur Grouilleur, roi des égouts (envisagé) |
 
 ## Suivi
 
-- 12 projets de decks, 23 cartes de commandement/compagnon envisagées.
+- 13 projets de decks, 26 cartes de commandement/compagnon envisagées.
 - Listes de cartes, inventaire et besoins d'impression : à établir.
+- Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
+- Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association envisagée à tester.
 - Zimone / Tolabow : tester un noyau commun d'éphémères et de rituels, en distinguant les permanents verts et terrains propres à Zimone des cartes compatibles avec Rulebreaker. Conserver Zimone comme commandante principale.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
