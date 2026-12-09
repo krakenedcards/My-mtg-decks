@@ -164,3 +164,8 @@ Proposition v0.1, non testée. Les associations de commandants sont validées ; 
 - Augmenter la densité de poses supplémentaires de terrains et de récupération (Exploration, Azusa, Oracle of Mul Daya, etc.). Nissa anime sans earthbend : ces terrains ne reviennent pas automatiquement.
 
 La liste v0.1 ci-dessus reste inchangée en attendant l'arbitrage des emplacements de sorts et des terrains.
+
+### Sélection des fetchlands classiques — décision du joueur
+
+- Retenir comme candidats communs : Wooded Foothills, Windswept Heath, Verdant Catacombs, Misty Rainforest, Arid Mesa, Bloodstained Mire, Scalding Tarn et Marsh Flats.
+- Écarter Flooded Strand (Grève inondée) et Polluted Delta (Delta pollué) pour la première version révisée : légaux dans les deux configurations, mais chacun manque de cible dans l'une des deux avec la base de mana envisagée (une plaine ou un marais interchangeable, aucune île).
