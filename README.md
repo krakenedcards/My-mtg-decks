@@ -38,8 +38,10 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Killian / Eriette : v0.1](decks/05-killian-eriette/v0.1.md) — auras politiques, contrôle des attaques et dégâts de commandant.
 - [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
 - [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
+- [Quintorius / Kayla : v0.1](decks/08-quintorius-kayla/v0.1.md) — défausse, petits permanents récursifs et esprits.
+- [Abrise / Breena : v0.1](decks/09-abrise-breena/v0.1.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1.
 - Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
-- Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
+- Abrise / Breena : Assurance de Killian et trois tuteurs intégrés dans la v0.1 ; vérifier la fluidité en partie.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
 - Zimone / Tolabow : tester un noyau commun d'éphémères et de rituels, en distinguant les permanents verts et terrains propres à Zimone des cartes compatibles avec Rulebreaker. Conserver Zimone comme commandante principale.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
