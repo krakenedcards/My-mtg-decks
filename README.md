@@ -35,7 +35,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
 - [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
 - [Saheeli / Rashmi : v0.1](decks/02-saheeli-rashmi/v0.1.md) — petits artefacts, énergie, jetons et dégâts indirects.
-- [Black Panther / The Everforger : v0.1](decks/03-black-panther-everforger/v0.1.md) — grosses machines, équipements, Vibranium, affinité ; noyau commun Rulebreaker à tester.
+- [Black Panther / The Everforger : v0.2](decks/03-black-panther-everforger/v0.2.md) — 14 échanges : flash, réductions, pioche, équipements Vibranium et mana coloré amélioré ; Sol Ring conservé comme exception artefacts. Noyau commun Rulebreaker à tester. [v0.1](decks/03-black-panther-everforger/v0.1.md) conservée.
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.
 - [Killian / Eriette : v0.1](decks/05-killian-eriette/v0.1.md) — auras politiques, contrôle des attaques et dégâts de commandant.
 - [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
