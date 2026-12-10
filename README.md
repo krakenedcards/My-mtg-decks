@@ -24,12 +24,12 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 | Bibliothèque | Whtz, le Bibliophile | Yorion, nomade céleste (compagnon) |
 | Héroïsme, réplique et marqueurs +1/+1 | Abrise, lauréate de poésie | Breena, la démagogue |
 | Éphémères à X, contrôle et jetons | Zimone, analyste de l'infini | Tolabow, Loch Rascal (confirmé, liste à tester, couleur supplémentaire : vert) |
-| Planeswalkers mono-blanc | Worzel, le Protecteur | Lae'zel, championne de Vlaakith |
+| Planeswalkers mono-blanc | Worzel, le Protecteur | Nils, Discipline Enforcer |
 | Rats, crimes et marqueurs d'odeur | Olinda the Oblivious | Seigneur Grouilleur, roi des égouts |
 
 ## Suivi
 
-Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les listes et la légalité des configurations restent à valider.
+Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026 ; Nils remplace Lae'zel comme commandant alternatif du projet mono-blanc le 10 décembre 2026. Les listes et la légalité des configurations restent à valider.
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
 - [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
@@ -43,7 +43,7 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - [Whtz / Yorion : v0.1](decks/10-whtz-yorion/v0.1.md) — 200 cartes exactement, commandant compris, plus Yorion compagnon hors deck ; pioche, dégagement et blink.
 - [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
-- [Worzel / Lae'zel : v0.1](decks/12-worzel-laezel/v0.1.md) — planeswalkers mono-blanc, loyauté et prolifération.
+- [Worzel / Nils : v0.2](decks/12-worzel-laezel/v0.2.md) — planeswalkers, prolifération et taxation politique ; Lae'zel intégrée au noyau commun. [v0.1](decks/12-worzel-laezel/v0.1.md) conservée comme référence historique des simulations.
 - [Olinda / Seigneur Grouilleur : v0.1](decks/13-olinda-skitter/v0.1.md) — rats, crimes et marqueurs d'odeur, sans spécialisation défausse.
 - Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
