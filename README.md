@@ -32,7 +32,9 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
 - [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
-- Listes de cartes, inventaire et besoins d'impression : à établir.
+- [Saheeli / Rashmi : v0.1](decks/02-saheeli-rashmi/v0.1.md) — petits artefacts, énergie, jetons et dégâts indirects.
+- [Black Panther / The Everforger : v0.1](decks/03-black-panther-everforger/v0.1.md) — grosses machines, équipements, Vibranium, affinité ; noyau commun Rulebreaker à tester.
+- Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
 - Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
 - Zimone / Tolabow : tester un noyau commun d'éphémères et de rituels, en distinguant les permanents verts et terrains propres à Zimone des cartes compatibles avec Rulebreaker. Conserver Zimone comme commandante principale.
