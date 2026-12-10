@@ -34,6 +34,8 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
 - [Saheeli / Rashmi : v0.1](decks/02-saheeli-rashmi/v0.1.md) — petits artefacts, énergie, jetons et dégâts indirects.
 - [Black Panther / The Everforger : v0.1](decks/03-black-panther-everforger/v0.1.md) — grosses machines, équipements, Vibranium, affinité ; noyau commun Rulebreaker à tester.
+- [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.
+- [Killian / Eriette : v0.1](decks/05-killian-eriette/v0.1.md) — auras politiques, contrôle des attaques et dégâts de commandant.
 - Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
 - Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
