@@ -7,6 +7,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 ## Règles générales de construction
 
 - Zéro Game Changer dans tous les decks, y compris les configurations alternatives. Vérifier la [liste officielle Commander](https://magic.wizards.com/en/formats/commander) à chaque nouvelle version et après toute mise à jour des Game Changers.
+- Éviter les tuteurs génériques : privilégier la pioche, les synergies redondantes et la variété des parties. Les recherches de terrains et tuteurs spécialisés sont à évaluer selon le deck.
 
 ## Projets de decks
 
@@ -39,9 +40,9 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
 - [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
 - [Quintorius / Kayla : v0.1](decks/08-quintorius-kayla/v0.1.md) — défausse, petits permanents récursifs et esprits.
-- [Abrise / Breena : v0.1](decks/09-abrise-breena/v0.1.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1.
+- [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
-- Abrise / Breena : Assurance de Killian et trois tuteurs intégrés dans la v0.1 ; vérifier la fluidité en partie.
+- Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
 - Zimone / Tolabow : tester un noyau commun d'éphémères et de rituels, en distinguant les permanents verts et terrains propres à Zimone des cartes compatibles avec Rulebreaker. Conserver Zimone comme commandante principale.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
