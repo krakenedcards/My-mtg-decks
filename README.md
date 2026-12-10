@@ -40,7 +40,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Killian / Eriette : v0.1](decks/05-killian-eriette/v0.1.md) — auras politiques, contrôle des attaques et dégâts de commandant.
 - [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
 - [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
-- [Quintorius / Kayla : v0.1](decks/08-quintorius-kayla/v0.1.md) — défausse, petits permanents récursifs et esprits.
+- [Quintorius / Kayla : v0.2](decks/08-quintorius-kayla/v0.2.md) — 13 échanges, 37 terrains, petits permanents, esprits, sorties du cimetière et activations de Kayla ; sans Sol Ring ni Inventors' Fair. [v0.1](decks/08-quintorius-kayla/v0.1.md) conservée.
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - [Whtz / Yorion : v0.1](decks/10-whtz-yorion/v0.1.md) — 200 cartes exactement, commandant compris, plus Yorion compagnon hors deck ; pioche, dégagement et blink.
 - [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
