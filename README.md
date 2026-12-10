@@ -36,6 +36,8 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Black Panther / The Everforger : v0.1](decks/03-black-panther-everforger/v0.1.md) — grosses machines, équipements, Vibranium, affinité ; noyau commun Rulebreaker à tester.
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.
 - [Killian / Eriette : v0.1](decks/05-killian-eriette/v0.1.md) — auras politiques, contrôle des attaques et dégâts de commandant.
+- [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
+- [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
 - Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
 - Abrise / Breena : prévoir Assurance de Killian comme moteur de ciblage réutilisable et des tuteurs pour y accéder ; vérifier les synergies de réplique et d'héroïsme.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
