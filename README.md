@@ -43,7 +43,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - [Whtz / Yorion : v0.1](decks/10-whtz-yorion/v0.1.md) — 200 cartes exactement, commandant compris, plus Yorion compagnon hors deck ; pioche, dégagement et blink.
 - [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
-- [Worzel / Nils : v0.2](decks/12-worzel-laezel/v0.2.md) — planeswalkers, prolifération et taxation politique ; Lae'zel intégrée au noyau commun. [v0.1](decks/12-worzel-laezel/v0.1.md) conservée comme référence historique des simulations.
+- [Worzel / Nils : v0.3](decks/12-worzel-nils/v0.3.md) — six Ajani, chats, prolifération, protection des planeswalkers et taxation politique ; Lae'zel dans le noyau commun. [v0.2](decks/12-worzel-laezel/v0.2.md) et [v0.1](decks/12-worzel-laezel/v0.1.md) conservées comme archives historiques.
 - [Olinda / Seigneur Grouilleur : v0.1](decks/13-olinda-skitter/v0.1.md) — rats, crimes et marqueurs d'odeur, sans spécialisation défausse.
 - Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
