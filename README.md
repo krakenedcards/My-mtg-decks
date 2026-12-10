@@ -8,6 +8,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 
 - Zéro Game Changer dans tous les decks, y compris les configurations alternatives. Vérifier la [liste officielle Commander](https://magic.wizards.com/en/formats/commander) à chaque nouvelle version et après toute mise à jour des Game Changers.
 - Éviter les tuteurs génériques : privilégier la pioche, les synergies redondantes et la variété des parties. Les recherches de terrains et tuteurs spécialisés sont à évaluer selon le deck.
+- Éviter Sol Ring et le fast mana générique, surtout dans les decks non orientés artefacts. Préférer l'accélération classique ou thématique (terrains, créatures, trésors gagnés par les synergies, mana rocks équilibrés). Saheeli / Rashmi et Black Panther / Everforger peuvent faire l'objet d'exceptions au cas par cas si justifiées par la stratégie artefacts, sans jamais déroger à zéro Game Changer. Appliquer cette préférence lors des révisions des listes existantes.
 
 ## Projets de decks
 
@@ -43,7 +44,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - [Whtz / Yorion : v0.1](decks/10-whtz-yorion/v0.1.md) — 200 cartes exactement, commandant compris, plus Yorion compagnon hors deck ; pioche, dégagement et blink.
 - [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
-- [Worzel / Nils : v0.3](decks/12-worzel-nils/v0.3.md) — six Ajani, chats, prolifération, protection des planeswalkers et taxation politique ; Lae'zel dans le noyau commun. [v0.2](decks/12-worzel-laezel/v0.2.md) et [v0.1](decks/12-worzel-laezel/v0.1.md) conservées comme archives historiques.
+- [Worzel / Nils : v0.4](decks/12-worzel-nils/v0.4.md) — six Ajani, chats, prolifération, protection des planeswalkers et taxation politique ; Lae'zel dans le noyau commun, sans Sol Ring ni Norn's Choirmaster. [v0.3](decks/12-worzel-nils/v0.3.md) conservée. [v0.2](decks/12-worzel-laezel/v0.2.md) et [v0.1](decks/12-worzel-laezel/v0.1.md) conservées comme archives historiques.
 - [Olinda / Seigneur Grouilleur : v0.1](decks/13-olinda-skitter/v0.1.md) — rats, crimes et marqueurs d'odeur, sans spécialisation défausse.
 - Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
