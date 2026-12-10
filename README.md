@@ -41,9 +41,13 @@ Les 13 associations sont confirmées par le joueur le 9 décembre 2026 ; les lis
 - [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
 - [Quintorius / Kayla : v0.1](decks/08-quintorius-kayla/v0.1.md) — défausse, petits permanents récursifs et esprits.
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
-- Listes de cartes des autres projets, inventaire et besoins d'impression : à établir.
+- [Whtz / Yorion : v0.1](decks/10-whtz-yorion/v0.1.md) — 200 cartes exactement, commandant compris, plus Yorion compagnon hors deck ; pioche, dégagement et blink.
+- [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
+- [Worzel / Lae'zel : v0.1](decks/12-worzel-laezel/v0.1.md) — planeswalkers mono-blanc, loyauté et prolifération.
+- [Olinda / Seigneur Grouilleur : v0.1](decks/13-olinda-skitter/v0.1.md) — rats, crimes et marqueurs d'odeur, sans spécialisation défausse.
+- Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
-- Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie, sans spécialisation dans la défausse ; association confirmée, liste à tester.
-- Zimone / Tolabow : tester un noyau commun d'éphémères et de rituels, en distinguant les permanents verts et terrains propres à Zimone des cartes compatibles avec Rulebreaker. Conserver Zimone comme commandante principale.
+- Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie enregistré en v0.1, liste à tester.
+- Zimone / Tolabow : v0.1 enregistrée avec Zimone principale et neuf substitutions pour Tolabow (vert choisi) ; tester les deux configurations.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
