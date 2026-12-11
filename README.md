@@ -34,7 +34,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
 - [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
-- [Saheeli / Rashmi : v0.1](decks/02-saheeli-rashmi/v0.1.md) — petits artefacts, énergie, jetons et dégâts indirects.
+- [Saheeli / Rashmi : v0.2](decks/02-saheeli-rashmi/v0.2.md) — 13 échanges approuvés, 37 terrains, énergie, petits artefacts, jetons, protection et récursivité renforcées ; Sol Ring conservé (exception artefacts). [v0.1](decks/02-saheeli-rashmi/v0.1.md) conservée.
 - [Black Panther / The Everforger : v0.2](decks/03-black-panther-everforger/v0.2.md) — 14 échanges : flash, réductions, pioche, équipements Vibranium et mana coloré amélioré ; Sol Ring conservé comme exception artefacts. Noyau commun Rulebreaker à tester. [v0.1](decks/03-black-panther-everforger/v0.1.md) conservée.
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.
 - [Killian / Eriette : v0.2](decks/05-killian-eriette/v0.2.md) — Killian, Decisive Mentor rétabli comme commandant principal ; dix échanges, auras politiques, pioche sur les attaques, récursivité et protection ; sans Sol Ring. [v0.1](decks/05-killian-eriette/v0.1.md) conservée.
