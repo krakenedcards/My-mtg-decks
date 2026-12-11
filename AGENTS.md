@@ -10,6 +10,10 @@ GitHub krakenedcards/My-mtg-decks fait foi. Au démarrage, vérifier origin/main
 4. Mettre à jour le suivi principal. Pour les seules configurations touchées, documenter raisons et variations de notes, date, chemins et SHA blob (git hash-object). Relancer node simulation/matrice.cjs et contrôler les deux CSV et le classement avant/après. Présenter les variations comme estimations heuristiques. Garder la méthode v1 et versionner séparément toute évolution importante.
 5. Rafraîchir le registre, générer et contrôler chaque import, tester selon moxfield/README.md. Commits explicites avec listes, décisions, README, registre et matrices. Vérifier la révision distante après envoi.
 
-## Moxfield
+## Foilwick
+
+Utiliser foilwick/README.md et son registre pour la synchronisation active. GitHub fait foi. Respecter les mêmes exigences de confidentialité, approbation et contrôle que ci-dessous.
+
+## Moxfield (ancien service)
 
 Un deck par configuration. Ne jamais automatiser le site sans autorisation de Moxfield. Connexion personnelle uniquement. Aucun secret, cookie, jeton, profil navigateur ou export brut dans Git. Inventorier et rapprocher avant création. Demander l’accord avant création, publication, changement de visibilité ou résolution de conflit. Préserver toutes les personnalisations. Toujours comparer à blanc, tester un seul pilote puis contrôler un nouvel export avant extension. Ne jamais déduire une absence d’un inventaire incomplet.

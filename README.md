@@ -61,3 +61,5 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 ## Maintenance et Moxfield
 
 [Instructions permanentes](AGENTS.md) · [Procédure et audit initial](moxfield/README.md) · [Registre des 25 configurations](moxfield/registry.json)
+
+La synchronisation passe désormais par [Foilwick](foilwick/README.md) et son [registre indépendant](foilwick/registry.json).
