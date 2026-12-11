@@ -1,0 +1,19 @@
+# Matrice Commander reproductible
+
+Exécuter depuis la racine du dépôt avec Node.js 18+ (aucune dépendance, aucun accès réseau) :
+
+```sh
+node simulation/matrice.cjs
+```
+
+Résultats : [classement et matrices](resultats.md), [duel CSV](duel.csv), [multijoueur CSV](multijoueur.csv). Données et hypothèses : [profils.json](profils.json). Les listes actives et leurs SHA Git sont enregistrés pour éviter tout recalcul silencieux à partir de profils périmés. Si une liste change : lire son diff, actualiser les profils principal/alternatif concernés et leur justification, changer le chemin/version et le SHA blob (git hash-object chemin), actualiser la date du profil, puis réexécuter et committer. Ne pas modifier le modèle sans changer son identifiant ; garder l'historique Git pour comparer.
+
+## Méthode v1
+
+Évaluation manuelle initiale des 25 configurations d'après les listes versionnées et leurs notes, pas une ancienne matrice récupérée. Yorion est le compagnon de Whtz (une configuration). Toph/Coquefoyer et Zimone/Tolabow incluent les substitutions indiquées ; les configurations Rulebreaker supposent l'accord du groupe. Aucun audit de légalité réalisé ici.
+
+- Six notes de 0 à 5 : vitesse, régularité, moteur de ressources, interaction, résilience, finition. 0 absent, 1 très faible, 2 faible, 3 moyen, 4 fort, 5 exceptionnel dans cette collection. Pondérations 20/20/20/15/10/15 %. Score B = moyenne pondérée. Ces notes sont des hypothèses subjectives, pas des résultats mesurés.
+- Cinq axes : combat, artefacts, cimetière, jetons, enchantements. Pour chaque axe, dépendance D et capacité à contrer C notées 0 absente, 1 faible, 2 moyenne, 3 forte. Pression dirigée P(i,j) = somme des C(i,k) × D(j,k) / 9. Delta(i,j) = 0,45 × (P(i,j) − P(j,i)).
+- Duel hypothétique : 100 × logistique(1,55 × (B(i) − B(j)) + Delta(i,j)). 50 signifie équilibre ; ce n'est pas un taux de victoire calibré. Les profils politiques sont notés plus modestement en duel lorsque pertinent.
+- Table de quatre : log-poids de i = 1,55 × B(i) + bonus multijoueur(i) + moyenne des Delta(i,j) sur ses 3 adversaires. Part de victoire du modèle = exp(log-poids(i)) / somme des 4 exp(log-poids). Bonus explicite dans profils.json (drain, politique, etc.), exprimé en log-poids. Chaque combinaison de quatre projets est équiprobable, chaque alternative est équiprobable dans son projet. Pour les moyennes d'un joueur, conditionner à sa configuration ; pour la matrice multi, conditionner à la présence de la configuration de la colonne. Aucun doublon de projet dans une table. Pas de hasard ni graine : énumération exhaustive des combinaisons. Les positions, mulligans, cartes tirées, séquences, choix tactiques et interactions de règles ne sont pas simulés.
+- Les paramètres sont choisis pour une première grille comparable, non calibrés sur résultats réels. Ne pas interpréter les décimales comme de la précision empirique. Les résultats peuvent changer si on modifie les hypothèses ; conserver les résultats de parties pour calibrer une version ultérieure.
