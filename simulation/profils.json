@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "model": "heuristique-v1",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sources": [
     {
       "path": "decks/01-toph-coquefoyer/v0.5.md",
@@ -44,8 +44,8 @@
       "blob": "8ac6c9ca3d23ddc07db1118943e12f3386812e23"
     },
     {
-      "path": "decks/11-zimone-tolabow/v0.1.md",
-      "blob": "cc52ac36c5bcbd7b341cb49579e4ef279044b224"
+      "path": "decks/11-zimone-tolabow/v0.2.md",
+      "blob": "3e87505ed9063533eacd9a4391cbeb5567bb6771"
     },
     {
       "path": "decks/12-worzel-nils/v0.5.md",
@@ -618,11 +618,11 @@
       "project": 11,
       "name": "Zimone",
       "scores": [
-        3,
-        3.5,
+        2.5,
+        4,
+        4.5,
         4.5,
         4,
-        3,
         4.5
       ],
       "dependence": [
@@ -633,25 +633,25 @@
         0
       ],
       "counters": [
-        1,
-        1,
+        2,
+        2,
         0,
-        1,
-        1
+        2,
+        2
       ],
       "multiplayer": 0.1,
-      "note": "25 sorts X, réduction cumulative, contresorts; commandant important."
+      "note": "v0.2 : 99 cartes communes avec Tolabow, 38 terrains, 28 sorts X, protection instantanée renforcée et Pest Infestation ; vitesse -0,5 (Sol Ring et accélérateurs colorés retirés), régularité +0,5, interaction +0,5, résilience +1 ; finition inchangée."
     },
     {
       "project": 11,
       "name": "Tolabow",
       "scores": [
-        3,
-        3,
+        2.5,
+        3.5,
         4,
+        4.5,
         4,
-        3,
-        4
+        4.5
       ],
       "dependence": [
         2,
@@ -661,14 +661,14 @@
         0
       ],
       "counters": [
-        1,
-        1,
+        2,
+        2,
         0,
-        1,
-        1
+        2,
+        2
       ],
       "multiplayer": 0.1,
-      "note": "Neuf substitutions, fixation Rulebreaker, loutres et sorts X."
+      "note": "v0.2 : noyau unique de 99 cartes, 38 terrains et 28 sorts X, fixation par terrains de base et fetchs, protection et Biomass Mutation ; vitesse -0,5 (sans Sol Ring), régularité +0,5, interaction +0,5, résilience +1, finition +0,5. Toujours dépendant de Rulebreaker pour le vert."
     },
     {
       "project": 12,
