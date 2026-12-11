@@ -8,8 +8,8 @@
       "blob": "9ec517b25418150361b6353663bd2f4399ba1827"
     },
     {
-      "path": "decks/02-saheeli-rashmi/v0.1.md",
-      "blob": "c45a018a704c50d633025886dd2ef4bd8eebf664"
+      "path": "decks/02-saheeli-rashmi/v0.2.md",
+      "blob": "dd1f52b21b31e50cf19e4cc5b87b15d8a6282ba4"
     },
     {
       "path": "decks/03-black-panther-everforger/v0.2.md",
@@ -142,12 +142,12 @@
       "project": 2,
       "name": "Saheeli",
       "scores": [
-        4.5,
         4,
         4.5,
-        2.5,
-        3,
-        4
+        4.5,
+        3.5,
+        3.5,
+        4.5
       ],
       "dependence": [
         2,
@@ -161,21 +161,21 @@
         2,
         1,
         0,
-        1
+        2
       ],
       "multiplayer": 0.1,
-      "note": "Artefacts gratuits, 15 rocks/réducteurs, copies et jetons."
+      "note": "v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), énergie renouvelée, Gadgeteer et Foundry, gestion accrue, Safekeeping et Welder, Hedron Detonator ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5."
     },
     {
       "project": 2,
       "name": "Rashmi",
       "scores": [
-        4,
-        4,
+        3.5,
         4.5,
-        2.5,
-        3,
-        3.5
+        4.5,
+        3.5,
+        3.5,
+        4
       ],
       "dependence": [
         1,
@@ -189,10 +189,10 @@
         2,
         1,
         0,
-        1
+        2
       ],
       "multiplayer": 0.1,
-      "note": "Premier sort du tour et valeur; moins de copies explosives."
+      "note": "v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), Gadgeteer, Amulet et Detonator utiles sans commandant ; gestion accrue, Safekeeping et Welder ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5."
     },
     {
       "project": 3,
