@@ -52,3 +52,8 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - Zimone / Tolabow : v0.1 enregistrée avec Zimone principale et neuf substitutions pour Tolabow (vert choisi) ; tester les deux configurations.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
+
+## Matrice Commander
+
+- [Méthode et réexécution](simulation/README.md) — `node simulation/matrice.cjs` ; données versionnées et contrôle des SHA des listes.
+- [Classement et matrices actuels](simulation/resultats.md) ; [duel CSV](simulation/duel.csv), [multijoueur CSV](simulation/multijoueur.csv). Modèle heuristique non calibré, pas une simulation de parties réelles.
