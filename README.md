@@ -45,10 +45,10 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Whtz / Yorion : v0.3](decks/10-whtz-yorion/v0.3.md) — dix anges supplémentaires, 200 cartes exactement dont Whtz, 74 terrains, Yorion compagnon hors deck ; pioche, dégagement, blink, gains de vie, deux Lyra et trois Fblthp ; sans Sol Ring ni Worn Powerstone. [v0.2](decks/10-whtz-yorion/v0.2.md) et [v0.1](decks/10-whtz-yorion/v0.1.md) conservées.
 - [Zimone / Tolabow : v0.1](decks/11-zimone-tolabow/v0.1.md) — sorts à X, loutres et neuf substitutions Rulebreaker (90 cartes communes), deux exports Moxfield.
 - [Worzel / Nils : v0.5](decks/12-worzel-nils/v0.5.md) — six Ajani, chats, prolifération, protection des planeswalkers et taxation politique ; Lae'zel dans le noyau commun, sans Sol Ring ni Norn's Choirmaster ; Proud Pack-Rhino remplace Sword of Truth and Justice. [v0.4](decks/12-worzel-nils/v0.4.md) conservée. [v0.3](decks/12-worzel-nils/v0.3.md) conservée. [v0.2](decks/12-worzel-laezel/v0.2.md) et [v0.1](decks/12-worzel-laezel/v0.1.md) conservées comme archives historiques.
-- [Olinda / Seigneur Grouilleur : v0.1](decks/13-olinda-skitter/v0.1.md) — rats, crimes et marqueurs d'odeur, sans spécialisation défausse.
+- [Olinda / Seigneur Grouilleur : v0.2](decks/13-olinda-skitter/v0.2.md) — 15 échanges approuvés, 37 terrains plus Malakir Rebirth, soutien tribal et gestion des cimetières renforcés ; sans Sol Ring, zéro Game Changer identifié. [v0.1](decks/13-olinda-skitter/v0.1.md) conservée.
 - Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
-- Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie enregistré en v0.1, liste à tester.
+- Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie approuvé en v0.2 ; tester les deux configurations.
 - Zimone / Tolabow : v0.1 enregistrée avec Zimone principale et neuf substitutions pour Tolabow (vert choisi) ; tester les deux configurations.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
