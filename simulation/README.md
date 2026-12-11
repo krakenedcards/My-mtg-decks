@@ -10,7 +10,7 @@ Résultats : [classement et matrices](resultats.md), [duel CSV](duel.csv), [mult
 
 ## Méthode v1
 
-Évaluation manuelle initiale des 25 configurations d'après les listes versionnées et leurs notes, pas une ancienne matrice récupérée. Yorion est le compagnon de Whtz (une configuration). Toph/Coquefoyer et Zimone/Tolabow incluent les substitutions indiquées ; les configurations Rulebreaker supposent l'accord du groupe. Aucun audit de légalité réalisé ici.
+Évaluation manuelle initiale des 25 configurations d'après les listes versionnées et leurs notes, pas une ancienne matrice récupérée. Yorion est le compagnon de Whtz (une configuration). Toph/Coquefoyer inclut le terrain interchangeable. Zimone/Tolabow v0.2 partage 99 cartes ; les configurations Rulebreaker supposent l'accord du groupe. Aucun audit de légalité réalisé ici.
 
 - Six notes de 0 à 5 : vitesse, régularité, moteur de ressources, interaction, résilience, finition. 0 absent, 1 très faible, 2 faible, 3 moyen, 4 fort, 5 exceptionnel dans cette collection. Pondérations 20/20/20/15/10/15 %. Score B = moyenne pondérée. Ces notes sont des hypothèses subjectives, pas des résultats mesurés.
 - Cinq axes : combat, artefacts, cimetière, jetons, enchantements. Pour chaque axe, dépendance D et capacité à contrer C notées 0 absente, 1 faible, 2 moyenne, 3 forte. Pression dirigée P(i,j) = somme des C(i,k) × D(j,k) / 9. Delta(i,j) = 0,45 × (P(i,j) − P(j,i)).

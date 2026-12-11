@@ -1,0 +1,15 @@
+# Maintenance Commander
+
+GitHub krakenedcards/My-mtg-decks fait foi. Au démarrage, vérifier origin/main, les changements locaux, README.md, les versions actives et leurs archives, simulation/README.md, profils.json et moxfield/README.md avec son registre. Conserver l’historique et les décisions dans Git. Explications en français et noms Oracle anglais pour les imports.
+
+## Révision
+
+1. Lire la dernière liste validée et distinguer toute proposition. Présenter chaque sortie et entrée avec justification. Attendre l’accord explicite avant tout changement de composition, même correctif. Après installation et pilote, traiter dans l’ordre Azula/Tasha, Kambal/Teysa puis Smaug/Prosper.
+2. Viser le Bracket 3 équilibré entre projets en préservant les stratégies distinctes. Zéro Game Changer selon la [liste officielle à jour](https://magic.wizards.com/en/formats/commander), à revoir à chaque version et mise à jour officielle. Éviter tuteurs génériques, boucles infinies intentionnelles, Sol Ring et fast mana générique. Justifier individuellement les exceptions artefacts Saheeli et Black Panther. Privilégier pioche, synergies et redondance.
+3. Créer un nouveau fichier versionné après accord. Garder 99 cartes identiques lorsque possible. Respecter les particularités Rulebreaker et l’accord du groupe. Toph et Hearthhull ont 98 cartes communes et Plains ou Swamp. Tolabow choisit le vert. Whtz compte 200 cartes avec son commandant, plus Yorion compagnon. Contrôler quantités, singleton, identités couleur, Oracle, légalité et restrictions dans chaque configuration. Consigner les incertitudes.
+4. Mettre à jour le suivi principal. Pour les seules configurations touchées, documenter raisons et variations de notes, date, chemins et SHA blob (git hash-object). Relancer node simulation/matrice.cjs et contrôler les deux CSV et le classement avant/après. Présenter les variations comme estimations heuristiques. Garder la méthode v1 et versionner séparément toute évolution importante.
+5. Rafraîchir le registre, générer et contrôler chaque import, tester selon moxfield/README.md. Commits explicites avec listes, décisions, README, registre et matrices. Vérifier la révision distante après envoi.
+
+## Moxfield
+
+Un deck par configuration. Ne jamais automatiser le site sans autorisation de Moxfield. Connexion personnelle uniquement. Aucun secret, cookie, jeton, profil navigateur ou export brut dans Git. Inventorier et rapprocher avant création. Demander l’accord avant création, publication, changement de visibilité ou résolution de conflit. Préserver toutes les personnalisations. Toujours comparer à blanc, tester un seul pilote puis contrôler un nouvel export avant extension. Ne jamais déduire une absence d’un inventaire incomplet.

@@ -57,3 +57,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 
 - [Méthode et réexécution](simulation/README.md) — `node simulation/matrice.cjs` ; données versionnées et contrôle des SHA des listes.
 - [Classement et matrices actuels](simulation/resultats.md) ; [duel CSV](simulation/duel.csv), [multijoueur CSV](simulation/multijoueur.csv). Modèle heuristique non calibré, pas une simulation de parties réelles.
+
+## Maintenance et Moxfield
+
+[Instructions permanentes](AGENTS.md) · [Procédure et audit initial](moxfield/README.md) · [Registre des 25 configurations](moxfield/registry.json)
