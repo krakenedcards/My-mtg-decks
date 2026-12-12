@@ -17,6 +17,11 @@
 ## Galerie
 
 ![U.S.S. Voyager, vagabond solitaire](apercus/voyager-v01.png)
+
+[Variante v02 · Planeur des Nomades de l’Air](cartes/voyager-v02.svg) · [Illustration](illustrations/voyager-v02.png)
+
+![Voyager, planeur des Nomades de l’Air](apercus/voyager-v02.png)
+
 ![Tannuk, enseigne mémorial](apercus/tannuk-v02.png)
 ![Simulacre solennel](apercus/simulacre-v02.png)
 ![Atlas ambulant](apercus/atlas-v01.png)
