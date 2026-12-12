@@ -33,7 +33,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026 ; Nils remplace Lae'zel comme commandant alternatif du projet mono-blanc le 10 décembre 2026. Les listes et la légalité des configurations restent à valider.
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
-- [Toph / Coquefoyer : v0.5](decks/01-toph-coquefoyer/v0.5.md) — zéro Game Changer, sans mana rocks, accélération précoce renforcée ; [v0.4](decks/01-toph-coquefoyer/v0.4.md) conservée pour comparaison.
+- [Toph / Coquefoyer : v0.6](decks/01-toph-coquefoyer/v0.6.md) — Ba Sing Se remplace Command Tower dans les deux configurations. [Historique v0.5](decks/01-toph-coquefoyer/v0.5.md).
 - [Saheeli / Rashmi : v0.2](decks/02-saheeli-rashmi/v0.2.md) — 13 échanges approuvés, 37 terrains, énergie, petits artefacts, jetons, protection et récursivité renforcées ; Sol Ring conservé (exception artefacts). [v0.1](decks/02-saheeli-rashmi/v0.1.md) conservée.
 - [Black Panther / The Everforger : v0.2](decks/03-black-panther-everforger/v0.2.md) — 14 échanges : flash, réductions, pioche, équipements Vibranium et mana coloré amélioré ; Sol Ring conservé comme exception artefacts. Noyau commun Rulebreaker à tester. [v0.1](decks/03-black-panther-everforger/v0.1.md) conservée.
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.

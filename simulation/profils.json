@@ -4,8 +4,8 @@
   "date": "2026-12-12",
   "sources": [
     {
-      "path": "decks/01-toph-coquefoyer/v0.5.md",
-      "blob": "9ec517b25418150361b6353663bd2f4399ba1827"
+      "path": "decks/01-toph-coquefoyer/v0.6.md",
+      "blob": "53274fa35f334ea7aec98a63b387a4730c97f3a3"
     },
     {
       "path": "decks/02-saheeli-rashmi/v0.2.md",
@@ -108,7 +108,7 @@
         1
       ],
       "multiplayer": 0.1,
-      "note": "17 ramp, 50 terrains potentiels, earthbending et landfall; gestion limitée."
+      "note": "50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée."
     },
     {
       "project": 1,
@@ -136,7 +136,7 @@
         1
       ],
       "multiplayer": 0.2,
-      "note": "Sacrifice de terrains et drain; sensible à l'exil du cimetière."
+      "note": "Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière."
     },
     {
       "project": 2,
