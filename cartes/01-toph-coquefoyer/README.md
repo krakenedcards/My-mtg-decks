@@ -20,7 +20,7 @@
 | [Tour de commandement](https://scryfall.com/card/trc/521/fr) | [v01](cartes/tour-v01.svg) | [v01](illustrations/tour-v01.png) |
 | [Ancêtre de la tribu Sakura](https://scryfall.com/card/chk/239/fr) | [v01](cartes/ancetre-v01.svg) | [v01](illustrations/ancetre-v01.png) |
 | [Éclaireuse de la tribu Sakura](https://scryfall.com/card/sok/144/fr) | [v03](cartes/eclaireuse-v03.svg) | [v03](illustrations/eclaireuse-v03.png) |
-| [Amulette de vigueur](https://scryfall.com/card/wwk/121/fr) | [v02](cartes/amulette-v02.svg) | [v02](illustrations/amulette-v02.png) |
+| [Amulette de vigueur](https://scryfall.com/card/wwk/121/fr) | [v03](cartes/amulette-v03.svg) | [v03](illustrations/amulette-v03.png) |
 | [Hersage](https://scryfall.com/card/eoc/98/fr) | [v01](cartes/hersage-v01.svg) | [v01](illustrations/hersage-v01.png) |
 | [Splendide restauration](https://scryfall.com/card/eoc/108/fr) | [v01](cartes/restauration-v01.svg) | [v01](illustrations/restauration-v01.png) |
 
@@ -28,7 +28,7 @@
 
 ![Ancêtre de la tribu Sakura](apercus/ancetre-v01.png)
 ![Éclaireuse de la tribu Sakura](apercus/eclaireuse-v03.png)
-![Amulette de vigueur](apercus/amulette-v02.png)
+![Amulette de vigueur](apercus/amulette-v03.png)
 ![Hersage](apercus/hersage-v01.png)
 ![Splendide restauration](apercus/restauration-v01.png)
 ![Vaisseau-couvée d’exploration](apercus/couvee-v01.png)
