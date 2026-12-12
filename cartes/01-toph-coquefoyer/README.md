@@ -13,9 +13,19 @@
 | [Simulacre solennel](https://scryfall.com/card/msc/215/fr) | [v02](cartes/simulacre-v02.svg) | [v02](illustrations/simulacre-v02.png) |
 | [Atlas ambulant](https://scryfall.com/card/wwk/131/fr) | [v01](cartes/atlas-v01.svg) | [v01](illustrations/atlas-v01.png) |
 | [Creuset des mondes](https://scryfall.com/card/2x2/303/fr) | [v01](cartes/creuset-v01.svg) | [v01](illustrations/creuset-v01.png) |
+| [Vaisseau-couvée d’exploration](https://scryfall.com/card/eoc/14/fr) | [v01](cartes/couvee-v01.svg) | [v01](illustrations/couvee-v01.png) |
+| [Module d’éclaireur larval](https://scryfall.com/card/eoe/194/fr) | [v01](cartes/module-v01.svg) | [v01](illustrations/module-v01.png) |
+| [Bébé taupe-blaireau](https://scryfall.com/card/tla/326/fr) | [v01](cartes/bebe-v01.svg) | [v01](illustrations/bebe-v01.png) |
+| [Changelieu](https://scryfall.com/card/m19/201/fr) | [v01](cartes/changelieu-v01.svg) | [v01](illustrations/changelieu-v01.png) |
+| [Tour de commandement](https://scryfall.com/card/trc/521/fr) | [v01](cartes/tour-v01.svg) | [v01](illustrations/tour-v01.png) |
 
 ## Galerie
 
+![Vaisseau-couvée d’exploration](apercus/couvee-v01.png)
+![Module d’éclaireur larval](apercus/module-v01.png)
+![Bébé taupe-blaireau](apercus/bebe-v01.png)
+![Changelieu](apercus/changelieu-v01.png)
+![Tour de commandement](apercus/tour-v01.png)
 ![U.S.S. Voyager, vagabond solitaire](apercus/voyager-v03.png)
 
 [Variante v04 · Planeur des Nomades de l’Air](cartes/voyager-v04.svg) · [Illustration](illustrations/voyager-v02.png)
