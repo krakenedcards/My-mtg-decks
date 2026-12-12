@@ -23,9 +23,21 @@
 | [Amulette de vigueur](https://scryfall.com/card/wwk/121/fr) | [v03](cartes/amulette-v03.svg) | [v03](illustrations/amulette-v03.png) |
 | [Hersage](https://scryfall.com/card/eoc/98/fr) | [v01](cartes/hersage-v01.svg) | [v01](illustrations/hersage-v01.png) |
 | [Splendide restauration](https://scryfall.com/card/eoc/108/fr) | [v01](cartes/restauration-v01.svg) | [v01](illustrations/restauration-v01.png) |
+| Forêt | [v01](cartes/foret-v01.svg) | [v01](illustrations/foret-v01.png) |
+| Montagne | [v01](cartes/montagne-v01.svg) | [v01](illustrations/montagne-v01.png) |
+| Plaine | [v01](cartes/plaine-v01.svg) | [v01](illustrations/plaine-marais-v01.png) |
+| Marais | [v01](cartes/marais-v01.svg) | [v01](illustrations/plaine-marais-v01.png) |
+
+## Terrains de base pleine illustration
+
+La v0.5 utilise 20 Forêts et 2 Montagnes. La troisième illustration sert à deux variantes exclusives, 1 Plaine pour Toph ou 1 Marais pour Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
 
 ## Galerie
 
+![Forêt](apercus/foret-v01.png)
+![Montagne](apercus/montagne-v01.png)
+![Plaine](apercus/plaine-v01.png)
+![Marais](apercus/marais-v01.png)
 ![Ancêtre de la tribu Sakura](apercus/ancetre-v01.png)
 ![Éclaireuse de la tribu Sakura](apercus/eclaireuse-v03.png)
 ![Amulette de vigueur](apercus/amulette-v03.png)
