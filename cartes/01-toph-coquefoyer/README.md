@@ -8,8 +8,13 @@
 | Baloths déchaînés | [v02](cartes/baloths-v02.svg) | [v02](illustrations/baloths-v02.png) |
 | Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
 
+## Galerie
+
 ![Toph](apercus/toph-v03.png)
 ![Coquefoyer](apercus/coquefoyer-v03.png)
+![Étendues sauvages en évolution](apercus/etendues-v04.png)
+![Baloths déchaînés](apercus/baloths-v02.png)
+![Intervention héroïque](apercus/intervention-v02.png)
 
 ## Direction artistique
 
