@@ -8,9 +8,19 @@
 | Baloths déchaînés | [v02](cartes/baloths-v02.svg) | [v02](illustrations/baloths-v02.png) |
 | Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
 | Will Riker | [v01](cartes/will-riker-v01.svg) | [v01](illustrations/will-riker-v01.png) |
+| [U.S.S. Voyager, vagabond solitaire](https://scryfall.com/card/trk/222/fr) | [v01](cartes/voyager-v01.svg) | [v01](illustrations/voyager-v01.png) |
+| [Tannuk, enseigne mémorial](https://scryfall.com/card/eoe/233/fr) | [v01](cartes/tannuk-v01.svg) | [v01](illustrations/tannuk-v01.png) |
+| [Simulacre solennel](https://scryfall.com/card/msc/215/fr) | [v01](cartes/simulacre-v01.svg) | [v01](illustrations/simulacre-v01.png) |
+| [Atlas ambulant](https://scryfall.com/card/wwk/131/fr) | [v01](cartes/atlas-v01.svg) | [v01](illustrations/atlas-v01.png) |
+| [Creuset des mondes](https://scryfall.com/card/2x2/303/fr) | [v01](cartes/creuset-v01.svg) | [v01](illustrations/creuset-v01.png) |
 
 ## Galerie
 
+![U.S.S. Voyager, vagabond solitaire](apercus/voyager-v01.png)
+![Tannuk, enseigne mémorial](apercus/tannuk-v01.png)
+![Simulacre solennel](apercus/simulacre-v01.png)
+![Atlas ambulant](apercus/atlas-v01.png)
+![Creuset des mondes](apercus/creuset-v01.png)
 ![Toph](apercus/toph-v03.png)
 ![Coquefoyer](apercus/coquefoyer-v03.png)
 ![Étendues sauvages en évolution](apercus/etendues-v04.png)
