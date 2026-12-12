@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63mm" height="88mm" viewBox="0 0 630 880">
+<defs>
+<linearGradient id="metal"><stop stop-color="#b86836"/><stop offset=".26" stop-color="#ffe4a3"/><stop offset=".55" stop-color="#c27942"/><stop offset=".87" stop-color="#ffdd95"/><stop offset="1" stop-color="#a65729"/></linearGradient>
+<linearGradient id="jade" x2="0" y2="1"><stop stop-color="#184a40"/><stop offset="1" stop-color="#061c1a"/></linearGradient>
+</defs>
+<image id="illustration" width="630" height="880" preserveAspectRatio="xMidYMin slice" xlink:href="../illustrations/ancetre-v01.png"/>
+<g id="cadre" stroke="url(#metal)" stroke-width="2.6" fill="url(#jade)">
+<path d="M22 41L37 26H593L608 41V68L594 82H36L22 68Z"/>
+<path fill="#09231f" fill-opacity=".92" d="M28 590H602V797L584 815H369L358 822H272L261 815H46L28 797Z"/>
+<path d="M19 567L35 551H250L263 544H367L380 551H595L611 567V595L597 609H33L19 595Z"/>
+</g>
+<g stroke="#d89c5b" fill="none"><path d="M39 615V792L51 804H266L277 811H353L364 804H579L591 792V615M41 32H589M38 603H592"/><path d="M233 559H259L269 552H361L371 559H397"/></g>
+<g fill="#fff3d8" font-family="Liberation Serif">
+<text x="42" y="64" font-size="31" font-weight="bold">Ancêtre de la tribu Sakura</text><text x="43" y="591" font-size="30" font-weight="bold">Créature : serpent et shamane</text><g transform="translate(541 54) scale(1)" fill="#141817"><circle r="16" fill="#e5ded2"/><text y="9" text-anchor="middle" font-size="27" font-weight="bold">1</text></g><g transform="translate(578 54) scale(1)" fill="#141817"><circle r="16" fill="#96ce9b"/><circle cy="-6" r="6"/><circle cx="-6" cy="-2" r="5"/><circle cx="6" cy="-2" r="5"/><path d="M-2-4H2V7L7 11H-7L-2 7Z"/></g><text x="52" y="646" font-size="25" >Sacrifiez cette créature : Cherchez dans votre</text><text x="52" y="676" font-size="25" >bibliothèque une carte de terrain de base,</text><text x="52" y="706" font-size="25" >mettez-la sur le champ de bataille engagée,</text><text x="52" y="736" font-size="25" >puis mélangez.</text><path d="M457 792L469 780H587L600 793V828L587 841H469L457 829Z" fill="url(#jade)" stroke="url(#metal)" stroke-width="3"/><text x="528" y="824" text-anchor="middle" font-weight="bold" font-size="41">1/1</text></g></svg>
