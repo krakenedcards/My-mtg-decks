@@ -67,3 +67,5 @@ La synchronisation passe désormais par [Foilwick](foilwick/README.md) et son [r
 ## Parties simulées avec Forge
 
 [Résultats du pilote](simulation/forge/pilote/resultats.md) · [Méthode et contrôles](simulation/forge/README.md). Les matrices de parties IA restent séparées du classement heuristique.
+
+[Exploration Forge v1 en cours](simulation/forge/exploration/resultats.md) · [Plan des 3 880 tentatives](simulation/forge/exploration/plan.json) · [Reprise du calcul](simulation/forge/README.md#lancer-ou-reprendre)

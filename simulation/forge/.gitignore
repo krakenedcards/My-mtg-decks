@@ -1,1 +1,4 @@
 __pycache__/
+
+exploration/.lock
+*.partial

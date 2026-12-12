@@ -44,3 +44,25 @@ Il existe 288 paires et 9 680 tables admissibles avant exclusions techniques. Po
 Quatre projets distincts à 100 cartes ont été choisis pour tester les mêmes configurations en duel et à quatre sans les cas particuliers de taille ou de construction Rulebreaker. Le pilote comprend les propositions courantes au même titre que les listes approuvées. Le duel de démarrage et les deux premières parties à quatre ont été conservés, puis les six paires ont été lancées dans les deux ordres, deux parties par ordre, avec la même graine 412. Les tirages et les décisions peuvent être corrélés entre lots. La graine n’impose pas le premier joueur. À quatre, les adversaires restent identiques. Il s’agit d’un test technique, sans prétention de représentativité.
 
 Pour examiner un cas, décompresser le fichier log.gz correspondant et rechercher les lignes Turn, Add To Stack, Resolve Stack, Life, Game Outcome et Game Result. Les diagnostics Stopping slow match as draw priment sur toute annonce ultérieure. Une exception interne détectée entraîne également l’exclusion, même si le moteur reprend la partie. Les délais peuvent donc sous-représenter les stratégies longues. Ne pas traiter les résultats IA comme des victoires humaines.
+
+## Campagne d’exploration v1
+
+[Plan figé](exploration/plan.json) · [Résultats partiels](exploration/resultats.md) · [Duel](exploration/duel.csv) · [Multijoueur](exploration/multijoueur.csv) · [Contrôle Whtz](controle/README.md)
+
+La campagne est distincte du pilote. Le plan contient 3 880 tentatives. Chaque paire issue de deux projets différents joue cinq duels dans chaque ordre (576 lots de cinq, délai de 240 secondes par partie). Les 1 000 tables de quatre sont toutes distinctes et jouent une partie chacune (420 secondes). Les dépassements et erreurs ne sont pas remplacés automatiquement. Le nombre retenu peut donc être inférieur au nombre programmé. Un lot sans résumé doit être repris.
+
+Le plan multijoueur construit des rotations de configurations en gardant les deux variantes à distance fixe. Chaque configuration participe à 160 tables dont 160 pour Whtz. L’échantillon équilibre les configurations, pas les projets. Les paires et les sièges n’ont pas tous la même fréquence. Les IA choisissent le premier joueur selon le moteur. La table initiale réunit Tasha, Teysa, Prosper et Saheeli. Ne pas comparer des taux sans tenir compte des adversaires et des exclusions. Les empreintes et les graines sont figées. Les résultats restent exploratoires même à la fin de la campagne.
+
+### Lancer ou reprendre
+
+Depuis la racine, utiliser Linux, Python 3.11 ou 3.12 et le moteur ci-dessus. Créer la copie adaptée une seule fois dans un chemin inexistant. Ne pas réutiliser cette copie pour d’autres formats.
+
+```sh
+python3 simulation/forge/whtz.py /tmp/forge /tmp/forge-whtz
+python3 simulation/forge/campagne.py
+python3 simulation/forge/campagne.py --run --jobs 2
+```
+
+Sans --run, la commande valide le plan, relit les journaux et régénère les matrices. Avec --run, elle reprend les lots sans JSON. Pour un essai court, ajouter --max-lots 2. Le verrou local interdit deux lanceurs simultanés sur le même dossier. Les résultats sont stockés sous exploration/logs par lot terminé, puis agrégés tous les 20 lots et à la fin. Pour réagréger un instantané pendant le calcul, utiliser une copie du dossier de résultats et `python3 simulation/forge/parties.py matrix --out CHEMIN_DE_LA_COPIE`. Ne pas publier des lots incomplets. Refaire le contrôle des empreintes et committer les points de reprise avec les deux CSV et le rapport. La sauvegarde GitHub est distincte du calcul local.
+
+Si les listes ont changé, utiliser un worktree de la révision Git de cette campagne pour la terminer et créer une série distincte pour les nouvelles listes. Le lanceur refuse de modifier silencieusement le plan. Les fichiers de contrôle de Whtz restent hors des résultats. Aucune action GitHub payante ni modification de Foilwick n’est requise.
