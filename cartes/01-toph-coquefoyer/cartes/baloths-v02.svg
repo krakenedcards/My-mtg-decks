@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63mm" height="88mm" viewBox="0 0 630 880">
+<defs>
+<linearGradient id="metal"><stop stop-color="#b86836"/><stop offset=".26" stop-color="#ffe4a3"/><stop offset=".55" stop-color="#c27942"/><stop offset=".87" stop-color="#ffdd95"/><stop offset="1" stop-color="#a65729"/></linearGradient>
+<linearGradient id="jade" x2="0" y2="1"><stop stop-color="#184a40"/><stop offset="1" stop-color="#061c1a"/></linearGradient>
+</defs>
+<image id="illustration" width="630" height="880" preserveAspectRatio="xMidYMax slice" xlink:href="../illustrations/baloths-v02.png"/>
+<g id="cadre" stroke="url(#metal)" stroke-width="2.6" fill="url(#jade)">
+<path d="M22 41L37 26H593L608 41V68L594 82H36L22 68Z"/>
+<path fill="#09231f" fill-opacity=".92" d="M28 590H602V797L584 815H369L358 822H272L261 815H46L28 797Z"/>
+<path d="M19 567L35 551H250L263 544H367L380 551H595L611 567V595L597 609H33L19 595Z"/>
+</g>
+<g stroke="#d89c5b" fill="none"><path d="M39 615V792L51 804H266L277 811H353L364 804H579L591 792V615M41 32H589M38 603H592"/><path d="M233 559H259L269 552H361L371 559H397"/></g>
+<g fill="#fff3d8" font-family="Liberation Serif">
+<text x="44" y="64" font-size="32" font-weight="bold">Baloths déchaînés</text>
+<text x="45" y="591" font-size="31" font-weight="bold">Créature : bête</text>
+<g transform="translate(485 54)" fill="#111a17"><circle r="18" fill="#ddd8cb"/><text text-anchor="middle" y="10" font-size="30" font-weight="bold">4</text></g><g transform="translate(526 54)" fill="#09261b"><circle r="18" fill="#91cd9b"/><circle cy="-7" r="7"/><circle cx="-7" cy="-2" r="6"/><circle cx="7" cy="-2" r="6"/><path d="M-2-5H2V3L9-2 4 5 3 9 9 13H-9L-3 9 -4 5 -9-2 -2 3Z"/></g><g transform="translate(567 54)" fill="#09261b"><circle r="18" fill="#91cd9b"/><circle cy="-7" r="7"/><circle cx="-7" cy="-2" r="6"/><circle cx="7" cy="-2" r="6"/><path d="M-2-5H2V3L9-2 4 5 3 9 9 13H-9L-3 9 -4 5 -9-2 -2 3Z"/></g><text font-size="27"><tspan x="54" y="645">Piétinement</tspan><tspan x="54" y="685"><tspan font-style="italic">Toucheterre</tspan> — À chaque fois qu’un terrain</tspan><tspan x="54" y="715">arrive sous votre contrôle, vous pouvez</tspan><tspan x="54" y="745">créer un jeton de créature 4/4 verte Bête.</tspan></text><path d="M457 792L469 780H587L600 793V828L587 841H469L457 829Z" fill="url(#jade)" stroke="url(#metal)" stroke-width="3"/><text x="528" y="824" text-anchor="middle" font-weight="bold" font-size="41">6/6</text></g></svg>

@@ -1,0 +1,22 @@
+# Terre et Métal · prototypes français
+
+| Carte | Assemblage actuel | Illustration principale |
+|---|---|---|
+| Toph | [v03](cartes/toph-v03.svg) | [v04](illustrations/toph-v04.png) |
+| Coquefoyer | [v03](cartes/coquefoyer-v03.svg) | [v03](illustrations/coquefoyer-v03.png) |
+| Étendues sauvages en évolution | [v04](cartes/etendues-v04.svg) | [v02](illustrations/etendues-v02.png) |
+| Baloths déchaînés | [v02](cartes/baloths-v02.svg) | [v02](illustrations/baloths-v02.png) |
+| Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
+
+![Toph](apercus/toph-v03.png)
+![Coquefoyer](apercus/coquefoyer-v03.png)
+
+## Direction artistique
+
+Illustrations générées dans le style de la série Avatar. Royaume de la Terre, faune hybride, jade et cuivre, texte ivoire. Le cadre de référence est celui des Étendues v03, titre droit et décrochements en bas. Aucune mention d’édition. Le dos et le symbole éléphant restent en attente. Les commandants portent une couronne de cuivre. Toph, iris vert pâle, ouvre la dernière amarre. La chaîne reste suspendue à la proue de Coquefoyer.
+
+## Reprise
+
+Conserver les versions existantes. Incrémenter séparément les numéros des illustrations PNG, des cadres SVG et des assemblages SVG. Les cadres sont des bases sans texte. Les coûts, symboles, textes et cartouches de statistiques sont dans les assemblages. Les commandants v03 réutilisent le fond v01 sous la scène principale. Les versions graphiques sont indépendantes de la liste de jeu v0.5.
+
+Ouvrir les SVG dans Inkscape avec Liberation Serif après téléchargement du dossier entier, car les images sont liées par chemins relatifs. Depuis ce dossier, exporter par exemple avec `inkscape cartes/toph-v03.svg -w 1260 -o toph.png`. Vérifier les cadrages, les textes et les symboles. Format 63 × 88 mm sans fond perdu. Maquettes à valider avant impression.
