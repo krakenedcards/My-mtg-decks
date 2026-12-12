@@ -25,10 +25,11 @@
 - [v02 · Terre et lave](cartes/will-riker-v02.svg) — [Illustration](illustrations/will-riker-v02.png). Deux colonnes de basalte apparaissent au combat.
 - [v03 · Second de Coquefoyer](cartes/will-riker-v03.svg) — [Illustration](illustrations/will-riker-v03.png). Riker ouvre la voie à son équipe sur deux dalles qui s’effritent.
 - [v04 · Second de Coquefoyer, profil](cartes/will-riker-v04.svg) — [Illustration](illustrations/will-riker-v04.png). Will tourne le buste vers son équipe. Le vaisseau reprend la proue, les ailettes et la chaîne brisée de Coquefoyer v03.
+- [v05 · Second de Coquefoyer, cadre corrigé](cartes/will-riker-v05.svg) — ciel prolongé au-dessus du titre, illustration v04 conservée.
 
 ![Riker, terre et lave](apercus/will-riker-v02.png)
 ![Riker, second de Coquefoyer](apercus/will-riker-v03.png)
-![Will de profil et Coquefoyer](apercus/will-riker-v04.png)
+![Will de profil et Coquefoyer](apercus/will-riker-v05.png)
 
 ## Direction artistique
 
