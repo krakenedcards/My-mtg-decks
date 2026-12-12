@@ -25,21 +25,19 @@
 | [Splendide restauration](https://scryfall.com/card/eoc/108/fr) | [v01](cartes/restauration-v01.svg) | [v01](illustrations/restauration-v01.png) |
 | Forêt | [v02](cartes/foret-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 | Montagne | [v02](cartes/montagne-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
-| Plaine | [v02](cartes/plaine-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
-| Marais | [v02](cartes/marais-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
+| Plaine / Marais | [v03](cartes/plaine-marais-v03.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 
 ## Terrains de base pleine illustration
 
-La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la Plaine ou le Marais, puis la Montagne.
+La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
 
-La v0.5 utilise 20 Forêts et 2 Montagnes. La troisième illustration sert à deux variantes exclusives, 1 Plaine pour Toph ou 1 Marais pour Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+La v0.5 utilise 20 Forêts et 2 Montagnes. La carte centrale v03 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
 
 ## Galerie
 
 ![Forêt](apercus/foret-v02.png)
 ![Montagne](apercus/montagne-v02.png)
-![Plaine](apercus/plaine-v02.png)
-![Marais](apercus/marais-v02.png)
+![Plaine / Marais](apercus/plaine-marais-v03.png)
 ![Ancêtre de la tribu Sakura](apercus/ancetre-v01.png)
 ![Éclaireuse de la tribu Sakura](apercus/eclaireuse-v03.png)
 ![Amulette de vigueur](apercus/amulette-v03.png)
