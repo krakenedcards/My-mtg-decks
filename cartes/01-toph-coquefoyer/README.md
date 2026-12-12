@@ -27,13 +27,75 @@
 | Montagne | [v02](cartes/montagne-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 | Plaine / Marais | [v04](cartes/plaine-marais-v04.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 
+| [Contreforts boisés](https://scryfall.com/card/mh3/236/fr) | [v01](cartes/contreforts-v01.svg) | [Aperçu](apercus/contreforts-v01.png) |
+| [Lande venteuse](https://scryfall.com/card/mh3/235/fr) | [v01](cartes/lande-v01.svg) | [Aperçu](apercus/lande-v01.png) |
+| [Catacombes verdoyantes](https://scryfall.com/card/mh2/260/fr) | [v01](cartes/catacombes-v01.svg) | [Aperçu](apercus/catacombes-v01.png) |
+| [Forêt pluviale embrumée](https://scryfall.com/card/mh2/250/fr) | [v01](cartes/foret-pluviale-v01.svg) | [Aperçu](apercus/foret-pluviale-v01.png) |
+| [Vue prismatique](https://scryfall.com/card/mh1/244/fr) | [v01](cartes/vue-v01.svg) | [Aperçu](apercus/vue-v01.png) |
+| [Passage merveilleux](https://scryfall.com/card/trc/529/fr) | [v01](cartes/passage-merveilleux-v01.svg) | [Aperçu](apercus/passage-merveilleux-v01.png) |
+| [Immensité terramorphe](https://scryfall.com/card/trc/571/fr) | [v01](cartes/immensite-v01.svg) | [Aperçu](apercus/immensite-v01.png) |
+| [Tunnel d'évasion](https://scryfall.com/card/tmt/184/fr) | [v01](cartes/tunnel-v01.svg) | [Aperçu](apercus/tunnel-v01.png) |
+| [Cour des Cabaretti](https://scryfall.com/card/eoc/151/fr) | [v01](cartes/cour-v01.svg) | [Aperçu](apercus/cour-v01.png) |
+| [Surplomb des Riveteurs](https://scryfall.com/card/ecc/162/fr) | [v01](cartes/surplomb-v01.svg) | [Aperçu](apercus/surplomb-v01.png) |
+| [Planque des Courtiers](https://scryfall.com/card/snc/248/fr) | [v01](cartes/planque-v01.svg) | [Aperçu](apercus/planque-v01.png) |
+| [Trou de hobbit](https://scryfall.com/card/hob/184/fr) | [v01](cartes/trou-v01.svg) | [Aperçu](apercus/trou-v01.png) |
+| [Passage elfe](https://scryfall.com/card/hob/181/fr) | [v01](cartes/passage-elfe-v01.svg) | [Aperçu](apercus/passage-elfe-v01.png) |
+| [Paysage myriadaire](https://scryfall.com/card/eoc/169/fr) | [v01](cartes/paysage-v01.svg) | [Aperçu](apercus/paysage-v01.png) |
+| [Caverne d'Urza](https://scryfall.com/card/mh3/234/fr) | [v01](cartes/caverne-v01.svg) | [Aperçu](apercus/caverne-v01.png) |
+| [Horizon du progrès](https://scryfall.com/card/m3c/78/fr) | [v01](cartes/horizon-v01.svg) | [Aperçu](apercus/horizon-v01.png) |
+| [Cavernes cryptiques](https://scryfall.com/card/fdn/771/fr) | [v01](cartes/cavernes-v01.svg) | [Aperçu](apercus/cavernes-v01.png) |
+| [Le Labyrinthe des chasseurs](https://scryfall.com/card/one/253/fr) | [v01](cartes/labyrinthe-v01.svg) | [Aperçu](apercus/labyrinthe-v01.png) |
+| [Ville d'Omashu](https://scryfall.com/card/tla/275/fr) | [v01](cartes/omashu-v01.svg) | [Aperçu](apercus/omashu-v01.png) |
+| [Yavimaya, berceau de croissance](https://scryfall.com/card/mh2/261/fr) | [v01](cartes/yavimaya-v01.svg) | [Aperçu](apercus/yavimaya-v01.png) |
+| [Terrain de prédilection](https://scryfall.com/card/trk/299/fr) | [v01](cartes/predilection-v01.svg) | [Aperçu](apercus/predilection-v01.png) |
+| [Boseiju, celui qui résiste](https://scryfall.com/card/neo/266/fr) | [v01](cartes/boseiju-v01.svg) | [Aperçu](apercus/boseiju-v01.png) |
+| [Zanarkand, ancienne métropole](https://scryfall.com/card/fin/293/fr) | [v01](cartes/zanarkand-v01.svg) | [Aperçu](apercus/zanarkand-v01.png) |
+| [Mammouth du Kazandou](https://scryfall.com/card/znr/189/fr) | [v01](cartes/mammouth-v01.svg) | [Aperçu](apercus/mammouth-v01.png) |
+| [Vallée du Kazandou](https://scryfall.com/card/znr/189/fr) | [v01](cartes/vallee-v01.svg) | [Aperçu](apercus/vallee-v01.png) |
+| [Récupération de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/recuperation-v01.svg) | [Aperçu](apercus/recuperation-v01.png) |
+| [Sanctuaire de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/sanctuaire-v01.svg) | [Aperçu](apercus/sanctuaire-v01.png) |
+| [Ba Sing Se](https://scryfall.com/card/tla/266/fr) | [v01](cartes/ba-sing-se-v01.svg) | [Aperçu](apercus/ba-sing-se-v01.png) |
+
 ## Terrains de base pleine illustration
 
 La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
 
-La v0.5 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+La v0.6 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+
+## Terrains de la v0.6
+
+Ba Sing Se remplace la Tour de commandement, conservée en archive. Les 50 emplacements incluent 48 terrains et deux cartes modales. Associer le Mammouth à la Vallée du Kazandou et la Récupération au Sanctuaire de Bala Ged. Priant illustre est une aventure sur la face de Zanarkand. Les rappels facultatifs sont abrégés. Les illustrations terres-0 à terres-9 sont des planches originales de trois scènes. Chaque SVG cadre une seule scène. Garder les dossiers cartes et illustrations voisins.
 
 ## Galerie
+
+![Contreforts boisés](apercus/contreforts-v01.png)
+![Lande venteuse](apercus/lande-v01.png)
+![Catacombes verdoyantes](apercus/catacombes-v01.png)
+![Forêt pluviale embrumée](apercus/foret-pluviale-v01.png)
+![Vue prismatique](apercus/vue-v01.png)
+![Passage merveilleux](apercus/passage-merveilleux-v01.png)
+![Immensité terramorphe](apercus/immensite-v01.png)
+![Tunnel d'évasion](apercus/tunnel-v01.png)
+![Cour des Cabaretti](apercus/cour-v01.png)
+![Surplomb des Riveteurs](apercus/surplomb-v01.png)
+![Planque des Courtiers](apercus/planque-v01.png)
+![Trou de hobbit](apercus/trou-v01.png)
+![Passage elfe](apercus/passage-elfe-v01.png)
+![Paysage myriadaire](apercus/paysage-v01.png)
+![Caverne d'Urza](apercus/caverne-v01.png)
+![Horizon du progrès](apercus/horizon-v01.png)
+![Cavernes cryptiques](apercus/cavernes-v01.png)
+![Le Labyrinthe des chasseurs](apercus/labyrinthe-v01.png)
+![Ville d'Omashu](apercus/omashu-v01.png)
+![Yavimaya, berceau de croissance](apercus/yavimaya-v01.png)
+![Terrain de prédilection](apercus/predilection-v01.png)
+![Boseiju, celui qui résiste](apercus/boseiju-v01.png)
+![Zanarkand, ancienne métropole](apercus/zanarkand-v01.png)
+![Mammouth du Kazandou](apercus/mammouth-v01.png)
+![Vallée du Kazandou](apercus/vallee-v01.png)
+![Récupération de Bala Ged](apercus/recuperation-v01.png)
+![Sanctuaire de Bala Ged](apercus/sanctuaire-v01.png)
+![Ba Sing Se](apercus/ba-sing-se-v01.png)
 
 ![Forêt](apercus/foret-v02.png)
 ![Montagne](apercus/montagne-v02.png)
