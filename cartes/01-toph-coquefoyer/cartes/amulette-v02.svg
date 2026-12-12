@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63mm" height="88mm" viewBox="0 0 630 880">
+<defs>
+<linearGradient id="metal"><stop stop-color="#b86836"/><stop offset=".26" stop-color="#ffe4a3"/><stop offset=".55" stop-color="#c27942"/><stop offset=".87" stop-color="#ffdd95"/><stop offset="1" stop-color="#a65729"/></linearGradient>
+<linearGradient id="jade" x2="0" y2="1"><stop stop-color="#184a40"/><stop offset="1" stop-color="#061c1a"/></linearGradient>
+</defs>
+<image id="illustration" width="630" height="880" preserveAspectRatio="xMidYMin slice" xlink:href="../illustrations/amulette-v02.png"/>
+<g id="cadre" stroke="url(#metal)" stroke-width="2.6" fill="url(#jade)">
+<path d="M22 41L37 26H593L608 41V68L594 82H36L22 68Z"/>
+<path fill="#09231f" fill-opacity=".92" d="M28 590H602V797L584 815H369L358 822H272L261 815H46L28 797Z"/>
+<path d="M19 567L35 551H250L263 544H367L380 551H595L611 567V595L597 609H33L19 595Z"/>
+</g>
+<g stroke="#d89c5b" fill="none"><path d="M39 615V792L51 804H266L277 811H353L364 804H579L591 792V615M41 32H589M38 603H592"/><path d="M233 559H259L269 552H361L371 559H397"/></g>
+<g fill="#fff3d8" font-family="Liberation Serif">
+<text x="42" y="64" font-size="31" font-weight="bold">Amulette de vigueur</text><text x="43" y="591" font-size="30" font-weight="bold">Artefact</text><g transform="translate(578 54) scale(1)" fill="#141817"><circle r="16" fill="#e5ded2"/><text y="9" text-anchor="middle" font-size="27" font-weight="bold">1</text></g><text x="52" y="676" font-size="26" >À chaque fois qu’un permanent arrive sur</text><text x="52" y="708" font-size="26" >le champ de bataille engagé et sous votre</text><text x="52" y="740" font-size="26" >contrôle, dégagez-le.</text></g></svg>
