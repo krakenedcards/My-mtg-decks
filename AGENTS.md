@@ -17,3 +17,7 @@ Utiliser foilwick/README.md et son registre pour la synchronisation active. GitH
 ## Moxfield (ancien service)
 
 Un deck par configuration. Ne jamais automatiser le site sans autorisation de Moxfield. Connexion personnelle uniquement. Aucun secret, cookie, jeton, profil navigateur ou export brut dans Git. Inventorier et rapprocher avant création. Demander l’accord avant création, publication, changement de visibilité ou résolution de conflit. Préserver toutes les personnalisations. Toujours comparer à blanc, tester un seul pilote puis contrôler un nouvel export avant extension. Ne jamais déduire une absence d’un inventaire incomplet.
+
+## Simulations de parties
+
+Préserver les journaux du pilote dans simulation/forge et distinguer les parties IA des estimations heuristiques. Lire simulation/forge/README.md. Utiliser une nouvelle série après changement de liste ou de moteur. Ne jamais combler les cases vides avec les scores v1. Exclure les dépassements de délai même si le moteur annonce un vainqueur. Vérifier les règles spéciales avant extension et conserver les cartes originales.

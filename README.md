@@ -63,3 +63,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 [Instructions permanentes](AGENTS.md) · [Procédure et audit initial](moxfield/README.md) · [Registre des 25 configurations](moxfield/registry.json)
 
 La synchronisation passe désormais par [Foilwick](foilwick/README.md) et son [registre indépendant](foilwick/registry.json).
+
+## Parties simulées avec Forge
+
+[Résultats du pilote](simulation/forge/pilote/resultats.md) · [Méthode et contrôles](simulation/forge/README.md). Les matrices de parties IA restent séparées du classement heuristique.
