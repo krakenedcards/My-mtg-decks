@@ -8,3 +8,11 @@ Serveur MCP HTTP https://foilwick.com/api/mcp avec OAuth Base44. Vérifier la co
 2. Inventorier tous les decks accessibles, rapprocher commandants et contenus, contrôler les doublons. Chercher synchro_github avant de créer ce dossier privé si disponible. Ne jamais publier.
 3. Exécuter `python3 moxfield/sync.py check` puis `python3 foilwick/refresh.py`. Comparer à blanc avec un relevé frais. Pilote unique 01a Toph. Ne créer un deck manquant qu’après accord. Demander un arbitrage sur tout conflit. Préserver les personnalisations.
 4. Relire le deck distant et comparer les quantités, le commandant et le compagnon avant de renseigner la version synchronisée, son empreinte et la date UTC. Garder les liens donnant accès à des données privées hors Git. Étendre aux autres configurations seulement après le pilote réussi.
+
+## Pilote du 12 décembre 2026
+
+Le propriétaire a autorisé la gestion par navigateur et la création privée du seul pilote 01a. La connexion MCP reste non confirmée. Bibliothèque vide avant import, puis un seul deck après rechargement. Les 24 absences sont un constat à cette date. Refaire l’inventaire et obtenir l’accord avant toute nouvelle création.
+
+- Générer avec `python3 moxfield/sync.py generate 01a`. Dans My Library → Import, renseigner le nom, puis les sections Commander et Deck séparées par une ligne vide. La première ligne du fichier va sous Commander, les 99 cartes restantes sous Deck. Vérifier le nombre de decks en attente avant validation.
+- Dossier créé via New folder après le premier import, puis Deck options → Move to folder → synchro_github. Vérifier le statut Private et le dossier après rechargement. Ne jamais utiliser Share ni Make public. L’URL du registre privé est celle de l’éditeur authentifié.
+- Contrôle dans le constructeur après réouverture de 01A - Toph - v0.5 en Commander. Toph, the First Metalbender seul en zone de commandement, 100 exemplaires, 80 noms distincts. Foilwick développe Studious First-Year en Studious First-Year // Rampant Growth. Après normalisation de cette seule notation, aucune différence de noms ni de quantités. Empreinte calculée selon la convention GitHub de moxfield/sync.py. Ne pas réimporter ce deck.
