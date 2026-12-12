@@ -20,6 +20,14 @@
 
 [Will Riker, premier sur le terrain](https://scryfall.com/card/trk/179/fr) est ici un officier de la marine marchande de la Nation du Feu. Les deux îlots à marée basse évoquent ses deux terrains temporaires. Cadre légendaire de Toph v01.
 
+### Will Riker · variantes proposées
+
+- [v02 · Terre et lave](cartes/will-riker-v02.svg) — [Illustration](illustrations/will-riker-v02.png). Deux colonnes de basalte apparaissent au combat.
+- [v03 · Second de Coquefoyer](cartes/will-riker-v03.svg) — [Illustration](illustrations/will-riker-v03.png). Riker ouvre la voie à son équipe sur deux dalles qui s’effritent.
+
+![Riker, terre et lave](apercus/will-riker-v02.png)
+![Riker, second de Coquefoyer](apercus/will-riker-v03.png)
+
 ## Direction artistique
 
 Illustrations générées dans le style de la série Avatar. Royaume de la Terre, faune hybride, jade et cuivre, texte ivoire. Le cadre de référence est celui des Étendues v03, titre droit et décrochements en bas. Aucune mention d’édition. Le dos et le symbole éléphant restent en attente. Les commandants portent une couronne de cuivre. Toph, iris vert pâle, ouvre la dernière amarre. La chaîne reste suspendue à la proue de Coquefoyer.
