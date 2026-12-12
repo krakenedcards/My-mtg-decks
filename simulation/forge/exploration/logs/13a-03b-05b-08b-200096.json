@@ -1,0 +1,26 @@
+{
+  "players": [
+    "13a",
+    "03b",
+    "05b",
+    "08b"
+  ],
+  "timeoutSeconds": 420,
+  "seed": 200096,
+  "count": 1,
+  "games": [
+    {
+      "status": "win",
+      "winner": "03b",
+      "turns": 23,
+      "first": "03b"
+    }
+  ],
+  "sha256": "6f162cb96b85f942a357f68f3ece7cd45a87970763bda36970af94eef6d3047f",
+  "sources": {
+    "13a": "23b7daf922aeb7d411da2fcce6b57416e59ecc5e",
+    "03b": "c3cd7de5157fa466c5dbf86ed6d2c7ac0979d4c8",
+    "05b": "f114d8ae69dd215ec1d0fc40ce47a03432b38198",
+    "08b": "42630a365eb45827b38a6b31129deb049be2af88"
+  }
+}

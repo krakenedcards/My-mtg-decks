@@ -1,0 +1,26 @@
+{
+  "players": [
+    "13a",
+    "12a",
+    "09a",
+    "11a"
+  ],
+  "timeoutSeconds": 420,
+  "seed": 200067,
+  "count": 1,
+  "games": [
+    {
+      "status": "excluded",
+      "winner": null,
+      "turns": 31,
+      "first": "13a"
+    }
+  ],
+  "sha256": "8112740c966ae15d1e5da7b307ca59d17666dd199664c8546bfe5c22218c85ae",
+  "sources": {
+    "13a": "23b7daf922aeb7d411da2fcce6b57416e59ecc5e",
+    "12a": "852741475c97f59a3c7bd3c73a9432ad114fd757",
+    "09a": "8fc5735e05937b1d7284e3078a9914538f48efcc",
+    "11a": "3e87505ed9063533eacd9a4391cbeb5567bb6771"
+  }
+}
