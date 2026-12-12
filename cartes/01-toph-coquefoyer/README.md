@@ -7,6 +7,7 @@
 | Étendues sauvages en évolution | [v04](cartes/etendues-v04.svg) | [v02](illustrations/etendues-v02.png) |
 | Baloths déchaînés | [v02](cartes/baloths-v02.svg) | [v02](illustrations/baloths-v02.png) |
 | Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
+| Will Riker | [v01](cartes/will-riker-v01.svg) | [v01](illustrations/will-riker-v01.png) |
 
 ## Galerie
 
@@ -15,6 +16,9 @@
 ![Étendues sauvages en évolution](apercus/etendues-v04.png)
 ![Baloths déchaînés](apercus/baloths-v02.png)
 ![Intervention héroïque](apercus/intervention-v02.png)
+![Will Riker, premier sur le terrain](apercus/will-riker-v01.png)
+
+[Will Riker, premier sur le terrain](https://scryfall.com/card/trk/179/fr) est ici un officier de la marine marchande de la Nation du Feu. Les deux îlots à marée basse évoquent ses deux terrains temporaires. Cadre légendaire de Toph v01.
 
 ## Direction artistique
 
