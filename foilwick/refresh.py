@@ -21,7 +21,7 @@ for source, cards in sources():
     if row['foilwickId'] is not None:
         require(row['foilwickId'] and row['foilwickId'] not in ids, key)
         ids.add(row['foilwickId'])
-    if row['status'] == 'verified' and row['syncedHash'] != source['githubHash']:
+    if row['status'] in ('verified', 'verified_with_limitation') and row['syncedHash'] != source['githubHash']:
         row['status'] = 'pending'
     rows.append({**row, **source})
 require(len(rows) == 25 and (not path.exists() or len(old) == len(index) == 25), 'Registre incomplet')
