@@ -9,16 +9,16 @@
 | Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
 | Will Riker | [v01](cartes/will-riker-v01.svg) | [v01](illustrations/will-riker-v01.png) |
 | [U.S.S. Voyager, vagabond solitaire](https://scryfall.com/card/trk/222/fr) | [v01](cartes/voyager-v01.svg) | [v01](illustrations/voyager-v01.png) |
-| [Tannuk, enseigne mémorial](https://scryfall.com/card/eoe/233/fr) | [v01](cartes/tannuk-v01.svg) | [v01](illustrations/tannuk-v01.png) |
-| [Simulacre solennel](https://scryfall.com/card/msc/215/fr) | [v01](cartes/simulacre-v01.svg) | [v01](illustrations/simulacre-v01.png) |
+| [Tannuk, enseigne mémorial](https://scryfall.com/card/eoe/233/fr) | [v02](cartes/tannuk-v02.svg) | [v02](illustrations/tannuk-v02.png) |
+| [Simulacre solennel](https://scryfall.com/card/msc/215/fr) | [v02](cartes/simulacre-v02.svg) | [v02](illustrations/simulacre-v02.png) |
 | [Atlas ambulant](https://scryfall.com/card/wwk/131/fr) | [v01](cartes/atlas-v01.svg) | [v01](illustrations/atlas-v01.png) |
 | [Creuset des mondes](https://scryfall.com/card/2x2/303/fr) | [v01](cartes/creuset-v01.svg) | [v01](illustrations/creuset-v01.png) |
 
 ## Galerie
 
 ![U.S.S. Voyager, vagabond solitaire](apercus/voyager-v01.png)
-![Tannuk, enseigne mémorial](apercus/tannuk-v01.png)
-![Simulacre solennel](apercus/simulacre-v01.png)
+![Tannuk, enseigne mémorial](apercus/tannuk-v02.png)
+![Simulacre solennel](apercus/simulacre-v02.png)
 ![Atlas ambulant](apercus/atlas-v01.png)
 ![Creuset des mondes](apercus/creuset-v01.png)
 ![Toph](apercus/toph-v03.png)
@@ -42,6 +42,8 @@
 ![Will de profil et Coquefoyer](apercus/will-riker-v05.png)
 
 ## Direction artistique
+
+Chaque illustration doit former une scène continue sur toute la hauteur. Vérifier le dessin entier avant le montage, puis les zones au-dessus du titre, autour du texte et au pied de la carte. Éviter les bandes en miroir et les raccords entre deux scènes. Comparer les personnages légendaires à leur illustration Magic originale et préserver leur silhouette, leurs traits, leurs couleurs et leurs accessoires distinctifs dans le style Avatar.
 
 Illustrations générées dans le style de la série Avatar. Royaume de la Terre, faune hybride, jade et cuivre, texte ivoire. Le cadre de référence est celui des Étendues v03, titre droit et décrochements en bas. Aucune mention d’édition. Le dos et le symbole éléphant restent en attente. Les commandants portent une couronne de cuivre. Toph, iris vert pâle, ouvre la dernière amarre. La chaîne reste suspendue à la proue de Coquefoyer.
 
