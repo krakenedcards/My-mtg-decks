@@ -31,3 +31,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 ## Études de style pour Azula
 
 [Diptyque](essais/azula-duo-v01.png) · [Théâtre d’ombres](essais/azula-ombre-v01.png) · [Estampe ukiyo-e](essais/azula-estampe-v01.png). Essais sur le texte de la v03, hors visualiseur.
+
+## v04 — Le trône en estampe japonaise
+
+[Panorama ukiyo-e](illustrations/trone-v04.png) avec Azula à gauche et Tasha à droite. Papier washi, contours encrés, vermillon et indigo. Textes et coûts v03 conservés. Terrains inchangés.
+
+[Azula](apercus/azula-v04.png) · [SVG](cartes/azula-v04.svg) · [Tasha](apercus/tasha-v04.png) · [SVG](cartes/tasha-v04.svg)
