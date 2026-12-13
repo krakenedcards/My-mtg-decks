@@ -15,3 +15,10 @@ Conserver les filets dorés et les illustrations v01. Utiliser le cadre sans ros
 
 - Saheeli · [SVG](cartes/saheeli-v02.svg) · [Aperçu](apercus/saheeli-v02.png)
 - Rashmi et Ragavan · [SVG](cartes/rashmi-v02.svg) · [Aperçu](apercus/rashmi-v02.png)
+
+## v03 — Panorama de Holi
+
+Poser Saheeli à gauche et Rashmi et Ragavan à droite, bord à bord. Les deux SVG affichent chacun une moitié du [panorama commun](illustrations/holi-v03.png) à la même échelle. Les titres sont isolés sur l’image, sans bande supérieure ni rosaces. Imprimer chaque carte en 63 × 88 mm sans réduction.
+
+- Saheeli · [SVG](cartes/saheeli-v03.svg) · [Aperçu](apercus/saheeli-v03.png)
+- Rashmi et Ragavan · [SVG](cartes/rashmi-v03.svg) · [Aperçu](apercus/rashmi-v03.png)
