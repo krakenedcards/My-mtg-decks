@@ -13,3 +13,7 @@ Textes adaptés en français depuis [MBC 17](https://scryfall.com/card/mbc/17) e
 | Swamp A | [SVG](cartes/marais-13-a-v01.svg) | [PNG](apercus/marais-13-a-v01.png) |
 | Swamp B | [SVG](cartes/marais-13-b-v01.svg) | [PNG](apercus/marais-13-b-v01.png) |
 | Swamp C | [SVG](cartes/marais-13-c-v01.svg) | [PNG](apercus/marais-13-c-v01.png) |
+
+## Olinda v02
+
+Silhouette affinée, démarche sur deux pattes. [Illustration](illustrations/olinda-v02.png) · [SVG](cartes/olinda-v02.svg) · [Aperçu](apercus/olinda-v02.png)
