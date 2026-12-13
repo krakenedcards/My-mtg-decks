@@ -11465,7 +11465,15 @@
    "nom": "Zimone / Tolabow",
    "dossier": "11-zimone-tolabow",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Zimone, Infinite Analyst": [
+     "miniatures/zimone-v01.webp"
+    ],
+    "Tolabow, Loch Rascal": [
+     "miniatures/tolabow-v01.webp"
+    ]
+   }
   },
   {
    "id": "12",

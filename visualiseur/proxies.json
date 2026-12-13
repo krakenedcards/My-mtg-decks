@@ -133,5 +133,12 @@
       "Whtz, the Bibliophile": "whtz-v03",
       "Yorion, Sky Nomad": "yorion-v03"
     }
+  },
+  "11-zimone-tolabow": {
+    "dossier": "cartes/11-zimone-tolabow/apercus",
+    "cartes": {
+      "Zimone, Infinite Analyst": "zimone-v01",
+      "Tolabow, Loch Rascal": "tolabow-v01"
+    }
   }
 }
