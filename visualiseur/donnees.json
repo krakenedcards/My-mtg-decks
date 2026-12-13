@@ -8370,7 +8370,15 @@
    "nom": "Quintorius / Kayla",
    "dossier": "08-quintorius-kayla",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Quintorius, History Chaser": [
+     "miniatures/quintorius-v01.webp"
+    ],
+    "Queen Kayla bin-Kroog": [
+     "miniatures/kayla-v01.webp"
+    ]
+   }
   },
   {
    "id": "09",

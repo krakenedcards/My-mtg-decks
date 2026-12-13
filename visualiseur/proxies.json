@@ -99,11 +99,25 @@
       "Scapeshift": "changelieu-v01"
     }
   },
+  "02-saheeli-rashmi": {
+    "dossier": "cartes/02-saheeli-rashmi/apercus",
+    "cartes": {
+      "Saheeli, Radiant Creator": "saheeli-v03",
+      "Rashmi and Ragavan": "rashmi-v03"
+    }
+  },
   "03-black-panther-everforger": {
     "dossier": "cartes/03-black-panther-everforger/apercus",
     "cartes": {
       "T'Challa, the Black Panther": "tchalla-v04",
       "The Everforger": "everforger-v02"
+    }
+  },
+  "04-kambal-teysa": {
+    "dossier": "cartes/04-kambal-teysa/apercus",
+    "cartes": {
+      "Kambal, Profiteering Mayor": "kambal-v01",
+      "Teysa, Opulent Oligarch": "teysa-v01"
     }
   },
   "05-killian-eriette": {
@@ -113,18 +127,11 @@
       "Eriette of the Charmed Apple": "eriette-v03"
     }
   },
-  "02-saheeli-rashmi": {
-    "dossier": "cartes/02-saheeli-rashmi/apercus",
+  "08-quintorius-kayla": {
+    "dossier": "cartes/08-quintorius-kayla/apercus",
     "cartes": {
-      "Saheeli, Radiant Creator": "saheeli-v03",
-      "Rashmi and Ragavan": "rashmi-v03"
-    }
-  },
-  "04-kambal-teysa": {
-    "dossier": "cartes/04-kambal-teysa/apercus",
-    "cartes": {
-      "Kambal, Profiteering Mayor": "kambal-v01",
-      "Teysa, Opulent Oligarch": "teysa-v01"
+      "Quintorius, History Chaser": "quintorius-v01",
+      "Queen Kayla bin-Kroog": "kayla-v01"
     }
   },
   "10-whtz-yorion": {

@@ -1,7 +1,16 @@
 # Quintorius / Kayla — proxies
 
-Aucun proxy pour l’instant. [Listes du deck](../../decks/08-quintorius-kayla/).
+[Listes du deck](../../decks/08-quintorius-kayla/).
 
 ## Direction artistique
 
 Décision de David (13/12/2026) : tous les personnages du deck sont représentés en éléphants anthropomorphes, comme Quintorius (loxodon). Cela vaut pour les commandants Quintorius et Kayla, les créatures et les personnages des sorts. Garder la posture, les armes, les vêtements et les couleurs distinctifs de chaque personnage d’origine, transposés en éléphant humanoïde.
+
+## v01 — Les fragments de l’histoire
+
+[Panorama](illustrations/loxodontes-v01.png) en aplats pourpres et vermillon, contours dorés et tablettes gravées. Le parchemin de Quintorius anime les fragments que Kayla rassemble. [Quintorius, Loremaster MOM 314](https://scryfall.com/card/mom/314/quintorius-loremaster) sert de référence artistique. Les types et capacités restent ceux des commandants de la v0.2.
+
+- Quintorius, History Chaser — [SVG](cartes/quintorius-v01.svg) · [Aperçu](apercus/quintorius-v01.png). Traduction française maison du nom et du texte Oracle.
+- Queen Kayla bin-Kroog — [SVG](cartes/kayla-v01.svg) · [Aperçu](apercus/kayla-v01.png). Texte français Scryfall.
+
+Les SVG de 63 × 88 mm chargent le panorama par chemin relatif.
