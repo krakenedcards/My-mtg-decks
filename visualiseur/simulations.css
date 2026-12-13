@@ -50,3 +50,15 @@ svg .cible { fill: transparent; cursor: pointer; }
 .avertissement { border-left: 4px solid var(--cuivre); background: var(--pan); padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 0 0 20px; max-width: 90ch; font-size: 15px; }
 .deux { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; }
 @media (max-width: 900px) { .deux { grid-template-columns: minmax(0, 1fr); } }
+.tiers { display: grid; gap: 8px; margin: 8px 0 20px; }
+.tier { display: grid; grid-template-columns: 110px minmax(0, 1fr); background: var(--pan); border: 1px solid var(--trait); border-radius: 12px; overflow: hidden; min-height: 112px; }
+.tier-lettre { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8px; }
+.tier-lettre b { font: 700 40px/1 Cinzel, Georgia, serif; }
+.tier-lettre span { font-size: 12px; line-height: 1.2; margin-top: 4px; opacity: .9; }
+.tier-decks { display: flex; flex-wrap: wrap; gap: 10px; padding: 10px; align-items: center; }
+.tier-deck { display: grid; grid-template-rows: auto auto; width: 132px; text-decoration: none; color: var(--ink); border-radius: 8px; }
+.tier-deck:hover .tier-art { outline: 3px solid var(--cuivre); }
+.tier-art { display: block; aspect-ratio: 4/3; border-radius: 8px; background: var(--trait) center 20%/cover; }
+.tier-nom { font-weight: 600; font-size: 14px; line-height: 1.2; margin-top: 4px; }
+.tier-val { font-size: 13px; color: var(--doux); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { .tier { grid-template-columns: 70px minmax(0, 1fr); } .tier-lettre span { display: none; } .tier-deck { width: 104px; } }

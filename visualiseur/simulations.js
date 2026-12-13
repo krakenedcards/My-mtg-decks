@@ -3,8 +3,8 @@
 // les résultats Forge, le modèle heuristique et leur comparaison, sans bibliothèque.
 
 const DEPOT = 'https://github.com/krakenedcards/My-mtg-decks/blob/main/';
-const etat = { onglet: 'forge', campagne: 'exploration', format: 2, matrice: 'duel', tri: { forge: 'taux', modele: 'part4' } };
-let D = null;
+const etat = { onglet: 'tiers', source: 'forge', campagne: 'exploration', format: 2, matrice: 'duel', tri: { forge: 'taux', modele: 'part4' } };
+let D = null, DECKS = null;
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -335,10 +335,84 @@ function nuage(points, f) {
   return `<svg viewBox="0 0 ${W} ${Hh}" width="100%" style="max-width:${W}px" role="img" aria-label="Nuage de points modèle contre Forge">${svg}</svg>`;
 }
 
+
+// ---------- Onglet Tier list ----------
+const TIERS = [['S', 1.3, 'domine'], ['A', 1.1, 'au-dessus de la moyenne'], ['B', 0.9, 'dans la moyenne'], ['C', 0.7, 'en dessous'], ['D', -Infinity, 'en difficulté']];
+
+// Série la plus récente qui a joué la liste actuelle de la configuration.
+function serieActuelle(cle) {
+  return D.forge.find(c => c.configurations[cle] && !versionJouee(c, cle).ancienne && (!c.cibles || c.cibles.includes(cle))
+    && c.parties.some(p => p.joueurs.includes(cle)));
+}
+
+// Indice de performance Forge : victoires réelles / victoires attendues d'un deck moyen
+// (1 sur 2 en duel, 1 sur 4 à quatre), toutes parties retenues de la série actuelle.
+function indicesForge() {
+  return configs().map(c => {
+    const camp = serieActuelle(c.cle);
+    if (!camp) return { cle: c.cle, nom: c.nom, indice: null };
+    let v = 0, att = 0, n2 = 0, v2 = 0, n4 = 0, v4 = 0;
+    for (const p of camp.parties) {
+      if (!p.joueurs.includes(c.cle) || !['win', 'draw'].includes(p.statut)) continue;
+      const g = p.gagnant === c.cle;
+      if (p.joueurs.length === 2) { n2++; v2 += g; } else { n4++; v4 += g; }
+    }
+    v = v2 + v4; att = n2 / 2 + n4 / 4;
+    return { cle: c.cle, nom: c.nom, indice: att ? v / att : null, n2, v2, n4, v4, camp };
+  });
+}
+
+function indicesModele() {
+  const H = D.heuristique.configurations, moy = H.reduce((s, h) => s + h.part4, 0) / H.length;
+  return H.map(h => ({ cle: h.cle, nom: h.nom, indice: h.part4 / moy, part4: h.part4, duel: h.duel, score: h.score }));
+}
+
+function commandant(cle) {
+  for (const c of D.forge) if (c.configurations[cle]?.commandant) return c.configurations[cle].commandant;
+  return null;
+}
+
+function image(cle) {
+  const nom = commandant(cle);
+  if (!nom) return '';
+  const projet = DECKS?.projets.find(p => p.id === cle.slice(0, 2));
+  const prox = projet?.proxies?.[nom]?.[0];
+  return prox || 'https://api.scryfall.com/cards/named?format=image&version=art_crop&exact=' + encodeURIComponent(nom.split(' // ')[0]);
+}
+
+function vueTiers() {
+  const forge = etat.source === 'forge', liste = (forge ? indicesForge() : indicesModele()).filter(x => x.indice != null);
+  liste.sort((a, b) => b.indice - a.indice);
+  const tierDe = i => TIERS.find(t => i >= t[1]);
+  const fond = k => sequentiel(4 - TIERS.findIndex(t => t[0] === k) + 0.6, 4.6);
+  const dossier = cle => DECKS?.projets.find(p => p.id === cle.slice(0, 2))?.dossier;
+  return `<div class="panneau">
+  <div class="controles">${bascule('source', [['forge', 'Parties Forge'], ['modele', 'Modèle heuristique']], etat.source)}</div>
+  <p class="discret" style="max-width:85ch">${forge
+    ? 'Classement d’après les parties jouées par les IA de Forge sur la liste actuelle de chaque deck (série la plus récente : Actualisation v2 pour les decks modifiés, Exploration v1 pour les autres). L’indice compare les victoires obtenues à celles d’un deck moyen : 1,00 = moyenne, 1,30 = 30 % de victoires en plus. Duels et parties à quatre comptent ensemble, une victoire à quatre valant deux victoires de duel.'
+    : 'Classement d’après le modèle heuristique (notes données à la main) : part estimée des victoires à quatre, rapportée à la moyenne des 25 configurations. Aucune partie jouée.'}
+    Seuils : S ≥ 1,30 · A ≥ 1,10 · B ≥ 0,90 · C ≥ 0,70 · D en dessous. Survoler un deck pour le détail.</p>
+  <div class="tiers">${TIERS.map(([k, , lib]) => {
+    const membres = liste.filter(x => tierDe(x.indice)[0] === k), f = fond(k);
+    return `<div class="tier"><div class="tier-lettre" style="background:${f};color:${encre(f)}"><b>${k}</b><span>${lib}</span></div>
+      <div class="tier-decks">${membres.map(x => {
+        const info = forge
+          ? `<b>${esc(x.nom)}</b>Indice ${num(x.indice, 2)}<br>Duel : ${x.v2}/${x.n2}${x.n2 ? ' (' + pc(x.v2 / x.n2) + ')' : ''}<br>À quatre : ${x.v4}/${x.n4}${x.n4 ? ' (' + pc(x.v4 / x.n4) + ')' : ''}<br>Série : ${esc(x.camp.titre)}, ${esc(versionJouee(x.camp, x.cle).jouee)}`
+          : `<b>${esc(x.nom)}</b>Indice ${num(x.indice, 2)}<br>Part à quatre : ${num(x.part4)} %<br>Indice duel : ${num(x.duel)}<br>Score : ${num(x.score, 2)}/5`;
+        const d = dossier(x.cle);
+        return `<a class="tier-deck" ${d ? `href="./#${esc(d)}"` : ''} data-bulle="${esc(info)}">
+          <span class="tier-art" style="background-image:url(${esc(JSON.stringify(image(x.cle)))})"></span>
+          <span class="tier-nom">${esc(x.nom)}</span><span class="tier-val">${num(x.indice, 2)}</span></a>`;
+      }).join('') || '<span class="discret">—</span>'}</div></div>`;
+  }).join('')}</div>
+  ${forge ? '<p class="discret">Environ 50 à 100 parties par deck : un écart de 0,15 à 0,20 entre deux decks voisins reste dans la marge d’incertitude, surtout près d’un seuil. Les IA de Forge ne jouent pas comme des humains (politique, alliances, combos).</p>' : ''}
+  </div>`;
+}
+
 // ---------- Navigation ----------
 function rendre() {
   document.querySelectorAll('[role=tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.onglet === etat.onglet)));
-  $('#vue').innerHTML = etat.onglet === 'modele' ? vueModele() : etat.onglet === 'comparaison' ? vueComparaison() : vueForge();
+  $('#vue').innerHTML = etat.onglet === 'tiers' ? vueTiers() : etat.onglet === 'modele' ? vueModele() : etat.onglet === 'comparaison' ? vueComparaison() : vueForge();
   bulle().hidden = true;
 }
 
@@ -347,6 +421,7 @@ document.addEventListener('click', e => {
   if (!t) return;
   if (t.dataset.onglet) { etat.onglet = t.dataset.onglet; history.replaceState(null, '', '#' + etat.onglet); rendre(); }
   else if (t.dataset.format) { etat.format = +t.dataset.format; rendre(); }
+  else if (t.dataset.source) { etat.source = t.dataset.source; rendre(); }
   else if (t.dataset.matrice) { etat.matrice = t.dataset.matrice; rendre(); }
   else if (t.dataset.tri) { const [p, c] = t.dataset.tri.split(':'); etat.tri[p] = c; rendre(); }
   else if (t.dataset.paire) montrerPaire(t.dataset.paire);
@@ -355,16 +430,17 @@ document.addEventListener('click', e => {
 document.addEventListener('change', e => { if (e.target.id === 'campagne') { etat.campagne = e.target.value; rendre(); } });
 addEventListener('hashchange', () => {
   const h = location.hash.slice(1);
-  if (['forge', 'modele', 'comparaison'].includes(h) && h !== etat.onglet) { etat.onglet = h; if (D) rendre(); }
+  if (['tiers', 'forge', 'modele', 'comparaison'].includes(h) && h !== etat.onglet) { etat.onglet = h; if (D) rendre(); }
 });
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => D && rendre());
 
 (async () => {
   const h = location.hash.slice(1);
-  if (['forge', 'modele', 'comparaison'].includes(h)) etat.onglet = h;
+  if (['tiers', 'forge', 'modele', 'comparaison'].includes(h)) etat.onglet = h;
   try {
     const r = await fetch('simulations.json', { cache: 'no-cache' });
     D = await r.json();
+    DECKS = await fetch('donnees.json').then(x => x.json()).catch(() => null);
     rendre();
   } catch (err) {
     $('#vue').innerHTML = `<p>Impossible de charger simulations.json (${esc(err.message)}).</p>`;
