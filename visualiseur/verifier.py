@@ -43,9 +43,13 @@ def main():
             if not base or base in utilises:
                 continue
             nom = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', ligne.split('|')[1]).strip()
-            # Une ligne qui cite une version plus ancienne d'un aperçu déjà associé n'est pas un oubli.
-            famille = re.sub(r'-v\d+$', '', base)
-            if any(re.sub(r'-v\d+$', '', u) == famille for u in utilises):
+            # Même carte, autre version : avertir seulement si le catalogue cite une version plus récente.
+            famille, version = re.fullmatch(r'(.*?)(?:-v(\d+))?', base).groups()
+            associees = [int(m[2] or 0) for u in utilises if (m := re.fullmatch(r'(.*?)(?:-v(\d+))?', u))[1] == famille]
+            if associees:
+                if int(version or 0) > max(associees):
+                    signaler('warning', f'{projet} : « {nom} » a une version plus récente ({base}) que celle de visualiseur/proxies.json')
+                    avertissements += 1
                 continue
             signaler('warning', f'{projet} : « {nom} » ({base}) n\'est associé à aucune carte dans visualiseur/proxies.json')
             avertissements += 1
