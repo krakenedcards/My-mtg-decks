@@ -38,3 +38,10 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 17 × Île (Island) · [SVG](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
 - 13 × Forêt (Forest) · [SVG](cartes/foret-11-v01.svg) · [Aperçu](apercus/foret-11-v01.png)
+
+## Terrains v02 — Le lac bleu et vert
+
+[Panorama](illustrations/terrains-v02.png) avec une rive boisée verte et un cartouche vert sombre. Les deux cartes sont exportées ensemble pour maintenir le raccord du lac.
+
+- 17 × Île · [SVG](cartes/ile-11-v02.svg) · [Aperçu](apercus/ile-11-v02.png)
+- 13 × Forêt · [SVG](cartes/foret-11-v02.svg) · [Aperçu](apercus/foret-11-v02.png)
