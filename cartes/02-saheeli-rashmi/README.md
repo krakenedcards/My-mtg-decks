@@ -39,3 +39,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 
 - Saheeli · [SVG](cartes/saheeli-v04.svg) · [Aperçu](apercus/saheeli-v04.png)
 - Rashmi et Ragavan · [SVG](cartes/rashmi-v04.svg) · [Aperçu](apercus/rashmi-v04.png)
+
+## Étude Jaipur v01
+
+[Panorama](essais/jaipur-v01.png) · [Saheeli](essais/saheeli-jaipur-v01.png) · [Rashmi et Ragavan](essais/rashmi-jaipur-v01.png)
+
+Miniature de Jaipur, gouache et rehauts dorés. À gauche, Saheeli danse en sari safran, cheveux libres. À droite, Rashmi, elfe à la tresse argentée en manteau bleu canard, règle une sphère armillaire. Ragavan brandit le Trésor. Cadres et textes v04 conservés. Étude hors visualiseur.
