@@ -242,6 +242,7 @@ Les 86 cartes de la v0.8 ont un proxy. Le cadre, la typographie et le thème du 
 Règles communes :
 
 - Texte de règles : fixer une taille minimale lisible à l’impression. Toph v03, Nissa v02, Boseiju et Ascension sont trop petits ; abréger les rappels plutôt que réduire le corps.
+- Cartes à aventure : revoir le cadre. Aujourd’hui, le sort secondaire est une simple ligne dans la boîte de texte. Adopter une mise en page d’aventure, avec un panneau à gauche de la boîte de texte (nom, coût, type et texte du sort) et le texte de la carte principale à droite. Cartes concernées : Zanarkand, ancienne métropole (Priant illustre) et Première année studieuse (sort préparé Croissance luxuriante), à traiter avec le même gabarit.
 - Lignes de type : vérifier la forme française officielle des sous-types multiples (« humain, guerrier et allié » plutôt que « humain et guerrier et allié »).
 
 ## Archives (hors liste v0.8)
