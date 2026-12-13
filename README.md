@@ -39,7 +39,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.
 - [Killian / Eriette : v0.2](decks/05-killian-eriette/v0.2.md) — Killian, Decisive Mentor rétabli comme commandant principal ; dix échanges, auras politiques, pioche sur les attaques, récursivité et protection ; sans Sol Ring. [v0.1](decks/05-killian-eriette/v0.1.md) conservée.
 - [Smaug / Prosper : v0.1](decks/06-smaug-prosper/v0.1.md) — trésors, dégâts non-combat et exil impulsif de nos cartes.
-- [Azula / Tasha : v0.1](decks/07-azula-tasha/v0.1.md) — vol de sorts adverses, réutilisation des capacités d’arrivée et contrôle Dimir.
+- [Azula / Tasha : v0.2](decks/07-azula-tasha/v0.2.md) — 10 échanges approuvés : sans Sol Ring, 7 mana rocks, courbe allégée, pioche et ninjutsu renforcés, Dauthi Voidwalker, Control Magic et Mnemonic Betrayal ; blink d'Azula comme retrait répétable. [v0.1](decks/07-azula-tasha/v0.1.md) conservée.
 - [Quintorius / Kayla : v0.2](decks/08-quintorius-kayla/v0.2.md) — 13 échanges, 37 terrains, petits permanents, esprits, sorties du cimetière et activations de Kayla ; sans Sol Ring ni Inventors' Fair. [v0.1](decks/08-quintorius-kayla/v0.1.md) conservée.
 - [Abrise / Breena : v0.2](decks/09-abrise-breena/v0.2.md) — héroïsme, réplique, Assurance de Killian et marqueurs +1/+1, sans tuteurs génériques.
 - [Whtz / Yorion : v0.3](decks/10-whtz-yorion/v0.3.md) — dix anges supplémentaires, 200 cartes exactement dont Whtz, 74 terrains, Yorion compagnon hors deck ; pioche, dégagement, blink, gains de vie, deux Lyra et trois Fblthp ; sans Sol Ring ni Worn Powerstone. [v0.2](decks/10-whtz-yorion/v0.2.md) et [v0.1](decks/10-whtz-yorion/v0.1.md) conservées.
@@ -52,6 +52,10 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - Zimone / Tolabow : v0.2 approuvée ; vert choisi pour Rulebreaker, noyau unique de 99 cartes, tester les deux configurations.
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
+
+## Visualiseur
+
+- [Visualiseur de decks](visualiseur/README.md) — cartes en images (françaises si possible), proxies, statistiques et comparaison des versions. Après une nouvelle liste : `python3 visualiseur/generer.py`.
 
 ## Matrice Commander
 

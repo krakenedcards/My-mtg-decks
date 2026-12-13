@@ -1,0 +1,331 @@
+{
+'use strict';
+
+const API = 'https://api.scryfall.com';
+const CLE = 'mtg-visualiseur-cartes-v1';
+const DUREE = 30 * 24 * 3600 * 1000;
+const COULEURS = { W: 'Blanc', U: 'Bleu', B: 'Noir', R: 'Rouge', G: 'Vert', C: 'Incolore' };
+const TYPES = [['Creature', 'Créatures'], ['Instant', 'Éphémères'], ['Sorcery', 'Rituels'], ['Artifact', 'Artefacts'],
+  ['Enchantment', 'Enchantements'], ['Planeswalker', 'Planeswalkers'], ['Battle', 'Batailles'], ['Land', 'Terrains']];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const cle = n => n.toLowerCase().split(' // ')[0].trim();
+const pause = ms => new Promise(r => setTimeout(r, ms));
+
+let donnees, cache = {};
+const etat = { projet: null, version: null, config: 0, comparer: '', recherche: '' };
+
+try {
+  const brut = JSON.parse(localStorage.getItem(CLE) || '{}');
+  if (brut.t && Date.now() - brut.t < DUREE) cache = brut.cartes || {};
+} catch (e) { /* stockage indisponible */ }
+function sauver() {
+  try { localStorage.setItem(CLE, JSON.stringify({ t: Date.now(), cartes: cache })); } catch (e) { /* plein ou refusé */ }
+}
+
+// ---------- Scryfall ----------
+let derniere = 0;
+async function appel(url, options) {
+  const attente = derniere + 110 - Date.now();
+  if (attente > 0) await pause(attente);
+  derniere = Date.now();
+  const r = await fetch(url, { ...options, headers: { Accept: 'application/json', ...(options?.headers || {}) } });
+  if (r.status === 404) return null;
+  if (r.status === 429) { await pause(1000); return appel(url, options); }
+  if (!r.ok) throw new Error(`Scryfall ${r.status}`);
+  return r.json();
+}
+
+const imgs = (c, champ = 'normal') => c.image_uris ? [c.image_uris[champ]]
+  : (c.card_faces || []).map(f => f.image_uris?.[champ]).filter(Boolean);
+
+function resume(c) {
+  const faces = c.card_faces || [c];
+  return {
+    en: c.name, oracle: c.oracle_id, cmc: c.cmc ?? 0,
+    type: c.type_line || faces.map(f => f.type_line).join(' // '),
+    cout: c.mana_cost ?? faces.map(f => f.mana_cost || '').join(''),
+    ci: c.color_identity || [], img: imgs(c), art: imgs(c, 'art_crop')[0] || '',
+    uri: c.scryfall_uri, fr: null, frType: null, imgFr: null, frCherche: false,
+  };
+}
+
+function trouver(nom) { return cache[cle(nom)]; }
+
+async function charger(noms, progression) {
+  const manquants = [...new Set(noms.filter(n => !trouver(n)))];
+  for (let i = 0; i < manquants.length; i += 75) {
+    progression?.(`Données Scryfall… ${i}/${manquants.length}`);
+    const lot = manquants.slice(i, i + 75);
+    const rep = await appel(`${API}/cards/collection`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ identifiers: lot.map(name => ({ name })) }),
+    });
+    for (const c of rep?.data || []) {
+      const r = resume(c);
+      cache[cle(c.name)] = r;
+      for (const f of c.card_faces || []) cache[cle(f.name)] ??= r;
+    }
+    for (const n of rep?.not_found || []) cache[cle(n.name)] = { en: n.name, absente: true, img: [], ci: [], cmc: 0, type: '', frCherche: true };
+  }
+  // Impressions françaises, par lots de requêtes de recherche.
+  const sansFr = [...new Set(noms.map(trouver).filter(c => c && !c.frCherche))];
+  for (let i = 0; i < sansFr.length; i += 18) {
+    progression?.(`Images françaises… ${i}/${sansFr.length}`);
+    const lot = sansFr.slice(i, i + 18);
+    const q = 'lang:fr (' + lot.map(c => `!"${cle(c.en).replace(/"/g, '')}"`).join(' or ') + ')';
+    let url = `${API}/cards/search?unique=cards&order=released&dir=desc&q=${encodeURIComponent(q)}`;
+    while (url) {
+      let rep = null;
+      try { rep = await appel(url); } catch (e) { /* lot ignoré : images anglaises */ }
+      for (const fr of rep?.data || []) {
+        const c = lot.find(x => x.oracle === fr.oracle_id);
+        if (!c || c.imgFr) continue;
+        const faces = fr.card_faces || [fr];
+        c.fr = fr.printed_name || faces.map(f => f.printed_name).filter(Boolean).join(' // ') || null;
+        c.frType = fr.printed_type_line || faces.map(f => f.printed_type_line).filter(Boolean).join(' // ') || null;
+        c.imgFr = imgs(fr);
+        c.uri = fr.scryfall_uri;
+      }
+      url = rep?.has_more ? rep.next_page : null;
+    }
+    lot.forEach(c => { c.frCherche = true; });
+  }
+  sauver();
+}
+
+// ---------- Données de deck ----------
+const projet = () => donnees.projets.find(p => p.id === etat.projet);
+const version = (p, v) => p.versions.find(x => x.version === v);
+
+function liste(v, config) {
+  const cartes = v.sections.flatMap(s => s.cartes);
+  const ajouts = (config?.ajouts || []).map(nom => ({ n: 1, nom }));
+  return [...cartes, ...ajouts];
+}
+function compte(cartes) {
+  const m = new Map();
+  for (const c of cartes) m.set(c.nom, (m.get(c.nom) || 0) + c.n);
+  return m;
+}
+
+const nomFr = n => trouver(n)?.fr || n;
+function image(p, nom, face = 0, officielle = false) {
+  const prox = p.proxies?.[nom];
+  if (prox && !officielle) return prox[face] || prox[0];
+  const c = trouver(nom);
+  const l = (c?.imgFr?.length ? c.imgFr : c?.img) || [];
+  return l[face] || l[0] || '';
+}
+
+// ---------- Rendu ----------
+function bandeau() {
+  $('#bandeau').innerHTML = donnees.projets.map(p => {
+    const art = trouver(p.versions.at(-1).configurations[0]?.nom || '')?.art || '';
+    return `<a href="#${esc(p.dossier)}" ${p.id === etat.projet ? 'aria-current="page"' : ''}>
+      <span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>${esc(p.nom)}</a>`;
+  }).join('');
+  $('#bandeau [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+}
+
+function accueil() {
+  $('#vue').innerHTML = `<h1>Mes decks Commander</h1>
+    <p class="intro">${donnees.projets.length} projets. Choisis un deck pour voir ses cartes, ses statistiques et l'évolution de ses versions.</p>
+    <div class="accueil">${donnees.projets.map(p => {
+      const cfg = version(p, p.actif).configurations;
+      const art = trouver(cfg[0]?.nom || '')?.art || '';
+      return `<a class="tuile" href="#${esc(p.dossier)}"><span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>
+        <div><h2>${esc(p.nom)}</h2><p>${esc(cfg.map(c => nomFr(c.nom)).join(' · '))} · ${esc(p.actif)}</p></div></a>`;
+    }).join('')}</div>`;
+}
+
+function stats(cartes) {
+  const courbe = Array(8).fill(0), couleurs = {}, types = {};
+  let somme = 0, sorts = 0, terrains = 0;
+  for (const { nom, n } of cartes) {
+    const c = trouver(nom);
+    if (!c || c.absente) continue;
+    const face = c.type.split(' // ')[0];
+    if (/\bLand\b/.test(face)) terrains += n;
+    else { courbe[Math.min(7, Math.floor(c.cmc))] += n; somme += c.cmc * n; sorts += n; }
+    for (const [t] of TYPES) if (c.type.includes(t)) types[t] = (types[t] || 0) + n;
+    for (const s of c.cout.match(/\{[^}]+\}/g) || []) {
+      for (const k of 'WUBRGC') if (s.includes(k)) couleurs[k] = (couleurs[k] || 0) + n;
+    }
+  }
+  return { courbe, couleurs, types, terrains, moyenne: sorts ? somme / sorts : 0 };
+}
+
+function barres(entrees) {
+  const max = Math.max(1, ...entrees.map(e => e[2]));
+  return entrees.map(([lib, coul, v]) => `<div><span>${esc(lib)}</span><i style="width:${(v / max) * 100}%;${coul ? `background:${coul}` : ''}"></i><b>${v}</b></div>`).join('');
+}
+
+function carteHtml(p, nom, n, nouveau) {
+  const src = image(p, nom);
+  return `<button class="carte" type="button" data-nom="${esc(nom)}" title="${esc(nomFr(nom))}">
+    <img loading="lazy" alt="${esc(nomFr(nom))}" ${src ? `src="${esc(src)}"` : ''} onload="this.dataset.ok=1">
+    <span class="nom">${esc(nomFr(nom))}</span>
+    ${n > 1 ? `<span class="marque-q">×${n}</span>` : ''}
+    ${p.proxies?.[nom] ? '<span class="marque-p">Proxy</span>' : ''}
+    ${nouveau ? '<span class="marque-n">Nouveau</span>' : ''}</button>`;
+}
+
+function deck() {
+  const p = projet();
+  const v = version(p, etat.version) || version(p, p.actif);
+  etat.version = v.version;
+  const cfg = v.configurations[Math.min(etat.config, v.configurations.length - 1)];
+  const cartes = liste(v, cfg);
+  const s = stats([...cartes, { nom: cfg.nom, n: 1 }]);
+  const total = cartes.reduce((a, c) => a + c.n, 0);
+  const avecProxy = p.proxies ? [...cartes, { nom: cfg.nom, n: 1 }].filter(c => p.proxies[c.nom]).reduce((a, c) => a + c.n, 0) : 0;
+
+  let diff = '', nouveaux = new Set();
+  const autre = etat.comparer && version(p, etat.comparer);
+  if (autre) {
+    const a = compte(liste(autre, autre.configurations[0])), b = compte(liste(v, v.configurations[0]));
+    const entre = [...b].filter(([k, n]) => n > (a.get(k) || 0)).map(([k, n]) => [k, n - (a.get(k) || 0)]);
+    const sort = [...a].filter(([k, n]) => n > (b.get(k) || 0)).map(([k, n]) => [k, n - (b.get(k) || 0)]);
+    nouveaux = new Set(entre.map(e => e[0]));
+    const li = l => l.length ? l.map(([k, n]) => `<li data-nom="${esc(k)}">${n > 1 ? n + ' × ' : ''}${esc(nomFr(k))}</li>`).join('') : '<li>Aucune</li>';
+    diff = `<div class="diff"><div class="entre"><h3>Entrées depuis ${esc(autre.version)} (${entre.reduce((x, e) => x + e[1], 0)})</h3><ul>${li(entre)}</ul></div>
+      <div class="sort"><h3>Sorties depuis ${esc(autre.version)} (${sort.reduce((x, e) => x + e[1], 0)})</h3><ul>${li(sort)}</ul></div></div>`;
+  }
+
+  const etiquetteCmd = c => nomFr(c.nom).split(',')[0];
+  $('#vue').innerHTML = `
+  <div class="heros">
+    <div class="commandants">
+      <button class="carte" type="button" data-nom="${esc(cfg.nom)}"><img alt="${esc(nomFr(cfg.nom))}" src="${esc(image(p, cfg.nom))}" onload="this.dataset.ok=1"><span class="nom">${esc(nomFr(cfg.nom))}</span></button>
+      ${p.compagnon ? `<div class="compagnon"><button class="carte" type="button" data-nom="${esc(p.compagnon)}"><img alt="" src="${esc(image(p, p.compagnon))}"></button><span>Compagnon : ${esc(nomFr(p.compagnon))}</span></div>` : ''}
+    </div>
+    <div>
+      <h1>${esc(p.nom)}</h1>
+      ${v.configurations.length > 1 ? `<div class="puces" role="group" aria-label="Commandant">${v.configurations.map((c, i) =>
+        `<button type="button" data-config="${i}" aria-pressed="${c === cfg}">${esc(etiquetteCmd(c))}${c.ajouts.length ? `<small>+ ${esc(c.ajouts.map(nomFr).join(', '))}</small>` : ''}</button>`).join('')}</div>` : ''}
+      <div class="puces" role="group" aria-label="Version">${p.versions.map(x =>
+        `<button type="button" data-version="${esc(x.version)}" aria-pressed="${x === v}">${esc(x.version)}${x.actif ? '<small>active</small>' : x.proposition ? '<small>proposition</small>' : ''}</button>`).join('')}</div>
+      <label>Comparer avec
+        <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
+          `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
+      <p class="intro">${esc(v.intro)}</p>
+      <div class="chiffres">
+        <div><b>${total + 1}</b><span>cartes avec le commandant</span></div>
+        <div><b>${s.terrains}</b><span>terrains</span></div>
+        <div><b>${s.moyenne.toFixed(2).replace('.', ',')}</b><span>coût moyen hors terrains</span></div>
+        ${p.proxies ? `<div><b>${avecProxy}</b><span>cartes avec proxy français</span></div>` : ''}
+      </div>
+      <p class="discret"><a href="https://github.com/krakenedcards/My-mtg-decks/blob/main/${esc(v.chemin)}" target="_blank" rel="noopener">Ouvrir la liste ${esc(v.version)} sur GitHub</a></p>
+    </div>
+  </div>
+  ${diff}
+  <div class="stats">
+    <div><h3>Courbe de mana</h3><div class="courbe">${s.courbe.map((n, i) => {
+      const max = Math.max(1, ...s.courbe);
+      return `<div><b>${n}</b><i style="height:${(n / max) * 100}%"></i><span>${i === 7 ? '7+' : i}</span></div>`;
+    }).join('')}</div></div>
+    <div><h3>Symboles de mana</h3><div class="barres">${barres(Object.entries(COULEURS).filter(([k]) => s.couleurs[k]).map(([k, l]) => [l, `var(--${k})`, s.couleurs[k]]))}</div></div>
+    <div><h3>Types</h3><div class="barres">${barres(TYPES.filter(([t]) => s.types[t]).map(([t, l]) => [l, '', s.types[t]]))}</div></div>
+  </div>
+  <div class="outils">
+    <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
+    <button id="copier" type="button">Copier la liste</button>
+  </div>
+  ${v.sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
+    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom))).join('')}</div></section>`).join('')}
+  ${cfg.ajouts.length ? `<section><h2>Propre à ${esc(etiquetteCmd(cfg))} <small>${cfg.ajouts.length}</small></h2>
+    <div class="grille">${cfg.ajouts.map(n => carteHtml(p, n, 1, false)).join('')}</div></section>` : ''}`;
+  filtrer();
+}
+
+function filtrer() {
+  const q = etat.recherche.trim().toLowerCase();
+  for (const el of document.querySelectorAll('.grille .carte')) {
+    const n = el.dataset.nom;
+    el.classList.toggle('cachee', !!q && !n.toLowerCase().includes(q) && !nomFr(n).toLowerCase().includes(q));
+  }
+  for (const sec of document.querySelectorAll('section')) sec.hidden = !!q && !sec.querySelector('.carte:not(.cachee)');
+}
+
+// ---------- Fiche ----------
+const fiche = { nom: '', face: 0, officielle: false };
+function ouvrir(nom) {
+  Object.assign(fiche, { nom, face: 0, officielle: false });
+  majFiche();
+  $('#fiche').showModal();
+}
+function majFiche() {
+  const p = projet(), c = trouver(fiche.nom) || {};
+  const prox = p?.proxies?.[fiche.nom];
+  const faces = Math.max(prox && !fiche.officielle ? prox.length : 0, (c.imgFr?.length ? c.imgFr : c.img || []).length);
+  $('#fiche-img').src = image(p || {}, fiche.nom, fiche.face, fiche.officielle);
+  $('#fiche-img').alt = nomFr(fiche.nom);
+  $('#fiche-nom').textContent = nomFr(fiche.nom);
+  $('#fiche-en').textContent = c.fr ? fiche.nom : '';
+  $('#fiche-type').textContent = c.frType || c.type || '';
+  $('#fiche-retourner').hidden = faces < 2;
+  $('#fiche-source').hidden = !prox;
+  $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
+  $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
+}
+$('#fiche-retourner').addEventListener('click', () => { fiche.face = fiche.face ? 0 : 1; majFiche(); });
+$('#fiche-source').addEventListener('click', () => { fiche.officielle = !fiche.officielle; fiche.face = 0; majFiche(); });
+$('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
+$('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#fiche').close(); });
+
+// ---------- Événements ----------
+$('#vue').addEventListener('click', async e => {
+  const t = e.target.closest('[data-nom],[data-config],[data-version],#copier');
+  if (!t) return;
+  if (t.id === 'copier') {
+    const p = projet(), v = version(p, etat.version), cfg = v.configurations[etat.config] || v.configurations[0];
+    const texte = [`1 ${cfg.nom}`, ...[...compte(liste(v, cfg))].map(([k, n]) => `${n} ${k}`)].join('\n');
+    try { await navigator.clipboard.writeText(texte); t.textContent = 'Liste copiée'; } catch (err) { t.textContent = 'Copie refusée'; }
+    setTimeout(() => { t.textContent = 'Copier la liste'; }, 2000);
+  } else if (t.dataset.config) { etat.config = +t.dataset.config; deck(); }
+  else if (t.dataset.version) { etat.version = t.dataset.version; if (etat.comparer === etat.version) etat.comparer = ''; await afficher(); }
+  else if (t.dataset.nom) ouvrir(t.dataset.nom);
+});
+$('#vue').addEventListener('change', async e => {
+  if (e.target.id === 'comparer') { etat.comparer = e.target.value; await afficher(); }
+});
+$('#vue').addEventListener('input', e => {
+  if (e.target.id === 'recherche') { etat.recherche = e.target.value; filtrer(); }
+});
+
+async function afficher() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const p = donnees.projets.find(x => x.dossier === id || x.id === id);
+  if (p?.id !== etat.projet) Object.assign(etat, { projet: p?.id || null, version: p?.actif || null, config: 0, comparer: '', recherche: '' });
+  bandeau();
+  if (!p) { accueil(); return; }
+  const v = version(p, etat.version) || version(p, p.actif);
+  const noms = [...liste(v).map(c => c.nom), ...v.configurations.flatMap(c => [c.nom, ...c.ajouts]), p.compagnon].filter(Boolean);
+  if (etat.comparer) noms.push(...liste(version(p, etat.comparer)).map(c => c.nom));
+  const manque = noms.some(n => !trouver(n) || !trouver(n).frCherche);
+  if (manque) {
+    deck();
+    const info = document.createElement('p');
+    info.className = 'attente';
+    document.querySelector('.heros > div:last-child')?.prepend(info);
+    try { await charger(noms, m => { info.textContent = m; }); }
+    catch (err) { info.textContent = `Scryfall injoignable (${err.message}) : affichage sans images.`; return; }
+  }
+  if (etat.projet === p.id) deck();
+}
+
+(async () => {
+  try {
+    donnees = await (await fetch('donnees.json')).json();
+  } catch (e) {
+    $('#vue').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages, ou lance un petit serveur local (python3 -m http.server) depuis la racine du dépôt.</p>';
+    return;
+  }
+  window.addEventListener('hashchange', afficher);
+  const commandants = donnees.projets.flatMap(p => p.versions.at(-1).configurations.concat(version(p, p.actif).configurations).map(c => c.nom));
+  await afficher();
+  try { await charger(commandants); bandeau(); if (!etat.projet) accueil(); } catch (e) { /* hors ligne */ }
+})();
+}

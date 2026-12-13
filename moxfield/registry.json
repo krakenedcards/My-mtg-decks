@@ -240,11 +240,11 @@
     "project": "07-azula-tasha",
     "commander": "Azula, Cunning Usurper",
     "companion": null,
-    "path": "decks/07-azula-tasha/v0.1.md",
-    "version": "v0.1",
-    "sourceBlob": "d94d7f5206a15c46fec0806b36bb22f733453f21",
-    "githubHash": "05e29d5788a375c8d824a7dfc590aa419d3323c9c31aa4cdecc57b836561e5a6",
-    "proposal": true
+    "path": "decks/07-azula-tasha/v0.2.md",
+    "version": "v0.2",
+    "sourceBlob": "b38fced15f0127e3370d5b13896ddaaee0fe9d64",
+    "githubHash": "5cadabfcc3f3155e412c6516a67b24623ae7119512c6a784c6f8b36f1ec170ae",
+    "proposal": false
   },
   {
     "moxfieldId": null,
@@ -259,11 +259,11 @@
     "project": "07-azula-tasha",
     "commander": "Tasha, the Witch Queen",
     "companion": null,
-    "path": "decks/07-azula-tasha/v0.1.md",
-    "version": "v0.1",
-    "sourceBlob": "d94d7f5206a15c46fec0806b36bb22f733453f21",
-    "githubHash": "f8f93d2a308aaaf85360282030a7eb98751546b39d0fad9b13bf82e40e7519a9",
-    "proposal": true
+    "path": "decks/07-azula-tasha/v0.2.md",
+    "version": "v0.2",
+    "sourceBlob": "b38fced15f0127e3370d5b13896ddaaee0fe9d64",
+    "githubHash": "8b9b92d965a0c26334c3b5f08b06a889567d2b73b0ab1f1aaa253d47bac2cc59",
+    "proposal": false
   },
   {
     "moxfieldId": null,
