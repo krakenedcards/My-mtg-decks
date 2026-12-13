@@ -8,3 +8,10 @@ Illustrations pleine page humoristiques. Chaque faille révèle le double du per
 |---|---|---|---|
 | Whtz, the Bibliophile | [PNG](illustrations/whtz-v01.png) | [Carte](cartes/whtz-v01.svg) | [PNG](apercus/whtz-v01.png) |
 | Yorion, Sky Nomad | [PNG](illustrations/yorion-v01.png) | [Carte](cartes/yorion-v01.svg) | [PNG](apercus/yorion-v01.png) |
+
+## v02 — Les livres perdus
+
+Conserver le cadre v01 à l’identique. Pour chaque future illustration du deck, intégrer au moins un livre perdu par Whtz dans une scène unique, mignonne et comique. Les fractures restent sur le cadre uniquement. Aucun double ni univers parallèle dans les images. Le livre rouge à étoile dorée tombe par la fenêtre de la bibliothèque et atterrit sur Yorion.
+
+- Whtz · [Illustration](illustrations/whtz-v02.png) · [Carte](cartes/whtz-v02.svg) · [Aperçu](apercus/whtz-v02.png)
+- Yorion · [Illustration](illustrations/yorion-v02.png) · [Carte](cartes/yorion-v02.svg) · [Aperçu](apercus/yorion-v02.png)
