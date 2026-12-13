@@ -15,3 +15,10 @@ Conserver un gabarit unique pour tout le deck. Illustration pleine page sans bor
 |---|---|---|---|
 | Killian | [PNG](illustrations/killian-v02.png) | [SVG](cartes/killian-v02.svg) | [PNG](apercus/killian-v02.png) |
 | Eriette | [PNG](illustrations/eriette-v02.png) | [SVG](cartes/eriette-v02.svg) | [PNG](apercus/eriette-v02.png) |
+
+## v03 — Parchemin et oiseaux au trait
+
+Le cadre commun pleine illustration passe au parchemin ivoire, liseré doré et encre sépia. Éviter les cartouches verts. Les oiseaux sont des traits de calligraphie sans aplat, avec le ciel visible entre les lignes. Le trait noir devient doré sur le ciel nocturne.
+
+- Killian · [Illustration](illustrations/killian-v03.png) · [Carte](cartes/killian-v03.svg) · [Aperçu](apercus/killian-v03.png)
+- Eriette · [Illustration](illustrations/eriette-v03.png) · [Carte](cartes/eriette-v03.svg) · [Aperçu](apercus/eriette-v03.png)
