@@ -13840,6 +13840,7 @@
   "configs": {
    "Toph, the First Metalbender": {
     "nom": "Toph",
+    "cle": "01a",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -13876,6 +13877,7 @@
    },
    "Hearthhull, the Worldseed": {
     "nom": "Coquefoyer",
+    "cle": "01b",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -13912,6 +13914,7 @@
    },
    "Saheeli, Radiant Creator": {
     "nom": "Saheeli",
+    "cle": "02a",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -13948,6 +13951,7 @@
    },
    "Rashmi and Ragavan": {
     "nom": "Rashmi",
+    "cle": "02b",
     "meilleurs": [
      [
       "Killian, Decisive Mentor",
@@ -13984,6 +13988,7 @@
    },
    "T'Challa, the Black Panther": {
     "nom": "T’Challa",
+    "cle": "03a",
     "meilleurs": [
      [
       "Abigale, Poet Laureate // Heroic Stanza",
@@ -14020,6 +14025,7 @@
    },
    "The Everforger": {
     "nom": "Everforger",
+    "cle": "03b",
     "meilleurs": [
      [
       "Abigale, Poet Laureate // Heroic Stanza",
@@ -14056,6 +14062,7 @@
    },
    "Kambal, Profiteering Mayor": {
     "nom": "Kambal",
+    "cle": "04a",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14092,6 +14099,7 @@
    },
    "Teysa, Opulent Oligarch": {
     "nom": "Teysa",
+    "cle": "04b",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14128,6 +14136,7 @@
    },
    "Killian, Decisive Mentor": {
     "nom": "Killian",
+    "cle": "05a",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14164,6 +14173,7 @@
    },
    "Eriette of the Charmed Apple": {
     "nom": "Eriette",
+    "cle": "05b",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14200,6 +14210,7 @@
    },
    "Smaug the Impenetrable": {
     "nom": "Smaug",
+    "cle": "06a",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14236,6 +14247,7 @@
    },
    "Prosper, Tome-Bound": {
     "nom": "Prosper",
+    "cle": "06b",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14272,6 +14284,7 @@
    },
    "Azula, Cunning Usurper": {
     "nom": "Azula",
+    "cle": "07a",
     "meilleurs": [
      [
       "Killian, Decisive Mentor",
@@ -14308,6 +14321,7 @@
    },
    "Tasha, the Witch Queen": {
     "nom": "Tasha",
+    "cle": "07b",
     "meilleurs": [
      [
       "Queen Kayla bin-Kroog",
@@ -14344,6 +14358,7 @@
    },
    "Quintorius, History Chaser": {
     "nom": "Quintorius",
+    "cle": "08a",
     "meilleurs": [
      [
       "Abigale, Poet Laureate // Heroic Stanza",
@@ -14380,6 +14395,7 @@
    },
    "Queen Kayla bin-Kroog": {
     "nom": "Kayla",
+    "cle": "08b",
     "meilleurs": [
      [
       "Abigale, Poet Laureate // Heroic Stanza",
@@ -14416,6 +14432,7 @@
    },
    "Abigale, Poet Laureate // Heroic Stanza": {
     "nom": "Abrise",
+    "cle": "09a",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14452,6 +14469,7 @@
    },
    "Breena, the Demagogue": {
     "nom": "Breena",
+    "cle": "09b",
     "meilleurs": [
      [
       "Nils, Discipline Enforcer",
@@ -14488,6 +14506,7 @@
    },
    "Whtz, the Bibliophile": {
     "nom": "Whtz + Yorion",
+    "cle": "10a",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14524,6 +14543,7 @@
    },
    "Zimone, Infinite Analyst": {
     "nom": "Zimone",
+    "cle": "11a",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14560,6 +14580,7 @@
    },
    "Tolabow, Loch Rascal": {
     "nom": "Tolabow",
+    "cle": "11b",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14596,6 +14617,7 @@
    },
    "Worzel, the Protector": {
     "nom": "Worzel",
+    "cle": "12a",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14632,6 +14654,7 @@
    },
    "Nils, Discipline Enforcer": {
     "nom": "Nils",
+    "cle": "12b",
     "meilleurs": [
      [
       "T'Challa, the Black Panther",
@@ -14668,6 +14691,7 @@
    },
    "Olinda the Oblivious": {
     "nom": "Olinda",
+    "cle": "13a",
     "meilleurs": [
      [
       "Killian, Decisive Mentor",
@@ -14704,6 +14728,7 @@
    },
    "Lord Skitter, Sewer King": {
     "nom": "Seigneur Grouilleur",
+    "cle": "13b",
     "meilleurs": [
      [
       "Killian, Decisive Mentor",

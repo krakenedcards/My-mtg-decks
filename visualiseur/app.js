@@ -14,7 +14,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
 
-let donnees, cache = {};
+let donnees, forge = null, cache = {};
 const etat = { projet: null, version: null, comparer: null, recherche: '', onglet: 'cartes' };
 
 try {
@@ -194,6 +194,14 @@ function accueil() {
     }).join('')}</div>`;
 }
 
+function forgeHtml(cle) {
+  const e = forge?.resume?.[cle]?.forge?.exploration;
+  if (!e) return '';
+  const ligne = (lib, r) => r?.parties ? `<div><b>${r.victoires}<small>/${r.parties}</small></b><span>${lib} (${Math.round(100 * r.victoires / r.parties)} %)</span></div>` : '';
+  return `<p class="discret">Parties Forge (IA), victoires sur parties retenues${e.ancienne ? `, jouées avec la ${esc(e.version)} : la liste a changé depuis` : ''}</p>
+    <div class="chiffres">${ligne('en duel', e.duel)}${ligne('à quatre', e.quatre)}</div>`;
+}
+
 function simulation(p, v) {
   const sim = donnees.simulation;
   const cmds = v.configurations.map(c => c.nom).filter(n => sim?.configs[n]?.rang);
@@ -213,8 +221,9 @@ function simulation(p, v) {
       <p><span class="discret">Meilleurs duels</span><br>${duels(c.meilleurs)}</p>
       <p><span class="discret">Duels difficiles</span><br>${duels(c.pires)}</p>
       ${c.version !== v.version ? `<p class="discret">Calculé sur la ${esc(c.version)}.</p>` : ''}
+      ${forgeHtml(c.cle)}
     </div>`; }).join('')}</div>
-    <p><a href="${DEPOT}/blob/main/simulation/resultats.md" target="_blank" rel="noopener">Voir la matrice complète</a></p>
+    <p><a href="simulations.html#modele">Voir la matrice complète</a> · <a href="simulations.html#forge">Voir les parties Forge</a></p>
   </div>`;
 }
 
@@ -431,6 +440,7 @@ async function afficher() {
 (async () => {
   try {
     donnees = await (await fetch('donnees.json?v=titres4', { cache: 'no-cache' })).json();
+    forge = await fetch('simulations.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   } catch (e) {
     $('#vue').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages, ou lance un petit serveur local (python3 -m http.server) depuis la racine du dépôt.</p>';
     return;

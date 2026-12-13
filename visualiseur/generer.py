@@ -113,7 +113,7 @@ def lire_simulation(registre):
         print('Simulation ignorée : configurations différentes du registre')
         return None
     cmd = [r['commander'] for r in registre]
-    configs = {c: dict(nom=n) for c, n in zip(cmd, noms)}
+    configs = {c: dict(nom=n, cle=r['key']) for c, n, r in zip(cmd, noms, registre)}
     for l in lignes[1:]:
         cases = l.split(';')
         i = noms.index(cases[0])
