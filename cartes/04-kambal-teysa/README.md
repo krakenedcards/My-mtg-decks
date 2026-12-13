@@ -17,3 +17,9 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 10 × Plaine (Plains) · [SVG](cartes/plaine-04-v01.svg) · [Aperçu](apercus/plaine-04-v01.png)
 - 10 × Marais (Swamp) · [SVG](cartes/marais-04-v01.svg) · [Aperçu](apercus/marais-04-v01.png)
+
+## Variante noir et blanc v01
+
+[Gravure](illustrations/contrat-nb-v01.png) façon billet de banque, cire noire et papier clair. Essai hors visualiseur.
+
+[Kambal](apercus/kambal-nb-v01.png) · [SVG](cartes/kambal-nb-v01.svg) · [Teysa](apercus/teysa-nb-v01.png) · [SVG](cartes/teysa-nb-v01.svg)
