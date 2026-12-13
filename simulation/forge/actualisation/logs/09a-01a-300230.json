@@ -1,0 +1,28 @@
+{
+  "players": [
+    "09a",
+    "01a"
+  ],
+  "timeoutSeconds": 240,
+  "seed": 300230,
+  "count": 2,
+  "games": [
+    {
+      "status": "win",
+      "winner": "01a",
+      "turns": 9,
+      "first": "01a"
+    },
+    {
+      "status": "win",
+      "winner": "09a",
+      "turns": 9,
+      "first": "09a"
+    }
+  ],
+  "sha256": "b57385fcf9b8886b88c6d95419a5dad85326c37d3980f4dc0f1c8b302e6c8332",
+  "sources": {
+    "09a": "8fc5735e05937b1d7284e3078a9914538f48efcc",
+    "01a": "e6d7cbb4afb62ab6cdec6a157d65b8154a0cc871"
+  }
+}

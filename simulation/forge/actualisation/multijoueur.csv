@@ -1,26 +1,26 @@
 Configuration;01a;01b;02a;02b;03a;03b;04a;04b;05a;05b;06a;06b;07a;07b;08a;08b;09a;09b;10a;11a;11b;12a;12b;13a;13b
-01a Toph, the First Metalbender;—;—;0 sur 1;;;0 sur 2;0 sur 1;;0 sur 1;;0 sur 1;;0 sur 1;0 sur 1;;;;0 sur 1;;0 sur 1;;;0 sur 1;0 sur 1;
-01b Hearthhull, the Worldseed;—;—;;;1 sur 2;;;;1 sur 1;;0 sur 1;;;0 sur 2;;1 sur 1;1 sur 2;;0 sur 1;;1 sur 1;1 sur 1;;;
-02a Saheeli, Radiant Creator;0 sur 1;;—;—;;0 sur 1;0 sur 2;;;0 sur 1;;;;;;;;0 sur 1;;;;;;;
-02b Rashmi and Ragavan;;;—;—;0 sur 2;;;0 sur 1;;;;;;0 sur 2;;0 sur 1;;;;;;;;;
-03a T'Challa, the Black Panther;;0 sur 2;;1 sur 2;—;—;0 sur 1;0 sur 1;0 sur 1;0 sur 1;;;;1 sur 3;;1 sur 1;0 sur 1;;;;0 sur 1;0 sur 1;;;
-03b The Everforger;0 sur 2;;0 sur 1;;—;—;0 sur 1;;1 sur 1;0 sur 1;;;0 sur 2;;;;1 sur 1;;0 sur 1;0 sur 1;;;1 sur 3;0 sur 1;
-04a Kambal, Profiteering Mayor;1 sur 1;;2 sur 2;;1 sur 1;1 sur 1;—;—;;2 sur 3;;;0 sur 1;;;;;1 sur 2;;;;1 sur 1;;;
-04b Teysa, Opulent Oligarch;;;;1 sur 1;1 sur 1;;—;—;;;;;;1 sur 1;;;;;;;;;;;
-05a Killian, Decisive Mentor;0 sur 1;0 sur 1;;;0 sur 1;0 sur 1;;;—;—;0 sur 1;0 sur 1;;0 sur 2;;0 sur 1;0 sur 1;;;;0 sur 1;;0 sur 1;;
-05b Eriette of the Charmed Apple;;;0 sur 1;;0 sur 1;0 sur 1;1 sur 3;;—;—;;;1 sur 1;;;;;1 sur 1;;;;0 sur 1;;;
-06a Smaug the Impenetrable;1 sur 1;1 sur 1;;;;;;;1 sur 1;;—;—;;2 sur 2;;;;;1 sur 1;;;;;;
-06b Prosper, Tome-Bound;;;;;;;;;1 sur 1;;—;—;;1 sur 1;;1 sur 1;;;;;;;;;
-07a Azula, Cunning Usurper;1 sur 1;;;;;2 sur 2;0 sur 1;;;0 sur 1;;;—;—;;;;0 sur 1;1 sur 1;;;;1 sur 1;1 sur 1;
-07b Tasha, the Witch Queen;0 sur 1;1 sur 2;;0 sur 2;1 sur 3;;;0 sur 1;0 sur 2;;0 sur 2;0 sur 1;—;—;;0 sur 2;1 sur 1;;0 sur 1;;;;;;
-08a Quintorius, History Chaser;;;;;;;;;;;;;;;—;—;;;;;;;;;
-08b Queen Kayla bin-Kroog;;0 sur 1;;0 sur 1;0 sur 1;;;;0 sur 1;;;0 sur 1;;0 sur 2;—;—;0 sur 1;;;;;0 sur 1;;;
-09a Abigale, Poet Laureate // Heroic Stanza;;0 sur 2;;;0 sur 1;0 sur 1;;;0 sur 1;;;;;0 sur 1;;0 sur 1;—;—;;;;0 sur 1;0 sur 1;;
-09b Breena, the Demagogue;0 sur 1;;0 sur 1;;;;0 sur 2;;;0 sur 1;;;0 sur 1;;;;—;—;;;;;;;
-10a Whtz, the Bibliophile;;0 sur 1;;;;0 sur 1;;;;;0 sur 1;;0 sur 1;0 sur 1;;;;;—;;;;0 sur 1;;
-11a Zimone, Infinite Analyst;0 sur 1;;;;;0 sur 1;;;;;;;;;;;;;;—;—;;0 sur 1;;
-11b Tolabow, Loch Rascal;;0 sur 1;;;0 sur 1;;;;0 sur 1;;;;;;;;;;;—;—;;;;
-12a Worzel, the Protector;;0 sur 1;;;0 sur 1;;0 sur 1;;;0 sur 1;;;;;;0 sur 1;0 sur 1;;;;;—;—;;
-12b Nils, Discipline Enforcer;1 sur 1;;;;;1 sur 3;;;0 sur 1;;;;0 sur 1;;;;0 sur 1;;0 sur 1;1 sur 1;;—;—;;
-13a Olinda the Oblivious;0 sur 1;;;;;0 sur 1;;;;;;;0 sur 1;;;;;;;;;;;—;—
-13b Lord Skitter, Sewer King;;;;;;;;;;;;;;;;;;;;;;;;—;—
+01a Toph, the First Metalbender;—;—;0 sur 2;0 sur 1;0 sur 2;0 sur 2;0 sur 3;;0 sur 1;0 sur 1;0 sur 2;0 sur 1;0 sur 3;0 sur 3;0 sur 1;0 sur 1;0 sur 1;0 sur 2;0 sur 1;0 sur 1;;;0 sur 1;0 sur 1;
+01b Hearthhull, the Worldseed;—;—;;0 sur 1;1 sur 3;0 sur 2;0 sur 1;0 sur 2;1 sur 1;0 sur 1;0 sur 2;;0 sur 1;0 sur 2;;1 sur 1;1 sur 2;0 sur 1;0 sur 1;;1 sur 2;1 sur 1;0 sur 1;0 sur 2;
+02a Saheeli, Radiant Creator;0 sur 2;;—;—;;0 sur 1;0 sur 2;;;0 sur 2;0 sur 1;;;0 sur 1;;0 sur 1;;0 sur 1;;;;;;0 sur 1;
+02b Rashmi and Ragavan;0 sur 1;0 sur 1;—;—;0 sur 3;0 sur 1;0 sur 2;0 sur 1;;;0 sur 1;;;0 sur 2;;0 sur 1;;;;;;;;0 sur 2;
+03a T'Challa, the Black Panther;0 sur 2;1 sur 3;;1 sur 3;—;—;0 sur 3;0 sur 1;0 sur 1;0 sur 1;;;0 sur 2;1 sur 3;0 sur 2;1 sur 1;0 sur 1;1 sur 3;;0 sur 1;1 sur 3;0 sur 1;;0 sur 1;0 sur 1
+03b The Everforger;0 sur 2;0 sur 2;0 sur 1;0 sur 1;—;—;0 sur 1;0 sur 1;1 sur 2;0 sur 2;0 sur 1;;0 sur 3;0 sur 1;;;1 sur 2;;0 sur 1;0 sur 1;;;1 sur 4;0 sur 2;
+04a Kambal, Profiteering Mayor;3 sur 3;1 sur 1;2 sur 2;2 sur 2;3 sur 3;1 sur 1;—;—;;2 sur 3;;1 sur 1;0 sur 1;1 sur 1;1 sur 1;;;1 sur 2;;;;1 sur 1;;1 sur 1;1 sur 1
+04b Teysa, Opulent Oligarch;;2 sur 2;;1 sur 1;1 sur 1;1 sur 1;—;—;;;1 sur 1;;1 sur 1;1 sur 1;;;;;;;;;;1 sur 1;
+05a Killian, Decisive Mentor;0 sur 1;0 sur 1;;;0 sur 1;1 sur 2;;;—;—;0 sur 1;0 sur 1;;1 sur 3;;0 sur 1;1 sur 2;;;;0 sur 1;;0 sur 1;;
+05b Eriette of the Charmed Apple;1 sur 1;0 sur 1;1 sur 2;;0 sur 1;0 sur 2;1 sur 3;;—;—;1 sur 1;;1 sur 1;1 sur 1;;;;1 sur 1;;1 sur 1;;0 sur 1;0 sur 1;;1 sur 1
+06a Smaug the Impenetrable;1 sur 2;1 sur 2;0 sur 1;0 sur 1;;0 sur 1;;0 sur 1;1 sur 1;0 sur 1;—;—;0 sur 1;2 sur 2;;0 sur 1;;;1 sur 1;;;0 sur 1;;0 sur 2;
+06b Prosper, Tome-Bound;0 sur 1;;;;;;0 sur 1;;1 sur 1;;—;—;;1 sur 2;;1 sur 1;;;;;;;;;
+07a Azula, Cunning Usurper;1 sur 3;0 sur 1;;;0 sur 2;2 sur 3;0 sur 1;0 sur 1;;0 sur 1;1 sur 1;;—;—;;1 sur 2;;0 sur 3;1 sur 2;0 sur 1;;1 sur 1;1 sur 1;1 sur 1;
+07b Tasha, the Witch Queen;0 sur 3;1 sur 2;0 sur 1;0 sur 2;1 sur 3;0 sur 1;0 sur 1;0 sur 1;0 sur 3;0 sur 1;0 sur 2;0 sur 2;—;—;0 sur 1;0 sur 3;1 sur 3;;0 sur 1;0 sur 1;;;;0 sur 1;0 sur 1
+08a Quintorius, History Chaser;1 sur 1;;;;1 sur 2;;0 sur 1;;;;;;;1 sur 1;—;—;1 sur 1;;;;1 sur 1;;;1 sur 1;0 sur 1
+08b Queen Kayla bin-Kroog;0 sur 1;0 sur 1;0 sur 1;0 sur 1;0 sur 1;;;;0 sur 1;;0 sur 1;0 sur 1;0 sur 2;0 sur 3;—;—;0 sur 1;;0 sur 1;;;0 sur 2;;0 sur 1;
+09a Abigale, Poet Laureate // Heroic Stanza;0 sur 1;0 sur 2;;;0 sur 1;0 sur 2;;;0 sur 2;;;;;0 sur 3;0 sur 1;0 sur 1;—;—;;;;0 sur 1;0 sur 1;;
+09b Breena, the Demagogue;1 sur 2;0 sur 1;0 sur 1;;1 sur 3;;0 sur 2;;;0 sur 1;;;1 sur 3;;;;—;—;;0 sur 1;0 sur 1;;;;
+10a Whtz, the Bibliophile;1 sur 1;0 sur 1;;;;0 sur 1;;;;;0 sur 1;;1 sur 2;0 sur 1;;1 sur 1;;;—;;;;0 sur 1;;
+11a Zimone, Infinite Analyst;0 sur 1;;;;1 sur 1;0 sur 1;;;;0 sur 1;;;1 sur 1;0 sur 1;;;;1 sur 1;;—;—;;0 sur 1;;0 sur 1
+11b Tolabow, Loch Rascal;;0 sur 2;;;0 sur 3;;;;0 sur 1;;;;;;0 sur 1;;;0 sur 1;;—;—;;;0 sur 1;
+12a Worzel, the Protector;;0 sur 1;;;0 sur 1;;0 sur 1;;;0 sur 1;0 sur 1;;0 sur 1;;;0 sur 2;0 sur 1;;;;;—;—;;
+12b Nils, Discipline Enforcer;1 sur 1;1 sur 1;;;;2 sur 4;;;0 sur 1;1 sur 1;;;0 sur 1;;;;0 sur 1;;0 sur 1;1 sur 1;;—;—;;
+13a Olinda the Oblivious;0 sur 1;0 sur 2;1 sur 1;1 sur 2;0 sur 1;1 sur 2;0 sur 1;0 sur 1;;;1 sur 2;;0 sur 1;1 sur 1;0 sur 1;1 sur 1;;;;;0 sur 1;;;—;—
+13b Lord Skitter, Sewer King;;;;;0 sur 1;;0 sur 1;;;0 sur 1;;;;0 sur 1;0 sur 1;;;;;0 sur 1;;;;—;—
