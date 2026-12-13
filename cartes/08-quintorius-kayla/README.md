@@ -54,3 +54,7 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Étude v04 — Loyauté
 
 [Carte](essais/quintorius-fresque-v04.png) · [SVG](essais/quintorius-fresque-v04.svg). Le +1 pointe vers le haut et le −4 vers le bas. Le 5 initial figure dans un écusson distinct. Texte et fresque inchangés. Variante hors visualiseur.
+
+## Étude — Kayla et terrains en fresque antique
+
+[Kayla](essais/kayla-fresque-v01.png) · [Plaine](essais/plaine-fresque-v01.png) · [Montagne](essais/montagne-fresque-v01.png). Les deux terrains se lisent de gauche à droite. La v0.2 utilise 11 exemplaires de chaque modèle. Sources reine-v01.png et vallee-v01.png, tablette calcaire de Quintorius v04. Variantes hors visualiseur.
