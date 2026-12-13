@@ -37,3 +37,7 @@ Avenger of Zendikar remplace Goblin Bombardment et Garruk's Uprising remplace Wa
 ### Black Panther et The Everforger · v0.3 · 13 décembre 2026
 
 Six échanges : Ugin, the Ineffable, The Mightstone and Weakstone, Mind's Eye, Sword of Fire and Ice, Staff of Nin et Karn, Scion of Urza remplacent une Forest, une Plains, Fellwar Stone, Myr Enforcer, Triplicate Titan et Myr Retriever. Interaction 2,5 → 3 pour les deux profils (Ugin, Mightstone, Staff et Sword) ; moteur 3,5 → 4 pour T'Challa (Mind's Eye, Staff, Karn), Everforger restant à 4,5. Vitesse inchangée : deux terrains en moins compensés par la réduction d'Ugin. Estimation heuristique : T'Challa passe de 10,2 à 12,9 % en multijoueur (duel 33,6 → 39,7), Everforger de 16,7 à 18,4 % (duel 41,5 → 44,3). La série Forge antérieure ne mesure pas cette révision.
+
+### Toph et Coquefoyer · v0.9 · 13 décembre 2026
+
+Lumra, Bellow of the Woods remplace Splendid Reclamation : même retour de tous les terrains du cimetière, avec en plus une créature à vigilance et portée de la taille du nombre de terrains, pour deux mana de plus. Une carte sur 99 : notes et dépendances inchangées pour les deux configurations. La série Forge antérieure ne mesure pas cette révision.

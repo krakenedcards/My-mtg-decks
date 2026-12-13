@@ -1,0 +1,52 @@
+.sim-haut { display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; padding: 14px 16px; }
+.retour { font-size: 15px; }
+.sim-haut + main .onglets { margin-top: 4px; }
+.panneau { padding-top: 20px; }
+.controles { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-bottom: 20px; }
+.controles label { display: flex; gap: 8px; align-items: center; font-weight: 600; }
+.bascule { display: inline-flex; border: 1px solid var(--trait); border-radius: 8px; overflow: hidden; }
+.bascule button { border: 0; border-radius: 0; min-height: 38px; }
+.tuiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-bottom: 28px; }
+.tuile { background: var(--pan); border: 1px solid var(--trait); border-radius: 12px; padding: 14px 16px; }
+.tuile b { display: block; font-size: 28px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.tuile span { color: var(--doux); font-size: 14px; }
+.jauge { height: 8px; border-radius: 4px; background: var(--trait); margin-top: 8px; overflow: hidden; }
+.jauge i { display: block; height: 8px; background: var(--sim-bleu); border-radius: 4px; }
+.bloc { margin: 0 0 36px; }
+.bloc h2 { font-size: 21px; margin: 0 0 6px; }
+.bloc > p.discret { margin: 0 0 14px; max-width: 80ch; font-size: 15px; }
+.defile { overflow-x: auto; }
+table.sim { border-collapse: collapse; font-size: 15px; width: 100%; font-variant-numeric: tabular-nums; }
+table.sim th, table.sim td { border-bottom: 1px solid var(--trait); padding: 5px 8px; text-align: start; white-space: nowrap; }
+table.sim th { font-size: 13px; color: var(--doux); font-weight: 600; }
+table.sim th button { all: unset; cursor: pointer; }
+table.sim th button:focus-visible { outline: 3px solid var(--cuivre); }
+table.sim td.n, table.sim th.n { text-align: end; }
+table.sim td.graph { width: 260px; padding-block: 2px; }
+table.sim td.graph svg { display: block; }
+.ancienne { color: var(--rouge); font-weight: 600; }
+.cle { color: var(--doux); font-size: 13px; }
+
+:root { --sim-bleu: light-dark(#257de0, #338ced); --sim-rouge: light-dark(#ec4647, #eb6263); --sim-neutre: light-dark(#efefef, #383838); }
+.chaleur { border-collapse: separate; border-spacing: 2px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.chaleur th { font-weight: 600; color: var(--doux); padding: 2px 4px; white-space: nowrap; }
+.chaleur thead th { writing-mode: vertical-rl; transform: rotate(180deg); text-align: start; height: 110px; vertical-align: bottom; }
+.chaleur tbody th { text-align: end; }
+.chaleur td { width: 34px; min-width: 34px; height: 28px; text-align: center; border-radius: 4px; cursor: default; }
+.chaleur td.vide { background: transparent; color: var(--doux); }
+.chaleur td.clic { cursor: pointer; }
+.chaleur td:hover { outline: 2px solid var(--ink); }
+.legende { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--doux); margin: 10px 0 0; flex-wrap: wrap; }
+.legende .degrade { width: 220px; height: 12px; border-radius: 3px; }
+svg text { fill: var(--doux); font: 12px "Source Sans 3", system-ui, sans-serif; }
+svg .etiquette { fill: var(--ink); font-weight: 600; }
+svg .grille { stroke: var(--trait); stroke-width: 1; }
+svg .ref { stroke: var(--doux); stroke-width: 1; stroke-dasharray: 3 3; }
+svg .cible { fill: transparent; cursor: pointer; }
+.bulle { position: fixed; z-index: 20; pointer-events: none; background: var(--pan); color: var(--ink); border: 1px solid var(--trait); border-radius: 8px; padding: 8px 10px; font-size: 14px; line-height: 1.35; box-shadow: 0 4px 16px rgb(0 0 0 / .18); max-width: 320px; }
+.bulle b { display: block; }
+.detail { background: var(--pan); color: var(--ink); border-radius: 12px; padding: 20px; max-height: 80vh; overflow: auto; }
+.detail ul { padding-left: 20px; }
+.avertissement { border-left: 4px solid var(--cuivre); background: var(--pan); padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 0 0 20px; max-width: 90ch; font-size: 15px; }
+.deux { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; }
+@media (max-width: 900px) { .deux { grid-template-columns: minmax(0, 1fr); } }

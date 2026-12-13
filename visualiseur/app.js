@@ -14,7 +14,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
 
-let donnees, cache = {};
+let donnees, forge = null, cache = {};
 const etat = { projet: null, version: null, comparer: null, recherche: '', onglet: 'cartes' };
 
 try {
@@ -165,11 +165,21 @@ function image(p, nom, face = 0, officielle = false) {
 }
 
 // ---------- Rendu ----------
+// Vignette d'un deck : ses commandants côte à côte (ou commandant + compagnon), proxy en priorité.
+function vignette(p) {
+  const noms = version(p, p.actif).configurations.map(c => c.nom);
+  if (noms.length < 2 && p.compagnon) noms.push(p.compagnon);
+  return `<span class="vignette">${noms.map(nom => {
+    const prox = p.proxies?.[nom]?.[0];
+    const src = prox || trouver(nom)?.art || '';
+    return `<i class="${prox ? 'px' : ''}" title="${esc(nomFr(nom))}" style="background-image:url(${esc(JSON.stringify(src))})"></i>`;
+  }).join('')}</span>`;
+}
+
 function bandeau() {
   $('#bandeau').innerHTML = donnees.projets.map(p => {
-    const art = trouver(p.versions.at(-1).configurations[0]?.nom || '')?.art || '';
     return `<a href="#${esc(p.dossier)}" ${p.id === etat.projet ? 'aria-current="page"' : ''}>
-      <span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>${esc(p.nom)}</a>`;
+      ${vignette(p)}${esc(p.nom)}</a>`;
   }).join('');
   $('#bandeau [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' });
 }
@@ -179,10 +189,42 @@ function accueil() {
     <p class="intro">${donnees.projets.length} projets. Choisis un deck pour voir ses cartes, ses statistiques et l'évolution de ses versions.</p>
     <div class="accueil">${donnees.projets.map(p => {
       const cfg = version(p, p.actif).configurations;
-      const art = trouver(cfg[0]?.nom || '')?.art || '';
-      return `<a class="tuile" href="#${esc(p.dossier)}"><span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>
+      return `<a class="tuile" href="#${esc(p.dossier)}">${vignette(p)}
         <div><h2>${esc(p.nom)}</h2><p>${esc(cfg.map(c => nomFr(c.nom)).join(' · '))} · ${esc(p.actif)}</p></div></a>`;
     }).join('')}</div>`;
+}
+
+function forgeHtml(cle) {
+  const e = forge?.resume?.[cle]?.forge?.exploration;
+  if (!e) return '';
+  const ligne = (lib, r) => r?.parties ? `<div><b>${r.victoires}<small>/${r.parties}</small></b><span>${lib} (${Math.round(100 * r.victoires / r.parties)} %)</span></div>` : '';
+  return `<p class="discret">Parties Forge (IA), victoires sur parties retenues${e.ancienne ? `, jouées avec la ${esc(e.version)} : la liste a changé depuis` : ''}</p>
+    <div class="chiffres">${ligne('en duel', e.duel)}${ligne('à quatre', e.quatre)}</div>`;
+}
+
+function simulation(p, v) {
+  const sim = donnees.simulation;
+  const cmds = v.configurations.map(c => c.nom).filter(n => sim?.configs[n]?.rang);
+  if (!cmds.length) return '';
+  const court = n => nomFr(n).split(/,| \/\/ /)[0];
+  const duels = l => l.map(([n, x]) => `${esc(court(n))} <b>${Math.round(x)}</b>`).join(' · ');
+  return `<div class="simulation">
+    <h3>Simulation</h3>
+    <p class="discret">${esc(sim.titre)}. Estimations d'un modèle heuristique non calibré, pas des parties jouées.</p>
+    <div class="sim-grille">${cmds.map(n => { const c = sim.configs[n]; return `<div class="sim">
+      <h4>${esc(court(n))}${p.compagnon && v.configurations.length === 1 ? ' + ' + esc(court(p.compagnon)) : ''}</h4>
+      <div class="chiffres">
+        <div><b>${c.rang}<small>/${sim.total}</small></b><span>rang à quatre joueurs</span></div>
+        <div><b>${String(c.part).replace('.', ',')} %</b><span>part estimée à quatre</span></div>
+        <div><b>${String(c.indiceDuel).replace('.', ',')} %</b><span>indice moyen en duel</span></div>
+      </div>
+      <p><span class="discret">Meilleurs duels</span><br>${duels(c.meilleurs)}</p>
+      <p><span class="discret">Duels difficiles</span><br>${duels(c.pires)}</p>
+      ${c.version !== v.version ? `<p class="discret">Calculé sur la ${esc(c.version)}.</p>` : ''}
+      ${forgeHtml(c.cle)}
+    </div>`; }).join('')}</div>
+    <p><a href="simulations.html#modele">Voir la matrice complète</a> · <a href="simulations.html#forge">Voir les parties Forge</a></p>
+  </div>`;
 }
 
 function stats(cartes) {
@@ -296,6 +338,7 @@ function deck() {
     <div><h3>Symboles de mana</h3><div class="barres">${barres(Object.entries(COULEURS).filter(([k]) => s.couleurs[k]).map(([k, l]) => [l, `var(--${k})`, s.couleurs[k]]))}</div></div>
     <div><h3>Types</h3><div class="barres">${barres(TYPES.filter(([t]) => s.types[t]).map(([t, l]) => [l, '', s.types[t]]))}</div></div>
   </div>
+  ${simulation(p, v)}
   </div>
   <div id="panneau-cartes" role="tabpanel" ${etat.onglet === 'cartes' ? '' : 'hidden'}>
   <div class="outils">
@@ -397,12 +440,13 @@ async function afficher() {
 (async () => {
   try {
     donnees = await (await fetch('donnees.json?v=titres4', { cache: 'no-cache' })).json();
+    forge = await fetch('simulations.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   } catch (e) {
     $('#vue').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages, ou lance un petit serveur local (python3 -m http.server) depuis la racine du dépôt.</p>';
     return;
   }
   window.addEventListener('hashchange', afficher);
-  const commandants = donnees.projets.flatMap(p => p.versions.at(-1).configurations.concat(version(p, p.actif).configurations).map(c => c.nom));
+  const commandants = donnees.projets.flatMap(p => p.versions.at(-1).configurations.concat(version(p, p.actif).configurations).map(c => c.nom).concat(p.compagnon || []));
   await afficher();
   try { await charger(commandants); bandeau(); if (!etat.projet) accueil(); } catch (e) { /* hors ligne */ }
 })();

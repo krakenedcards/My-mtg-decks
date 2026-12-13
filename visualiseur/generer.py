@@ -100,6 +100,40 @@ def miniatures(proxies):
     return chemins
 
 
+def lire_simulation(registre):
+    """Résumé de la matrice heuristique (simulation/resultats.md et duel.csv), par commandant."""
+    resultats, duel = RACINE / 'simulation/resultats.md', RACINE / 'simulation/duel.csv'
+    if not resultats.exists() or not duel.exists():
+        return None
+    texte = resultats.read_text()
+    titre = texte.splitlines()[0].lstrip('# ').strip()
+    lignes = [l for l in duel.read_text().splitlines() if l.strip()]
+    noms = lignes[0].split(';')[1:]
+    if len(noms) != len(registre):
+        print('Simulation ignorée : configurations différentes du registre')
+        return None
+    cmd = [r['commander'] for r in registre]
+    configs = {c: dict(nom=n, cle=r['key']) for c, n, r in zip(cmd, noms, registre)}
+    for l in lignes[1:]:
+        cases = l.split(';')
+        i = noms.index(cases[0])
+        valeurs = [(cmd[j], float(v)) for j, v in enumerate(cases[1:]) if v and j != i and cmd[j].split(',')[0] != cmd[i].split(',')[0]]
+        projet = registre[i]['project']
+        valeurs = [(c, v) for c, v in valeurs if registre[cmd.index(c)]['project'] != projet]
+        valeurs.sort(key=lambda x: -x[1])
+        configs[cmd[i]]['meilleurs'] = [[c, v] for c, v in valeurs[:3]]
+        configs[cmd[i]]['pires'] = [[c, v] for c, v in valeurs[-3:][::-1]]
+    rang = 0
+    for l in texte.split('## Classement à quatre', 1)[1].split('\n## ', 1)[0].splitlines():
+        m = re.match(r'\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(v[\d.]+)\s*\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|\s*([\d.]+)\s*\|', l)
+        if not m:
+            continue
+        rang += 1
+        c = cmd[int(m[1]) - 1]
+        configs[c].update(rang=rang, version=m[3], score=float(m[4]), part=float(m[5]), indiceDuel=float(m[6]))
+    return dict(titre=titre, total=len(cmd), configs=configs)
+
+
 def main():
     registre = json.loads((RACINE / 'foilwick/registry.json').read_text())
     proxies = json.loads((ICI / 'proxies.json').read_text())
@@ -147,7 +181,7 @@ def main():
                 projet['proxies'][nom] = [mini.get((actif['dossier'], b), f"../{info['dossier']}/{b}.png")
                                           for b in bases]
 
-    sortie = dict(projets=list(projets.values()))
+    sortie = dict(projets=list(projets.values()), simulation=lire_simulation(registre))
     (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')
     for p in sortie['projets']:
         for v in p['versions']:

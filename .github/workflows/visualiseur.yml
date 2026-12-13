@@ -1,4 +1,4 @@
-# Régénère le visualiseur après chaque envoi sur main qui touche les listes, les cartes ou le visualiseur,
+# Régénère le visualiseur après chaque envoi sur main qui touche les listes, les cartes, les simulations ou le visualiseur,
 # contrôle les proxies, enregistre les fichiers générés s'ils ont changé, puis relance GitHub Pages.
 name: Visualiseur
 
@@ -9,6 +9,7 @@ on:
       - 'decks/**'
       - 'cartes/**'
       - 'foilwick/registry.json'
+      - 'simulation/**'
       - 'visualiseur/**'
       - '.github/workflows/visualiseur.yml'
   workflow_dispatch:
@@ -42,10 +43,13 @@ jobs:
       - name: Régénérer les données et les miniatures
         run: python3 visualiseur/generer.py
 
+      - name: Rassembler les résultats des simulations
+        run: python3 visualiseur/simulations.py
+
       - name: Enregistrer les fichiers générés
         id: commit
         run: |
-          git add visualiseur/donnees.json visualiseur/miniatures
+          git add visualiseur/donnees.json visualiseur/miniatures visualiseur/simulations.json
           if git diff --cached --quiet; then
             echo "Rien à mettre à jour." >> "$GITHUB_STEP_SUMMARY"
             echo "change=false" >> "$GITHUB_OUTPUT"

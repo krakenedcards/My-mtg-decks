@@ -30,3 +30,13 @@ L'action GitHub [Visualiseur](../.github/workflows/visualiseur.yml) tourne à ch
 3. Si quelque chose a changé, l'action l'enregistre dans `main` puis relance GitHub Pages.
 
 Une nouvelle liste de deck apparaît donc toute seule. Un nouveau proxy doit toujours être associé à sa carte dans `proxies.json` : l'avertissement signale l'oubli. Les miniatures ne sont créées qu'une fois par aperçu, puisque chaque version d'aperçu porte un nouveau nom.
+
+## Page Simulations
+
+`simulations.html` (https://krakenedcards.github.io/My-mtg-decks/visualiseur/simulations.html) affiche les résultats du dossier `simulation/` : parties Forge (classement avec intervalle de confiance à 95 %, face-à-face, durée des parties, versions jouées), modèle heuristique (classement, notes, matrices) et comparaison des deux. Onglets accessibles par `#forge`, `#modele` et `#comparaison`.
+
+```sh
+python3 visualiseur/simulations.py
+```
+
+Le script lit `simulation/profils.json`, `resultats.md`, les deux CSV et les résumés JSON de `simulation/forge/*/logs/`, puis écrit `visualiseur/simulations.json`. L'objet `resume` de ce fichier donne, par configuration (`01a`, `01b`…), les chiffres du modèle et les victoires Forge en duel et à quatre, pour les autres pages. L'action GitHub le relance à chaque envoi qui touche `simulation/`.
