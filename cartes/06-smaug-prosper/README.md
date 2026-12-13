@@ -8,3 +8,10 @@ Proposition de fantasy épique inspirée de la Terre du Milieu. Dans les salles 
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v01.svg) · [Aperçu](apercus/prosper-v01.png)
 
 Textes français Scryfall. Les deux SVG de 63 × 88 mm utilisent le panorama en chemin relatif. Les cartouches de type s’adaptent à la longueur des capacités.
+
+## v02 — L’anneau d’Erebor
+
+Essai inspiré de [Aragorn, the Uniter LTR 317](https://scryfall.com/card/ltr/317/aragorn-the-uniter). Le [panorama](illustrations/erebor-v02.png) apparaît dans deux médaillons bordés de signes calligraphiques décoratifs sans signification linguistique. Cartouches bronze, texte sur parchemin et silhouettes en contre-jour. Les capacités restent celles de la v01.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v02.svg) · [Aperçu](apercus/smaug-v02.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v02.svg) · [Aperçu](apercus/prosper-v02.png)
