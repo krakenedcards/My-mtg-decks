@@ -398,10 +398,10 @@
   {
     "foilwickId": "6b1d281a9abcc92d52f253bb",
     "url": "https://foilwick.com/build?deck=6b1d281a9abcc92d52f253bb",
-    "syncedVersion": "v0.3",
-    "syncedHash": "1e4f99391342712106744c33733e9723f1ec166a5810c1be755a11c4b2955f30",
-    "syncedAt": "2026-12-12T11:00:17.932622+00:00",
-    "status": "pending",
+    "syncedVersion": "v0.5",
+    "syncedHash": "0d686a647c504bcf755f94a000c832ec0b330c8e40eb2569c2d39be04ada2609",
+    "syncedAt": "2026-12-13T10:49:00+00:00",
+    "status": "verified_with_limitation",
     "differences": [
       "Yorion, Sky Nomad seul en Sideboard hors des 200 cartes. Aucun rôle Companion distinct disponible dans l’éditeur observé."
     ],
@@ -416,7 +416,7 @@
     "githubHash": "0d686a647c504bcf755f94a000c832ec0b330c8e40eb2569c2d39be04ada2609",
     "proposal": false,
     "folder": "synchro_github",
-    "name": "10A - Whtz - v0.3",
+    "name": "10A - Whtz - v0.5",
     "visibility": "private"
   },
   {
