@@ -14,7 +14,7 @@ const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
 
 let donnees, cache = {};
-const etat = { projet: null, version: null, config: 0, comparer: '', recherche: '' };
+const etat = { projet: null, version: null, config: 0, comparer: '', recherche: '', onglet: 'cartes' };
 
 try {
   const brut = JSON.parse(localStorage.getItem(CLE) || '{}');
@@ -224,16 +224,20 @@ function deck() {
             `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
       </div>
       <p class="intro">${esc(v.intro)}</p>
-      <div class="chiffres">
-        <div><b>${total + 1}</b><span>cartes avec le commandant</span></div>
-        <div><b>${s.terrains}</b><span>terrains</span></div>
-        <div><b>${s.moyenne.toFixed(2).replace('.', ',')}</b><span>coût moyen hors terrains</span></div>
-        ${p.proxies ? `<div><b>${avecProxy}</b><span>cartes avec proxy français</span></div>` : ''}
-      </div>
       <p class="discret"><a href="https://github.com/krakenedcards/My-mtg-decks/blob/main/${esc(v.chemin)}" target="_blank" rel="noopener">Ouvrir la liste ${esc(v.version)} sur GitHub</a></p>
     </div>
   </div>
-  ${diff}
+  <div class="onglets" role="tablist" aria-label="Affichage">
+    <button type="button" role="tab" data-onglet="cartes" aria-selected="${etat.onglet === 'cartes'}">Cartes</button>
+    <button type="button" role="tab" data-onglet="stats" aria-selected="${etat.onglet === 'stats'}">Statistiques</button>
+  </div>
+  <div id="panneau-stats" role="tabpanel" ${etat.onglet === 'stats' ? '' : 'hidden'}>
+      <div class="chiffres">
+      <div><b>${total + 1}</b><span>cartes avec le commandant</span></div>
+      <div><b>${s.terrains}</b><span>terrains</span></div>
+      <div><b>${s.moyenne.toFixed(2).replace('.', ',')}</b><span>coût moyen hors terrains</span></div>
+      ${p.proxies ? `<div><b>${avecProxy}</b><span>cartes avec proxy français</span></div>` : ''}
+    </div>
   <div class="stats">
     <div><h3>Courbe de mana</h3><div class="courbe">${s.courbe.map((n, i) => {
       const max = Math.max(1, ...s.courbe);
@@ -242,12 +246,16 @@ function deck() {
     <div><h3>Symboles de mana</h3><div class="barres">${barres(Object.entries(COULEURS).filter(([k]) => s.couleurs[k]).map(([k, l]) => [l, `var(--${k})`, s.couleurs[k]]))}</div></div>
     <div><h3>Types</h3><div class="barres">${barres(TYPES.filter(([t]) => s.types[t]).map(([t, l]) => [l, '', s.types[t]]))}</div></div>
   </div>
+  </div>
+  <div id="panneau-cartes" role="tabpanel" ${etat.onglet === 'cartes' ? '' : 'hidden'}>
+  ${diff}
   <div class="outils">
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
     <button id="copier" type="button">Copier la liste</button>
   </div>
   ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
-    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom), c.libelle)).join('')}</div></section>`).join('')}`;
+    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom), c.libelle)).join('')}</div></section>`).join('')}
+  </div>`;
   filtrer();
 }
 
@@ -288,13 +296,18 @@ $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#f
 
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-nom],[data-config],#copier');
+  const t = e.target.closest('[data-nom],[data-config],[data-onglet],#copier');
   if (!t) return;
   if (t.id === 'copier') {
     const p = projet(), v = version(p, etat.version), cfg = v.configurations[etat.config] || v.configurations[0];
     const texte = [`1 ${cfg.nom}`, ...[...compte(liste(v, cfg))].map(([k, n]) => `${n} ${k}`)].join('\n');
     try { await navigator.clipboard.writeText(texte); t.textContent = 'Liste copiée'; } catch (err) { t.textContent = 'Copie refusée'; }
     setTimeout(() => { t.textContent = 'Copier la liste'; }, 2000);
+  } else if (t.dataset.onglet) {
+    etat.onglet = t.dataset.onglet;
+    for (const b of document.querySelectorAll('[data-onglet]')) b.setAttribute('aria-selected', b === t);
+    $('#panneau-cartes').hidden = etat.onglet !== 'cartes';
+    $('#panneau-stats').hidden = etat.onglet !== 'stats';
   } else if (t.dataset.config) { etat.config = +t.dataset.config; deck(); }
   else if (t.dataset.nom) ouvrir(t.dataset.nom);
 });
