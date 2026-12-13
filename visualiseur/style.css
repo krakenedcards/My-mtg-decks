@@ -141,3 +141,6 @@ dialog::backdrop { background: #000b; }
 .planche::after { inset: 6.42% 8.76%; border: 1px dashed #3bc7ff; }
 .sans-reperes .planche::before, .sans-reperes .planche::after { display: none; }
 .apercu-export figcaption { font-size: 13px; line-height: 1.3; margin-top: 4px; color: var(--doux); }
+.planche { border: 0; border-radius: 0; padding: 0; background: none; min-height: 0; width: 100%; cursor: zoom-in; }
+.apercu-export figure.agrandi { grid-column: 1 / -1; max-width: 560px; justify-self: center; width: 100%; }
+.apercu-export figure.agrandi .planche { cursor: zoom-out; }

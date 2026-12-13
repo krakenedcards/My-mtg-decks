@@ -393,37 +393,47 @@ $('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
 $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#fiche').close(); });
 
 // ---------- Export impression ----------
+// L'aperçu se calcule à l'ouverture, dans la page ; le ZIP n'est assemblé que sur demande.
+const exportEtat = { rendu: null, jeton: 0 };
 function ouvrirExport() {
   const { p, v } = etat.impression;
   $('#export-titre').textContent = `Export impression · ${p.nom} ${v.version}`;
-  $('#export-etat').textContent = '';
-  $('#export-lien').hidden = true;
-  viderApercu();
-  $('#export-lancer').disabled = false;
   $('#export').showModal();
+  lancerApercu();
 }
 $('#export-fermer').addEventListener('click', () => $('#export').close());
+$('#export').addEventListener('close', () => { exportEtat.jeton++; });
+$('#export-format').addEventListener('change', lancerApercu);
+$('#export-type').addEventListener('change', lancerApercu);
 let urlsApercu = [];
 function viderApercu() {
   urlsApercu.forEach(u => URL.revokeObjectURL(u));
   urlsApercu = [];
   $('#export-apercu').replaceChildren();
+  const lien = $('#export-lien');
+  if (lien.href) URL.revokeObjectURL(lien.href);
+  lien.removeAttribute('href');
+  lien.hidden = true;
 }
 $('#export-reperes').addEventListener('change', e => $('#export-apercu').classList.toggle('sans-reperes', !e.target.checked));
+$('#export-apercu').addEventListener('click', e => {
+  const fig = e.target.closest('figure');
+  if (!fig) return;
+  const ouvert = fig.classList.toggle('agrandi');
+  if (ouvert) fig.scrollIntoView({ block: 'nearest' });
+});
 function ajouterApercu({ blob, fichier, carte, n, face }) {
   const url = URL.createObjectURL(blob);
   urlsApercu.push(url);
   const fig = document.createElement('figure');
-  fig.className = face === 'verso' ? 'verso' : '';
-  const cadre = document.createElement('a');
+  if (face === 'verso') fig.className = 'verso';
+  const cadre = document.createElement('button');
+  cadre.type = 'button';
   cadre.className = 'planche';
-  cadre.href = url;
-  cadre.target = '_blank';
-  cadre.rel = 'noopener';
+  cadre.title = 'Agrandir ou réduire';
   const img = document.createElement('img');
   img.src = url;
   img.alt = carte;
-  img.loading = 'lazy';
   cadre.append(img);
   const legende = document.createElement('figcaption');
   legende.textContent = `${n} × ${carte}${face ? ` (${face})` : ''}`;
@@ -431,35 +441,54 @@ function ajouterApercu({ blob, fichier, carte, n, face }) {
   fig.append(cadre, legende);
   $('#export-apercu').append(fig);
 }
-$('#export-lancer').addEventListener('click', async () => {
+async function lancerApercu() {
   const { p, v, sections } = etat.impression;
+  const jeton = ++exportEtat.jeton;
+  exportEtat.rendu = null;
   const cartes = [
     ...v.configurations.map(c => ({ nom: c.nom, n: 1 })),
     ...(p.compagnon ? [{ nom: p.compagnon, n: 1 }] : []),
     ...sections.flatMap(s => s.cartes),
   ].map(c => ({ ...c, libelle: c.libelle || nomFr(c.nom) }));
-  const bouton = $('#export-lancer'), etatEl = $('#export-etat');
+  const etatEl = $('#export-etat'), bouton = $('#export-lancer');
   bouton.disabled = true;
-  etatEl.textContent = 'Préparation…';
   viderApercu();
+  etatEl.textContent = 'Rendu de l\'aperçu…';
   try {
-    const r = await Impression.exporter({
+    const r = await Impression.rendre({
       projet: p.dossier, version: v.version, cartes, impression: p.impression,
       format: $('#export-format').value, type: $('#export-type').value,
-      progression: (n, total) => { etatEl.textContent = `Cartes rendues : ${n} / ${total}`; },
-      apercu: ajouterApercu,
+      progression: (n, total) => { if (jeton === exportEtat.jeton) etatEl.textContent = `Aperçu : ${n} / ${total} cartes`; },
+      apercu: x => { if (jeton === exportEtat.jeton) ajouterApercu(x); },
+      annule: () => jeton !== exportEtat.jeton,
     });
-    const lien = $('#export-lien');
-    if (lien.href) URL.revokeObjectURL(lien.href);
-    lien.href = URL.createObjectURL(r.blob);
-    lien.download = r.nom;
-    lien.textContent = `Télécharger ${r.nom} (${(r.blob.size / 1048576).toFixed(0)} Mo)`;
-    lien.hidden = false;
+    if (!r || jeton !== exportEtat.jeton) return;
+    exportEtat.rendu = r;
     etatEl.textContent = `${r.cartes} cartes différentes, ${r.exemplaires} exemplaires.` +
-      (r.sansProxy ? ` ${r.sansProxy} cartes sans proxy, listées dans sans-proxy.txt.` : '') +
-      (r.erreurs.length ? ` ${r.erreurs.length} erreurs, voir LISEZMOI.txt.` : '');
+      (r.sansProxy.length ? ` ${r.sansProxy.length} cartes sans proxy.` : '') +
+      (r.erreurs.length ? ` ${r.erreurs.length} erreurs de rendu.` : '');
+    bouton.disabled = false;
   } catch (err) {
-    etatEl.textContent = `Échec de l'export : ${err.message}`;
+    if (jeton === exportEtat.jeton) etatEl.textContent = `Échec de l'aperçu : ${err.message}`;
+  }
+}
+$('#export-lancer').addEventListener('click', async () => {
+  const r = exportEtat.rendu, bouton = $('#export-lancer'), etatEl = $('#export-etat');
+  if (!r) return;
+  bouton.disabled = true;
+  const texte = etatEl.textContent;
+  etatEl.textContent = 'Assemblage du ZIP…';
+  try {
+    const z = await Impression.zipper(r);
+    const lien = $('#export-lien');
+    lien.href = URL.createObjectURL(z.blob);
+    lien.download = z.nom;
+    lien.textContent = `Enregistrer ${z.nom} (${(z.blob.size / 1048576).toFixed(0)} Mo)`;
+    lien.hidden = false;
+    lien.click();
+    etatEl.textContent = texte;
+  } catch (err) {
+    etatEl.textContent = `Échec du ZIP : ${err.message}`;
   }
   bouton.disabled = false;
 });
