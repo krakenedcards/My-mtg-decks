@@ -95,7 +95,8 @@ window.Impression = (() => {
   const nomFichier = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w.-]+/g, '-');
 
   // cartes : [{ nom, n, libelle, partage }] ; impression : { nom: [{ svg, png }] }.
-  async function exporter({ projet, version, cartes, impression, format = 'mpc', type = 'png', progression = () => {}, apercu = () => {} }) {
+  // Rend toutes les faces (aperçu), sans rien télécharger. annule() permet d'interrompre.
+  async function rendre({ projet, version, cartes, impression, format = 'mpc', type = 'png', progression = () => {}, apercu = () => {}, annule = () => false }) {
     const f = FORMATS[format], ext = type === 'jpg' ? 'jpg' : 'png', mime = type === 'jpg' ? 'image/jpeg' : 'image/png';
     // Un fichier par face ; deux cartes qui partagent le même proxy (Plaine / Marais) n'en font qu'un.
     const fichiers = new Map(), sansProxy = [];
@@ -107,17 +108,14 @@ window.Impression = (() => {
       if (deja) { if (!deja.partage) deja.n += n; continue; }
       fichiers.set(cle, { nom, libelle: libelle || nom, n, faces, partage: !!partage });
     }
-    const Zip = await chargerZip();
-    const zip = new Zip(), dossier = `${projet}-${version}`;
-    const lignes = [['fichier', 'quantite', 'carte', 'face', 'source'].join(';')];
-    const erreurs = [];
-    const liste = [...fichiers.values()];
+    const images = [], erreurs = [], liste = [...fichiers.values()];
     let fait = 0;
     for (const carte of liste) {
       for (const [i, face] of carte.faces.entries()) {
+        if (annule()) return null;
         const base = face.png.split('/').pop().replace(/\.png$/, '');
-        const suffixe = carte.faces.length > 1 ? (i ? '-verso' : '-recto') : '';
-        const nom = `${String(carte.n).padStart(2, '0')}x-${nomFichier(base)}${suffixe}.${ext}`;
+        const cote = carte.faces.length > 1 ? (i ? 'verso' : 'recto') : null;
+        const fichier = `${String(carte.n).padStart(2, '0')}x-${nomFichier(base)}${cote ? '-' + cote : ''}.${ext}`;
         let img, source = 'svg';
         try {
           if (!face.svg) throw new Error('pas de SVG');
@@ -127,27 +125,38 @@ window.Impression = (() => {
           try { img = await charger(await dataUrl(face.png)); } catch (e2) { erreurs.push(`${carte.libelle} : ${e2.message}`); continue; }
         }
         const blob = await enBlob(avecFondPerdu(img, f), mime);
-        zip.file(`${dossier}/${nom}`, blob);
-        apercu({ blob, fichier: nom, carte: carte.libelle, n: carte.n, face: carte.faces.length > 1 ? (i ? 'verso' : 'recto') : null, source });
-        lignes.push([nom, carte.n, carte.libelle, carte.faces.length > 1 ? (i ? 'verso' : 'recto') : 'unique', source].join(';'));
+        const rendu = { blob, fichier, carte: carte.libelle, n: carte.n, face: cote, source };
+        images.push(rendu);
+        apercu(rendu);
       }
       progression(++fait, liste.length);
     }
-    const total = liste.reduce((a, c) => a + c.n, 0);
-    zip.file(`${dossier}/quantites.csv`, lignes.join('\n') + '\n');
-    zip.file(`${dossier}/sans-proxy.txt`, sansProxy.length ? sansProxy.map(([n, l]) => `${n} ${l}`).join('\n') + '\n' : 'Toutes les cartes ont un proxy.\n');
-    zip.file(`${dossier}/LISEZMOI.txt`, [
-      `Export d'impression — ${projet} ${version}`,
-      `Format : ${f.nom}, ${f.l} × ${f.h} px à 300 dpi (taille de coupe ${COUPE.l} × ${COUPE.h} px, 63,5 × 88,9 mm).`,
-      `Fond perdu : ${(f.l - COUPE.l) / 2} px par côté (≈ 3 mm), obtenu en prolongeant l'image en miroir. Garder textes et symboles à plus de 36 px du bord de coupe (zone de sécurité ≈ 3 mm).`,
-      `${liste.length} cartes différentes, ${total} exemplaires. Le nombre devant chaque fichier est la quantité à commander.`,
-      'Cartes recto verso : fichiers -recto et -verso, à placer en face avant et face arrière de la même carte.',
-      'Les dos de cartes ne sont pas inclus.',
-      erreurs.length ? `\nErreurs :\n${erreurs.join('\n')}` : '',
-    ].join('\n'));
-    const blob = await zip.generateAsync({ type: 'blob', compression: 'STORE' });
-    return { blob, nom: `${dossier}-impression-${format}.zip`, cartes: liste.length, exemplaires: total, sansProxy: sansProxy.length, erreurs };
+    return { projet, version, format, f, images, erreurs, sansProxy,
+      cartes: liste.length, exemplaires: liste.reduce((a, c) => a + c.n, 0) };
   }
 
-  return { exporter, FORMATS, rendreSvg, avecFondPerdu };
+  // Assemble le ZIP à partir d'un rendu déjà fait.
+  async function zipper(r) {
+    const Zip = await chargerZip();
+    const zip = new Zip(), dossier = `${r.projet}-${r.version}`, f = r.f;
+    const lignes = [['fichier', 'quantite', 'carte', 'face', 'source'].join(';')];
+    for (const x of r.images) {
+      zip.file(`${dossier}/${x.fichier}`, x.blob);
+      lignes.push([x.fichier, x.n, x.carte, x.face || 'unique', x.source].join(';'));
+    }
+    zip.file(`${dossier}/quantites.csv`, lignes.join('\n') + '\n');
+    zip.file(`${dossier}/sans-proxy.txt`, r.sansProxy.length ? r.sansProxy.map(([n, l]) => `${n} ${l}`).join('\n') + '\n' : 'Toutes les cartes ont un proxy.\n');
+    zip.file(`${dossier}/LISEZMOI.txt`, [
+      `Export d'impression — ${r.projet} ${r.version}`,
+      `Format : ${f.nom}, ${f.l} × ${f.h} px à 300 dpi (taille de coupe ${COUPE.l} × ${COUPE.h} px, 63,5 × 88,9 mm).`,
+      `Fond perdu : ${(f.l - COUPE.l) / 2} px par côté (≈ 3 mm), obtenu en prolongeant l'image en miroir. Garder textes et symboles à plus de 36 px du bord de coupe (zone de sécurité ≈ 3 mm).`,
+      `${r.cartes} cartes différentes, ${r.exemplaires} exemplaires. Le nombre devant chaque fichier est la quantité à commander.`,
+      'Cartes recto verso : fichiers -recto et -verso, à placer en face avant et face arrière de la même carte.',
+      'Les dos de cartes ne sont pas inclus.',
+      r.erreurs.length ? `\nErreurs :\n${r.erreurs.join('\n')}` : '',
+    ].join('\n'));
+    return { blob: await zip.generateAsync({ type: 'blob', compression: 'STORE' }), nom: `${dossier}-impression-${r.format}.zip` };
+  }
+
+  return { rendre, zipper, FORMATS, rendreSvg, avecFondPerdu };
 })();

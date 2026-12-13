@@ -37,7 +37,7 @@
   <div class="fiche export">
     <div>
       <h2 id="export-titre">Export impression</h2>
-      <p>Une image par face de proxy, au format des imprimeurs de cartes personnalisées : 300 dpi, taille de coupe 63,5 × 88,9 mm, fond perdu d'environ 3 mm ajouté en miroir autour de la carte. Garde textes et symboles à 3 mm du bord de coupe. Le nombre en tête de chaque fichier est la quantité à commander.</p>
+      <p>Aperçu de chaque face de proxy telle qu'elle sera imprimée, au format des imprimeurs de cartes personnalisées : 300 dpi, taille de coupe 63,5 × 88,9 mm, fond perdu d'environ 3 mm ajouté en miroir autour de la carte. Garde textes et symboles à 3 mm du bord de coupe. Clique sur une carte pour l'agrandir. Le ZIP n'est préparé que si tu le demandes.</p>
       <div class="selecteurs">
         <label>Imprimeur
           <select id="export-format">
@@ -54,7 +54,7 @@
       <label class="case"><input type="checkbox" id="export-reperes" checked> Afficher la coupe et la zone de sécurité dans l'aperçu</label>
       <div id="export-apercu" class="apercu-export"></div>
       <div class="actions">
-        <button id="export-lancer" type="button">Générer l'aperçu et le ZIP</button>
+        <button id="export-lancer" type="button" disabled>Télécharger le ZIP</button>
         <a id="export-lien" hidden></a>
         <button id="export-fermer" type="button">Fermer</button>
       </div>
