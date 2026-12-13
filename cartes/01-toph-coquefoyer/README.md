@@ -67,7 +67,7 @@
 | Toph, maître de la Terre | [v01](cartes/toph-maitre-v01.svg) | [Aperçu](apercus/toph-maitre-v01.png) |
 | Toph, professeure obstinée | [v01](cartes/toph-prof-v01.svg) | [Aperçu](apercus/toph-prof-v01.png) |
 | Toph, la Fripouille aveugle | [v01](cartes/toph-bandit-v01.svg) | [Aperçu](apercus/toph-bandit-v01.png) |
-| Ascension du maître de la Terre | [v01](cartes/ascension-v01.svg) | [Aperçu](apercus/ascension-v01.png) |
+| Ascension du maître de la Terre | [v02](cartes/ascension-v02.svg) | [Aperçu](apercus/ascension-v02.png) |
 | Le Roi de la Terre | [v01](cartes/roi-v01.svg) | [Aperçu](apercus/roi-v01.png) |
 | Le Roc, paré au combat | [v02](cartes/roc-v02.svg) | [Aperçu](apercus/roc-v02.png) |
 | Traqueuse infatigable | [v01](cartes/traqueuse-v01.svg) | [Aperçu](apercus/traqueuse-v01.png) |
@@ -75,8 +75,8 @@
 | Multani, avatar de la Yavimaya | [v02](cartes/multani-v02.svg) | [Aperçu](apercus/multani-v02.png) |
 | Kraken verdoyant | [v01](cartes/kraken-v01.svg) | [Aperçu](apercus/kraken-v01.png) |
 | Éveil des bois | [v02](cartes/eveil-v02.svg) | [Aperçu](apercus/eveil-v02.png) |
-| Explorateur laboureur de glace | [v02](cartes/explorateur-v02.svg) | [Aperçu](apercus/explorateur-v02.png) |
-| Gardien vert ancien | [v01](cartes/gardien-v01.svg) | [Aperçu](apercus/gardien-v01.png) |
+| Explorateur laboureur de glace | [v03](cartes/explorateur-v03.svg) | [Aperçu](apercus/explorateur-v03.png) |
+| Gardien vert ancien | [v02](cartes/gardien-v02.svg) | [Aperçu](apercus/gardien-v02.png) |
 | Vie du terreau | [v01](cartes/terreau-v01.svg) | [Aperçu](apercus/terreau-v01.png) |
 | Orbe zuranienne | [v01](cartes/orbe-v01.svg) | [Aperçu](apercus/orbe-v01.png) |
 | Bombardement des gobelins | [v02](cartes/bombardement-v02.svg) | [Aperçu](apercus/bombardement-v02.png) |
@@ -119,7 +119,7 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Toph, maître de la Terre](apercus/toph-maitre-v01.png)
 ![Toph, professeure obstinée](apercus/toph-prof-v01.png)
 ![Toph, la Fripouille aveugle](apercus/toph-bandit-v01.png)
-![Ascension du maître de la Terre](apercus/ascension-v01.png)
+![Ascension du maître de la Terre](apercus/ascension-v02.png)
 ![Le Roi de la Terre](apercus/roi-v01.png)
 ![Le Roc, paré au combat](apercus/roc-v02.png)
 ![Traqueuse infatigable](apercus/traqueuse-v01.png)
@@ -127,8 +127,8 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Multani, avatar de la Yavimaya](apercus/multani-v02.png)
 ![Kraken verdoyant](apercus/kraken-v01.png)
 ![Éveil des bois](apercus/eveil-v02.png)
-![Explorateur laboureur de glace](apercus/explorateur-v02.png)
-![Gardien vert ancien](apercus/gardien-v01.png)
+![Explorateur laboureur de glace](apercus/explorateur-v03.png)
+![Gardien vert ancien](apercus/gardien-v02.png)
 ![Vie du terreau](apercus/terreau-v01.png)
 ![Orbe zuranienne](apercus/orbe-v01.png)
 ![Bombardement des gobelins](apercus/bombardement-v02.png)
