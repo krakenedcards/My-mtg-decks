@@ -70,3 +70,9 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Terrains en fresque v04 — validés
 
 [Plaine](essais/plaine-fresque-v04.png) · [Montagne](essais/montagne-fresque-v04.png). Le nom et le symbole forment un groupe centré horizontalement au-dessus de la frise. Modèles actifs du visualiseur pour les 11 Plaines et 11 Montagnes des deux configurations.
+
+## Versions validées et actives dans le visualiseur
+
+[quintorius](apercus/quintorius-fresque-v04.png) · [kayla](apercus/kayla-fresque-v01.png)
+
+Les mentions antérieures « hors visualiseur » décrivent le stade des essais. Les deux terrains en fresque v04 restent actifs.

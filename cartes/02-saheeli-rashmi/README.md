@@ -55,3 +55,9 @@ Chignon, bijou de tempe, col sculpté et étoffes croisées inspirés de [Saheel
 ## Terrains Jaipur v01
 
 [Forêt](essais/foret-jaipur-v01.png) · [Île](essais/ile-jaipur-v01.png) · [Montagne](essais/montagne-jaipur-v01.png). Placer dans cet ordre pour reconstituer le [panorama](essais/terrains-jaipur-v01.png). La liste v0.2 compte respectivement 6, 7 et 5 exemplaires. Cartouches inférieurs avec nom et symbole centrés ensemble. Étude hors visualiseur.
+
+## Versions validées et actives dans le visualiseur
+
+[saheeli](apercus/saheeli-jaipur-v02.png) · [rashmi](apercus/rashmi-jaipur-v02.png) · [foret](apercus/foret-jaipur-v01.png) · [ile](apercus/ile-jaipur-v01.png) · [montagne](apercus/montagne-jaipur-v01.png)
+
+Les mentions antérieures « hors visualiseur » décrivent le stade des essais.

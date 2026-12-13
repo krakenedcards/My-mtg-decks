@@ -102,11 +102,11 @@
   "02-saheeli-rashmi": {
     "dossier": "cartes/02-saheeli-rashmi/apercus",
     "cartes": {
-      "Saheeli, Radiant Creator": "saheeli-v04",
-      "Rashmi and Ragavan": "rashmi-v04",
-      "Forest": "foret-02-v01",
-      "Island": "ile-02-v01",
-      "Mountain": "montagne-02-v01"
+      "Saheeli, Radiant Creator": "saheeli-jaipur-v02",
+      "Rashmi and Ragavan": "rashmi-jaipur-v02",
+      "Forest": "foret-jaipur-v01",
+      "Island": "ile-jaipur-v01",
+      "Mountain": "montagne-jaipur-v01"
     }
   },
   "03-black-panther-everforger": {
@@ -149,8 +149,8 @@
   "08-quintorius-kayla": {
     "dossier": "cartes/08-quintorius-kayla/apercus",
     "cartes": {
-      "Quintorius, History Chaser": "quintorius-v03",
-      "Queen Kayla bin-Kroog": "kayla-v02",
+      "Quintorius, History Chaser": "quintorius-fresque-v04",
+      "Queen Kayla bin-Kroog": "kayla-fresque-v01",
       "Plains": "plaine-08-fresque-v04",
       "Mountain": "montagne-08-fresque-v04"
     }

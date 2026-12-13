@@ -4722,50 +4722,50 @@
    "actif": "v0.2",
    "proxies": {
     "Saheeli, Radiant Creator": [
-     "miniatures/saheeli-v04.webp"
+     "miniatures/saheeli-jaipur-v02.webp"
     ],
     "Rashmi and Ragavan": [
-     "miniatures/rashmi-v04.webp"
+     "miniatures/rashmi-jaipur-v02.webp"
     ],
     "Forest": [
-     "miniatures/foret-02-v01.webp"
+     "miniatures/foret-jaipur-v01.webp"
     ],
     "Island": [
-     "miniatures/ile-02-v01.webp"
+     "miniatures/ile-jaipur-v01.webp"
     ],
     "Mountain": [
-     "miniatures/montagne-02-v01.webp"
+     "miniatures/montagne-jaipur-v01.webp"
     ]
    },
    "impression": {
     "Saheeli, Radiant Creator": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-v04.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v04.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-jaipur-v02.svg"
      }
     ],
     "Rashmi and Ragavan": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/rashmi-v04.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v04.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-jaipur-v02.svg"
      }
     ],
     "Forest": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/foret-02-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/foret-02-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/foret-jaipur-v01.svg"
      }
     ],
     "Island": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/ile-02-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/ile-02-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ile-jaipur-v01.svg"
      }
     ],
     "Mountain": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/montagne-02-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-02-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-jaipur-v01.svg"
      }
     ]
    }
@@ -9129,10 +9129,10 @@
    "actif": "v0.2",
    "proxies": {
     "Quintorius, History Chaser": [
-     "miniatures/quintorius-v03.webp"
+     "miniatures/quintorius-fresque-v04.webp"
     ],
     "Queen Kayla bin-Kroog": [
-     "miniatures/kayla-v02.webp"
+     "miniatures/kayla-fresque-v01.webp"
     ],
     "Plains": [
      "miniatures/plaine-08-fresque-v04.webp"
@@ -9144,14 +9144,14 @@
    "impression": {
     "Quintorius, History Chaser": [
      {
-      "png": "../cartes/08-quintorius-kayla/apercus/quintorius-v03.png",
-      "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-v03.svg"
+      "png": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v04.svg"
      }
     ],
     "Queen Kayla bin-Kroog": [
      {
-      "png": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png",
-      "svg": "../cartes/08-quintorius-kayla/cartes/kayla-v02.svg"
+      "png": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v01.svg"
      }
     ],
     "Plains": [
