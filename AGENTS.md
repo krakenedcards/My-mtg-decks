@@ -28,4 +28,4 @@ Pour reprendre l’exploration Forge, lire simulation/forge/README.md, vérifier
 
 Versionner les sources graphiques, les SVG et les aperçus PNG sans écraser les versions précédentes. Suivre la direction artistique du README du projet. Après chaque série, mettre à jour le catalogue du projet et visualiseur/proxies.json, lancer python3 visualiseur/generer.py et vérifier les quantités par commandant et les faces dans visualiseur/index.html. Conserver les miniatures et les données générées dans le dépôt. Une illustration ne valide aucun changement de composition.
 
-Pour Terre et Métal, conserver le cartouche de titre et le coût de mana en haut de chaque carte hors terrains de base pleine illustration. Ajuster le cadrage si un visage est masqué.
+Pour Terre et Métal, conserver le cartouche de titre et le coût de mana en haut de chaque carte, y compris sur les terrains de base pleine illustration. Ajuster le cadrage si un visage est masqué.

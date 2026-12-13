@@ -23,9 +23,9 @@
 | [Amulette de vigueur](https://scryfall.com/card/wwk/121/fr) | [v03](cartes/amulette-v03.svg) | [v03](illustrations/amulette-v03.png) |
 | [Hersage](https://scryfall.com/card/eoc/98/fr) | [v01](cartes/hersage-v01.svg) | [v01](illustrations/hersage-v01.png) |
 | [Splendide restauration](https://scryfall.com/card/eoc/108/fr) | [v01](cartes/restauration-v01.svg) | [v01](illustrations/restauration-v01.png) |
-| Forêt | [v02](cartes/foret-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
-| Montagne | [v02](cartes/montagne-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
-| Plaine / Marais | [v04](cartes/plaine-marais-v04.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
+| Forêt | [v03](cartes/foret-v03.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
+| Montagne | [v03](cartes/montagne-v03.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
+| Plaine / Marais | [v05](cartes/plaine-marais-v05.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 
 | [Contreforts boisés](https://scryfall.com/card/mh3/236/fr) | [v01](cartes/contreforts-v01.svg) | [Aperçu](apercus/contreforts-v01.png) |
 | [Lande venteuse](https://scryfall.com/card/mh3/235/fr) | [v01](cartes/lande-v01.svg) | [Aperçu](apercus/lande-v01.png) |
@@ -91,9 +91,9 @@
 
 ## Terrains de base pleine illustration
 
-La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
+La série forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
 
-La v0.7 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+La v0.7 utilise 20 Forêts et 2 Montagnes. La carte centrale v05 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
 
 ## Terrains de la v0.7
 
@@ -168,9 +168,9 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Sanctuaire de Bala Ged](apercus/sanctuaire-v01.png)
 ![Ba Sing Se](apercus/ba-sing-se-v01.png)
 
-![Forêt](apercus/foret-v02.png)
-![Montagne](apercus/montagne-v02.png)
-![Plaine / Marais](apercus/plaine-marais-v04.png)
+![Forêt](apercus/foret-v03.png)
+![Montagne](apercus/montagne-v03.png)
+![Plaine / Marais](apercus/plaine-marais-v05.png)
 ![Ancêtre de la tribu Sakura](apercus/ancetre-v01.png)
 ![Éclaireuse de la tribu Sakura](apercus/eclaireuse-v03.png)
 ![Amulette de vigueur](apercus/amulette-v03.png)
