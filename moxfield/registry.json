@@ -12,10 +12,10 @@
     "project": "01-toph-coquefoyer",
     "commander": "Toph, the First Metalbender",
     "companion": null,
-    "path": "decks/01-toph-coquefoyer/v0.8.md",
-    "version": "v0.8",
-    "sourceBlob": "347af9ddff6909cab48ddee6eb27210fea3599ac",
-    "githubHash": "6622fbe072365c32fbc39cca0f9db0cf8a9c64c7094c93f89d7749d1e2686fe2",
+    "path": "decks/01-toph-coquefoyer/v0.9.md",
+    "version": "v0.9",
+    "sourceBlob": "e6d7cbb4afb62ab6cdec6a157d65b8154a0cc871",
+    "githubHash": "898b8b6ff2d457a7a0c9adaa15d89e82152d73ccada6497ed115124d098e502a",
     "proposal": false
   },
   {
@@ -31,10 +31,10 @@
     "project": "01-toph-coquefoyer",
     "commander": "Hearthhull, the Worldseed",
     "companion": null,
-    "path": "decks/01-toph-coquefoyer/v0.8.md",
-    "version": "v0.8",
-    "sourceBlob": "347af9ddff6909cab48ddee6eb27210fea3599ac",
-    "githubHash": "0c6fa7c8d6d86b7cdd84f233cd8fb74a3f2cbbc3d37ff784c6daad94cc0d7f84",
+    "path": "decks/01-toph-coquefoyer/v0.9.md",
+    "version": "v0.9",
+    "sourceBlob": "e6d7cbb4afb62ab6cdec6a157d65b8154a0cc871",
+    "githubHash": "dd0ea47f781f3ecded368f46889eb6fa900e77795a1b8bf0e5c1123057e2c0a9",
     "proposal": false
   },
   {
