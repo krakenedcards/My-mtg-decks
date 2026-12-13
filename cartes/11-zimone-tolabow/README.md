@@ -8,3 +8,10 @@ Cadre commun pleine illustration de 63 × 88 mm. Motifs vectoriels récursifs, f
 |---|---|---|
 | Zimone, Infinite Analyst | [SVG](cartes/zimone-v01.svg) | [PNG](apercus/zimone-v01.png) |
 | Tolabow, Loch Rascal | [SVG](cartes/tolabow-v01.svg) | [PNG](apercus/tolabow-v01.png) |
+
+## v02 — La constellation de Quandrix
+
+Nouvelle proposition inspirée des silhouettes célestes de [Archmage’s Charm, SLD 2490](https://scryfall.com/card/sld/2490/archmages-charm). Cadre commun pleine illustration, arcs de carte céleste, étoiles reliées et médaillon orbital de force/endurance. Placer Zimone à gauche et Tolabow à droite pour suivre la ligne d’étoiles de sa main à la citrouille. Les deux cartes utilisent le [panorama commun](illustrations/constellation-v02.png). Traductions françaises de travail de la v01 conservées.
+
+- Zimone · [SVG](cartes/zimone-v02.svg) · [Aperçu](apercus/zimone-v02.png)
+- Tolabow · [SVG](cartes/tolabow-v02.svg) · [Aperçu](apercus/tolabow-v02.png)
