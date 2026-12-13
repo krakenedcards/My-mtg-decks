@@ -51,3 +51,7 @@ Miniature de Jaipur, gouache et rehauts dorés. À gauche, Saheeli danse en sari
 [Panorama](essais/jaipur-v02.png) · [Saheeli](essais/saheeli-jaipur-v02.png) · [Rashmi et Ragavan](essais/rashmi-jaipur-v02.png)
 
 Chignon, bijou de tempe, col sculpté et étoffes croisées inspirés de [Saheeli, Jewel of Avishkar, par Billy Christian](https://scryfall.com/card/fra/275/saheeli-jewel-of-avishkar). La carte jouée reste Saheeli, Radiant Creator. Cadres et règles inchangés. Variante hors visualiseur.
+
+## Terrains Jaipur v01
+
+[Forêt](essais/foret-jaipur-v01.png) · [Île](essais/ile-jaipur-v01.png) · [Montagne](essais/montagne-jaipur-v01.png). Placer dans cet ordre pour reconstituer le [panorama](essais/terrains-jaipur-v01.png). La liste v0.2 compte respectivement 6, 7 et 5 exemplaires. Cartouches inférieurs avec nom et symbole centrés ensemble. Étude hors visualiseur.
