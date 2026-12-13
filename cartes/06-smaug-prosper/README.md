@@ -36,3 +36,10 @@ Le filet doré entoure aussi la ligne de type. Les traits décoratifs intérieur
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v05.svg) · [Aperçu](apercus/smaug-v05.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v05.svg) · [Aperçu](apercus/prosper-v05.png)
+
+## v06 — Cadre symétrique
+
+Le cadre des types et capacités présente quatre biseaux identiques de 1,5 mm et deux marges latérales de 3 mm. La force et l’endurance restent en bas à droite, sous le filet.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v06.svg) · [Aperçu](apercus/smaug-v06.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v06.svg) · [Aperçu](apercus/prosper-v06.png)
