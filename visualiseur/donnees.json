@@ -9210,7 +9210,15 @@
    "nom": "Abrise / Breena",
    "dossier": "09-abrise-breena",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Abigale, Poet Laureate // Heroic Stanza": [
+     "miniatures/abrise-v03.webp"
+    ],
+    "Breena, the Demagogue": [
+     "miniatures/breena-v03.webp"
+    ]
+   }
   },
   {
    "id": "10",

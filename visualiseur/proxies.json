@@ -200,5 +200,12 @@
       "Island": "ile-07-v01",
       "Swamp": "marais-07-v01"
     }
+  },
+  "09-abrise-breena": {
+    "dossier": "cartes/09-abrise-breena/apercus",
+    "cartes": {
+      "Abigale, Poet Laureate // Heroic Stanza": "abrise-v03",
+      "Breena, the Demagogue": "breena-v03"
+    }
   }
 }
