@@ -53,3 +53,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 
 - Kambal · [SVG](cartes/kambal-cire-v03.svg) · [Aperçu](apercus/kambal-cire-v03.png)
 - Teysa · [SVG](cartes/teysa-cire-v03.svg) · [Aperçu](apercus/teysa-cire-v03.png)
+
+## Duodrone défilant v01
+
+[Illustration](illustrations/duodrone-v01.png) · [SVG](cartes/duodrone-v01.svg) · [Aperçu](apercus/duodrone-v01.png) · [CLB 321](https://scryfall.com/card/clb/321/fr)
+
+La trésorerie distribue des pièces aux deux côtés de la nef. Cartouche abaissé pour dégager le pas du Duodrone. Rappel du jeton Trésor omis.
