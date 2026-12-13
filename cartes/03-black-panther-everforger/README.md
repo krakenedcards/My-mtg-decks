@@ -36,3 +36,10 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 12 × Forêt (Forest) · [SVG](cartes/foret-03-v01.svg) · [Aperçu](apercus/foret-03-v01.png)
 - 12 × Plaine (Plains) · [SVG](cartes/plaine-03-v01.svg) · [Aperçu](apercus/plaine-03-v01.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés. T’Challa v05 ajoute aussi le rappel du jeton Vibranium (symboles {T} et {C} dessinés) ; texte de règles recomposé en Comic Neue Bold Italic à 25 px.
+
+- T’Challa · [SVG](cartes/tchalla-v05.svg) · [Aperçu](apercus/tchalla-v05.png)
+- Le Forgeur éternel · [SVG](cartes/everforger-v03.svg) · [Aperçu](apercus/everforger-v03.png)

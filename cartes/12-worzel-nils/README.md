@@ -29,3 +29,9 @@ Le cadre mono-blanc associe cartouches nacrés, lettres brun foncé et motifs de
 Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
 
 - 29 × Plaine (Plains) · [SVG](cartes/plaine-12-v01.svg) · [Aperçu](apercus/plaine-12-v01.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Worzel · [SVG](cartes/worzel-v03.svg) · [Aperçu](apercus/worzel-v03.png)

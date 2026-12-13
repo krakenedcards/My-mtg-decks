@@ -130,3 +130,10 @@ La couverture suit la courbe du dos. Les feuillets s’évasent vers le bas et l
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v15.svg) · [Aperçu](apercus/whtz-v15.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v15.svg) · [Aperçu](apercus/yorion-v15.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Whtz · [SVG](cartes/whtz-v16.svg) · [Aperçu](apercus/whtz-v16.png)
+- Yorion · [SVG](cartes/yorion-v16.svg) · [Aperçu](apercus/yorion-v16.png)

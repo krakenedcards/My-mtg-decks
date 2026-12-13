@@ -59,3 +59,10 @@ L’Île v01 reste entièrement bleue. La Forêt prolonge le panorama v01 à son
 
 - 17 × Île · [SVG](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
 - 13 × Forêt · [SVG](cartes/foret-11-v04.svg) · [Aperçu](apercus/foret-11-v04.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Zimone · [SVG](cartes/zimone-v05.svg) · [Aperçu](apercus/zimone-v05.png)
+- Tolabow · [SVG](cartes/tolabow-v05.svg) · [Aperçu](apercus/tolabow-v05.png)

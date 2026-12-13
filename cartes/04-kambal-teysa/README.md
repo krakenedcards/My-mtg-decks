@@ -17,3 +17,10 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 10 × Plaine (Plains) · [SVG](cartes/plaine-04-v01.svg) · [Aperçu](apercus/plaine-04-v01.png)
 - 10 × Marais (Swamp) · [SVG](cartes/marais-04-v01.svg) · [Aperçu](apercus/marais-04-v01.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Kambal · [SVG](cartes/kambal-v02.svg) · [Aperçu](apercus/kambal-v02.png)
+- Teysa · [SVG](cartes/teysa-v02.svg) · [Aperçu](apercus/teysa-v02.png)
