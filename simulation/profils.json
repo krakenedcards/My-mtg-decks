@@ -12,8 +12,8 @@
       "blob": "dd1f52b21b31e50cf19e4cc5b87b15d8a6282ba4"
     },
     {
-      "path": "decks/03-black-panther-everforger/v0.2.md",
-      "blob": "c3cd7de5157fa466c5dbf86ed6d2c7ac0979d4c8"
+      "path": "decks/03-black-panther-everforger/v0.3.md",
+      "blob": "593ee581ad858fd0934cb2a6a744727102ebd60d"
     },
     {
       "path": "decks/04-kambal-teysa/v0.1.md",
@@ -200,8 +200,8 @@
       "scores": [
         3.5,
         3.5,
-        3.5,
-        2.5,
+        4,
+        3,
         3.5,
         4
       ],
@@ -220,7 +220,7 @@
         1
       ],
       "multiplayer": -0.1,
-      "note": "15 accélérateurs/réducteurs, équipements et grosses machines."
+      "note": "15 accélérateurs/réducteurs, équipements et grosses machines. v0.3 : Ugin, Mightstone, Mind's Eye, Staff of Nin, Karn et Sword of Fire and Ice ; moteur et interaction +0,5."
     },
     {
       "project": 3,
@@ -229,7 +229,7 @@
         3,
         3.5,
         4.5,
-        2.5,
+        3,
         3.5,
         4.5
       ],
@@ -248,7 +248,7 @@
         1
       ],
       "multiplayer": 0.1,
-      "note": "Copies, flash, artefacts coûteux; mana et commandant à surveiller."
+      "note": "Copies, flash, artefacts coûteux; mana et commandant à surveiller. v0.3 : réponses d'Ugin, Mightstone, Staff et Sword ; interaction +0,5."
     },
     {
       "project": 4,
