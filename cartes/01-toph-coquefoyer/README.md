@@ -7,17 +7,15 @@
 | Étendues sauvages en évolution | [v04](cartes/etendues-v04.svg) | [v02](illustrations/etendues-v02.png) |
 | Baloths déchaînés | [v02](cartes/baloths-v02.svg) | [v02](illustrations/baloths-v02.png) |
 | Intervention héroïque | [v02](cartes/intervention-v02.svg) | [v02](illustrations/intervention-v02.png) |
-| Will Riker | [v01](cartes/will-riker-v01.svg) | [v01](illustrations/will-riker-v01.png) |
-| [U.S.S. Voyager, vagabond solitaire](https://scryfall.com/card/trk/222/fr) | [v03](cartes/voyager-v03.svg) | [v01](illustrations/voyager-v01.png) |
+| [Will Riker, premier sur le terrain](https://scryfall.com/card/trk/179/fr) | [v05](cartes/will-riker-v05.svg) | [v04](illustrations/will-riker-v04.png) |
+| [U.S.S. Voyager, vagabond solitaire](https://scryfall.com/card/trk/222/fr) | [v04](cartes/voyager-v04.svg) | [v02](illustrations/voyager-v02.png) |
 | [Tannuk, enseigne mémorial](https://scryfall.com/card/eoe/233/fr) | [v02](cartes/tannuk-v02.svg) | [v02](illustrations/tannuk-v02.png) |
 | [Simulacre solennel](https://scryfall.com/card/msc/215/fr) | [v02](cartes/simulacre-v02.svg) | [v02](illustrations/simulacre-v02.png) |
-| [Atlas ambulant](https://scryfall.com/card/wwk/131/fr) | [v01](cartes/atlas-v01.svg) | [v01](illustrations/atlas-v01.png) |
 | [Creuset des mondes](https://scryfall.com/card/2x2/303/fr) | [v01](cartes/creuset-v01.svg) | [v01](illustrations/creuset-v01.png) |
 | [Vaisseau-couvée d’exploration](https://scryfall.com/card/eoc/14/fr) | [v01](cartes/couvee-v01.svg) | [v01](illustrations/couvee-v01.png) |
 | [Module d’éclaireur larval](https://scryfall.com/card/eoe/194/fr) | [v01](cartes/module-v01.svg) | [v01](illustrations/module-v01.png) |
 | [Bébé taupe-blaireau](https://scryfall.com/card/tla/326/fr) | [v01](cartes/bebe-v01.svg) | [v01](illustrations/bebe-v01.png) |
 | [Changelieu](https://scryfall.com/card/m19/201/fr) | [v01](cartes/changelieu-v01.svg) | [v01](illustrations/changelieu-v01.png) |
-| [Tour de commandement](https://scryfall.com/card/trc/521/fr) | [v01](cartes/tour-v01.svg) | [v01](illustrations/tour-v01.png) |
 | [Ancêtre de la tribu Sakura](https://scryfall.com/card/chk/239/fr) | [v01](cartes/ancetre-v01.svg) | [v01](illustrations/ancetre-v01.png) |
 | [Éclaireuse de la tribu Sakura](https://scryfall.com/card/sok/144/fr) | [v03](cartes/eclaireuse-v03.svg) | [v03](illustrations/eclaireuse-v03.png) |
 | [Amulette de vigueur](https://scryfall.com/card/wwk/121/fr) | [v03](cartes/amulette-v03.svg) | [v03](illustrations/amulette-v03.png) |
@@ -26,7 +24,6 @@
 | Forêt | [v02](cartes/foret-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 | Montagne | [v02](cartes/montagne-v02.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
 | Plaine / Marais | [v04](cartes/plaine-marais-v04.svg) | [panorama v01](illustrations/omashu-panorama-v01.png) |
-
 | [Contreforts boisés](https://scryfall.com/card/mh3/236/fr) | [v01](cartes/contreforts-v01.svg) | [Aperçu](apercus/contreforts-v01.png) |
 | [Lande venteuse](https://scryfall.com/card/mh3/235/fr) | [v01](cartes/lande-v01.svg) | [Aperçu](apercus/lande-v01.png) |
 | [Catacombes verdoyantes](https://scryfall.com/card/mh2/260/fr) | [v01](cartes/catacombes-v01.svg) | [Aperçu](apercus/catacombes-v01.png) |
@@ -79,7 +76,6 @@
 | Gardien vert ancien | [v02](cartes/gardien-v02.svg) | [Aperçu](apercus/gardien-v02.png) |
 | Vie du terreau | [v01](cartes/terreau-v01.svg) | [Aperçu](apercus/terreau-v01.png) |
 | Orbe zuranienne | [v01](cartes/orbe-v01.svg) | [Aperçu](apercus/orbe-v01.png) |
-| Bombardement des gobelins | [v02](cartes/bombardement-v02.svg) | [Aperçu](apercus/bombardement-v02.png) |
 | Titania, protectrice d'Argoth | [v01](cartes/titania-v01.svg) | [Aperçu](apercus/titania-v01.png) |
 | Réveiller la bête | [v01](cartes/bete-v01.svg) | [Aperçu](apercus/bete-v01.png) |
 | Distorsion chaotique | [v01](cartes/distorsion-v01.svg) | [Aperçu](apercus/distorsion-v01.png) |
@@ -88,6 +84,8 @@
 | Nissa, celle qui fait trembler le monde | [v02](cartes/nissa-v02.svg) | [Aperçu](apercus/nissa-v02.png) |
 | Marwyn, la préservatrice | [v01](cartes/marwyn-v01.svg) | [Aperçu](apercus/marwyn-v01.png) |
 | Dokai, tisseur de vie | [v01](cartes/dokai-v01.svg) | [Aperçu](apercus/dokai-v01.png) |
+| Vengeur de Zendikar | [v01](cartes/vengeur-v01.svg) | [Aperçu](apercus/vengeur-v01.png) |
+| Soulèvement de Garruk | [v01](cartes/soulevement-v01.svg) | [Aperçu](apercus/soulevement-v01.png) |
 
 ## Terrains de base pleine illustration
 
@@ -95,7 +93,7 @@ Les cartouches des trois terrains de base pleine illustration restent en bas. Le
 
 La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
 
-La v0.7 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+La v0.8 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
 
 ## Terrains de la v0.7
 
@@ -131,7 +129,6 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Gardien vert ancien](apercus/gardien-v02.png)
 ![Vie du terreau](apercus/terreau-v01.png)
 ![Orbe zuranienne](apercus/orbe-v01.png)
-![Bombardement des gobelins](apercus/bombardement-v02.png)
 ![Titania, protectrice d'Argoth](apercus/titania-v01.png)
 ![Réveiller la bête](apercus/bete-v01.png)
 ![Distorsion chaotique](apercus/distorsion-v01.png)
@@ -182,36 +179,33 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Module d’éclaireur larval](apercus/module-v01.png)
 ![Bébé taupe-blaireau](apercus/bebe-v01.png)
 ![Changelieu](apercus/changelieu-v01.png)
-![Tour de commandement](apercus/tour-v01.png)
-![U.S.S. Voyager, vagabond solitaire](apercus/voyager-v03.png)
-
-[Variante v04 · Planeur des Nomades de l’Air](cartes/voyager-v04.svg) · [Illustration](illustrations/voyager-v02.png)
-
-![Voyager, planeur des Nomades de l’Air](apercus/voyager-v04.png)
-
+![U.S.S. Voyager, planeur des Nomades de l’Air](apercus/voyager-v04.png)
 ![Tannuk, enseigne mémorial](apercus/tannuk-v02.png)
 ![Simulacre solennel](apercus/simulacre-v02.png)
-![Atlas ambulant](apercus/atlas-v01.png)
 ![Creuset des mondes](apercus/creuset-v01.png)
 ![Toph](apercus/toph-v03.png)
 ![Coquefoyer](apercus/coquefoyer-v04.png)
 ![Étendues sauvages en évolution](apercus/etendues-v04.png)
 ![Baloths déchaînés](apercus/baloths-v02.png)
 ![Intervention héroïque](apercus/intervention-v02.png)
-![Will Riker, premier sur le terrain](apercus/will-riker-v01.png)
+![Will Riker, premier sur le terrain](apercus/will-riker-v05.png)
+![Vengeur de Zendikar](apercus/vengeur-v01.png)
+![Soulèvement de Garruk](apercus/soulevement-v01.png)
 
-[Will Riker, premier sur le terrain](https://scryfall.com/card/trk/179/fr) est ici un officier de la marine marchande de la Nation du Feu. Les deux îlots à marée basse évoquent ses deux terrains temporaires. Cadre légendaire de Toph v01.
+[Will Riker, premier sur le terrain](https://scryfall.com/card/trk/179/fr) est un officier de la marine marchande de la Nation du Feu, second de Coquefoyer. La v05 est la version retenue (celle du visualiseur).
 
-### Will Riker · variantes proposées
+### Will Riker · versions précédentes
+
+- [v01 · Îlots à marée basse](cartes/will-riker-v01.svg) — [Illustration](illustrations/will-riker-v01.png). Les deux îlots évoquent ses deux terrains temporaires.
 
 - [v02 · Terre et lave](cartes/will-riker-v02.svg) — [Illustration](illustrations/will-riker-v02.png). Deux colonnes de basalte apparaissent au combat.
 - [v03 · Second de Coquefoyer](cartes/will-riker-v03.svg) — [Illustration](illustrations/will-riker-v03.png). Riker ouvre la voie à son équipe sur deux dalles qui s’effritent.
 - [v04 · Second de Coquefoyer, profil](cartes/will-riker-v04.svg) — [Illustration](illustrations/will-riker-v04.png). Will tourne le buste vers son équipe. Le vaisseau reprend la proue, les ailettes et la chaîne brisée de Coquefoyer v03.
-- [v05 · Second de Coquefoyer, cadre corrigé](cartes/will-riker-v05.svg) — ciel prolongé au-dessus du titre, illustration v04 conservée.
+- v05 (retenue) · cadre corrigé : ciel prolongé au-dessus du titre, illustration v04 conservée.
 
+![Riker, îlots](apercus/will-riker-v01.png)
 ![Riker, terre et lave](apercus/will-riker-v02.png)
 ![Riker, second de Coquefoyer](apercus/will-riker-v03.png)
-![Will de profil et Coquefoyer](apercus/will-riker-v05.png)
 
 ## Direction artistique
 
@@ -221,7 +215,7 @@ Illustrations générées dans le style de la série Avatar. Royaume de la Terre
 
 ## Reprise
 
-Conserver les versions existantes. Incrémenter séparément les numéros des illustrations PNG, des cadres SVG et des assemblages SVG. Les cadres sont des bases sans texte. Les coûts, symboles, textes et cartouches de statistiques sont dans les assemblages. Les commandants v03 réutilisent le fond v01 sous la scène principale. Les versions graphiques sont indépendantes de la liste de jeu v0.5.
+Conserver les versions existantes. Incrémenter séparément les numéros des illustrations PNG, des cadres SVG et des assemblages SVG. Les cadres sont des bases sans texte. Les coûts, symboles, textes et cartouches de statistiques sont dans les assemblages. Les commandants v03 réutilisent le fond v01 sous la scène principale. Les versions graphiques sont indépendantes de la liste de jeu (v0.8 actuellement).
 
 Ouvrir les SVG dans Inkscape avec Liberation Serif après téléchargement du dossier entier, car les images sont liées par chemins relatifs. Depuis ce dossier, exporter par exemple avec `inkscape cartes/toph-v03.svg -w 1260 -o toph.png`. Vérifier les cadrages, les textes et les symboles. Format 63 × 88 mm sans fond perdu. Maquettes à valider avant impression.
 
@@ -229,18 +223,33 @@ Ouvrir les SVG dans Inkscape avec Liberation Serif après téléchargement du do
 
 Conserver le mot-clé Station sans le rappel entre parenthèses. Placer les capacités sans seuil au-dessus du titre Station. Donner à chaque seuil un cartouche chiffré à gauche et séparer les blocs par un filet cuivre. Les capacités des seuils atteints se cumulent. Modèles dans le groupe SVG station de Coquefoyer v04 (2+, 8+) et de Voyager v03 et v04 (8+).
 
-Pour les futures cartes de la liste v0.5, prévoir 3+ et 8+ pour Exploration Broodship, et une capacité d’arrivée puis 7+ pour Larval Scoutlander.
+Exemples réalisés : Vaisseau-couvée d’exploration (3+, 8+) et Module d’éclaireur larval (capacité d’arrivée, puis 7+).
 
 ### Gabarit des planeswalkers
 
 Utiliser [Nissa v02](cartes/nissa-v02.svg) comme modèle. Séparer chaque capacité par un filet. Laisser les capacités sans coût sur toute la largeur. Centrer à gauche de chaque capacité de loyauté un écusson pointant vers le haut pour un gain, vers le bas pour une dépense, à bords droits pour zéro. Réserver le blason à double liseré en bas à droite à la loyauté initiale.
 
-### Ajouts de la v0.8
+## Revue de cohérence du 13/12/2026
 
-| Carte | Illustration | Carte | Aperçu |
-|---|---|---|---|
-| Vengeur de Zendikar | [Marais brumeux](illustrations/vengeur-v01.png) | [v01](cartes/vengeur-v01.svg) | [Aperçu](apercus/vengeur-v01.png) |
-| Soulèvement de Garruk | [Charge devant Ba Sing Se](illustrations/soulevement-v01.png) | [v01](cartes/soulevement-v01.svg) | [Aperçu](apercus/soulevement-v01.png) |
+Les 86 cartes de la v0.8 ont un proxy. Le cadre, la typographie et le thème du Royaume de la Terre sont homogènes. Cartes à reprendre en priorité, sans écraser les versions existantes :
 
-![Vengeur de Zendikar](apercus/vengeur-v01.png)
-![Soulèvement de Garruk](apercus/soulevement-v01.png)
+1. **Bébé taupe-blaireau** : croquis sépia sur parchemin, sans décor. Refaire en style cel anime coloré, avec un décor du Royaume de la Terre (falaises, pins, lumière dorée).
+2. **Explorateur laboureur de glace** : insecte extraterrestre dans une grotte de glace bleue, hors univers. Garder l’idée du laboureur, en habitant du Royaume de la Terre ou en créature-insecte dans un décor rocheux, palette verte et ocre.
+3. **Module d’éclaireur larval** : créature turquoise fluo de nuit. Passer en lumière de jour, tons verts et bronze, comme le Vaisseau-couvée.
+4. **Amulette de vigueur** : gros plan sur fond orange uni. Ajouter un décor flou derrière (temple, falaise).
+5. Écarts légers : Cavernes cryptiques, Orbe zuranienne et Zanarkand (violet ou bleu néon), Vue prismatique (arc-en-ciel), Récupération de Bala Ged (visage plus réaliste que le style cel).
+
+Règles communes :
+
+- Texte de règles : fixer une taille minimale lisible à l’impression. Toph v03, Nissa v02, Boseiju et Ascension sont trop petits ; abréger les rappels plutôt que réduire le corps.
+- Lignes de type : vérifier la forme française officielle des sous-types multiples (« humain, guerrier et allié » plutôt que « humain et guerrier et allié »).
+
+## Archives (hors liste v0.8)
+
+Conservées sans être imprimées : Tour de commandement ([v01](cartes/tour-v01.svg)), remplacée par Ba Sing Se ; Terrain de prédilection ([v01](cartes/predilection-v01.svg)), remplacé par Taïga ; Atlas ambulant ([v01](cartes/atlas-v01.svg)), remplacé par Soulèvement de Garruk ; Bombardement des gobelins ([v02](cartes/bombardement-v02.svg)), remplacé par Vengeur de Zendikar ; U.S.S. Voyager v03 (vaisseau blanc, [v03](cartes/voyager-v03.svg)), remplacé par le planeur v04.
+
+![Tour de commandement](apercus/tour-v01.png)
+![Terrain de prédilection](apercus/predilection-v01.png)
+![Atlas ambulant](apercus/atlas-v01.png)
+![Bombardement des gobelins](apercus/bombardement-v02.png)
+![U.S.S. Voyager v03](apercus/voyager-v03.png)
