@@ -165,11 +165,21 @@ function image(p, nom, face = 0, officielle = false) {
 }
 
 // ---------- Rendu ----------
+// Vignette d'un deck : ses commandants côte à côte (ou commandant + compagnon), proxy en priorité.
+function vignette(p) {
+  const noms = version(p, p.actif).configurations.map(c => c.nom);
+  if (noms.length < 2 && p.compagnon) noms.push(p.compagnon);
+  return `<span class="vignette">${noms.map(nom => {
+    const prox = p.proxies?.[nom]?.[0];
+    const src = prox || trouver(nom)?.art || '';
+    return `<i class="${prox ? 'px' : ''}" title="${esc(nomFr(nom))}" style="background-image:url(${esc(JSON.stringify(src))})"></i>`;
+  }).join('')}</span>`;
+}
+
 function bandeau() {
   $('#bandeau').innerHTML = donnees.projets.map(p => {
-    const art = trouver(p.versions.at(-1).configurations[0]?.nom || '')?.art || '';
     return `<a href="#${esc(p.dossier)}" ${p.id === etat.projet ? 'aria-current="page"' : ''}>
-      <span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>${esc(p.nom)}</a>`;
+      ${vignette(p)}${esc(p.nom)}</a>`;
   }).join('');
   $('#bandeau [aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' });
 }
@@ -179,8 +189,7 @@ function accueil() {
     <p class="intro">${donnees.projets.length} projets. Choisis un deck pour voir ses cartes, ses statistiques et l'évolution de ses versions.</p>
     <div class="accueil">${donnees.projets.map(p => {
       const cfg = version(p, p.actif).configurations;
-      const art = trouver(cfg[0]?.nom || '')?.art || '';
-      return `<a class="tuile" href="#${esc(p.dossier)}"><span class="vignette" style="background-image:url(${esc(JSON.stringify(art))})"></span>
+      return `<a class="tuile" href="#${esc(p.dossier)}">${vignette(p)}
         <div><h2>${esc(p.nom)}</h2><p>${esc(cfg.map(c => nomFr(c.nom)).join(' · '))} · ${esc(p.actif)}</p></div></a>`;
     }).join('')}</div>`;
 }
@@ -402,7 +411,7 @@ async function afficher() {
     return;
   }
   window.addEventListener('hashchange', afficher);
-  const commandants = donnees.projets.flatMap(p => p.versions.at(-1).configurations.concat(version(p, p.actif).configurations).map(c => c.nom));
+  const commandants = donnees.projets.flatMap(p => p.versions.at(-1).configurations.concat(version(p, p.actif).configurations).map(c => c.nom).concat(p.compagnon || []));
   await afficher();
   try { await charger(commandants); bandeau(); if (!etat.projet) accueil(); } catch (e) { /* hors ligne */ }
 })();
