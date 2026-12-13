@@ -45,3 +45,17 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - Whtz, the Bibliophile — [SVG](cartes/whtz-v05.svg) · [Aperçu](apercus/whtz-v05.png)
 - Yorion, Sky Nomad — [SVG](cartes/yorion-v05.svg) · [Aperçu](apercus/yorion-v05.png)
+
+## v06 — La bibliothèque de Wan Shi Tong
+
+[Illustration verticale](illustrations/tour-v06.png). Depuis la galerie des archives, Whtz maîtrise l’eau pour rattraper ses livres sous le regard de Wan Shi Tong. En contrebas, Yorion maîtrise l’air. Whtz demeure le commandant et Yorion le compagnon extérieur.
+
+- Whtz, the Bibliophile — [SVG](cartes/whtz-v06.svg) · [Aperçu](apercus/whtz-v06.png)
+- Yorion, Sky Nomad — [SVG](cartes/yorion-v06.svg) · [Aperçu](apercus/yorion-v06.png)
+
+## Terrains v02 — Deux destinations
+
+[Illustrations](illustrations/terrains-v02.png). Un livre rouge égaré relie les deux paysages indépendants.
+
+- 24 × Plaine, Temple de l’Air occidental — [SVG](cartes/plaine-10-v02.svg) · [Aperçu](apercus/plaine-10-v02.png)
+- 24 × Île, cité de la Tribu de l’Eau du Nord — [SVG](cartes/ile-10-v02.svg) · [Aperçu](apercus/ile-10-v02.png)
