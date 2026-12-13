@@ -38,7 +38,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 24px 16px 48px; }
 .tuile h2 { font-size: 19px; margin: 0 0 4px; }
 .tuile p { margin: 0; font-size: 14px; color: var(--doux); }
 
-.heros { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 28px; align-items: start; }
+.heros { display: block; }
 @media (max-width: 720px) { .heros { grid-template-columns: minmax(0, 1fr); } .commandants { max-width: 340px; margin: 0 auto; } }
 .commandants { display: grid; gap: 10px; }
 .commandants img, .carte img { width: 100%; aspect-ratio: 488/680; border-radius: 4.5% / 3.3%; background: var(--trait); display: block; object-fit: cover; }
@@ -101,3 +101,11 @@ dialog::backdrop { background: #000b; }
 .onglets button { border: 0; border-radius: 8px 8px 0 0; background: none; min-height: 44px; padding: 8px 18px; font-weight: 600; color: var(--doux); margin-bottom: -2px; border-bottom: 3px solid transparent; }
 .onglets button[aria-selected=true] { color: var(--ink); border-bottom-color: var(--cuivre); }
 #panneau-stats .stats { margin-top: 0; }
+.texte { max-width: 900px; padding-top: 8px; }
+.texte h3 { font-size: 20px; margin: 28px 0 10px; }
+.texte h4 { font-size: 17px; margin: 20px 0 8px; }
+.texte p, .texte li { max-width: 75ch; }
+.texte ul.code { columns: 2 220px; list-style: none; padding: 0; font-size: 15px; }
+.texte table { border-collapse: collapse; font-size: 15px; width: 100%; }
+.texte th, .texte td { border-bottom: 1px solid var(--trait); padding: 6px 8px; text-align: start; vertical-align: top; }
+.texte code { font-size: 14px; background: var(--pan); padding: 1px 4px; border-radius: 4px; }
