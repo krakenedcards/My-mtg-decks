@@ -22,3 +22,10 @@ Le [panorama v02](illustrations/erebor-v02.png) est conservé intégralement. Le
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v03.svg) · [Aperçu](apercus/smaug-v03.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v03.svg) · [Aperçu](apercus/prosper-v03.png)
+
+## v04 — Cadre des capacités
+
+Un filet doré aux angles biseautés rejoint la pastille de force et d’endurance. Le fond translucide laisse voir le panorama de la v02. Les textes et le cadrage de la v03 sont conservés.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v04.svg) · [Aperçu](apercus/smaug-v04.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v04.svg) · [Aperçu](apercus/prosper-v04.png)
