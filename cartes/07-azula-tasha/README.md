@@ -49,3 +49,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Panorama](illustrations/trone-v06.png). Le trône est adossé au mur à gauche sur une estrade. Les marches descendent vers Tasha à droite.
 
 [Azula](apercus/azula-v06.png) · [SVG](cartes/azula-v06.svg) · [Tasha](apercus/tasha-v06.png) · [SVG](cartes/tasha-v06.svg)
+
+## Terrains v02 — La baie de la Nation du Feu
+
+[Estampe panoramique](illustrations/baie-v02.png). Placer l’Île à gauche et le Marais à droite pour raccorder le pont. Cartouches en bas.
+
+11 [Îles](apercus/ile-07-v02.png) · [SVG](cartes/ile-07-v02.svg) · 10 [Marais](apercus/marais-07-v02.png) · [SVG](cartes/marais-07-v02.svg)
