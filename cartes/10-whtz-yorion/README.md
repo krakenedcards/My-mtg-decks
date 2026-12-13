@@ -102,3 +102,10 @@ La force et l’endurance figurent au pied de la page droite, entre deux filets 
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v11.svg) · [Aperçu](apercus/whtz-v11.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v11.svg) · [Aperçu](apercus/yorion-v11.png)
+
+## v12 — Statistiques sur le marque-page
+
+Le marque-page rouge bordé d’or passe en bas à droite. Les chiffres ivoire agrandis indiquent la force et l’endurance. Les textes et les illustrations restent inchangés.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v12.svg) · [Aperçu](apercus/whtz-v12.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v12.svg) · [Aperçu](apercus/yorion-v12.png)
