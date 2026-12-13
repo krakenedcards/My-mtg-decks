@@ -33,3 +33,10 @@ La variante cire rouge seule est active pour les deux commandants. [Kambal en co
 [Gravure accents](illustrations/contrat-accents-v01.png) · [Kambal](apercus/kambal-accents-v01.png) · [SVG](cartes/kambal-accents-v01.svg) · [Teysa](apercus/teysa-accents-v01.png) · [SVG](cartes/teysa-accents-v01.svg)
 
 La v02 harmonise le cachet des statistiques avec la cire bordeaux des contrats. Archives v01 de [Kambal](apercus/kambal-cire-v01.png) et [Teysa](apercus/teysa-cire-v01.png).
+
+## Terrains actifs v02 — Les deux rives en gravure
+
+[Panorama](illustrations/terrains-v02.png) en noir et blanc. Seul le cachet du cartouche inférieur reprend la cire bordeaux des commandants. Les terrains v01 restent archivés.
+
+- À gauche, 10 Plaines · [SVG](cartes/plaine-04-v02.svg) · [Aperçu](apercus/plaine-04-v02.png)
+- À droite, 10 Marais · [SVG](cartes/marais-04-v02.svg) · [Aperçu](apercus/marais-04-v02.png)
