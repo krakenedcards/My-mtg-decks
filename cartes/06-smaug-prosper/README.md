@@ -15,3 +15,10 @@ Essai inspiré de [Aragorn, the Uniter LTR 317](https://scryfall.com/card/ltr/31
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v02.svg) · [Aperçu](apercus/smaug-v02.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v02.svg) · [Aperçu](apercus/prosper-v02.png)
+
+## v03 — Pleine illustration sans bordure
+
+Le [panorama v02](illustrations/erebor-v02.png) est conservé intégralement. Les deux cartes côte à côte prolongent les rayons autour de la pièce. Le cadre se limite à un titre translucide, deux filets dorés autour du type et une pastille de force et d’endurance. Un dégradé sombre assure la lecture des capacités.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v03.svg) · [Aperçu](apercus/smaug-v03.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v03.svg) · [Aperçu](apercus/prosper-v03.png)
