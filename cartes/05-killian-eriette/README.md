@@ -22,3 +22,12 @@ Le cadre commun pleine illustration passe au parchemin ivoire, liseré doré et 
 
 - Killian · [Illustration](illustrations/killian-v03.png) · [Carte](cartes/killian-v03.svg) · [Aperçu](apercus/killian-v03.png)
 - Eriette · [Illustration](illustrations/eriette-v03.png) · [Carte](cartes/eriette-v03.svg) · [Aperçu](apercus/eriette-v03.png)
+
+## Terrains de base v01 — De la cour au verger maudit
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.2](../../decks/05-killian-eriette/v0.2.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 12 × Plaine (Plains) · [SVG](cartes/plaine-05-v01.svg) · [Aperçu](apercus/plaine-05-v01.png)
+- 9 × Marais (Swamp) · [SVG](cartes/marais-05-v01.svg) · [Aperçu](apercus/marais-05-v01.png)

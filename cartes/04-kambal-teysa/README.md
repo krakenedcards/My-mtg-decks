@@ -8,3 +8,12 @@ Cadre pleine illustration sans bordure extérieure, en-tête ivoire marqué du s
 |---|---|---|
 | Kambal, Profiteering Mayor | [SVG](cartes/kambal-v01.svg) | [PNG](apercus/kambal-v01.png) |
 | Teysa, Opulent Oligarch | [SVG](cartes/teysa-v01.svg) | [PNG](apercus/teysa-v01.png) |
+
+## Terrains de base v01 — Les deux rives de la cité
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.1](../../decks/04-kambal-teysa/v0.1.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 10 × Plaine (Plains) · [SVG](cartes/plaine-04-v01.svg) · [Aperçu](apercus/plaine-04-v01.png)
+- 10 × Marais (Swamp) · [SVG](cartes/marais-04-v01.svg) · [Aperçu](apercus/marais-04-v01.png)

@@ -21,3 +21,11 @@ Le cadre mono-blanc associe cartouches nacrés, lettres brun foncé et motifs de
 
 - Worzel, the Protector — [SVG](cartes/worzel-v02.svg) · [Aperçu](apercus/worzel-v02.png)
 - Nils, Discipline Enforcer — [SVG](cartes/nils-v02.svg) · [Aperçu](apercus/nils-v02.png)
+
+## Terrains de base v01 — La plaine des gardiens
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.5](../../decks/12-worzel-nils/v0.5.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 29 × Plaine (Plains) · [SVG](cartes/plaine-12-v01.svg) · [Aperçu](apercus/plaine-12-v01.png)

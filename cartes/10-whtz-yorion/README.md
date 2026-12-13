@@ -22,3 +22,12 @@ Aligner Whtz au-dessus de Yorion. Les deux cadres restent identiques à la v01. 
 
 - Whtz · [SVG](cartes/whtz-v03.svg) · [Aperçu](apercus/whtz-v03.png)
 - Yorion · [SVG](cartes/yorion-v03.svg) · [Aperçu](apercus/yorion-v03.png)
+
+## Terrains de base v01 — Les livres au vent
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.3](../../decks/10-whtz-yorion/v0.3.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 24 × Plaine (Plains) · [SVG](cartes/plaine-10-v01.svg) · [Aperçu](apercus/plaine-10-v01.png)
+- 24 × Île (Island) · [SVG](cartes/ile-10-v01.svg) · [Aperçu](apercus/ile-10-v01.png)

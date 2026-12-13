@@ -27,3 +27,12 @@ Portrait vectoriel original sur soleil tramé. La référence MSC 881 inspire le
 [Planche](illustrations/tchalla-v04.svg) · [Carte](cartes/tchalla-v04.svg) · [Aperçu](apercus/tchalla-v04.png)
 
 Montage du portrait v01 et du regard masqué v03 sur le panorama du Forgeur. Garder T’Challa comme protagoniste dans toutes les variantes.
+
+## Terrains de base v01 — Les frontières du Wakanda
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.3](../../decks/03-black-panther-everforger/v0.3.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 12 × Forêt (Forest) · [SVG](cartes/foret-03-v01.svg) · [Aperçu](apercus/foret-03-v01.png)
+- 12 × Plaine (Plains) · [SVG](cartes/plaine-03-v01.svg) · [Aperçu](apercus/plaine-03-v01.png)

@@ -29,3 +29,12 @@ Nouvelle proposition inspirée des silhouettes célestes de [Archmage’s Charm,
 
 - Zimone · [SVG](cartes/zimone-v04.svg) · [Aperçu](apercus/zimone-v04.png)
 - Tolabow · [SVG](cartes/tolabow-v04.svg) · [Aperçu](apercus/tolabow-v04.png)
+
+## Terrains de base v01 — Le ciel du lac
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.2](../../decks/11-zimone-tolabow/v0.2.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 17 × Île (Island) · [SVG](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
+- 13 × Forêt (Forest) · [SVG](cartes/foret-11-v01.svg) · [Aperçu](apercus/foret-11-v01.png)

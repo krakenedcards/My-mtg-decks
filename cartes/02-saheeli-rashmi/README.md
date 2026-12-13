@@ -22,3 +22,13 @@ Poser Saheeli à gauche et Rashmi et Ragavan à droite, bord à bord. Les deux S
 
 - Saheeli · [SVG](cartes/saheeli-v03.svg) · [Aperçu](apercus/saheeli-v03.png)
 - Rashmi et Ragavan · [SVG](cartes/rashmi-v03.svg) · [Aperçu](apercus/rashmi-v03.png)
+
+## Terrains de base v01 — Le lac des couleurs
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.2](../../decks/02-saheeli-rashmi/v0.2.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 6 × Forêt (Forest) · [SVG](cartes/foret-02-v01.svg) · [Aperçu](apercus/foret-02-v01.png)
+- 7 × Île (Island) · [SVG](cartes/ile-02-v01.svg) · [Aperçu](apercus/ile-02-v01.png)
+- 5 × Montagne (Mountain) · [SVG](cartes/montagne-02-v01.svg) · [Aperçu](apercus/montagne-02-v01.png)

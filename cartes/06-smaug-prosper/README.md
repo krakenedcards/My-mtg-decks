@@ -50,3 +50,12 @@ Le cartouche remonte de 2,5 mm pour se centrer sur le filet inférieur. Les quat
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v07.svg) · [Aperçu](apercus/smaug-v07.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v07.svg) · [Aperçu](apercus/prosper-v07.png)
+
+## Terrains de base v01 — Les eaux et les feux de la montagne
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.1](../../decks/06-smaug-prosper/v0.1.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 11 × Marais (Swamp) · [SVG](cartes/marais-06-v01.svg) · [Aperçu](apercus/marais-06-v01.png)
+- 11 × Montagne (Mountain) · [SVG](cartes/montagne-06-v01.svg) · [Aperçu](apercus/montagne-06-v01.png)

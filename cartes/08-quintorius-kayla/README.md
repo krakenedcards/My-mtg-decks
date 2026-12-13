@@ -21,3 +21,12 @@ Les SVG de 63 × 88 mm chargent le panorama par chemin relatif.
 
 - Quintorius, History Chaser — [SVG](cartes/quintorius-v02.svg) · [Aperçu](apercus/quintorius-v02.png)
 - Queen Kayla bin-Kroog — [SVG](cartes/kayla-v02.svg) · [Aperçu](apercus/kayla-v02.png)
+
+## Terrains de base v01 — Les vestiges du passé
+
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.2](../../decks/08-quintorius-kayla/v0.2.md)
+
+Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
+
+- 11 × Plaine (Plains) · [SVG](cartes/plaine-08-v01.svg) · [Aperçu](apercus/plaine-08-v01.png)
+- 11 × Montagne (Mountain) · [SVG](cartes/montagne-08-v01.svg) · [Aperçu](apercus/montagne-08-v01.png)

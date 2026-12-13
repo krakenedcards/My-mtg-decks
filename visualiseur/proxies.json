@@ -103,63 +103,81 @@
     "dossier": "cartes/02-saheeli-rashmi/apercus",
     "cartes": {
       "Saheeli, Radiant Creator": "saheeli-v03",
-      "Rashmi and Ragavan": "rashmi-v03"
+      "Rashmi and Ragavan": "rashmi-v03",
+      "Forest": "foret-02-v01",
+      "Island": "ile-02-v01",
+      "Mountain": "montagne-02-v01"
     }
   },
   "03-black-panther-everforger": {
     "dossier": "cartes/03-black-panther-everforger/apercus",
     "cartes": {
       "T'Challa, the Black Panther": "tchalla-v04",
-      "The Everforger": "everforger-v02"
+      "The Everforger": "everforger-v02",
+      "Forest": "foret-03-v01",
+      "Plains": "plaine-03-v01"
     }
   },
   "04-kambal-teysa": {
     "dossier": "cartes/04-kambal-teysa/apercus",
     "cartes": {
       "Kambal, Profiteering Mayor": "kambal-v01",
-      "Teysa, Opulent Oligarch": "teysa-v01"
+      "Teysa, Opulent Oligarch": "teysa-v01",
+      "Plains": "plaine-04-v01",
+      "Swamp": "marais-04-v01"
     }
   },
   "05-killian-eriette": {
     "dossier": "cartes/05-killian-eriette/apercus",
     "cartes": {
       "Killian, Decisive Mentor": "killian-v03",
-      "Eriette of the Charmed Apple": "eriette-v03"
+      "Eriette of the Charmed Apple": "eriette-v03",
+      "Plains": "plaine-05-v01",
+      "Swamp": "marais-05-v01"
     }
   },
   "06-smaug-prosper": {
     "dossier": "cartes/06-smaug-prosper/apercus",
     "cartes": {
       "Smaug the Impenetrable": "smaug-v07",
-      "Prosper, Tome-Bound": "prosper-v07"
+      "Prosper, Tome-Bound": "prosper-v07",
+      "Swamp": "marais-06-v01",
+      "Mountain": "montagne-06-v01"
     }
   },
   "08-quintorius-kayla": {
     "dossier": "cartes/08-quintorius-kayla/apercus",
     "cartes": {
       "Quintorius, History Chaser": "quintorius-v02",
-      "Queen Kayla bin-Kroog": "kayla-v02"
+      "Queen Kayla bin-Kroog": "kayla-v02",
+      "Plains": "plaine-08-v01",
+      "Mountain": "montagne-08-v01"
     }
   },
   "10-whtz-yorion": {
     "dossier": "cartes/10-whtz-yorion/apercus",
     "cartes": {
       "Whtz, the Bibliophile": "whtz-v03",
-      "Yorion, Sky Nomad": "yorion-v03"
+      "Yorion, Sky Nomad": "yorion-v03",
+      "Plains": "plaine-10-v01",
+      "Island": "ile-10-v01"
     }
   },
   "11-zimone-tolabow": {
     "dossier": "cartes/11-zimone-tolabow/apercus",
     "cartes": {
       "Zimone, Infinite Analyst": "zimone-v04",
-      "Tolabow, Loch Rascal": "tolabow-v04"
+      "Tolabow, Loch Rascal": "tolabow-v04",
+      "Island": "ile-11-v01",
+      "Forest": "foret-11-v01"
     }
   },
   "12-worzel-nils": {
     "dossier": "cartes/12-worzel-nils/apercus",
     "cartes": {
       "Worzel, the Protector": "worzel-v02",
-      "Nils, Discipline Enforcer": "nils-v02"
+      "Nils, Discipline Enforcer": "nils-v02",
+      "Plains": "plaine-12-v01"
     }
   }
 }

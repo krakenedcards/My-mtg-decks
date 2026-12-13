@@ -4196,6 +4196,15 @@
     ],
     "Rashmi and Ragavan": [
      "miniatures/rashmi-v03.webp"
+    ],
+    "Forest": [
+     "miniatures/foret-02-v01.webp"
+    ],
+    "Island": [
+     "miniatures/ile-02-v01.webp"
+    ],
+    "Mountain": [
+     "miniatures/montagne-02-v01.webp"
     ]
    }
   },
@@ -5277,6 +5286,12 @@
     ],
     "The Everforger": [
      "miniatures/everforger-v02.webp"
+    ],
+    "Forest": [
+     "miniatures/foret-03-v01.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-03-v01.webp"
     ]
    }
   },
@@ -5680,6 +5695,12 @@
     ],
     "Teysa, Opulent Oligarch": [
      "miniatures/teysa-v01.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-04-v01.webp"
+    ],
+    "Swamp": [
+     "miniatures/marais-04-v01.webp"
     ]
    }
   },
@@ -6461,6 +6482,12 @@
     ],
     "Eriette of the Charmed Apple": [
      "miniatures/eriette-v03.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-05-v01.webp"
+    ],
+    "Swamp": [
+     "miniatures/marais-05-v01.webp"
     ]
    }
   },
@@ -6851,6 +6878,12 @@
     ],
     "Prosper, Tome-Bound": [
      "miniatures/prosper-v07.webp"
+    ],
+    "Swamp": [
+     "miniatures/marais-06-v01.webp"
+    ],
+    "Mountain": [
+     "miniatures/montagne-06-v01.webp"
     ]
    }
   },
@@ -8385,6 +8418,12 @@
     ],
     "Queen Kayla bin-Kroog": [
      "miniatures/kayla-v02.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-08-v01.webp"
+    ],
+    "Mountain": [
+     "miniatures/montagne-08-v01.webp"
     ]
    }
   },
@@ -11183,6 +11222,12 @@
     ],
     "Yorion, Sky Nomad": [
      "miniatures/yorion-v03.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-10-v01.webp"
+    ],
+    "Island": [
+     "miniatures/ile-10-v01.webp"
     ]
    }
   },
@@ -11876,6 +11921,12 @@
     ],
     "Tolabow, Loch Rascal": [
      "miniatures/tolabow-v04.webp"
+    ],
+    "Island": [
+     "miniatures/ile-11-v01.webp"
+    ],
+    "Forest": [
+     "miniatures/foret-11-v01.webp"
     ]
    }
   },
@@ -13573,6 +13624,9 @@
     ],
     "Nils, Discipline Enforcer": [
      "miniatures/nils-v02.webp"
+    ],
+    "Plains": [
+     "miniatures/plaine-12-v01.webp"
     ]
    }
   },
