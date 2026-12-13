@@ -1,0 +1,67 @@
+# Régénère le visualiseur après chaque envoi sur main qui touche les listes, les cartes ou le visualiseur,
+# contrôle les proxies, enregistre les fichiers générés s'ils ont changé, puis relance GitHub Pages.
+name: Visualiseur
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'decks/**'
+      - 'cartes/**'
+      - 'foilwick/registry.json'
+      - 'visualiseur/**'
+      - '.github/workflows/visualiseur.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: visualiseur
+  cancel-in-progress: false
+
+jobs:
+  regenerer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installer Pillow
+        run: pip install --quiet pillow
+
+      - name: Contrôler les proxies
+        run: python3 visualiseur/verifier.py
+
+      - name: Régénérer les données et les miniatures
+        run: python3 visualiseur/generer.py
+
+      - name: Enregistrer les fichiers générés
+        id: commit
+        run: |
+          git add visualiseur/donnees.json visualiseur/album.js visualiseur/miniatures
+          if git diff --cached --quiet; then
+            echo "Rien à mettre à jour." >> "$GITHUB_STEP_SUMMARY"
+            echo "change=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --cached --stat >> "$GITHUB_STEP_SUMMARY"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Visualiseur — régénération automatique"
+            git pull --rebase origin main
+            git push origin HEAD:main
+            echo "change=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Un envoi fait avec GITHUB_TOKEN ne relance pas Pages : on demande la construction explicitement.
+      - name: Relancer GitHub Pages
+        if: steps.commit.outputs.change == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Relance de Pages refusée ; la page se mettra à jour au prochain envoi."
