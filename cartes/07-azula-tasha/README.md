@@ -1,3 +1,14 @@
 # Azula et Tasha — Nation du Feu
 
 [Étude graphique v01](maquettes/panorama-v01.png) avant composition des règles et vérification des titres et types. Laque noire et or, feu bleu et ombres violettes. Terrains de base de la v0.2, 11 Îles et 10 Marais.
+
+## Cartes v01
+
+Les SVG utilisent la maquette relative et Liberation Serif. Azula à gauche de Tasha, Île à gauche du Marais. Les 11 Îles et 10 Marais sont communs aux deux configurations. Textes français [TLA 208](https://scryfall.com/card/tla/208/fr) et [CLB 294](https://scryfall.com/card/clb/294/fr), sans le rappel de la maîtrise du Feu.
+
+| Carte | Source | Rendu |
+|---|---|---|
+| Azula, Cunning Usurper | [SVG](cartes/azula-v01.svg) | [PNG](apercus/azula-v01.png) |
+| Tasha, the Witch Queen | [SVG](cartes/tasha-v01.svg) | [PNG](apercus/tasha-v01.png) |
+| Island | [SVG](cartes/ile-07-v01.svg) | [PNG](apercus/ile-07-v01.png) |
+| Swamp | [SVG](cartes/marais-07-v01.svg) | [PNG](apercus/marais-07-v01.png) |
