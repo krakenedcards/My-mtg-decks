@@ -27,3 +27,7 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 
 - Azula · [SVG](cartes/azula-v03.svg) · [Aperçu](apercus/azula-v03.png)
 - Tasha · [SVG](cartes/tasha-v03.svg) · [Aperçu](apercus/tasha-v03.png)
+
+## Études de style pour Azula
+
+[Diptyque](essais/azula-duo-v01.png) · [Théâtre d’ombres](essais/azula-ombre-v01.png) · [Estampe ukiyo-e](essais/azula-estampe-v01.png). Essais sur le texte de la v03, hors visualiseur.
