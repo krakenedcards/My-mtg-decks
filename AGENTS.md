@@ -23,3 +23,7 @@ Un deck par configuration. Ne jamais automatiser le site sans autorisation de Mo
 Préserver les journaux du pilote dans simulation/forge et distinguer les parties IA des estimations heuristiques. Lire simulation/forge/README.md. Utiliser une nouvelle série après changement de liste ou de moteur. Ne jamais combler les cases vides avec les scores v1. Exclure les dépassements de délai même si le moteur annonce un vainqueur. Vérifier les règles spéciales avant extension et conserver les cartes originales.
 
 Pour reprendre l’exploration Forge, lire simulation/forge/README.md, vérifier le verrou et les journaux locaux avant de relancer. Préserver les lots terminés et le plan de 3 880 tentatives. Employer la copie corrigée uniquement pour les tables avec Whtz selon simulation/forge/controle/README.md. Les tests de contrôle ne comptent pas dans les matrices.
+
+## Cartes personnalisées
+
+Versionner les sources graphiques, les SVG et les aperçus PNG sans écraser les versions précédentes. Suivre la direction artistique du README du projet. Après chaque série, mettre à jour le catalogue du projet et visualiseur/proxies.json, lancer python3 visualiseur/generer.py et vérifier les quantités par commandant et les faces dans visualiseur/atelier.html. Conserver les miniatures et les données générées dans le dépôt. Une illustration ne valide aucun changement de composition.

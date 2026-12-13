@@ -20,3 +20,9 @@ Le script lit `decks/*/v*.md` et `foilwick/registry.json` (version active, comma
 ## Images et données
 
 Les images, coûts et types viennent de [Scryfall](https://scryfall.com), chargés par le navigateur puis gardés en cache 30 jours. L'impression française la plus récente est utilisée quand elle existe, sinon l'image anglaise. Le proxy personnel passe avant les deux ; la fiche d'une carte permet de voir l'image officielle.
+
+## Atelier des cartes illustrées
+
+Ouvrir [atelier.html](atelier.html) pour parcourir les créations personnelles sans requête à Scryfall. Le sélecteur reprend tous les projets actifs. Un projet sans visuel affiche un état vide. Les exemplaires identiques sont regroupés par défaut. La fiche permet de parcourir les cartes avec les flèches et de changer de face avec R. Le Jardinier budoka est une carte à inversion, représentée par deux vues. Les deux terrains modaux ont chacun un recto et un verso.
+
+Après ajout des SVG, des aperçus PNG et des associations dans proxies.json, exécuter `python3 visualiseur/generer.py` depuis la racine avec Python 3.10+ et Pillow. Conserver album.js avec la page. Pour exporter une page autonome avec miniatures intégrées, exécuter `python3 visualiseur/atelier.py /tmp/Atelier-Commander.html`. La version du dépôt utilise les PNG en vue agrandie. La version autonome agrandit les miniatures pour limiter le poids sur téléphone.

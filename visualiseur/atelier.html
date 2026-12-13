@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Commander · Cartes illustrées</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f8ecd4;background:#0b1c19;font:16px system-ui;color-scheme:dark}
+main{width:min(1460px,93%);margin:auto;padding:28px 0 64px}
+header,.bar,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid #37534a;padding-bottom:20px}
+strong,h2{color:#eabd83;font-size:13px;letter-spacing:.15em;text-transform:uppercase}
+h1{font:clamp(28px,5vw,56px) Georgia,serif;margin:26px 0 14px}
+button,input,select{font:inherit;color:inherit;background:#142f29;border:1px solid #44645b;border-radius:9px;padding:10px 15px;max-width:100%;min-height:44px}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#e8bd86;border-color:#e8bd86;color:#142f29}
+input{flex:1;min-width:min(230px,100%)}.bar{margin:22px 0;color:#d4e4d7}
+#count{font-variant-numeric:tabular-nums}h2{margin:32px 0 13px;border-top:1px solid #304b42;padding-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(204px,46%),1fr));gap:clamp(9px,1.3vw,20px)}
+.card{background:none;padding:0;border:0;text-align:left;position:relative;align-self:start;transition:transform .16s}
+.card:hover{background:none;color:#ffd9a3;transform:translateY(-3px)}
+img{display:block;width:100%;aspect-ratio:63/88;border-radius:5% / 3.6%;box-shadow:0 6px 16px #0005}
+.caption{display:block;font:15px Georgia;margin:9px 0 4px;line-height:1.25}
+.badge{font:600 12px system-ui;color:#ffd596;display:block}
+dialog{background:#102822;color:#f8ecd4;border:1px solid #93774e;border-radius:18px;padding:14px;width:min(96vw,540px);max-height:97dvh}
+dialog::backdrop{background:#030e0de8}dialog header{padding-bottom:10px;border:none;flex-wrap:nowrap}
+#large{width:min(100%,47vh);margin:auto;cursor:zoom-in}#large.zoom{width:100%;cursor:zoom-out}
+footer{justify-content:center;margin-top:12px;gap:6px}footer button{padding:9px 12px}#pos{font-size:13px;color:#dac4a7}
+@media(max-width:600px){main{padding-top:16px}select{width:100%}nav button{flex:auto}h2{font-size:11px}input{flex-basis:100%}.bar{gap:9px;font-size:14px}.caption{font-size:14px}dialog{padding:10px}#large{width:min(100%,48dvh)}}
+</style></head>
+<body><main>
+<header><strong>Atelier Commander</strong><select id="deck" aria-label="Choisir le deck"></select></header>
+<h1 id="title"></h1><nav id="command" aria-label="Commandant"></nav>
+<div class="bar"><input id="query" type="search" aria-label="Rechercher" placeholder="Nom français ou anglais…">
+<label><input id="copies" type="checkbox" style="min-width:auto;min-height:auto"> Déplier les exemplaires</label>
+<span id="count" aria-live="polite"></span></div>
+<div id="gallery"></div></main>
+<dialog id="detail" aria-labelledby="name">
+<header><span id="name"></span><button id="close" aria-label="Fermer">✕</button></header>
+<img id="large" alt=""><footer><button id="prev" aria-label="Précédente">←</button><span id="pos"></span>
+<button id="flip"></button><button id="next" aria-label="Suivante">→</button></footer>
+</dialog>
+<script src="album.js"></script>
+<script>
+const $=id=>document.getElementById(id)
+const node=(tag,parent,text,cls='')=>{
+ const n=document.createElement(tag); n.className=cls
+ if(text)n.textContent=text
+ parent.append(n);return n
+}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'').toLowerCase()
+const src=k=>album.images[k]||k
+let deck,config=0,list=[],at=0,side=0
+album.decks.forEach((p,i)=>$('deck').add(new Option(p.name+' · '+p.version,i)))
+function show(){
+ deck=album.decks[$('deck').value]
+ $('title').textContent=deck.name
+ document.title=deck.name+' · Atelier Commander'
+ $('command').replaceChildren()
+ deck.configs.forEach((c,i)=>{
+  const label=deck.cards[c.nom]?.[0][0]||c.nom
+  const b=node('button',$('command'),label.split(',')[0])
+  b.setAttribute('aria-pressed',i===config)
+  b.onclick=()=>{config=i;show()}
+ })
+ const c=deck.configs[config]
+ const groups=[{titre:'Commandant',cartes:[{nom:c.nom,n:1}]},...deck.sections,
+ {titre:'Terrain du commandant',cartes:c.ajouts.map(nom=>({nom,n:1}))}]
+ if(deck.companion)groups.push({titre:'Compagnon',cartes:[{nom:deck.companion,n:1}]})
+ const q=norm($('query').value.trim())
+ list=[];let total=0,ready=0,visible=0
+ $('gallery').replaceChildren()
+ for(const group of groups){
+  let grid
+  for(const {nom,n} of group.cartes){
+   total+=n
+   const faces=deck.cards[nom]
+   if(!faces)continue
+   ready+=n
+   if(!norm([nom,...faces.map(f=>f[0])].join(' ')).includes(q))continue
+   visible+=n
+   if(!grid){
+    node('h2',$('gallery'),group.titre)
+    grid=node('div',$('gallery'),null,'grid')
+   }
+   for(let j=0;j<($('copies').checked?n:1);j++){
+    const idx=list.push({nom,faces})-1
+    const b=node('button',grid,null,'card')
+    const pic=node('img',b);pic.loading='lazy';pic.alt='';pic.src=src(faces[0][1])
+    node('span',b,faces[0][0]+(n>1&&!$('copies').checked?' × '+n:''),'caption')
+    if(faces.length>1)node('span',b,nom.startsWith('Budoka')?'↻ Inversion':'↻ Recto / verso','badge')
+    b.onclick=()=>{at=idx;side=0;update();$('detail').showModal()}
+   }
+  }
+ }
+ $('count').textContent=q?visible+' résultat(s)':ready+' / '+total+' cartes illustrées'
+ if(!ready)node('p',$('gallery'),'Aucune carte personnalisée pour ce deck pour le moment.')
+ else if(!visible)node('p',$('gallery'),'Aucune carte ne correspond à cette recherche.')
+}
+function update(){
+ const {nom,faces}=list[at],f=faces[side]
+ $('name').textContent=f[0];$('large').src=src(f[2]);$('large').alt=f[0]
+ $('large').className='';$('detail').scrollTop=0
+ $('pos').textContent=(at+1)+' / '+list.length
+ $('flip').hidden=faces.length<2
+ $('flip').textContent=nom.startsWith('Budoka')?(side?'Jardinier':'Inverser'):(side?'Voir le recto':'Voir le verso')
+}
+function move(n){at=(at+n+list.length)%list.length;side=0;update()}
+$('large').onclick=()=>$('large').classList.toggle('zoom')
+$('close').onclick=()=>$('detail').close()
+$('detail').onclick=e=>{if(e.target===$('detail'))$('detail').close()}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1)
+$('flip').onclick=()=>{side=1-side;update()}
+$('detail').onkeydown=e=>{
+ if(e.key==='ArrowRight')move(1)
+ if(e.key==='ArrowLeft')move(-1)
+ if(e.key.toLowerCase()==='r'&&!$('flip').hidden)$('flip').click()
+}
+$('deck').onchange=()=>{config=0;$('query').value='';show()}
+$('query').oninput=show;$('copies').onchange=show;show()
+</script></body></html>
