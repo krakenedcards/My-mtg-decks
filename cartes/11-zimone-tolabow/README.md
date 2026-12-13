@@ -45,3 +45,10 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 17 × Île · [SVG](cartes/ile-11-v02.svg) · [Aperçu](apercus/ile-11-v02.png)
 - 13 × Forêt · [SVG](cartes/foret-11-v02.svg) · [Aperçu](apercus/foret-11-v02.png)
+
+## Terrains v03 — Couleurs séparées
+
+Pour garder l’Île entièrement bleue, associer les deux versions ci-dessous. La transition entre bleu et vert se fait à la jonction physique des cartes.
+
+- 17 × Île · [SVG v01](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
+- 13 × Forêt · [SVG v02](cartes/foret-11-v02.svg) · [Aperçu](apercus/foret-11-v02.png)
