@@ -26,3 +26,9 @@ Après actualisation du registre et inventaire distant, utiliser Python 3.10+ av
 Les 24 fichiers ont été chargés via Import → Add files. Contrôle après réouverture de chaque liste, puis déplacement via Deck options → Move to folder. Les quantités et noms de première face concordent pour les 24 listes. Les 24 commandants sont dans leur zone. Après rechargement, 25 decks privés dans le dossier, zéro dans Unfiled.
 
 Pour 10A, le fichier contient une section Companion. Foilwick la convertit en Sideboard. Main contient bien 200 cartes dont Whtz et Side contient uniquement Yorion. Le statut verified_with_limitation signale que le rôle de compagnon n’est pas confirmé en playtest. Ne pas le déplacer dans le deck principal.
+
+## Mise à jour par MCP du 13 décembre 2026
+
+Connecteur MCP Foilwick confirmé (OAuth, lecture et écriture). Outils utilisés : `me`, `list_folders`, `search_decks` (dossier synchro_github), `export_deck` (style text), `remove_cards` et `add_cards` (zone mainboard, request_id unique), `rename_deck`. Aucune création, suppression ni changement de visibilité.
+
+Decks modifiés sur place : 01A/01B en v0.9, 03A/03B en v0.3, 07A/07B en v0.2. Constat avant modification : 01A contenait déjà Ba Sing Se à la place de Command Tower (échange v0.6), malgré son nom en v0.5. Après relecture, commandant seul en zone de commandement, 99 cartes en mainboard, noms et quantités identiques à GitHub (seule normalisation : Studious First-Year // Rampant Growth). Les 25 decks restent privés dans synchro_github.
