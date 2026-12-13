@@ -52,3 +52,10 @@ Pour garder l’Île entièrement bleue, associer les deux versions ci-dessous. 
 
 - 17 × Île · [SVG v01](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
 - 13 × Forêt · [SVG v02](cartes/foret-11-v02.svg) · [Aperçu](apercus/foret-11-v02.png)
+
+## Terrains v04 — Transition côté Forêt
+
+L’Île v01 reste entièrement bleue. La Forêt prolonge le panorama v01 à son bord gauche puis passe au panorama v02 sur 16,5 mm. Conserver les deux illustrations avec le SVG.
+
+- 17 × Île · [SVG](cartes/ile-11-v01.svg) · [Aperçu](apercus/ile-11-v01.png)
+- 13 × Forêt · [SVG](cartes/foret-11-v04.svg) · [Aperçu](apercus/foret-11-v04.png)
