@@ -101,7 +101,7 @@ Taïga remplace le Terrain de prédilection, conservé en archive. Ba Sing Se re
 
 ## Galerie
 
-[Visualiseur des cartes préparées](../../visualiseur/atelier.html)
+[Visualiseur des cartes préparées](https://krakenedcards.github.io/My-mtg-decks/visualiseur/#01-toph-coquefoyer)
 
 Les planches chroniques contiennent trois scènes indépendantes, une par face SVG. Le Jardinier budoka et Dokai sont deux états de la même carte à inversion. Les deux faces séparées permettent de les consulter sur téléphone. Première année studieuse conserve son sort préparé sur la carte. Les rappels facultatifs ont été abrégés.
 

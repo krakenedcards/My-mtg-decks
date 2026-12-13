@@ -55,8 +55,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 
 ## Visualiseur
 
-- [Atelier des cartes illustrées](visualiseur/atelier.html) — créations françaises par deck, commandant et face.
-- [Visualiseur de decks](visualiseur/README.md) — cartes en images (françaises si possible), proxies, statistiques et comparaison des versions. Après une nouvelle liste : `python3 visualiseur/generer.py`.
+- [Visualiseur de decks](https://krakenedcards.github.io/My-mtg-decks/visualiseur/) — cartes en images (françaises si possible), proxies, statistiques et comparaison des versions. Après une nouvelle liste : `python3 visualiseur/generer.py`.
 
 ## Matrice Commander
 
