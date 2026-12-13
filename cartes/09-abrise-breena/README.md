@@ -16,3 +16,9 @@ Le sort préparé occupe un encart ivoire à droite sur le même recto. Conserve
 Plumes dorées autour des statistiques et rappel du motif à gauche du titre. Le coût de mana occupe la partie prune du cartouche. Seul le rappel entre parenthèses de la préparation est retiré. Strophe héroïque reste au recto avec son propre coût.
 
 [Abrise](apercus/abrise-v04.png) · [SVG](cartes/abrise-v04.svg) · [Breena](apercus/breena-v04.png) · [SVG](cartes/breena-v04.svg)
+
+## Éclipse v05
+
+Titre sans plume. Le filet inférieur se prolonge en une seule plume dorée portant les statistiques.
+
+[Abrise](apercus/abrise-v05.png) · [SVG](cartes/abrise-v05.svg) · [Breena](apercus/breena-v05.png) · [SVG](cartes/breena-v05.svg)
