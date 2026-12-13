@@ -126,5 +126,12 @@
       "Kambal, Profiteering Mayor": "kambal-v01",
       "Teysa, Opulent Oligarch": "teysa-v01"
     }
+  },
+  "10-whtz-yorion": {
+    "dossier": "cartes/10-whtz-yorion/apercus",
+    "cartes": {
+      "Whtz, the Bibliophile": "whtz-v01",
+      "Yorion, Sky Nomad": "yorion-v01"
+    }
   }
 }

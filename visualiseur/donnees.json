@@ -10772,7 +10772,15 @@
    "nom": "Whtz / Yorion",
    "dossier": "10-whtz-yorion",
    "compagnon": "Yorion, Sky Nomad",
-   "actif": "v0.3"
+   "actif": "v0.3",
+   "proxies": {
+    "Whtz, the Bibliophile": [
+     "miniatures/whtz-v01.webp"
+    ],
+    "Yorion, Sky Nomad": [
+     "miniatures/yorion-v01.webp"
+    ]
+   }
   },
   {
    "id": "11",
