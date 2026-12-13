@@ -22,3 +22,10 @@ Nouvelle proposition inspirée des silhouettes célestes de [Archmage’s Charm,
 
 - Zimone · [SVG](cartes/zimone-v03.svg) · [Aperçu](apercus/zimone-v03.png)
 - Tolabow · [SVG](cartes/tolabow-v03.svg) · [Aperçu](apercus/tolabow-v03.png)
+
+## v04 — Orbites et constellation
+
+[Panorama sans potiron](illustrations/constellation-v04.png). Sous le type, neuf étoiles reliées par un trait continu forment une constellation centrée, en retrait des bords. Deux orbites entourent la force et l’endurance, sans pointillés.
+
+- Zimone · [SVG](cartes/zimone-v04.svg) · [Aperçu](apercus/zimone-v04.png)
+- Tolabow · [SVG](cartes/tolabow-v04.svg) · [Aperçu](apercus/tolabow-v04.png)
