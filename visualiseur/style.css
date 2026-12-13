@@ -120,3 +120,4 @@ dialog::backdrop { background: #000b; }
 .sim .chiffres b { font-size: 24px; }
 .sim .chiffres small { font-size: 14px; color: var(--doux); }
 .sim p { margin: 6px 0; font-size: 15px; }
+.lien-haut { margin-left: 16px; font-size: 15px; font-weight: 600; }
