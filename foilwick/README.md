@@ -32,3 +32,7 @@ Pour 10A, le fichier contient une section Companion. Foilwick la convertit en Si
 Connecteur MCP Foilwick confirmé (OAuth, lecture et écriture). Outils utilisés : `me`, `list_folders`, `search_decks` (dossier synchro_github), `export_deck` (style text), `remove_cards` et `add_cards` (zone mainboard, request_id unique), `rename_deck`. Aucune création, suppression ni changement de visibilité.
 
 Decks modifiés sur place : 01A/01B en v0.9, 03A/03B en v0.3, 07A/07B en v0.2. Constat avant modification : 01A contenait déjà Ba Sing Se à la place de Command Tower (échange v0.6), malgré son nom en v0.5. Après relecture, commandant seul en zone de commandement, 99 cartes en mainboard, noms et quantités identiques à GitHub (seule normalisation : Studious First-Year // Rampant Growth). Les 25 decks restent privés dans synchro_github.
+
+## Mise à jour par MCP du 13 décembre 2026 (Whtz)
+
+10A mis à jour sur place de v0.3 à v0.5 (thème Avatar) : 15 lignes retirées (2 Island, 1 Plains et 13 cartes) et 16 cartes ajoutées, puis renommé « 10A - Whtz - v0.5 ». Après relecture : Whtz seul en zone de commandement, 199 cartes en mainboard, Yorion seul en Sideboard. Noms et quantités identiques à GitHub (Foilwick écrit les deux faces d'Aang, Swift Savior // Aang and La, Ocean's Fury). Le doublon 6b1d288f… (v0.2, statut unknown) n'a pas été touché.
