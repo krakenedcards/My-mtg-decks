@@ -1941,7 +1941,7 @@
      "titre": "Toph / Coquefoyer — v0.7 (changements validés)",
      "intro": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Échange validé le 12 décembre 2026.",
      "proposition": false,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "Toph, the First Metalbender",
@@ -2320,12 +2320,399 @@
        ]
       }
      ]
+    },
+    {
+     "version": "v0.8",
+     "chemin": "decks/01-toph-coquefoyer/v0.8.md",
+     "dossier": "01-toph-coquefoyer",
+     "titre": "Toph / Coquefoyer — v0.8 (changements validés)",
+     "intro": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Deux échanges validés le 13 décembre 2026.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Toph, the First Metalbender",
+       "ajouts": [
+        "Plains"
+       ]
+      },
+      {
+       "nom": "Hearthhull, the Worldseed",
+       "ajouts": [
+        "Swamp"
+       ]
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains de base communs",
+       "cartes": [
+        {
+         "n": 20,
+         "nom": "Forest"
+        },
+        {
+         "n": 2,
+         "nom": "Mountain"
+        }
+       ]
+      },
+      {
+       "titre": "Fetchlands",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Wooded Foothills"
+        },
+        {
+         "n": 1,
+         "nom": "Windswept Heath"
+        },
+        {
+         "n": 1,
+         "nom": "Verdant Catacombs"
+        },
+        {
+         "n": 1,
+         "nom": "Misty Rainforest"
+        },
+        {
+         "n": 1,
+         "nom": "Prismatic Vista"
+        },
+        {
+         "n": 1,
+         "nom": "Fabled Passage"
+        },
+        {
+         "n": 1,
+         "nom": "Evolving Wilds"
+        },
+        {
+         "n": 1,
+         "nom": "Terramorphic Expanse"
+        },
+        {
+         "n": 1,
+         "nom": "Escape Tunnel"
+        },
+        {
+         "n": 1,
+         "nom": "Cabaretti Courtyard"
+        },
+        {
+         "n": 1,
+         "nom": "Riveteers Overlook"
+        },
+        {
+         "n": 1,
+         "nom": "Brokers Hideout"
+        },
+        {
+         "n": 1,
+         "nom": "Hobbit Hole"
+        },
+        {
+         "n": 1,
+         "nom": "Elven Passage"
+        },
+        {
+         "n": 1,
+         "nom": "Myriad Landscape"
+        },
+        {
+         "n": 1,
+         "nom": "Urza's Cave"
+        }
+       ]
+      },
+      {
+       "titre": "Terrains de pioche",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Horizon of Progress"
+        },
+        {
+         "n": 1,
+         "nom": "Cryptic Caves"
+        },
+        {
+         "n": 1,
+         "nom": "The Hunter Maze"
+        },
+        {
+         "n": 1,
+         "nom": "Omashu City"
+        }
+       ]
+      },
+      {
+       "titre": "Terrains actifs et utilitaires",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Yavimaya, Cradle of Growth"
+        },
+        {
+         "n": 1,
+         "nom": "Ba Sing Se"
+        },
+        {
+         "n": 1,
+         "nom": "Taiga"
+        },
+        {
+         "n": 1,
+         "nom": "Boseiju, Who Endures"
+        },
+        {
+         "n": 1,
+         "nom": "Zanarkand, Ancient Metropolis // Lasting Fayth"
+        },
+        {
+         "n": 1,
+         "nom": "Kazandu Mammoth // Kazandu Valley"
+        },
+        {
+         "n": 1,
+         "nom": "Bala Ged Recovery // Bala Ged Sanctuary"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération et poses de terrains",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Exploration"
+        },
+        {
+         "n": 1,
+         "nom": "Dryad of the Ilysian Grove"
+        },
+        {
+         "n": 1,
+         "nom": "Burgeoning"
+        },
+        {
+         "n": 1,
+         "nom": "Harrow"
+        },
+        {
+         "n": 1,
+         "nom": "Sakura-Tribe Elder"
+        },
+        {
+         "n": 1,
+         "nom": "Spelunking"
+        },
+        {
+         "n": 1,
+         "nom": "Simulacrum Shaper"
+        },
+        {
+         "n": 1,
+         "nom": "Solemn Simulacrum"
+        },
+        {
+         "n": 1,
+         "nom": "Studious First-Year"
+        },
+        {
+         "n": 1,
+         "nom": "Larval Scoutlander"
+        },
+        {
+         "n": 1,
+         "nom": "Budoka Gardener // Dokai, Weaver of Life"
+        },
+        {
+         "n": 1,
+         "nom": "Three Visits"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Lore"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Voyager, Lone Wanderer"
+        },
+        {
+         "n": 1,
+         "nom": "Exploration Broodship"
+        },
+        {
+         "n": 1,
+         "nom": "Sakura-Tribe Scout"
+        }
+       ]
+      },
+      {
+       "titre": "Maîtrise de la terre et attaque",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Toph, Earthbending Master"
+        },
+        {
+         "n": 1,
+         "nom": "Toph, Hardheaded Teacher"
+        },
+        {
+         "n": 1,
+         "nom": "Toph, the Blind Bandit"
+        },
+        {
+         "n": 1,
+         "nom": "Badgermole Cub"
+        },
+        {
+         "n": 1,
+         "nom": "Earthbender Ascension"
+        },
+        {
+         "n": 1,
+         "nom": "The Earth King"
+        },
+        {
+         "n": 1,
+         "nom": "The Boulder, Ready to Rumble"
+        }
+       ]
+      },
+      {
+       "titre": "Toucheterre et finisseurs",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Tireless Tracker"
+        },
+        {
+         "n": 1,
+         "nom": "Tannuk, Memorial Ensign"
+        },
+        {
+         "n": 1,
+         "nom": "Rampaging Baloths"
+        },
+        {
+         "n": 1,
+         "nom": "Valakut Exploration"
+        },
+        {
+         "n": 1,
+         "nom": "Multani, Yavimaya's Avatar"
+        },
+        {
+         "n": 1,
+         "nom": "Verdant Kraken"
+        },
+        {
+         "n": 1,
+         "nom": "Will Riker, First in the Field"
+        },
+        {
+         "n": 1,
+         "nom": "Awaken the Woods"
+        },
+        {
+         "n": 1,
+         "nom": "Avenger of Zendikar"
+        }
+       ]
+      },
+      {
+       "titre": "Récupération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Crucible of Worlds"
+        },
+        {
+         "n": 1,
+         "nom": "Icetill Explorer"
+        },
+        {
+         "n": 1,
+         "nom": "Ancient Greenwarden"
+        },
+        {
+         "n": 1,
+         "nom": "Life from the Loam"
+        },
+        {
+         "n": 1,
+         "nom": "Splendid Reclamation"
+        }
+       ]
+      },
+      {
+       "titre": "Sacrifice et recherche",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Zuran Orb"
+        },
+        {
+         "n": 1,
+         "nom": "Scapeshift"
+        },
+        {
+         "n": 1,
+         "nom": "Titania, Protector of Argoth"
+        }
+       ]
+      },
+      {
+       "titre": "Protection, interaction et valeur",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Amulet of Vigor"
+        },
+        {
+         "n": 1,
+         "nom": "Beast Within"
+        },
+        {
+         "n": 1,
+         "nom": "Chaos Warp"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Claim"
+        },
+        {
+         "n": 1,
+         "nom": "Heroic Intervention"
+        },
+        {
+         "n": 1,
+         "nom": "Blasphemous Act"
+        },
+        {
+         "n": 1,
+         "nom": "Nissa, Who Shakes the World"
+        },
+        {
+         "n": 1,
+         "nom": "Marwyn, the Preserver"
+        },
+        {
+         "n": 1,
+         "nom": "Garruk's Uprising"
+        }
+       ]
+      }
+     ]
     }
    ],
    "nom": "Toph / Coquefoyer",
    "dossier": "01-toph-coquefoyer",
    "compagnon": null,
-   "actif": "v0.7",
+   "actif": "v0.8",
    "proxies": {
     "Toph, the First Metalbender": [
      "miniatures/toph-v03.webp"

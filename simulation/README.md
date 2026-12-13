@@ -29,3 +29,7 @@ Taiga conserve les types et couleurs de Stomping Ground. L’économie condition
 ### Azula et Tasha · v0.2 · 13 décembre 2026
 
 Dix échanges : Sol Ring, Prismatic Lens et Thought Vessel sortent (7 mana rocks), deux cartes à 7 mana et trois vols aléatoires laissent place à des vols moins chers, du ninjutsu et deux pioches supplémentaires. Régularité 3,5 → 4 pour les deux profils ; vitesse inchangée, la perte de Sol Ring compensant la courbe allégée. Interaction, moteur et dépendances inchangés. Estimation heuristique : Azula passe de 25,4 à 28,5 % en multijoueur (duel 49,6 → 53,3), Tasha de 19,5 à 22,0 % (duel 43,4 → 47,1). Les autres configurations perdent 0,1 à 0,4 point. La série Forge antérieure ne mesure pas cette révision.
+
+### Toph et Coquefoyer · v0.8 · 13 décembre 2026
+
+Avenger of Zendikar remplace Goblin Bombardment et Garruk's Uprising remplace Walking Atlas. La pioche et la finition progressent un peu, la courbe s'alourdit, et le deck perd un sacrifice de créature à vitesse instantanée (Zuran Orb reste pour les terrains). Deux cartes sur 99 ne justifient pas un demi-point sur un axe : notes et dépendances inchangées pour les deux configurations. La série Forge antérieure ne mesure pas cette révision.
