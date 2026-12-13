@@ -9,6 +9,8 @@ on:
       - 'decks/**'
       - 'cartes/**'
       - 'foilwick/registry.json'
+      - 'simulation/resultats.md'
+      - 'simulation/duel.csv'
       - 'visualiseur/**'
       - '.github/workflows/visualiseur.yml'
   workflow_dispatch:

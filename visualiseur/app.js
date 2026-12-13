@@ -194,6 +194,30 @@ function accueil() {
     }).join('')}</div>`;
 }
 
+function simulation(p, v) {
+  const sim = donnees.simulation;
+  const cmds = v.configurations.map(c => c.nom).filter(n => sim?.configs[n]?.rang);
+  if (!cmds.length) return '';
+  const court = n => nomFr(n).split(/,| \/\/ /)[0];
+  const duels = l => l.map(([n, x]) => `${esc(court(n))} <b>${Math.round(x)}</b>`).join(' · ');
+  return `<div class="simulation">
+    <h3>Simulation</h3>
+    <p class="discret">${esc(sim.titre)}. Estimations d'un modèle heuristique non calibré, pas des parties jouées.</p>
+    <div class="sim-grille">${cmds.map(n => { const c = sim.configs[n]; return `<div class="sim">
+      <h4>${esc(court(n))}${p.compagnon && v.configurations.length === 1 ? ' + ' + esc(court(p.compagnon)) : ''}</h4>
+      <div class="chiffres">
+        <div><b>${c.rang}<small>/${sim.total}</small></b><span>rang à quatre joueurs</span></div>
+        <div><b>${String(c.part).replace('.', ',')} %</b><span>part estimée à quatre</span></div>
+        <div><b>${String(c.indiceDuel).replace('.', ',')} %</b><span>indice moyen en duel</span></div>
+      </div>
+      <p><span class="discret">Meilleurs duels</span><br>${duels(c.meilleurs)}</p>
+      <p><span class="discret">Duels difficiles</span><br>${duels(c.pires)}</p>
+      ${c.version !== v.version ? `<p class="discret">Calculé sur la ${esc(c.version)}.</p>` : ''}
+    </div>`; }).join('')}</div>
+    <p><a href="${DEPOT}/blob/main/simulation/resultats.md" target="_blank" rel="noopener">Voir la matrice complète</a></p>
+  </div>`;
+}
+
 function stats(cartes) {
   const courbe = Array(8).fill(0), couleurs = {}, types = {};
   let somme = 0, sorts = 0, terrains = 0;
@@ -305,6 +329,7 @@ function deck() {
     <div><h3>Symboles de mana</h3><div class="barres">${barres(Object.entries(COULEURS).filter(([k]) => s.couleurs[k]).map(([k, l]) => [l, `var(--${k})`, s.couleurs[k]]))}</div></div>
     <div><h3>Types</h3><div class="barres">${barres(TYPES.filter(([t]) => s.types[t]).map(([t, l]) => [l, '', s.types[t]]))}</div></div>
   </div>
+  ${simulation(p, v)}
   </div>
   <div id="panneau-cartes" role="tabpanel" ${etat.onglet === 'cartes' ? '' : 'hidden'}>
   <div class="outils">

@@ -111,3 +111,12 @@ dialog::backdrop { background: #000b; }
 .texte table { border-collapse: collapse; font-size: 15px; width: 100%; }
 .texte th, .texte td { border-bottom: 1px solid var(--trait); padding: 6px 8px; text-align: start; vertical-align: top; }
 .texte code { font-size: 14px; background: var(--pan); padding: 1px 4px; border-radius: 4px; }
+.simulation { margin: 8px 0 32px; }
+.simulation h3 { font-size: 20px; margin: 0 0 4px; }
+.sim-grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 18px; margin-top: 14px; }
+.sim { background: var(--pan); border: 1px solid var(--trait); border-radius: 12px; padding: 16px 18px; }
+.sim h4 { font-family: Cinzel, Georgia, serif; font-size: 18px; margin: 0 0 6px; }
+.sim .chiffres { margin: 8px 0 12px; }
+.sim .chiffres b { font-size: 24px; }
+.sim .chiffres small { font-size: 14px; color: var(--doux); }
+.sim p { margin: 6px 0; font-size: 15px; }
