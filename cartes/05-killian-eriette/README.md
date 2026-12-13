@@ -6,3 +6,12 @@
 - Eriette of the Charmed Apple, prune et lune. [Illustration](illustrations/eriette-v01.png) · [Carte](cartes/eriette-v01.svg) · [Aperçu](apercus/eriette-v01.png)
 
 Les SVG de 63 × 88 mm intègrent le cadre et utilisent Liberation Serif. Coût commun {1}{W}{B}. Le texte de rappel de l’incitation est omis. Ne pas confondre le commandant avec Killian, Ink Duelist dans les 99.
+
+## v02 — Hirondelles d’encre
+
+Conserver un gabarit unique pour tout le deck. Illustration pleine page sans bordure extérieure, mêmes cartouches vert profond et or, règles sur fond translucide. Les familiers de Killian sont des oiseaux tracés à l’encre noire et or. Une hirondelle rejoint Eriette et sa pomme apparaît chez Killian.
+
+| Commandant | Illustration | Carte | Aperçu |
+|---|---|---|---|
+| Killian | [PNG](illustrations/killian-v02.png) | [SVG](cartes/killian-v02.svg) | [PNG](apercus/killian-v02.png) |
+| Eriette | [PNG](illustrations/eriette-v02.png) | [SVG](cartes/eriette-v02.svg) | [PNG](apercus/eriette-v02.png) |
