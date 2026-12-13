@@ -234,3 +234,13 @@ Pour les futures cartes de la liste v0.5, prévoir 3+ et 8+ pour Exploration Bro
 ### Gabarit des planeswalkers
 
 Utiliser [Nissa v02](cartes/nissa-v02.svg) comme modèle. Séparer chaque capacité par un filet. Laisser les capacités sans coût sur toute la largeur. Centrer à gauche de chaque capacité de loyauté un écusson pointant vers le haut pour un gain, vers le bas pour une dépense, à bords droits pour zéro. Réserver le blason à double liseré en bas à droite à la loyauté initiale.
+
+### Ajouts de la v0.8
+
+| Carte | Illustration | Carte | Aperçu |
+|---|---|---|---|
+| Vengeur de Zendikar | [Marais brumeux](illustrations/vengeur-v01.png) | [v01](cartes/vengeur-v01.svg) | [Aperçu](apercus/vengeur-v01.png) |
+| Soulèvement de Garruk | [Charge devant Ba Sing Se](illustrations/soulevement-v01.png) | [v01](cartes/soulevement-v01.svg) | [Aperçu](apercus/soulevement-v01.png) |
+
+![Vengeur de Zendikar](apercus/vengeur-v01.png)
+![Soulèvement de Garruk](apercus/soulevement-v01.png)
