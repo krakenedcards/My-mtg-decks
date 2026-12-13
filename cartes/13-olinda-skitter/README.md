@@ -17,3 +17,10 @@ Textes adaptés en français depuis [MBC 17](https://scryfall.com/card/mbc/17) e
 ## Olinda v02
 
 Silhouette affinée, démarche sur deux pattes. [Illustration](illustrations/olinda-v02.png) · [SVG](cartes/olinda-v02.svg) · [Aperçu](apercus/olinda-v02.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Olinda · [SVG](cartes/olinda-v03.svg) · [Aperçu](apercus/olinda-v03.png)
+- Seigneur Grouilleur · [SVG](cartes/grouilleur-v02.svg) · [Aperçu](apercus/grouilleur-v02.png)

@@ -20,3 +20,10 @@ Filet or, titre aminci et dégradé sous les règles. Terrains v01 conservés.
 [Azula](apercus/azula-v02.png) · [SVG](cartes/azula-v02.svg) · [Tasha](apercus/tasha-v02.png) · [SVG](cartes/tasha-v02.svg)
 
 La v01 est de nouveau active pour les deux commandantes. La v02 reste archivée pour une reprise ultérieure.
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés. Les v03 reprennent la v01 active (et non la v02 archivée) ; aperçus exportés en 1260 × 1760.
+
+- Azula · [SVG](cartes/azula-v03.svg) · [Aperçu](apercus/azula-v03.png)
+- Tasha · [SVG](cartes/tasha-v03.svg) · [Aperçu](apercus/tasha-v03.png)

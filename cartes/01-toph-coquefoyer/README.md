@@ -38,7 +38,7 @@
 | [Trou de hobbit](https://scryfall.com/card/hob/184/fr) | [v01](cartes/trou-v01.svg) | [Aperçu](apercus/trou-v01.png) |
 | [Passage elfe](https://scryfall.com/card/hob/181/fr) | [v01](cartes/passage-elfe-v01.svg) | [Aperçu](apercus/passage-elfe-v01.png) |
 | [Paysage myriadaire](https://scryfall.com/card/eoc/169/fr) | [v01](cartes/paysage-v01.svg) | [Aperçu](apercus/paysage-v01.png) |
-| [Caverne d'Urza](https://scryfall.com/card/mh3/234/fr) | [v01](cartes/caverne-v01.svg) | [Aperçu](apercus/caverne-v01.png) |
+| [Caverne d'Urza](https://scryfall.com/card/mh3/234/fr) | [v02](cartes/caverne-v02.svg) | [Aperçu](apercus/caverne-v02.png) |
 | [Horizon du progrès](https://scryfall.com/card/m3c/78/fr) | [v01](cartes/horizon-v01.svg) | [Aperçu](apercus/horizon-v01.png) |
 | [Cavernes cryptiques](https://scryfall.com/card/fdn/771/fr) | [v01](cartes/cavernes-v01.svg) | [Aperçu](apercus/cavernes-v01.png) |
 | [Le Labyrinthe des chasseurs](https://scryfall.com/card/one/253/fr) | [v01](cartes/labyrinthe-v01.svg) | [Aperçu](apercus/labyrinthe-v01.png) |
@@ -152,7 +152,7 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Trou de hobbit](apercus/trou-v01.png)
 ![Passage elfe](apercus/passage-elfe-v01.png)
 ![Paysage myriadaire](apercus/paysage-v01.png)
-![Caverne d'Urza](apercus/caverne-v01.png)
+![Caverne d’Urza](apercus/caverne-v02.png)
 ![Horizon du progrès](apercus/horizon-v01.png)
 ![Cavernes cryptiques](apercus/cavernes-v01.png)
 ![Le Labyrinthe des chasseurs](apercus/labyrinthe-v01.png)
@@ -244,7 +244,7 @@ Règles communes :
 - Texte de règles : fixer une taille minimale lisible à l’impression. Toph v03, Nissa v02, Boseiju et Ascension sont trop petits ; abréger les rappels plutôt que réduire le corps.
 - Cartes à aventure : revoir le cadre. Aujourd’hui, le sort secondaire est une simple ligne dans la boîte de texte. Suivre la mise en page officielle de l’aventure : le panneau du sort (nom, coût, type, texte) occupe la moitié gauche de la boîte de texte, et le texte de la créature ou du terrain la moitié droite. Carte concernée : Zanarkand, ancienne métropole (aventure Priant illustre).
 - Cartes avec un sort de préparation (Secrets de Strixhaven) : gabarit distinct de l’aventure. Les capacités de la créature vont dans la partie gauche de la boîte de texte, et le sort de préparation (nom, coût, type, texte) dans un encart en bas à droite. La force et l’endurance restent ceux de la créature. Carte concernée : Première année studieuse (Croissance luxuriante). Réutiliser ce gabarit pour toute future carte de ce type, dans tous les decks.
-- Lignes de type : vérifier la forme française officielle des sous-types multiples (« humain, guerrier et allié » plutôt que « humain et guerrier et allié »).
+- Lignes de type : la forme française officielle enchaîne les sous-types avec « et » (« elfe et guerrier et allié », cf. Gardesente des Tajuru) et sépare le type du sous-type par « : ». Les lignes actuelles sont donc correctes ; Caverne d’Urza passe en v02 (« Terrain : caverne d’Urza ») le 13/12/2026.
 
 ## Archives (hors liste v0.8)
 

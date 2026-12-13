@@ -23,7 +23,7 @@
       "Hobbit Hole": "trou-v01",
       "Elven Passage": "passage-elfe-v01",
       "Myriad Landscape": "paysage-v01",
-      "Urza's Cave": "caverne-v01",
+      "Urza's Cave": "caverne-v02",
       "Horizon of Progress": "horizon-v01",
       "Cryptic Caves": "cavernes-v01",
       "The Hunter Maze": "labyrinthe-v01",
@@ -102,8 +102,8 @@
   "02-saheeli-rashmi": {
     "dossier": "cartes/02-saheeli-rashmi/apercus",
     "cartes": {
-      "Saheeli, Radiant Creator": "saheeli-v03",
-      "Rashmi and Ragavan": "rashmi-v03",
+      "Saheeli, Radiant Creator": "saheeli-v04",
+      "Rashmi and Ragavan": "rashmi-v04",
       "Forest": "foret-02-v01",
       "Island": "ile-02-v01",
       "Mountain": "montagne-02-v01"
@@ -112,8 +112,8 @@
   "03-black-panther-everforger": {
     "dossier": "cartes/03-black-panther-everforger/apercus",
     "cartes": {
-      "T'Challa, the Black Panther": "tchalla-v04",
-      "The Everforger": "everforger-v02",
+      "T'Challa, the Black Panther": "tchalla-v05",
+      "The Everforger": "everforger-v03",
       "Forest": "foret-03-v01",
       "Plains": "plaine-03-v01"
     }
@@ -121,8 +121,8 @@
   "04-kambal-teysa": {
     "dossier": "cartes/04-kambal-teysa/apercus",
     "cartes": {
-      "Kambal, Profiteering Mayor": "kambal-cire-v02",
-      "Teysa, Opulent Oligarch": "teysa-cire-v02",
+      "Kambal, Profiteering Mayor": "kambal-cire-v03",
+      "Teysa, Opulent Oligarch": "teysa-cire-v03",
       "Plains": "plaine-04-v03",
       "Swamp": "marais-04-v03"
     }
@@ -148,7 +148,7 @@
   "08-quintorius-kayla": {
     "dossier": "cartes/08-quintorius-kayla/apercus",
     "cartes": {
-      "Quintorius, History Chaser": "quintorius-v02",
+      "Quintorius, History Chaser": "quintorius-v03",
       "Queen Kayla bin-Kroog": "kayla-v02",
       "Plains": "plaine-08-v01",
       "Mountain": "montagne-08-v01"
@@ -157,8 +157,8 @@
   "10-whtz-yorion": {
     "dossier": "cartes/10-whtz-yorion/apercus",
     "cartes": {
-      "Whtz, the Bibliophile": "whtz-v15",
-      "Yorion, Sky Nomad": "yorion-v15",
+      "Whtz, the Bibliophile": "whtz-v16",
+      "Yorion, Sky Nomad": "yorion-v16",
       "Plains": "plaine-10-v04",
       "Island": "ile-10-v04"
     }
@@ -166,8 +166,8 @@
   "11-zimone-tolabow": {
     "dossier": "cartes/11-zimone-tolabow/apercus",
     "cartes": {
-      "Zimone, Infinite Analyst": "zimone-v04",
-      "Tolabow, Loch Rascal": "tolabow-v04",
+      "Zimone, Infinite Analyst": "zimone-v05",
+      "Tolabow, Loch Rascal": "tolabow-v05",
       "Island": "ile-11-v01",
       "Forest": "foret-11-v04"
     }
@@ -175,7 +175,7 @@
   "12-worzel-nils": {
     "dossier": "cartes/12-worzel-nils/apercus",
     "cartes": {
-      "Worzel, the Protector": "worzel-v02",
+      "Worzel, the Protector": "worzel-v03",
       "Nils, Discipline Enforcer": "nils-v02",
       "Plains": "plaine-12-v01"
     }
@@ -183,8 +183,8 @@
   "13-olinda-skitter": {
     "dossier": "cartes/13-olinda-skitter/apercus",
     "cartes": {
-      "Olinda the Oblivious": "olinda-v02",
-      "Lord Skitter, Sewer King": "grouilleur-v01",
+      "Olinda the Oblivious": "olinda-v03",
+      "Lord Skitter, Sewer King": "grouilleur-v02",
       "Swamp": [
         "marais-13-a-v01",
         "marais-13-b-v01",
@@ -195,8 +195,8 @@
   "07-azula-tasha": {
     "dossier": "cartes/07-azula-tasha/apercus",
     "cartes": {
-      "Azula, Cunning Usurper": "azula-v01",
-      "Tasha, the Witch Queen": "tasha-v01",
+      "Azula, Cunning Usurper": "azula-v03",
+      "Tasha, the Witch Queen": "tasha-v03",
       "Island": "ile-07-v01",
       "Swamp": "marais-07-v01"
     }

@@ -46,3 +46,10 @@ La v02 harmonise le cachet des statistiques avec la cire bordeaux des contrats. 
 Soleil d’Orzhov en relief dans la cire bordeaux. Panorama v02 inchangé.
 
 10 [Plaines](apercus/plaine-04-v03.png) · [SVG](cartes/plaine-04-v03.svg) · 10 [Marais](apercus/marais-04-v03.png) · [SVG](cartes/marais-04-v03.svg)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration de la cire v02 inchangés.
+
+- Kambal · [SVG](cartes/kambal-cire-v03.svg) · [Aperçu](apercus/kambal-cire-v03.png)
+- Teysa · [SVG](cartes/teysa-cire-v03.svg) · [Aperçu](apercus/teysa-cire-v03.png)

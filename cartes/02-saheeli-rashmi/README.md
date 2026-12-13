@@ -32,3 +32,10 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 - 6 × Forêt (Forest) · [SVG](cartes/foret-02-v01.svg) · [Aperçu](apercus/foret-02-v01.png)
 - 7 × Île (Island) · [SVG](cartes/ile-02-v01.svg) · [Aperçu](apercus/ile-02-v01.png)
 - 5 × Montagne (Mountain) · [SVG](cartes/montagne-02-v01.svg) · [Aperçu](apercus/montagne-02-v01.png)
+
+## Corrections de texte du 13/12/2026
+
+Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
+
+- Saheeli · [SVG](cartes/saheeli-v04.svg) · [Aperçu](apercus/saheeli-v04.png)
+- Rashmi et Ragavan · [SVG](cartes/rashmi-v04.svg) · [Aperçu](apercus/rashmi-v04.png)
