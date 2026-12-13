@@ -23,3 +23,11 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 [Gravure](illustrations/contrat-nb-v01.png) façon billet de banque, cire noire et papier clair. Essai hors visualiseur.
 
 [Kambal](apercus/kambal-nb-v01.png) · [SVG](cartes/kambal-nb-v01.svg) · [Teysa](apercus/teysa-nb-v01.png) · [SVG](cartes/teysa-nb-v01.svg)
+
+## Essais de couleur sélective hors visualiseur
+
+La cire rouge porte les statistiques. La seconde variante ajoute des dorures et un esprit cyan.
+
+[Gravure cire](illustrations/contrat-cire-v01.png) · [Kambal](apercus/kambal-cire-v01.png) · [SVG](cartes/kambal-cire-v01.svg) · [Teysa](apercus/teysa-cire-v01.png) · [SVG](cartes/teysa-cire-v01.svg)
+
+[Gravure accents](illustrations/contrat-accents-v01.png) · [Kambal](apercus/kambal-accents-v01.png) · [SVG](cartes/kambal-accents-v01.svg) · [Teysa](apercus/teysa-accents-v01.png) · [SVG](cartes/teysa-accents-v01.svg)
