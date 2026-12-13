@@ -98,5 +98,12 @@
       "Marwyn, the Preserver": "marwyn-v01",
       "Scapeshift": "changelieu-v01"
     }
+  },
+  "03-black-panther-everforger": {
+    "dossier": "cartes/03-black-panther-everforger/apercus",
+    "cartes": {
+      "T'Challa, the Black Panther": "tchalla-v01",
+      "The Everforger": "everforger-v01"
+    }
   }
 }

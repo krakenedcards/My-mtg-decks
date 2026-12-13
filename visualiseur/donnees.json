@@ -4503,7 +4503,15 @@
    "nom": "Black Panther / The Everforger",
    "dossier": "03-black-panther-everforger",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "T'Challa, the Black Panther": [
+     "miniatures/tchalla-v01.webp"
+    ],
+    "The Everforger": [
+     "miniatures/everforger-v01.webp"
+    ]
+   }
   },
   {
    "id": "04",
