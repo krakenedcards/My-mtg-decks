@@ -45,3 +45,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Panorama](essais/jaipur-v01.png) · [Saheeli](essais/saheeli-jaipur-v01.png) · [Rashmi et Ragavan](essais/rashmi-jaipur-v01.png)
 
 Miniature de Jaipur, gouache et rehauts dorés. À gauche, Saheeli danse en sari safran, cheveux libres. À droite, Rashmi, elfe à la tresse argentée en manteau bleu canard, règle une sphère armillaire. Ragavan brandit le Trésor. Cadres et textes v04 conservés. Étude hors visualiseur.
+
+## Étude Jaipur v02
+
+[Panorama](essais/jaipur-v02.png) · [Saheeli](essais/saheeli-jaipur-v02.png) · [Rashmi et Ragavan](essais/rashmi-jaipur-v02.png)
+
+Chignon, bijou de tempe, col sculpté et étoffes croisées inspirés de [Saheeli, Jewel of Avishkar, par Billy Christian](https://scryfall.com/card/fra/275/saheeli-jewel-of-avishkar). La carte jouée reste Saheeli, Radiant Creator. Cadres et règles inchangés. Variante hors visualiseur.
