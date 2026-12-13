@@ -29,3 +29,10 @@ Un filet doré aux angles biseautés rejoint la pastille de force et d’enduran
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v04.svg) · [Aperçu](apercus/smaug-v04.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v04.svg) · [Aperçu](apercus/prosper-v04.png)
+
+## v05 — Cadre commun aux types et aux capacités
+
+Le filet doré entoure aussi la ligne de type. Les traits décoratifs intérieurs des deux angles inférieurs disparaissent.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v05.svg) · [Aperçu](apercus/smaug-v05.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v05.svg) · [Aperçu](apercus/prosper-v05.png)
