@@ -4877,7 +4877,7 @@
    "actif": "v0.3",
    "proxies": {
     "T'Challa, the Black Panther": [
-     "miniatures/tchalla-v03.webp"
+     "miniatures/tchalla-v04.webp"
     ],
     "The Everforger": [
      "miniatures/everforger-v02.webp"
@@ -6050,7 +6050,15 @@
    "nom": "Killian / Eriette",
    "dossier": "05-killian-eriette",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Killian, Decisive Mentor": [
+     "miniatures/killian-v01.webp"
+    ],
+    "Eriette of the Charmed Apple": [
+     "miniatures/eriette-v01.webp"
+    ]
+   }
   },
   {
    "id": "06",

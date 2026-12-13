@@ -102,8 +102,15 @@
   "03-black-panther-everforger": {
     "dossier": "cartes/03-black-panther-everforger/apercus",
     "cartes": {
-      "T'Challa, the Black Panther": "tchalla-v03",
+      "T'Challa, the Black Panther": "tchalla-v04",
       "The Everforger": "everforger-v02"
+    }
+  },
+  "05-killian-eriette": {
+    "dossier": "cartes/05-killian-eriette/apercus",
+    "cartes": {
+      "Killian, Decisive Mentor": "killian-v01",
+      "Eriette of the Charmed Apple": "eriette-v01"
     }
   }
 }

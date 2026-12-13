@@ -21,3 +21,9 @@ Les cases se prolongent derrière les cartouches jusqu’aux chutes du Wakanda. 
 [Planche](illustrations/tchalla-v03.svg) · [Carte](cartes/tchalla-v03.svg) · [Aperçu](apercus/tchalla-v03.png)
 
 Portrait vectoriel original sur soleil tramé. La référence MSC 881 inspire le costume uniquement. Les cases latérales et le panorama réutilisent les illustrations de T’Challa v01 et du Forgeur v02. Pour les prochaines versions, dessiner une scène originale sans insérer l’illustration de la carte de référence.
+
+## T’Challa v04 — le roi et le masque
+
+[Planche](illustrations/tchalla-v04.svg) · [Carte](cartes/tchalla-v04.svg) · [Aperçu](apercus/tchalla-v04.png)
+
+Montage du portrait v01 et du regard masqué v03 sur le panorama du Forgeur. Garder T’Challa comme protagoniste dans toutes les variantes.
