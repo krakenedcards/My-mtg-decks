@@ -12,3 +12,9 @@ Les SVG utilisent la maquette relative et Liberation Serif. Azula à gauche de T
 | Tasha, the Witch Queen | [SVG](cartes/tasha-v01.svg) | [PNG](apercus/tasha-v01.png) |
 | Island | [SVG](cartes/ile-07-v01.svg) | [PNG](apercus/ile-07-v01.png) |
 | Swamp | [SVG](cartes/marais-07-v01.svg) | [PNG](apercus/marais-07-v01.png) |
+
+## v02 — Cadre allégé
+
+Filet or, titre aminci et dégradé sous les règles. Terrains v01 conservés.
+
+[Azula](apercus/azula-v02.png) · [SVG](cartes/azula-v02.svg) · [Tasha](apercus/tasha-v02.png) · [SVG](cartes/tasha-v02.svg)
