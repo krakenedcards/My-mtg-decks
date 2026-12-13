@@ -3370,6 +3370,536 @@
     "Scapeshift": [
      "miniatures/changelieu-v01.webp"
     ]
+   },
+   "impression": {
+    "Toph, the First Metalbender": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/toph-v03.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/toph-v03.svg"
+     }
+    ],
+    "Hearthhull, the Worldseed": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v04.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/coquefoyer-v04.svg"
+     }
+    ],
+    "Forest": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/foret-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/foret-v02.svg"
+     }
+    ],
+    "Mountain": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/montagne-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/montagne-v02.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-marais-v04.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-marais-v04.svg"
+     }
+    ],
+    "Wooded Foothills": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/contreforts-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/contreforts-v01.svg"
+     }
+    ],
+    "Windswept Heath": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/lande-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/lande-v01.svg"
+     }
+    ],
+    "Verdant Catacombs": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/catacombes-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/catacombes-v01.svg"
+     }
+    ],
+    "Misty Rainforest": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/foret-pluviale-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/foret-pluviale-v01.svg"
+     }
+    ],
+    "Prismatic Vista": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/vue-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/vue-v01.svg"
+     }
+    ],
+    "Fabled Passage": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/passage-merveilleux-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/passage-merveilleux-v01.svg"
+     }
+    ],
+    "Evolving Wilds": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/etendues-v04.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/etendues-v04.svg"
+     }
+    ],
+    "Terramorphic Expanse": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/immensite-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/immensite-v01.svg"
+     }
+    ],
+    "Escape Tunnel": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/tunnel-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/tunnel-v01.svg"
+     }
+    ],
+    "Cabaretti Courtyard": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/cour-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/cour-v01.svg"
+     }
+    ],
+    "Riveteers Overlook": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/surplomb-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/surplomb-v01.svg"
+     }
+    ],
+    "Brokers Hideout": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/planque-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/planque-v01.svg"
+     }
+    ],
+    "Hobbit Hole": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/trou-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/trou-v01.svg"
+     }
+    ],
+    "Elven Passage": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/passage-elfe-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/passage-elfe-v01.svg"
+     }
+    ],
+    "Myriad Landscape": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/paysage-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/paysage-v01.svg"
+     }
+    ],
+    "Urza's Cave": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/caverne-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/caverne-v02.svg"
+     }
+    ],
+    "Horizon of Progress": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/horizon-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/horizon-v01.svg"
+     }
+    ],
+    "Cryptic Caves": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/cavernes-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/cavernes-v01.svg"
+     }
+    ],
+    "The Hunter Maze": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/labyrinthe-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/labyrinthe-v01.svg"
+     }
+    ],
+    "Omashu City": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/omashu-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/omashu-v01.svg"
+     }
+    ],
+    "Yavimaya, Cradle of Growth": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/yavimaya-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/yavimaya-v01.svg"
+     }
+    ],
+    "Ba Sing Se": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/ba-sing-se-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/ba-sing-se-v01.svg"
+     }
+    ],
+    "Taiga": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/taiga-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/taiga-v01.svg"
+     }
+    ],
+    "Stomping Ground": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/predilection-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/predilection-v01.svg"
+     }
+    ],
+    "Command Tower": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/tour-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/tour-v01.svg"
+     }
+    ],
+    "Boseiju, Who Endures": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/boseiju-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/boseiju-v01.svg"
+     }
+    ],
+    "Zanarkand, Ancient Metropolis // Lasting Fayth": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/zanarkand-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/zanarkand-v01.svg"
+     }
+    ],
+    "Kazandu Mammoth // Kazandu Valley": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
+     },
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
+     }
+    ],
+    "Bala Ged Recovery // Bala Ged Sanctuary": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/recuperation-v01.svg"
+     },
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/sanctuaire-v01.svg"
+     }
+    ],
+    "Harrow": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/hersage-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/hersage-v01.svg"
+     }
+    ],
+    "Sakura-Tribe Elder": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/ancetre-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/ancetre-v01.svg"
+     }
+    ],
+    "Sakura-Tribe Scout": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v03.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/eclaireuse-v03.svg"
+     }
+    ],
+    "Solemn Simulacrum": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/simulacre-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/simulacre-v02.svg"
+     }
+    ],
+    "Larval Scoutlander": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/module-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/module-v01.svg"
+     }
+    ],
+    "U.S.S. Voyager, Lone Wanderer": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/voyager-v04.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/voyager-v04.svg"
+     }
+    ],
+    "Exploration Broodship": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/couvee-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/couvee-v01.svg"
+     }
+    ],
+    "Walking Atlas": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/atlas-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/atlas-v01.svg"
+     }
+    ],
+    "Badgermole Cub": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/bebe-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/bebe-v01.svg"
+     }
+    ],
+    "Tannuk, Memorial Ensign": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/tannuk-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/tannuk-v02.svg"
+     }
+    ],
+    "Rampaging Baloths": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/baloths-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/baloths-v02.svg"
+     }
+    ],
+    "Will Riker, First in the Field": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/will-riker-v05.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v05.svg"
+     }
+    ],
+    "Crucible of Worlds": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/creuset-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/creuset-v01.svg"
+     }
+    ],
+    "Splendid Reclamation": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/restauration-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/restauration-v01.svg"
+     }
+    ],
+    "Amulet of Vigor": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/amulette-v03.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/amulette-v03.svg"
+     }
+    ],
+    "Heroic Intervention": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/intervention-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/intervention-v02.svg"
+     }
+    ],
+    "Exploration": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/exploration-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/exploration-v02.svg"
+     }
+    ],
+    "Dryad of the Ilysian Grove": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/dryade-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/dryade-v02.svg"
+     }
+    ],
+    "Burgeoning": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/bourgeonnement-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/bourgeonnement-v01.svg"
+     }
+    ],
+    "Spelunking": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/speleologie-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/speleologie-v01.svg"
+     }
+    ],
+    "Simulacrum Shaper": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/forgeuse-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/forgeuse-v01.svg"
+     }
+    ],
+    "Studious First-Year": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/etudiante-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/etudiante-v01.svg"
+     }
+    ],
+    "Budoka Gardener // Dokai, Weaver of Life": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
+     },
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
+     }
+    ],
+    "Three Visits": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/visites-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/visites-v01.svg"
+     }
+    ],
+    "Nature's Lore": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/sapience-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/sapience-v02.svg"
+     }
+    ],
+    "Toph, Earthbending Master": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/toph-maitre-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/toph-maitre-v01.svg"
+     }
+    ],
+    "Toph, Hardheaded Teacher": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/toph-prof-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/toph-prof-v01.svg"
+     }
+    ],
+    "Toph, the Blind Bandit": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/toph-bandit-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/toph-bandit-v01.svg"
+     }
+    ],
+    "Earthbender Ascension": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/ascension-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/ascension-v02.svg"
+     }
+    ],
+    "The Earth King": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/roi-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/roi-v02.svg"
+     }
+    ],
+    "The Boulder, Ready to Rumble": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/roc-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/roc-v02.svg"
+     }
+    ],
+    "Tireless Tracker": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/traqueuse-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/traqueuse-v01.svg"
+     }
+    ],
+    "Valakut Exploration": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/valakut-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/valakut-v02.svg"
+     }
+    ],
+    "Multani, Yavimaya's Avatar": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/multani-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/multani-v02.svg"
+     }
+    ],
+    "Verdant Kraken": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/kraken-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/kraken-v01.svg"
+     }
+    ],
+    "Awaken the Woods": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/eveil-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/eveil-v02.svg"
+     }
+    ],
+    "Icetill Explorer": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/explorateur-v03.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/explorateur-v03.svg"
+     }
+    ],
+    "Ancient Greenwarden": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/gardien-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/gardien-v02.svg"
+     }
+    ],
+    "Avenger of Zendikar": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/vengeur-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/vengeur-v01.svg"
+     }
+    ],
+    "Garruk's Uprising": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/soulevement-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/soulevement-v01.svg"
+     }
+    ],
+    "Life from the Loam": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/terreau-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/terreau-v01.svg"
+     }
+    ],
+    "Zuran Orb": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/orbe-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/orbe-v01.svg"
+     }
+    ],
+    "Goblin Bombardment": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/bombardement-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/bombardement-v02.svg"
+     }
+    ],
+    "Titania, Protector of Argoth": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/titania-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/titania-v01.svg"
+     }
+    ],
+    "Beast Within": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/bete-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/bete-v01.svg"
+     }
+    ],
+    "Chaos Warp": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/distorsion-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/distorsion-v01.svg"
+     }
+    ],
+    "Nature's Claim": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/revendication-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/revendication-v01.svg"
+     }
+    ],
+    "Blasphemous Act": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/acte-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/acte-v01.svg"
+     }
+    ],
+    "Nissa, Who Shakes the World": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/nissa-v02.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/nissa-v02.svg"
+     }
+    ],
+    "Marwyn, the Preserver": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/marwyn-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/marwyn-v01.svg"
+     }
+    ],
+    "Scapeshift": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/changelieu-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/changelieu-v01.svg"
+     }
+    ]
    }
   },
   {
@@ -4205,6 +4735,38 @@
     ],
     "Mountain": [
      "miniatures/montagne-02-v01.webp"
+    ]
+   },
+   "impression": {
+    "Saheeli, Radiant Creator": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-v04.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v04.svg"
+     }
+    ],
+    "Rashmi and Ragavan": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/rashmi-v04.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v04.svg"
+     }
+    ],
+    "Forest": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/foret-02-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/foret-02-v01.svg"
+     }
+    ],
+    "Island": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/ile-02-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ile-02-v01.svg"
+     }
+    ],
+    "Mountain": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/montagne-02-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-02-v01.svg"
+     }
     ]
    }
   },
@@ -5293,6 +5855,32 @@
     "Plains": [
      "miniatures/plaine-03-v01.webp"
     ]
+   },
+   "impression": {
+    "T'Challa, the Black Panther": [
+     {
+      "png": "../cartes/03-black-panther-everforger/apercus/tchalla-v05.png",
+      "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v05.svg"
+     }
+    ],
+    "The Everforger": [
+     {
+      "png": "../cartes/03-black-panther-everforger/apercus/everforger-v03.png",
+      "svg": "../cartes/03-black-panther-everforger/cartes/everforger-v03.svg"
+     }
+    ],
+    "Forest": [
+     {
+      "png": "../cartes/03-black-panther-everforger/apercus/foret-03-v01.png",
+      "svg": "../cartes/03-black-panther-everforger/cartes/foret-03-v01.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/03-black-panther-everforger/apercus/plaine-03-v01.png",
+      "svg": "../cartes/03-black-panther-everforger/cartes/plaine-03-v01.svg"
+     }
+    ]
    }
   },
   {
@@ -5704,6 +6292,38 @@
     ],
     "Swamp": [
      "miniatures/marais-04-v03.webp"
+    ]
+   },
+   "impression": {
+    "Kambal, Profiteering Mayor": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/kambal-cire-v03.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/kambal-cire-v03.svg"
+     }
+    ],
+    "Marching Duodrone": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/duodrone-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/duodrone-v01.svg"
+     }
+    ],
+    "Teysa, Opulent Oligarch": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/teysa-cire-v03.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/teysa-cire-v03.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/plaine-04-v03.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/plaine-04-v03.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/marais-04-v03.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/marais-04-v03.svg"
+     }
     ]
    }
   },
@@ -6492,6 +7112,32 @@
     "Swamp": [
      "miniatures/marais-05-v01.webp"
     ]
+   },
+   "impression": {
+    "Killian, Decisive Mentor": [
+     {
+      "png": "../cartes/05-killian-eriette/apercus/killian-v03.png",
+      "svg": "../cartes/05-killian-eriette/cartes/killian-v03.svg"
+     }
+    ],
+    "Eriette of the Charmed Apple": [
+     {
+      "png": "../cartes/05-killian-eriette/apercus/eriette-v03.png",
+      "svg": "../cartes/05-killian-eriette/cartes/eriette-v03.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/05-killian-eriette/apercus/plaine-05-v01.png",
+      "svg": "../cartes/05-killian-eriette/cartes/plaine-05-v01.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/05-killian-eriette/apercus/marais-05-v01.png",
+      "svg": "../cartes/05-killian-eriette/cartes/marais-05-v01.svg"
+     }
+    ]
    }
   },
   {
@@ -6887,6 +7533,32 @@
     ],
     "Mountain": [
      "miniatures/montagne-06-v01.webp"
+    ]
+   },
+   "impression": {
+    "Smaug the Impenetrable": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/smaug-v07.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/smaug-v07.svg"
+     }
+    ],
+    "Prosper, Tome-Bound": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/prosper-v07.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/prosper-v07.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/marais-06-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/marais-06-v01.svg"
+     }
+    ],
+    "Mountain": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/montagne-06-v01.svg"
+     }
     ]
    }
   },
@@ -7665,6 +8337,32 @@
     "Swamp": [
      "miniatures/marais-07-v03.webp"
     ]
+   },
+   "impression": {
+    "Azula, Cunning Usurper": [
+     {
+      "png": "../cartes/07-azula-tasha/apercus/azula-v06.png",
+      "svg": "../cartes/07-azula-tasha/cartes/azula-v06.svg"
+     }
+    ],
+    "Tasha, the Witch Queen": [
+     {
+      "png": "../cartes/07-azula-tasha/apercus/tasha-v06.png",
+      "svg": "../cartes/07-azula-tasha/cartes/tasha-v06.svg"
+     }
+    ],
+    "Island": [
+     {
+      "png": "../cartes/07-azula-tasha/apercus/ile-07-v03.png",
+      "svg": "../cartes/07-azula-tasha/cartes/ile-07-v03.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/07-azula-tasha/apercus/marais-07-v03.png",
+      "svg": "../cartes/07-azula-tasha/cartes/marais-07-v03.svg"
+     }
+    ]
    }
   },
   {
@@ -8441,6 +9139,32 @@
     ],
     "Mountain": [
      "miniatures/montagne-08-fresque-v04.webp"
+    ]
+   },
+   "impression": {
+    "Quintorius, History Chaser": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/quintorius-v03.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-v03.svg"
+     }
+    ],
+    "Queen Kayla bin-Kroog": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/kayla-v02.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/plaine-08-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-v01.svg"
+     }
+    ],
+    "Mountain": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/montagne-08-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-v01.svg"
+     }
     ]
    }
   },
@@ -9220,6 +9944,20 @@
     ],
     "Breena, the Demagogue": [
      "miniatures/breena-v05.webp"
+    ]
+   },
+   "impression": {
+    "Abigale, Poet Laureate // Heroic Stanza": [
+     {
+      "png": "../cartes/09-abrise-breena/apercus/abrise-v05.png",
+      "svg": "../cartes/09-abrise-breena/cartes/abrise-v05.svg"
+     }
+    ],
+    "Breena, the Demagogue": [
+     {
+      "png": "../cartes/09-abrise-breena/apercus/breena-v05.png",
+      "svg": "../cartes/09-abrise-breena/cartes/breena-v05.svg"
+     }
     ]
    }
   },
@@ -12614,6 +13352,32 @@
     "Island": [
      "miniatures/ile-10-v04.webp"
     ]
+   },
+   "impression": {
+    "Whtz, the Bibliophile": [
+     {
+      "png": "../cartes/10-whtz-yorion/apercus/whtz-v16.png",
+      "svg": "../cartes/10-whtz-yorion/cartes/whtz-v16.svg"
+     }
+    ],
+    "Yorion, Sky Nomad": [
+     {
+      "png": "../cartes/10-whtz-yorion/apercus/yorion-v16.png",
+      "svg": "../cartes/10-whtz-yorion/cartes/yorion-v16.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/10-whtz-yorion/apercus/plaine-10-v04.png",
+      "svg": "../cartes/10-whtz-yorion/cartes/plaine-10-v04.svg"
+     }
+    ],
+    "Island": [
+     {
+      "png": "../cartes/10-whtz-yorion/apercus/ile-10-v04.png",
+      "svg": "../cartes/10-whtz-yorion/cartes/ile-10-v04.svg"
+     }
+    ]
    }
   },
   {
@@ -13312,6 +14076,32 @@
     ],
     "Forest": [
      "miniatures/foret-11-v04.webp"
+    ]
+   },
+   "impression": {
+    "Zimone, Infinite Analyst": [
+     {
+      "png": "../cartes/11-zimone-tolabow/apercus/zimone-v05.png",
+      "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v05.svg"
+     }
+    ],
+    "Tolabow, Loch Rascal": [
+     {
+      "png": "../cartes/11-zimone-tolabow/apercus/tolabow-v05.png",
+      "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v05.svg"
+     }
+    ],
+    "Island": [
+     {
+      "png": "../cartes/11-zimone-tolabow/apercus/ile-11-v01.png",
+      "svg": "../cartes/11-zimone-tolabow/cartes/ile-11-v01.svg"
+     }
+    ],
+    "Forest": [
+     {
+      "png": "../cartes/11-zimone-tolabow/apercus/foret-11-v04.png",
+      "svg": "../cartes/11-zimone-tolabow/cartes/foret-11-v04.svg"
+     }
     ]
    }
   },
@@ -15013,6 +15803,26 @@
     "Plains": [
      "miniatures/plaine-12-v01.webp"
     ]
+   },
+   "impression": {
+    "Worzel, the Protector": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/worzel-v03.png",
+      "svg": "../cartes/12-worzel-nils/cartes/worzel-v03.svg"
+     }
+    ],
+    "Nils, Discipline Enforcer": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/nils-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/nils-v02.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v01.svg"
+     }
+    ]
    }
   },
   {
@@ -15702,6 +16512,34 @@
      "miniatures/marais-13-a-v01.webp",
      "miniatures/marais-13-b-v01.webp",
      "miniatures/marais-13-c-v01.webp"
+    ]
+   },
+   "impression": {
+    "Olinda the Oblivious": [
+     {
+      "png": "../cartes/13-olinda-skitter/apercus/olinda-v03.png",
+      "svg": "../cartes/13-olinda-skitter/cartes/olinda-v03.svg"
+     }
+    ],
+    "Lord Skitter, Sewer King": [
+     {
+      "png": "../cartes/13-olinda-skitter/apercus/grouilleur-v02.png",
+      "svg": "../cartes/13-olinda-skitter/cartes/grouilleur-v02.svg"
+     }
+    ],
+    "Swamp": [
+     {
+      "png": "../cartes/13-olinda-skitter/apercus/marais-13-a-v01.png",
+      "svg": "../cartes/13-olinda-skitter/cartes/marais-13-a-v01.svg"
+     },
+     {
+      "png": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
+      "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
+     },
+     {
+      "png": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png",
+      "svg": "../cartes/13-olinda-skitter/cartes/marais-13-c-v01.svg"
+     }
     ]
    }
   },

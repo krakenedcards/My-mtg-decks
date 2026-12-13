@@ -180,6 +180,12 @@ def main():
                 bases = [fichiers] if isinstance(fichiers, str) else fichiers
                 projet['proxies'][nom] = [mini.get((actif['dossier'], b), f"../{info['dossier']}/{b}.png")
                                           for b in bases]
+                # Sources d'impression : assemblage SVG (vectoriel) si présent, sinon aperçu PNG.
+                cartes_svg = (RACINE / info['dossier']).parent / 'cartes'
+                projet.setdefault('impression', {})[nom] = [
+                    dict(png=f"../{info['dossier']}/{b}.png",
+                         svg=f"../{cartes_svg.relative_to(RACINE).as_posix()}/{b}.svg" if (cartes_svg / f'{b}.svg').exists() else None)
+                    for b in bases]
 
     sortie = dict(projets=list(projets.values()), simulation=lire_simulation(registre))
     (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')

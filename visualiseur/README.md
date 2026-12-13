@@ -40,3 +40,13 @@ python3 visualiseur/simulations.py
 ```
 
 Le script lit `simulation/profils.json`, `resultats.md`, les deux CSV et les résumés JSON de `simulation/forge/*/logs/`, puis écrit `visualiseur/simulations.json`. L'objet `resume` de ce fichier donne, par configuration (`01a`, `01b`…), les chiffres du modèle et les victoires Forge en duel et à quatre, pour les autres pages. L'action GitHub le relance à chaque envoi qui touche `simulation/`.
+
+## Export impression
+
+Dans l'onglet Cartes d'un deck qui a des proxies, le bouton « Export impression » produit un ZIP prêt pour les imprimeurs de cartes personnalisées :
+
+- une image par face de proxy, rendue depuis l'assemblage SVG à 300 dpi avec les polices Liberation embarquées (`polices/`, licence OFL), ou depuis l'aperçu PNG si le SVG manque ;
+- taille de coupe 750 × 1050 px (63,5 × 88,9 mm) et fond perdu en miroir : 822 × 1122 px pour MakePlayingCards / PrinterStudio, 825 × 1125 px pour DriveThruCards ;
+- la quantité à commander en tête de chaque nom de fichier, `quantites.csv`, `sans-proxy.txt` et `LISEZMOI.txt`.
+
+Les deux commandants et, pour Toph et Coquefoyer, une seule carte Plaine / Marais sont inclus. Les dos de cartes ne le sont pas. Tout se fait dans le navigateur ; JSZip est chargé depuis cdnjs au premier export.

@@ -33,11 +33,38 @@
     </div>
   </div>
 </dialog>
+<dialog id="export">
+  <div class="fiche export">
+    <div>
+      <h2 id="export-titre">Export impression</h2>
+      <p>Une image par face de proxy, au format des imprimeurs de cartes personnalisées : 300 dpi, taille de coupe 63,5 × 88,9 mm, fond perdu d'environ 3 mm ajouté en miroir autour de la carte. Garde textes et symboles à 3 mm du bord de coupe. Le nombre en tête de chaque fichier est la quantité à commander.</p>
+      <div class="selecteurs">
+        <label>Imprimeur
+          <select id="export-format">
+            <option value="mpc">MakePlayingCards / PrinterStudio (822 × 1122 px)</option>
+            <option value="dtc">DriveThruCards (825 × 1125 px)</option>
+          </select></label>
+        <label>Fichiers
+          <select id="export-type">
+            <option value="png">PNG (sans perte)</option>
+            <option value="jpg">JPG (plus léger)</option>
+          </select></label>
+      </div>
+      <p id="export-etat" class="discret" aria-live="polite"></p>
+      <div class="actions">
+        <button id="export-lancer" type="button">Générer le ZIP</button>
+        <a id="export-lien" hidden></a>
+        <button id="export-fermer" type="button">Fermer</button>
+      </div>
+    </div>
+  </div>
+</dialog>
 <footer class="bas">
   Listes lues dans <a href="https://github.com/krakenedcards/My-mtg-decks">krakenedcards/My-mtg-decks</a>.
   Images et données de cartes : <a href="https://scryfall.com">Scryfall</a>, mises en cache dans ce navigateur.
   Proxies : dossier <code>cartes/</code>.
 </footer>
+<script src="impression.js"></script>
 <script src="app.js?v=titres4"></script>
 </body>
 </html>
