@@ -43,3 +43,10 @@ Le cadre des types et capacités présente quatre biseaux identiques de 1,5 mm e
 
 - Smaug the Impenetrable — [SVG](cartes/smaug-v06.svg) · [Aperçu](apercus/smaug-v06.png)
 - Prosper, Tome-Bound — [SVG](cartes/prosper-v06.svg) · [Aperçu](apercus/prosper-v06.png)
+
+## v07 — Cartouche de force et d’endurance remonté
+
+Le cartouche remonte de 2,5 mm pour se centrer sur le filet inférieur. Les quatre biseaux restent identiques.
+
+- Smaug the Impenetrable — [SVG](cartes/smaug-v07.svg) · [Aperçu](apercus/smaug-v07.png)
+- Prosper, Tome-Bound — [SVG](cartes/prosper-v07.svg) · [Aperçu](apercus/prosper-v07.png)
