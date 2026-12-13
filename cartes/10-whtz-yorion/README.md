@@ -59,3 +59,18 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 24 × Plaine, Temple de l’Air occidental — [SVG](cartes/plaine-10-v02.svg) · [Aperçu](apercus/plaine-10-v02.png)
 - 24 × Île, cité de la Tribu de l’Eau du Nord — [SVG](cartes/ile-10-v02.svg) · [Aperçu](apercus/ile-10-v02.png)
+
+## v08 — Bibliothèque de jade
+
+Whtz ne maîtrise aucun élément. Il essaie de rattraper les livres à la main. Son emblème est un livre ouvert. Seul Yorion maîtrise l’air. Les arcades à visages de chouette et les passerelles suivent la [référence](https://share.google/SekxpoheLxt0SJixY).
+
+[Panorama actuel](illustrations/tour-v08.png) · [Whtz](apercus/whtz-v08.png) · [SVG](cartes/whtz-v08.svg) · [Yorion](apercus/yorion-v08.png) · [SVG](cartes/yorion-v08.svg)
+
+[Étude v07](illustrations/tour-v07.png) avec maîtrise de l’eau, abandonnée.
+
+## Terrains v03 — Une baie imaginaire
+
+Le [panorama](illustrations/terrains-v03.png) rapproche deux lieux éloignés dans la série pour obtenir une côte continue. Les pages traversent la jonction.
+
+- 24 × Plaine · [SVG](cartes/plaine-10-v03.svg) · [Aperçu](apercus/plaine-10-v03.png)
+- 24 × Île · [SVG](cartes/ile-10-v03.svg) · [Aperçu](apercus/ile-10-v03.png)
