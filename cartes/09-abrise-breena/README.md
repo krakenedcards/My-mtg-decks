@@ -10,3 +10,9 @@ Le sort préparé occupe un encart ivoire à droite sur le même recto. Conserve
 |---|---|---|
 | Abrise et Strophe héroïque | [SVG](cartes/abrise-v03.svg) | [PNG](apercus/abrise-v03.png) |
 | Breena | [SVG](cartes/breena-v03.svg) | [PNG](apercus/breena-v03.png) |
+
+## Éclipse v04
+
+Plumes dorées autour des statistiques et rappel du motif à gauche du titre. Le coût de mana occupe la partie prune du cartouche. Seul le rappel entre parenthèses de la préparation est retiré. Strophe héroïque reste au recto avec son propre coût.
+
+[Abrise](apercus/abrise-v04.png) · [SVG](cartes/abrise-v04.svg) · [Breena](apercus/breena-v04.png) · [SVG](cartes/breena-v04.svg)
