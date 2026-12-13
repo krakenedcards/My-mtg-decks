@@ -33,7 +33,7 @@ Une nouvelle liste de deck apparaît donc toute seule. Un nouveau proxy doit tou
 
 ## Page Simulations
 
-`simulations.html` (https://krakenedcards.github.io/My-mtg-decks/visualiseur/simulations.html) affiche les résultats du dossier `simulation/` : parties Forge (classement avec intervalle de confiance à 95 %, face-à-face, durée des parties, versions jouées), modèle heuristique (classement, notes, matrices) et comparaison des deux. Onglets accessibles par `#forge`, `#modele` et `#comparaison`.
+`simulations.html` (https://krakenedcards.github.io/My-mtg-decks/visualiseur/simulations.html) affiche les résultats du dossier `simulation/` : parties Forge (classement avec intervalle de confiance à 95 %, face-à-face, durée des parties, versions jouées), modèle heuristique (classement, notes, matrices) et comparaison des deux. Onglets accessibles par `#tiers` (tier list S à D, d'après Forge ou le modèle), `#forge`, `#modele` et `#comparaison`.
 
 ```sh
 python3 visualiseur/simulations.py
