@@ -58,3 +58,7 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Étude — Kayla et terrains en fresque antique
 
 [Kayla](essais/kayla-fresque-v01.png) · [Plaine](essais/plaine-fresque-v01.png) · [Montagne](essais/montagne-fresque-v01.png). Les deux terrains se lisent de gauche à droite. La v0.2 utilise 11 exemplaires de chaque modèle. Sources reine-v01.png et vallee-v01.png, tablette calcaire de Quintorius v04. Variantes hors visualiseur.
+
+## Terrains en fresque v02
+
+[Plaine](essais/plaine-fresque-v02.png) · [Montagne](essais/montagne-fresque-v02.png). Le cartouche inférieur des terrains de base contient uniquement la ligne de type et le symbole de mana. Panorama inchangé. Étude hors visualiseur.
