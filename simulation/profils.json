@@ -28,8 +28,8 @@
       "blob": "3637467a38f673f1f0882f500ffd7815bf152f6f"
     },
     {
-      "path": "decks/07-azula-tasha/v0.1.md",
-      "blob": "d94d7f5206a15c46fec0806b36bb22f733453f21"
+      "path": "decks/07-azula-tasha/v0.2.md",
+      "blob": "b38fced15f0127e3370d5b13896ddaaee0fe9d64"
     },
     {
       "path": "decks/08-quintorius-kayla/v0.2.md",
@@ -423,7 +423,7 @@
       "name": "Azula",
       "scores": [
         3,
-        3.5,
+        4,
         4,
         4,
         3,
@@ -444,14 +444,14 @@
         1
       ],
       "multiplayer": 0.15,
-      "note": "Vol de cartes, blink et contrôle; dépend des ressources adverses."
+      "note": "Vol de cartes, blink et contrôle; dépend des ressources adverses. v0.2 : sans Sol Ring, courbe allégée et pioche renforcée."
     },
     {
       "project": 7,
       "name": "Tasha",
       "scores": [
         2.5,
-        3.5,
+        4,
         4,
         4,
         3,
@@ -472,7 +472,7 @@
         1
       ],
       "multiplayer": 0.1,
-      "note": "Planeswalker, démons et sorts adverses; protection nécessaire."
+      "note": "Planeswalker, démons et sorts adverses; protection nécessaire. v0.2 : sans Sol Ring, courbe allégée et pioche renforcée."
     },
     {
       "project": 8,
