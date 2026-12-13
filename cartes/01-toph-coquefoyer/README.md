@@ -68,7 +68,7 @@
 | Toph, professeure obstinée | [v01](cartes/toph-prof-v01.svg) | [Aperçu](apercus/toph-prof-v01.png) |
 | Toph, la Fripouille aveugle | [v01](cartes/toph-bandit-v01.svg) | [Aperçu](apercus/toph-bandit-v01.png) |
 | Ascension du maître de la Terre | [v02](cartes/ascension-v02.svg) | [Aperçu](apercus/ascension-v02.png) |
-| Le Roi de la Terre | [v01](cartes/roi-v01.svg) | [Aperçu](apercus/roi-v01.png) |
+| Le Roi de la Terre | [v02](cartes/roi-v02.svg) | [Aperçu](apercus/roi-v02.png) |
 | Le Roc, paré au combat | [v02](cartes/roc-v02.svg) | [Aperçu](apercus/roc-v02.png) |
 | Traqueuse infatigable | [v01](cartes/traqueuse-v01.svg) | [Aperçu](apercus/traqueuse-v01.png) |
 | Exploration de Valakut | [v02](cartes/valakut-v02.svg) | [Aperçu](apercus/valakut-v02.png) |
@@ -120,7 +120,7 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Toph, professeure obstinée](apercus/toph-prof-v01.png)
 ![Toph, la Fripouille aveugle](apercus/toph-bandit-v01.png)
 ![Ascension du maître de la Terre](apercus/ascension-v02.png)
-![Le Roi de la Terre](apercus/roi-v01.png)
+![Le Roi de la Terre](apercus/roi-v02.png)
 ![Le Roc, paré au combat](apercus/roc-v02.png)
 ![Traqueuse infatigable](apercus/traqueuse-v01.png)
 ![Exploration de Valakut](apercus/valakut-v02.png)
