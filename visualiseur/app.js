@@ -162,11 +162,11 @@ function barres(entrees) {
   return entrees.map(([lib, coul, v]) => `<div><span>${esc(lib)}</span><i style="width:${(v / max) * 100}%;${coul ? `background:${coul}` : ''}"></i><b>${v}</b></div>`).join('');
 }
 
-function carteHtml(p, nom, n, nouveau) {
+function carteHtml(p, nom, n, nouveau, libelle = nomFr(nom)) {
   const src = image(p, nom);
-  return `<button class="carte" type="button" data-nom="${esc(nom)}" title="${esc(nomFr(nom))}">
-    <img loading="lazy" alt="${esc(nomFr(nom))}" ${src ? `src="${esc(src)}"` : ''} onload="this.dataset.ok=1">
-    <span class="nom">${esc(nomFr(nom))}</span>
+  return `<button class="carte" type="button" data-nom="${esc(nom)}" title="${esc(libelle)}">
+    <img loading="lazy" alt="${esc(libelle)}" ${src ? `src="${esc(src)}"` : ''} onload="this.dataset.ok=1">
+    <span class="nom">${esc(libelle)}</span>
     ${n > 1 ? `<span class="marque-q">×${n}</span>` : ''}
     ${p.proxies?.[nom] ? '<span class="marque-p">Proxy</span>' : ''}
     ${nouveau ? '<span class="marque-n">Nouveau</span>' : ''}</button>`;
@@ -195,6 +195,16 @@ function deck() {
   }
 
   const etiquetteCmd = c => nomFr(c.nom).split(',')[0];
+  // Carte propre à une configuration (Plaine ou Marais) : rangée avec les terrains de base.
+  // Si toutes les configurations partagent le même proxy, une seule carte « Plaine / Marais ».
+  const sections = v.sections.map(sec => ({ ...sec, cartes: [...sec.cartes] }));
+  if (cfg.ajouts.length) {
+    const base = /^(Plains|Island|Swamp|Mountain|Forest|Wastes)$/;
+    const cible = sections.find(sec => sec.cartes.some(c => base.test(c.nom))) || sections[0];
+    const tous = v.configurations.flatMap(c => c.ajouts);
+    const partage = tous.length > 1 && p.proxies && new Set(tous.map(n => p.proxies[n]?.[0])).size === 1 && p.proxies[tous[0]];
+    cfg.ajouts.forEach(nom => cible.cartes.push({ n: 1, nom, libelle: partage ? tous.map(nomFr).join(' / ') : nomFr(nom) }));
+  }
   $('#vue').innerHTML = `
   <div class="heros">
     <div class="commandants">
@@ -233,10 +243,8 @@ function deck() {
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
     <button id="copier" type="button">Copier la liste</button>
   </div>
-  ${v.sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
-    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom))).join('')}</div></section>`).join('')}
-  ${cfg.ajouts.length ? `<section><h2>Propre à ${esc(etiquetteCmd(cfg))} <small>${cfg.ajouts.length}</small></h2>
-    <div class="grille">${cfg.ajouts.map(n => carteHtml(p, n, 1, false)).join('')}</div></section>` : ''}`;
+  ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
+    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom), c.libelle)).join('')}</div></section>`).join('')}`;
   filtrer();
 }
 
