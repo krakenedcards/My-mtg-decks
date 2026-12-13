@@ -53,6 +53,10 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - Vérifier les règles et la légalité des cartes Mystery Booster Commander avec le groupe de jeu, ainsi que l'identité couleur de chaque configuration.
 - Les commandants alternatifs ne sont pas joués simultanément ; Yorion est un compagnon et non un commandant alternatif.
 
+## Visualiseur
+
+- [Visualiseur de decks](visualiseur/README.md) — cartes en images (françaises si possible), proxies, statistiques et comparaison des versions. Après une nouvelle liste : `python3 visualiseur/generer.py`.
+
 ## Matrice Commander
 
 - [Méthode et réexécution](simulation/README.md) — `node simulation/matrice.cjs` ; données versionnées et contrôle des SHA des listes.
