@@ -34,9 +34,15 @@ La variante cire rouge seule est active pour les deux commandants. [Kambal en co
 
 La v02 harmonise le cachet des statistiques avec la cire bordeaux des contrats. Archives v01 de [Kambal](apercus/kambal-cire-v01.png) et [Teysa](apercus/teysa-cire-v01.png).
 
-## Terrains actifs v02 — Les deux rives en gravure
+## Terrains archivés v02 — Les deux rives en gravure
 
 [Panorama](illustrations/terrains-v02.png) en noir et blanc. Seul le cachet du cartouche inférieur reprend la cire bordeaux des commandants. Les terrains v01 restent archivés.
 
 - À gauche, 10 Plaines · [SVG](cartes/plaine-04-v02.svg) · [Aperçu](apercus/plaine-04-v02.png)
 - À droite, 10 Marais · [SVG](cartes/marais-04-v02.svg) · [Aperçu](apercus/marais-04-v02.png)
+
+## Terrains actifs v03
+
+Soleil d’Orzhov en relief dans la cire bordeaux. Panorama v02 inchangé.
+
+10 [Plaines](apercus/plaine-04-v03.png) · [SVG](cartes/plaine-04-v03.svg) · 10 [Marais](apercus/marais-04-v03.png) · [SVG](cartes/marais-04-v03.svg)
