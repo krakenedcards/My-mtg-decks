@@ -15,3 +15,10 @@ Nouvelle proposition inspirée des silhouettes célestes de [Archmage’s Charm,
 
 - Zimone · [SVG](cartes/zimone-v02.svg) · [Aperçu](apercus/zimone-v02.png)
 - Tolabow · [SVG](cartes/tolabow-v02.svg) · [Aperçu](apercus/tolabow-v02.png)
+
+## v03 — Constellation, lignes continues
+
+[Panorama](illustrations/constellation-v03.png) avec Zimone à gauche et Tolabow à droite. Cadre sans pointillés, filets continus et étoiles aux extrémités. La pose de [DSK 241](https://scryfall.com/card/dsk/241/zimone-all-questioning) sert de référence visuelle uniquement. La carte jouée reste Zimone, Infinite Analyst. [Pose de la loutre](https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524).jpg).
+
+- Zimone · [SVG](cartes/zimone-v03.svg) · [Aperçu](apercus/zimone-v03.png)
+- Tolabow · [SVG](cartes/tolabow-v03.svg) · [Aperçu](apercus/tolabow-v03.png)
