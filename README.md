@@ -33,7 +33,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026 ; Nils remplace Lae'zel comme commandant alternatif du projet mono-blanc le 10 décembre 2026. Les listes et la légalité des configurations restent à valider.
 
 - 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
-- [Toph / Coquefoyer : v0.8](decks/01-toph-coquefoyer/v0.8.md) — Avenger of Zendikar remplace Goblin Bombardment et Garruk's Uprising remplace Walking Atlas dans les deux configurations. [Historique v0.7](decks/01-toph-coquefoyer/v0.7.md).
+- [Toph / Coquefoyer : v0.9](decks/01-toph-coquefoyer/v0.9.md) — Lumra, Bellow of the Woods remplace Splendid Reclamation dans les deux configurations. [Historique v0.8](decks/01-toph-coquefoyer/v0.8.md).
 - [Saheeli / Rashmi : v0.2](decks/02-saheeli-rashmi/v0.2.md) — 13 échanges approuvés, 37 terrains, énergie, petits artefacts, jetons, protection et récursivité renforcées ; Sol Ring conservé (exception artefacts). [v0.1](decks/02-saheeli-rashmi/v0.1.md) conservée.
 - [Black Panther / The Everforger : v0.3](decks/03-black-panther-everforger/v0.3.md) — 6 échanges : Ugin, the Ineffable, The Mightstone and Weakstone, Mind's Eye, Sword of Fire and Ice, Staff of Nin et Karn, Scion of Urza ; 36 terrains, pioche et gestion renforcées. [v0.2](decks/03-black-panther-everforger/v0.2.md) et [v0.1](decks/03-black-panther-everforger/v0.1.md) conservées.
 - [Kambal / Teysa : v0.1](decks/04-kambal-teysa/v0.1.md) — jetons, extorsion, indices et sacrifices.

@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "sources": [
     {
-      "path": "decks/01-toph-coquefoyer/v0.8.md",
-      "blob": "347af9ddff6909cab48ddee6eb27210fea3599ac"
+      "path": "decks/01-toph-coquefoyer/v0.9.md",
+      "blob": "e6d7cbb4afb62ab6cdec6a157d65b8154a0cc871"
     },
     {
       "path": "decks/02-saheeli-rashmi/v0.2.md",
@@ -108,7 +108,7 @@
         1
       ],
       "multiplayer": 0.1,
-      "note": "50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins."
+      "note": "50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. Lumra remplace Splendid Reclamation : même retour des terrains, plus un corps."
     },
     {
       "project": 1,
@@ -136,7 +136,7 @@
         1
       ],
       "multiplayer": 0.2,
-      "note": "Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins."
+      "note": "Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. Lumra remplace Splendid Reclamation : même retour des terrains, plus un corps."
     },
     {
       "project": 2,

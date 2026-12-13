@@ -2334,7 +2334,7 @@
      "titre": "Toph / Coquefoyer — v0.8 (changements validés)",
      "intro": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Deux échanges validés le 13 décembre 2026.",
      "proposition": false,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "Toph, the First Metalbender",
@@ -2714,12 +2714,400 @@
       }
      ],
      "presentation": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Deux échanges validés le 13 décembre 2026.\n## Changements depuis la v0.7\n\n| Sortie | Entrée |\n| --- | --- |\n| Goblin Bombardment | [Avenger of Zendikar](https://scryfall.com/search?q=%21%22Avenger+of+Zendikar%22) |\n| Walking Atlas | [Garruk's Uprising](https://scryfall.com/search?q=%21%22Garruk%27s+Uprising%22) |\n\n- Goblin Bombardment faisait doublon avec Zuran Orb pour sacrifier les terrains animés. L'Orbe est incolore, sacrifie aussi les terrains non animés et déclenche la perte de vie de Hearthhull à 8+. La maîtrise de la terre fait déjà revenir les terrains morts ou exilés, et les grosses créatures du deck (4/4, 5/3, 3/3) valent plus qu'une blessure. Avenger of Zendikar ({5}{G}{G}) crée une Plante 0/1 par terrain et les fait grandir à chaque toucheterre : finisseur adapté aux retours de terrains, aux fetchs et aux Tentacules du Kraken.\n- Walking Atlas faisait doublon avec Sakura-Tribe Scout et Budoka Gardener (mettre un terrain de la main), plus cher et sans valeur de corps. Garruk's Uprising ({2}{G}) donne le piétinement à toutes les créatures et pioche à chaque créature de force 4 ou plus qui arrive (Bêtes, Élémentaux de Titania, Ours du Roi de la Terre, Avenger, Multani). Les terrains animés par la maîtrise de la terre n'« arrivent » pas et ne font pas piocher.\n- Les deux entrées sont monovertes, légales dans les deux configurations et absentes de la liste des Game Changers de décembre 2026 (https://commanderfox.com/game-changers).\n- Conséquences : plus aucun moyen de sacrifier une créature non-terrain à vitesse instantanée ; Zuran Orb reste le seul sacrifice gratuit de terrain. Accélération ramenée de 17 à 16 cartes, pioche renforcée. Courbe plus lourde en haut (Avenger, Kraken, Multani, Baloths). À tester."
+    },
+    {
+     "version": "v0.9",
+     "chemin": "decks/01-toph-coquefoyer/v0.9.md",
+     "dossier": "01-toph-coquefoyer",
+     "titre": "Toph / Coquefoyer — v0.9 (changement validé)",
+     "intro": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Un échange validé le 13 décembre 2026 : Lumra, Bellow of the Woods remplace Splendid Reclamation.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Toph, the First Metalbender",
+       "ajouts": [
+        "Plains"
+       ]
+      },
+      {
+       "nom": "Hearthhull, the Worldseed",
+       "ajouts": [
+        "Swamp"
+       ]
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains de base communs",
+       "cartes": [
+        {
+         "n": 20,
+         "nom": "Forest"
+        },
+        {
+         "n": 2,
+         "nom": "Mountain"
+        }
+       ]
+      },
+      {
+       "titre": "Fetchlands",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Wooded Foothills"
+        },
+        {
+         "n": 1,
+         "nom": "Windswept Heath"
+        },
+        {
+         "n": 1,
+         "nom": "Verdant Catacombs"
+        },
+        {
+         "n": 1,
+         "nom": "Misty Rainforest"
+        },
+        {
+         "n": 1,
+         "nom": "Prismatic Vista"
+        },
+        {
+         "n": 1,
+         "nom": "Fabled Passage"
+        },
+        {
+         "n": 1,
+         "nom": "Evolving Wilds"
+        },
+        {
+         "n": 1,
+         "nom": "Terramorphic Expanse"
+        },
+        {
+         "n": 1,
+         "nom": "Escape Tunnel"
+        },
+        {
+         "n": 1,
+         "nom": "Cabaretti Courtyard"
+        },
+        {
+         "n": 1,
+         "nom": "Riveteers Overlook"
+        },
+        {
+         "n": 1,
+         "nom": "Brokers Hideout"
+        },
+        {
+         "n": 1,
+         "nom": "Hobbit Hole"
+        },
+        {
+         "n": 1,
+         "nom": "Elven Passage"
+        },
+        {
+         "n": 1,
+         "nom": "Myriad Landscape"
+        },
+        {
+         "n": 1,
+         "nom": "Urza's Cave"
+        }
+       ]
+      },
+      {
+       "titre": "Terrains de pioche",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Horizon of Progress"
+        },
+        {
+         "n": 1,
+         "nom": "Cryptic Caves"
+        },
+        {
+         "n": 1,
+         "nom": "The Hunter Maze"
+        },
+        {
+         "n": 1,
+         "nom": "Omashu City"
+        }
+       ]
+      },
+      {
+       "titre": "Terrains actifs et utilitaires",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Yavimaya, Cradle of Growth"
+        },
+        {
+         "n": 1,
+         "nom": "Ba Sing Se"
+        },
+        {
+         "n": 1,
+         "nom": "Taiga"
+        },
+        {
+         "n": 1,
+         "nom": "Boseiju, Who Endures"
+        },
+        {
+         "n": 1,
+         "nom": "Zanarkand, Ancient Metropolis // Lasting Fayth"
+        },
+        {
+         "n": 1,
+         "nom": "Kazandu Mammoth // Kazandu Valley"
+        },
+        {
+         "n": 1,
+         "nom": "Bala Ged Recovery // Bala Ged Sanctuary"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération et poses de terrains",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Exploration"
+        },
+        {
+         "n": 1,
+         "nom": "Dryad of the Ilysian Grove"
+        },
+        {
+         "n": 1,
+         "nom": "Burgeoning"
+        },
+        {
+         "n": 1,
+         "nom": "Harrow"
+        },
+        {
+         "n": 1,
+         "nom": "Sakura-Tribe Elder"
+        },
+        {
+         "n": 1,
+         "nom": "Spelunking"
+        },
+        {
+         "n": 1,
+         "nom": "Simulacrum Shaper"
+        },
+        {
+         "n": 1,
+         "nom": "Solemn Simulacrum"
+        },
+        {
+         "n": 1,
+         "nom": "Studious First-Year"
+        },
+        {
+         "n": 1,
+         "nom": "Larval Scoutlander"
+        },
+        {
+         "n": 1,
+         "nom": "Budoka Gardener // Dokai, Weaver of Life"
+        },
+        {
+         "n": 1,
+         "nom": "Three Visits"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Lore"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Voyager, Lone Wanderer"
+        },
+        {
+         "n": 1,
+         "nom": "Exploration Broodship"
+        },
+        {
+         "n": 1,
+         "nom": "Sakura-Tribe Scout"
+        }
+       ]
+      },
+      {
+       "titre": "Maîtrise de la terre et attaque",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Toph, Earthbending Master"
+        },
+        {
+         "n": 1,
+         "nom": "Toph, Hardheaded Teacher"
+        },
+        {
+         "n": 1,
+         "nom": "Toph, the Blind Bandit"
+        },
+        {
+         "n": 1,
+         "nom": "Badgermole Cub"
+        },
+        {
+         "n": 1,
+         "nom": "Earthbender Ascension"
+        },
+        {
+         "n": 1,
+         "nom": "The Earth King"
+        },
+        {
+         "n": 1,
+         "nom": "The Boulder, Ready to Rumble"
+        }
+       ]
+      },
+      {
+       "titre": "Toucheterre et finisseurs",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Tireless Tracker"
+        },
+        {
+         "n": 1,
+         "nom": "Tannuk, Memorial Ensign"
+        },
+        {
+         "n": 1,
+         "nom": "Rampaging Baloths"
+        },
+        {
+         "n": 1,
+         "nom": "Valakut Exploration"
+        },
+        {
+         "n": 1,
+         "nom": "Multani, Yavimaya's Avatar"
+        },
+        {
+         "n": 1,
+         "nom": "Verdant Kraken"
+        },
+        {
+         "n": 1,
+         "nom": "Will Riker, First in the Field"
+        },
+        {
+         "n": 1,
+         "nom": "Awaken the Woods"
+        },
+        {
+         "n": 1,
+         "nom": "Avenger of Zendikar"
+        }
+       ]
+      },
+      {
+       "titre": "Récupération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Crucible of Worlds"
+        },
+        {
+         "n": 1,
+         "nom": "Icetill Explorer"
+        },
+        {
+         "n": 1,
+         "nom": "Ancient Greenwarden"
+        },
+        {
+         "n": 1,
+         "nom": "Life from the Loam"
+        },
+        {
+         "n": 1,
+         "nom": "Lumra, Bellow of the Woods"
+        }
+       ]
+      },
+      {
+       "titre": "Sacrifice et recherche",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Zuran Orb"
+        },
+        {
+         "n": 1,
+         "nom": "Scapeshift"
+        },
+        {
+         "n": 1,
+         "nom": "Titania, Protector of Argoth"
+        }
+       ]
+      },
+      {
+       "titre": "Protection, interaction et valeur",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Amulet of Vigor"
+        },
+        {
+         "n": 1,
+         "nom": "Beast Within"
+        },
+        {
+         "n": 1,
+         "nom": "Chaos Warp"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Claim"
+        },
+        {
+         "n": 1,
+         "nom": "Heroic Intervention"
+        },
+        {
+         "n": 1,
+         "nom": "Blasphemous Act"
+        },
+        {
+         "n": 1,
+         "nom": "Nissa, Who Shakes the World"
+        },
+        {
+         "n": 1,
+         "nom": "Marwyn, the Preserver"
+        },
+        {
+         "n": 1,
+         "nom": "Garruk's Uprising"
+        }
+       ]
+      }
+     ],
+     "presentation": "48 terrains véritables + 2 cartes modales jouables comme terrains + 49 autres cartes + 1 commandant. Noyau commun de 98 cartes (49 terrains potentiels communs + 49 autres cartes). Configuration Naya : 1 Plains et 1 Toph, the First Metalbender ; configuration Jund : 1 Swamp et 1 Hearthhull, the Worldseed. Un échange validé le 13 décembre 2026 : Lumra, Bellow of the Woods remplace Splendid Reclamation.\n## Changements depuis la v0.8\n\n| Sortie | Entrée |\n| --- | --- |\n| Splendid Reclamation | [Lumra, Bellow of the Woods](https://scryfall.com/search?q=%21%22Lumra%2C+Bellow+of+the+Woods%22) |\n\n- Splendid Reclamation et Lumra font revenir tous les terrains du cimetière sur le champ de bataille. Lumra ({4}{G}{G}) meule d'abord quatre cartes, ce qui récupère souvent davantage de terrains, puis reste en jeu : vigilance, portée, force et endurance égales au nombre de terrains contrôlés.\n- Synergies : Garruk's Uprising fait piocher à son arrivée et lui donne le piétinement ; Titania et Avenger profitent des terrains revenus ; la meule alimente Life from the Loam (dragage), Icetill Explorer et Ancient Greenwarden.\n- Life from the Loam (moteur à 2 mana avec les 16 fetchlands, sort jouable tôt depuis la v0.5) et Zuran Orb (seul sacrifice gratuit de terrain, Titania, Hearthhull à 8+) sont conservés volontairement.\n- Lumra est monoverte, légale dans les deux configurations et absente de la liste des 53 Game Changers (dernier changement officiel le 9 février 2026).\n- Conséquences : courbe encore plus lourde en haut (Lumra rejoint Baloths, Multani, Greenwarden à 6 et Kraken, Avenger à 7) ; Lumra peut être retirée, mais son effet d'arrivée est déjà résolu. À tester.\n\n[Historique v0.8](v0.8.md)."
     }
    ],
    "nom": "Toph / Coquefoyer",
    "dossier": "01-toph-coquefoyer",
    "compagnon": null,
-   "actif": "v0.8",
+   "actif": "v0.9",
    "proxies": {
     "Toph, the First Metalbender": [
      "miniatures/toph-v03.webp"
@@ -13870,7 +14258,7 @@
      ]
     ],
     "rang": 19,
-    "version": "v0.8",
+    "version": "v0.9",
     "score": 3.67,
     "part": 19.3,
     "indiceDuel": 45.2
@@ -13907,7 +14295,7 @@
      ]
     ],
     "rang": 12,
-    "version": "v0.8",
+    "version": "v0.9",
     "score": 3.75,
     "part": 23.5,
     "indiceDuel": 48.7

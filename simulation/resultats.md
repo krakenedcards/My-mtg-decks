@@ -19,14 +19,14 @@ Chaque trio de projets adverses est équiprobable ; pour chaque projet, ses conf
 | 03 | Saheeli | v0.2 | 4.15 | 27.7 | 58.6 |
 | 04 | Rashmi | v0.2 | 3.98 | 26.5 | 56.0 |
 | 24 | Olinda | v0.2 | 3.60 | 26.3 | 49.2 |
-| 02 | Coquefoyer | v0.8 | 3.75 | 23.5 | 48.7 |
+| 02 | Coquefoyer | v0.9 | 3.75 | 23.5 | 48.7 |
 | 10 | Eriette | v0.2 | 3.55 | 22.2 | 45.2 |
 | 14 | Tasha | v0.2 | 3.52 | 21.9 | 46.7 |
 | 08 | Teysa | v0.1 | 3.65 | 21.6 | 45.7 |
 | 18 | Breena | v0.2 | 3.55 | 20.8 | 40.1 |
 | 22 | Worzel | v0.5 | 3.48 | 20.7 | 45.7 |
 | 09 | Killian | v0.2 | 3.48 | 20.4 | 40.8 |
-| 01 | Toph | v0.8 | 3.67 | 19.3 | 45.2 |
+| 01 | Toph | v0.9 | 3.67 | 19.3 | 45.2 |
 | 15 | Quintorius | v0.2 | 3.55 | 18.6 | 43.3 |
 | 06 | Everforger | v0.3 | 3.68 | 18.4 | 44.3 |
 | 23 | Nils | v0.5 | 3.30 | 18.0 | 39.2 |
@@ -100,8 +100,8 @@ Les deux autres projets sont tirés uniformément parmi les projets restants, le
 
 ## Légende et justification des profils
 
-- 01 **Toph** : 50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. ([liste](../decks/01-toph-coquefoyer/v0.8.md)).
-- 02 **Coquefoyer** : Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. ([liste](../decks/01-toph-coquefoyer/v0.8.md)).
+- 01 **Toph** : 50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. Lumra remplace Splendid Reclamation : même retour des terrains, plus un corps. ([liste](../decks/01-toph-coquefoyer/v0.9.md)).
+- 02 **Coquefoyer** : Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. Taiga économise des points de vie à couleurs constantes. Avenger of Zendikar et Garruk's Uprising remplacent Goblin Bombardment et Walking Atlas : pioche et finition un peu meilleures, un sacrifice instantané en moins. Lumra remplace Splendid Reclamation : même retour des terrains, plus un corps. ([liste](../decks/01-toph-coquefoyer/v0.9.md)).
 - 03 **Saheeli** : v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), énergie renouvelée, Gadgeteer et Foundry, gestion accrue, Safekeeping et Welder, Hedron Detonator ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5. ([liste](../decks/02-saheeli-rashmi/v0.2.md)).
 - 04 **Rashmi** : v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), Gadgeteer, Amulet et Detonator utiles sans commandant ; gestion accrue, Safekeeping et Welder ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5. ([liste](../decks/02-saheeli-rashmi/v0.2.md)).
 - 05 **T’Challa** : 15 accélérateurs/réducteurs, équipements et grosses machines. v0.3 : Ugin, Mightstone, Mind's Eye, Staff of Nin, Karn et Sword of Fire and Ice ; moteur et interaction +0,5. ([liste](../decks/03-black-panther-everforger/v0.3.md)).
