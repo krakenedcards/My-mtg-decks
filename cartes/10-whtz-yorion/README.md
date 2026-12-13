@@ -88,3 +88,10 @@ Quantités de la [v0.5](../../decks/10-whtz-yorion/v0.5.md). [Panorama](illustra
 
 - 23 × Plaine · [SVG](cartes/plaine-10-v04.svg) · [Aperçu](apercus/plaine-10-v04.png)
 - 22 × Île · [SVG](cartes/ile-10-v04.svg) · [Aperçu](apercus/ile-10-v04.png)
+
+## v10 — Types intégrés au livre
+
+La couverture et les feuillets suivent la même courbe en haut de page. Le type en encre bleue est séparé des capacités par un filet brun. Illustration et règles inchangées.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v10.svg) · [Aperçu](apercus/whtz-v10.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v10.svg) · [Aperçu](apercus/yorion-v10.png)
