@@ -14,3 +14,10 @@ Décision de David (13/12/2026) : tous les personnages du deck sont représenté
 - Nils, Discipline Enforcer — [SVG](cartes/nils-v01.svg) · [Aperçu](apercus/nils-v01.png). Texte français Scryfall.
 
 Les SVG de 63 × 88 mm chargent le panorama par chemin relatif. Conserver les deux dossiers ensemble.
+
+## v02 — Ivoire et or antique
+
+Le cadre mono-blanc associe cartouches nacrés, lettres brun foncé et motifs de crinière dorés. Les écussons reprennent cette palette. Le panorama et les textes de la v01 restent identiques.
+
+- Worzel, the Protector — [SVG](cartes/worzel-v02.svg) · [Aperçu](apercus/worzel-v02.png)
+- Nils, Discipline Enforcer — [SVG](cartes/nils-v02.svg) · [Aperçu](apercus/nils-v02.png)
