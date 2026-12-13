@@ -35,4 +35,4 @@ Decks modifiés sur place : 01A/01B en v0.9, 03A/03B en v0.3, 07A/07B en v0.2. C
 
 ## Mise à jour par MCP du 13 décembre 2026 (Whtz)
 
-10A mis à jour sur place de v0.3 à v0.5 (thème Avatar) : 15 lignes retirées (2 Island, 1 Plains et 13 cartes) et 16 cartes ajoutées, puis renommé « 10A - Whtz - v0.5 ». Après relecture : Whtz seul en zone de commandement, 199 cartes en mainboard, Yorion seul en Sideboard. Noms et quantités identiques à GitHub (Foilwick écrit les deux faces d'Aang, Swift Savior // Aang and La, Ocean's Fury). Le doublon 6b1d288f… (v0.2, statut unknown) n'a pas été touché.
+10A mis à jour sur place de v0.3 à v0.5 (thème Avatar) : 15 lignes retirées (2 Island, 1 Plains et 13 cartes) et 16 cartes ajoutées, puis renommé « 10A - Whtz - v0.5 ». Après relecture : Whtz seul en zone de commandement, 199 cartes en mainboard, Yorion seul en Sideboard. Noms et quantités identiques à GitHub (Foilwick écrit les deux faces d'Aang, Swift Savior // Aang and La, Ocean's Fury).
