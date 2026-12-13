@@ -8,3 +8,10 @@ Cadre commun de 63 × 88 mm avec cartouches indigo, fuchsia et turquoise, filets
 |---|---|---|---|
 | Saheeli, Radiant Creator | [PNG](illustrations/saheeli-v01.png) | [SVG](cartes/saheeli-v01.svg) | [PNG](apercus/saheeli-v01.png) |
 | Rashmi and Ragavan | [PNG](illustrations/rashmi-v01.png) | [SVG](cartes/rashmi-v01.svg) | [PNG](apercus/rashmi-v01.png) |
+
+## v02 — Cadre sans rosaces
+
+Conserver les filets dorés et les illustrations v01. Utiliser le cadre sans rosaces pour les prochaines cartes.
+
+- Saheeli · [SVG](cartes/saheeli-v02.svg) · [Aperçu](apercus/saheeli-v02.png)
+- Rashmi et Ragavan · [SVG](cartes/rashmi-v02.svg) · [Aperçu](apercus/rashmi-v02.png)
