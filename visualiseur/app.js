@@ -195,10 +195,10 @@ function accueil() {
 }
 
 function forgeHtml(cle) {
-  const e = forge?.resume?.[cle]?.forge?.exploration;
+  const f = forge?.resume?.[cle]?.forge, e = f?.actuel ?? f?.exploration;
   if (!e) return '';
   const ligne = (lib, r) => r?.parties ? `<div><b>${r.victoires}<small>/${r.parties}</small></b><span>${lib} (${Math.round(100 * r.victoires / r.parties)} %)</span></div>` : '';
-  return `<p class="discret">Parties Forge (IA), victoires sur parties retenues${e.ancienne ? `, jouées avec la ${esc(e.version)} : la liste a changé depuis` : ''}</p>
+  return `<p class="discret">Parties Forge (IA)${e.titre ? ` · ${esc(e.titre)}` : ''}, victoires sur parties retenues${e.ancienne ? `, jouées avec la ${esc(e.version)} : la liste a changé depuis` : ''}</p>
     <div class="chiffres">${ligne('en duel', e.duel)}${ligne('à quatre', e.quatre)}</div>`;
 }
 
