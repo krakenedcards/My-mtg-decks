@@ -123,3 +123,10 @@ Le bord supérieur des feuillets remonte à droite comme le bas de la page. Le f
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v14.svg) · [Aperçu](apercus/whtz-v14.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v14.svg) · [Aperçu](apercus/yorion-v14.png)
+
+## v15 — Livre ouvert
+
+La couverture suit la courbe du dos. Les feuillets s’évasent vers le bas et le marque-page rouge apparaît entre les pages de droite. Le pli central reste discret sous les règles.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v15.svg) · [Aperçu](apercus/whtz-v15.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v15.svg) · [Aperçu](apercus/yorion-v15.png)
