@@ -95,3 +95,10 @@ La couverture et les feuillets suivent la même courbe en haut de page. Le type 
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v10.svg) · [Aperçu](apercus/whtz-v10.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v10.svg) · [Aperçu](apercus/yorion-v10.png)
+
+## v11 — Pagination
+
+La force et l’endurance figurent au pied de la page droite, entre deux filets dorés. Le texte de Yorion remonte légèrement pour dégager cette marge. Les illustrations et les valeurs restent inchangées.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v11.svg) · [Aperçu](apercus/whtz-v11.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v11.svg) · [Aperçu](apercus/yorion-v11.png)
