@@ -9,6 +9,7 @@ const TYPES = [['Creature', 'Créatures'], ['Instant', 'Éphémères'], ['Sorcer
   ['Enchantment', 'Enchantements'], ['Planeswalker', 'Planeswalkers'], ['Battle', 'Batailles'], ['Land', 'Terrains']];
 
 const $ = s => document.querySelector(s);
+const DEPOT = 'https://github.com/krakenedcards/My-mtg-decks';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
@@ -93,6 +94,50 @@ async function charger(noms, progression) {
     lot.forEach(c => { c.frCherche = true; });
   }
   sauver();
+}
+
+// ---------- Markdown simple (texte échappé) ----------
+function enLigne(t, dossier) {
+  return esc(t)
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, txt, url) => {
+      const lien = /^https?:/.test(url) ? url : `${DEPOT}/blob/main/${dossier}/${url}`;
+      return `<a href="${lien}" target="_blank" rel="noopener">${txt}</a>`;
+    })
+    .replace(/(^|[\s(])(https?:\/\/[^\s<);]+)/g, '$1<a href="$2" target="_blank" rel="noopener">$2</a>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>');
+}
+function markdown(md, chemin) {
+  const dossier = chemin.split('/').slice(0, -1).join('/');
+  const lignes = md.split('\n'), html = [];
+  let liste = null, code = null, table = null;
+  const fermer = () => {
+    if (liste) { html.push(`<ul>${liste.join('')}</ul>`); liste = null; }
+    if (table) { html.push(`<div class="scroll"><table>${table.join('')}</table></div>`); table = null; }
+  };
+  for (const l of lignes) {
+    if (code) {
+      if (l.startsWith('```')) { html.push(`<ul class="code">${code.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`); code = null; }
+      else if (l.trim()) code.push(l);
+      continue;
+    }
+    if (l.startsWith('```')) { fermer(); code = []; continue; }
+    if (/^\|/.test(l)) {
+      if (/^\|[\s:|-]+\|$/.test(l.trim())) continue;
+      const cellules = l.trim().replace(/^\||\|$/g, '').split('|').map(c => enLigne(c.trim(), dossier));
+      const tag = table ? 'td' : 'th';
+      if (!table) { if (liste) fermer(); table = []; }
+      table.push(`<tr>${cellules.map(c => `<${tag}>${c}</${tag}>`).join('')}</tr>`);
+      continue;
+    }
+    if (/^\s*[-*] /.test(l)) { if (table) fermer(); (liste ||= []).push(`<li>${enLigne(l.replace(/^\s*[-*] /, ''), dossier)}</li>`); continue; }
+    fermer();
+    const h = l.match(/^(#{2,4}) (.*)/);
+    if (h) html.push(`<h${h[1].length + 1}>${enLigne(h[2], dossier)}</h${h[1].length + 1}>`);
+    else if (l.trim()) html.push(`<p>${enLigne(l, dossier)}</p>`);
+  }
+  fermer();
+  return html.join('\n');
 }
 
 // ---------- Données de deck ----------
@@ -207,10 +252,6 @@ function deck() {
   }
   $('#vue').innerHTML = `
   <div class="heros">
-    <div class="commandants">
-      <button class="carte" type="button" data-nom="${esc(cfg.nom)}"><img alt="${esc(nomFr(cfg.nom))}" src="${esc(image(p, cfg.nom))}" onload="this.dataset.ok=1"><span class="nom">${esc(nomFr(cfg.nom))}</span></button>
-      ${p.compagnon ? `<div class="compagnon"><button class="carte" type="button" data-nom="${esc(p.compagnon)}"><img alt="" src="${esc(image(p, p.compagnon))}"></button><span>Compagnon : ${esc(nomFr(p.compagnon))}</span></div>` : ''}
-    </div>
     <div>
       <h1>${esc(p.nom)}</h1>
       ${v.configurations.length > 1 ? `<div class="puces" role="group" aria-label="Commandant">${v.configurations.map((c, i) =>
@@ -223,13 +264,16 @@ function deck() {
           <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
             `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
       </div>
-      <p class="intro">${esc(v.intro)}</p>
-      <p class="discret"><a href="https://github.com/krakenedcards/My-mtg-decks/blob/main/${esc(v.chemin)}" target="_blank" rel="noopener">Ouvrir la liste ${esc(v.version)} sur GitHub</a></p>
     </div>
   </div>
   <div class="onglets" role="tablist" aria-label="Affichage">
     <button type="button" role="tab" data-onglet="cartes" aria-selected="${etat.onglet === 'cartes'}">Cartes</button>
     <button type="button" role="tab" data-onglet="stats" aria-selected="${etat.onglet === 'stats'}">Statistiques</button>
+    <button type="button" role="tab" data-onglet="presentation" aria-selected="${etat.onglet === 'presentation'}">Présentation</button>
+  </div>
+  <div id="panneau-presentation" role="tabpanel" class="texte" ${etat.onglet === 'presentation' ? '' : 'hidden'}>
+    ${markdown(v.presentation || v.intro, v.chemin)}
+    <p><a href="${DEPOT}/blob/main/${esc(v.chemin)}" target="_blank" rel="noopener">Ouvrir la liste ${esc(v.version)} sur GitHub</a></p>
   </div>
   <div id="panneau-stats" role="tabpanel" ${etat.onglet === 'stats' ? '' : 'hidden'}>
       <div class="chiffres">
@@ -253,6 +297,8 @@ function deck() {
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
     <button id="copier" type="button">Copier la liste</button>
   </div>
+  <section><h2>Commandant${p.compagnon ? ' et compagnon' : ''} <small>${p.compagnon ? 2 : 1}</small></h2>
+    <div class="grille">${carteHtml(p, cfg.nom, 1, false)}${p.compagnon ? carteHtml(p, p.compagnon, 1, false) : ''}</div></section>
   ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
     <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom), c.libelle)).join('')}</div></section>`).join('')}
   </div>`;
@@ -308,6 +354,7 @@ $('#vue').addEventListener('click', async e => {
     for (const b of document.querySelectorAll('[data-onglet]')) b.setAttribute('aria-selected', b === t);
     $('#panneau-cartes').hidden = etat.onglet !== 'cartes';
     $('#panneau-stats').hidden = etat.onglet !== 'stats';
+    $('#panneau-presentation').hidden = etat.onglet !== 'presentation';
   } else if (t.dataset.config) { etat.config = +t.dataset.config; deck(); }
   else if (t.dataset.nom) ouvrir(t.dataset.nom);
 });
