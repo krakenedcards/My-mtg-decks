@@ -4155,7 +4155,7 @@
      "titre": "Black Panther / The Everforger — v0.2",
      "intro": "100 cartes dont 1 commandant et 99 cartes communes. Commandant principal : T'Challa, the Black Panther. Alternative : The Everforger (remplacer uniquement le commandant). 38 terrains, 15 cartes d'accélération et de réduction dans la rubrique dédiée, 8 équipements dans la rubrique dédiée. Zéro Game Changer identifié par comparaison avec la liste consultée le 11 décembre 2026. Bracket cible 3 pour les deux configurations, à tester. Sol Ring, Worn Powerstone et Thran Dynamo conservés comme exception thématique artefacts. Pas de tuteur générique. Liste approuvée, non testée en partie ni dans Moxfield.",
      "proposition": false,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "T'Challa, the Black Panther",
@@ -4498,12 +4498,371 @@
        ]
       }
      ]
+    },
+    {
+     "version": "v0.3",
+     "chemin": "decks/03-black-panther-everforger/v0.3.md",
+     "dossier": "03-black-panther-everforger",
+     "titre": "Black Panther / The Everforger — v0.3",
+     "intro": "100 cartes dont 1 commandant et 99 cartes communes. Commandant principal : T'Challa, the Black Panther. Alternative : The Everforger (remplacer uniquement le commandant). 36 terrains, 15 cartes d'accélération et de réduction, 9 équipements. Zéro Game Changer identifié par comparaison avec la liste de 53 cartes consultée le 13 décembre 2026. Bracket cible 3 pour les deux configurations, à tester. Sol Ring, Worn Powerstone et Thran Dynamo conservés comme exception thématique artefacts. Pas de tuteur générique. Liste approuvée, non testée en partie.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "T'Challa, the Black Panther",
+       "ajouts": []
+      },
+      {
+       "nom": "The Everforger",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 12,
+         "nom": "Forest"
+        },
+        {
+         "n": 12,
+         "nom": "Plains"
+        },
+        {
+         "n": 1,
+         "nom": "Darksteel Citadel"
+        },
+        {
+         "n": 1,
+         "nom": "Treasure Vault"
+        },
+        {
+         "n": 1,
+         "nom": "Power Depot"
+        },
+        {
+         "n": 1,
+         "nom": "Buried Ruin"
+        },
+        {
+         "n": 1,
+         "nom": "Prismatic Vista"
+        },
+        {
+         "n": 1,
+         "nom": "War Room"
+        },
+        {
+         "n": 1,
+         "nom": "Spire of Industry"
+        },
+        {
+         "n": 1,
+         "nom": "Rogue's Passage"
+        },
+        {
+         "n": 1,
+         "nom": "The Mycosynth Gardens"
+        },
+        {
+         "n": 1,
+         "nom": "Blast Zone"
+        },
+        {
+         "n": 1,
+         "nom": "Scavenger Grounds"
+        },
+        {
+         "n": 1,
+         "nom": "Ash Barrens"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération et réduction",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Sol Ring"
+        },
+        {
+         "n": 1,
+         "nom": "Mind Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Thought Vessel"
+        },
+        {
+         "n": 1,
+         "nom": "Worn Powerstone"
+        },
+        {
+         "n": 1,
+         "nom": "Thran Dynamo"
+        },
+        {
+         "n": 1,
+         "nom": "Hedron Archive"
+        },
+        {
+         "n": 1,
+         "nom": "Coldsteel Heart"
+        },
+        {
+         "n": 1,
+         "nom": "Palladium Myr"
+        },
+        {
+         "n": 1,
+         "nom": "Ornithopter of Paradise"
+        },
+        {
+         "n": 1,
+         "nom": "Solemn Simulacrum"
+        },
+        {
+         "n": 1,
+         "nom": "Jhoira's Familiar"
+        },
+        {
+         "n": 1,
+         "nom": "Shuri's Fabricator"
+        },
+        {
+         "n": 1,
+         "nom": "Wayfarer's Bauble"
+        },
+        {
+         "n": 1,
+         "nom": "Foundry Inspector"
+        },
+        {
+         "n": 1,
+         "nom": "The Mightstone and Weakstone"
+        }
+       ]
+      },
+      {
+       "titre": "Équipements",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Shadowspear"
+        },
+        {
+         "n": 1,
+         "nom": "Swiftfoot Boots"
+        },
+        {
+         "n": 1,
+         "nom": "Sword of the Animist"
+        },
+        {
+         "n": 1,
+         "nom": "Nettlecyst"
+        },
+        {
+         "n": 1,
+         "nom": "Batterskull"
+        },
+        {
+         "n": 1,
+         "nom": "Behemoth Sledge"
+        },
+        {
+         "n": 1,
+         "nom": "Vibranium Strike Gauntlets"
+        },
+        {
+         "n": 1,
+         "nom": "Panther Habit"
+        },
+        {
+         "n": 1,
+         "nom": "Sword of Fire and Ice"
+        }
+       ]
+      },
+      {
+       "titre": "Créatures-artefacts et flash",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Liberator, Urza's Battlethopter"
+        },
+        {
+         "n": 1,
+         "nom": "Sojourner's Companion"
+        },
+        {
+         "n": 1,
+         "nom": "Metalwork Colossus"
+        },
+        {
+         "n": 1,
+         "nom": "Wurmcoil Engine"
+        },
+        {
+         "n": 1,
+         "nom": "Bronze Guardian"
+        },
+        {
+         "n": 1,
+         "nom": "Steel Hellkite"
+        },
+        {
+         "n": 1,
+         "nom": "Myr Battlesphere"
+        },
+        {
+         "n": 1,
+         "nom": "Ancient Stone Idol"
+        },
+        {
+         "n": 1,
+         "nom": "Cityscape Leveler"
+        },
+        {
+         "n": 1,
+         "nom": "Meteor Golem"
+        },
+        {
+         "n": 1,
+         "nom": "Duplicant"
+        },
+        {
+         "n": 1,
+         "nom": "Cataclysmic Gearhulk"
+        },
+        {
+         "n": 1,
+         "nom": "Verdurous Gearhulk"
+        },
+        {
+         "n": 1,
+         "nom": "Steel Seraph"
+        },
+        {
+         "n": 1,
+         "nom": "Steel Overseer"
+        },
+        {
+         "n": 1,
+         "nom": "Crystalline Crawler"
+        },
+        {
+         "n": 1,
+         "nom": "Walking Ballista"
+        },
+        {
+         "n": 1,
+         "nom": "Stonecoil Serpent"
+        },
+        {
+         "n": 1,
+         "nom": "Arcbound Reclaimer"
+        },
+        {
+         "n": 1,
+         "nom": "Shimmer Myr"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche et récupération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Mystic Forge"
+        },
+        {
+         "n": 1,
+         "nom": "Skyscanner"
+        },
+        {
+         "n": 1,
+         "nom": "Endless Atlas"
+        },
+        {
+         "n": 1,
+         "nom": "Mazemind Tome"
+        },
+        {
+         "n": 1,
+         "nom": "Canoptek Spyder"
+        },
+        {
+         "n": 1,
+         "nom": "Trading Post"
+        },
+        {
+         "n": 1,
+         "nom": "Scrap Trawler"
+        },
+        {
+         "n": 1,
+         "nom": "Mind's Eye"
+        },
+        {
+         "n": 1,
+         "nom": "Staff of Nin"
+        }
+       ]
+      },
+      {
+       "titre": "Gestion et copies",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Spine of Ish Sah"
+        },
+        {
+         "n": 1,
+         "nom": "Scour from Existence"
+        },
+        {
+         "n": 1,
+         "nom": "All Is Dust"
+        },
+        {
+         "n": 1,
+         "nom": "Soul-Guide Lantern"
+        },
+        {
+         "n": 1,
+         "nom": "Brittle Effigy"
+        },
+        {
+         "n": 1,
+         "nom": "Mirrorworks"
+        },
+        {
+         "n": 1,
+         "nom": "Sculpting Steel"
+        },
+        {
+         "n": 1,
+         "nom": "Unwinding Clock"
+        },
+        {
+         "n": 1,
+         "nom": "Ugin, the Ineffable"
+        },
+        {
+         "n": 1,
+         "nom": "Karn, Scion of Urza"
+        }
+       ]
+      }
+     ]
     }
    ],
    "nom": "Black Panther / The Everforger",
    "dossier": "03-black-panther-everforger",
    "compagnon": null,
-   "actif": "v0.2",
+   "actif": "v0.3",
    "proxies": {
     "T'Challa, the Black Panther": [
      "miniatures/tchalla-v01.webp"

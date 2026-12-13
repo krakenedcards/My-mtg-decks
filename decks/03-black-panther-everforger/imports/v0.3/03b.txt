@@ -1,0 +1,78 @@
+1 The Everforger
+1 All Is Dust
+1 Ancient Stone Idol
+1 Arcbound Reclaimer
+1 Ash Barrens
+1 Batterskull
+1 Behemoth Sledge
+1 Blast Zone
+1 Brittle Effigy
+1 Bronze Guardian
+1 Buried Ruin
+1 Canoptek Spyder
+1 Cataclysmic Gearhulk
+1 Cityscape Leveler
+1 Coldsteel Heart
+1 Crystalline Crawler
+1 Darksteel Citadel
+1 Duplicant
+1 Endless Atlas
+12 Forest
+1 Foundry Inspector
+1 Hedron Archive
+1 Jhoira's Familiar
+1 Karn, Scion of Urza
+1 Liberator, Urza's Battlethopter
+1 Mazemind Tome
+1 Metalwork Colossus
+1 Meteor Golem
+1 Mind Stone
+1 Mind's Eye
+1 Mirrorworks
+1 Myr Battlesphere
+1 Mystic Forge
+1 Nettlecyst
+1 Ornithopter of Paradise
+1 Palladium Myr
+1 Panther Habit
+12 Plains
+1 Power Depot
+1 Prismatic Vista
+1 Rogue's Passage
+1 Scavenger Grounds
+1 Scour from Existence
+1 Scrap Trawler
+1 Sculpting Steel
+1 Shadowspear
+1 Shimmer Myr
+1 Shuri's Fabricator
+1 Skyscanner
+1 Sojourner's Companion
+1 Sol Ring
+1 Solemn Simulacrum
+1 Soul-Guide Lantern
+1 Spine of Ish Sah
+1 Spire of Industry
+1 Staff of Nin
+1 Steel Hellkite
+1 Steel Overseer
+1 Steel Seraph
+1 Stonecoil Serpent
+1 Swiftfoot Boots
+1 Sword of Fire and Ice
+1 Sword of the Animist
+1 The Mightstone and Weakstone
+1 The Mycosynth Gardens
+1 Thought Vessel
+1 Thran Dynamo
+1 Trading Post
+1 Treasure Vault
+1 Ugin, the Ineffable
+1 Unwinding Clock
+1 Verdurous Gearhulk
+1 Vibranium Strike Gauntlets
+1 Walking Ballista
+1 War Room
+1 Wayfarer's Bauble
+1 Worn Powerstone
+1 Wurmcoil Engine
