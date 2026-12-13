@@ -88,10 +88,10 @@
     "project": "03-black-panther-everforger",
     "commander": "T'Challa, the Black Panther",
     "companion": null,
-    "path": "decks/03-black-panther-everforger/v0.2.md",
-    "version": "v0.2",
-    "sourceBlob": "c3cd7de5157fa466c5dbf86ed6d2c7ac0979d4c8",
-    "githubHash": "7678399d0cf812d1b8027d53051e4fbe2ba154e731c809ff6d552d335cfc9e52",
+    "path": "decks/03-black-panther-everforger/v0.3.md",
+    "version": "v0.3",
+    "sourceBlob": "593ee581ad858fd0934cb2a6a744727102ebd60d",
+    "githubHash": "700517c3099cf86615988aad835e915f67cc6ce24bd6ee305af6fedadd558df4",
     "proposal": false
   },
   {
@@ -107,10 +107,10 @@
     "project": "03-black-panther-everforger",
     "commander": "The Everforger",
     "companion": null,
-    "path": "decks/03-black-panther-everforger/v0.2.md",
-    "version": "v0.2",
-    "sourceBlob": "c3cd7de5157fa466c5dbf86ed6d2c7ac0979d4c8",
-    "githubHash": "bdb6df840da3a0269b75438f75c97c12ef7c7676d53feb7da8f59b6df0c3bf96",
+    "path": "decks/03-black-panther-everforger/v0.3.md",
+    "version": "v0.3",
+    "sourceBlob": "593ee581ad858fd0934cb2a6a744727102ebd60d",
+    "githubHash": "e8dd48c3757bbe0388d17f6bcfbfc9e4996d994cec16fe888e8468bd84d87376",
     "proposal": false
   },
   {
