@@ -109,3 +109,10 @@ Le marque-page rouge bordé d’or passe en bas à droite. Les chiffres ivoire a
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v12.svg) · [Aperçu](apercus/whtz-v12.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v12.svg) · [Aperçu](apercus/yorion-v12.png)
+
+## v13 — Marque-page entre les feuillets
+
+Le ruban passe sous les deux premiers feuillets de droite et ressort au-dessus des pages suivantes. La force et l’endurance restent visibles sur le ruban.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v13.svg) · [Aperçu](apercus/whtz-v13.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v13.svg) · [Aperçu](apercus/yorion-v13.png)
