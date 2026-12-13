@@ -123,3 +123,21 @@ dialog::backdrop { background: #000b; }
 .lien-haut { margin-left: 16px; font-size: 15px; font-weight: 600; }
 .fiche.export { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin: 0 auto; }
 .export h2 { margin-top: 0; }
+
+#export { max-width: min(1240px, 96vw); }
+.fiche.export { max-width: none; }
+.export > div > p { max-width: 75ch; }
+.case { display: flex; gap: 8px; align-items: center; margin: 8px 0; color: var(--ink); }
+.case input { width: 20px; height: 20px; }
+.apercu-export { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(46%, 180px), 1fr)); gap: 14px; margin: 12px 0; max-height: 60vh; overflow-y: auto; padding: 4px; }
+.apercu-export figure { margin: 0; }
+.apercu-export figure.verso { margin-left: -8px; }
+.apercu-export figure.verso .planche { outline: 2px dashed var(--cuivre); outline-offset: 2px; }
+.planche { position: relative; display: block; }
+.planche img { width: 100%; display: block; aspect-ratio: 822/1122; }
+/* Coupe (36 px sur 822 × 1122) et zone de sécurité (36 px de plus). */
+.planche::before, .planche::after { content: ''; position: absolute; pointer-events: none; }
+.planche::before { inset: 3.21% 4.38%; border: 1px solid #ff3b3b; }
+.planche::after { inset: 6.42% 8.76%; border: 1px dashed #3bc7ff; }
+.sans-reperes .planche::before, .sans-reperes .planche::after { display: none; }
+.apercu-export figcaption { font-size: 13px; line-height: 1.3; margin-top: 4px; color: var(--doux); }

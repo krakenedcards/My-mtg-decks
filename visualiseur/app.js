@@ -398,10 +398,39 @@ function ouvrirExport() {
   $('#export-titre').textContent = `Export impression · ${p.nom} ${v.version}`;
   $('#export-etat').textContent = '';
   $('#export-lien').hidden = true;
+  viderApercu();
   $('#export-lancer').disabled = false;
   $('#export').showModal();
 }
 $('#export-fermer').addEventListener('click', () => $('#export').close());
+let urlsApercu = [];
+function viderApercu() {
+  urlsApercu.forEach(u => URL.revokeObjectURL(u));
+  urlsApercu = [];
+  $('#export-apercu').replaceChildren();
+}
+$('#export-reperes').addEventListener('change', e => $('#export-apercu').classList.toggle('sans-reperes', !e.target.checked));
+function ajouterApercu({ blob, fichier, carte, n, face }) {
+  const url = URL.createObjectURL(blob);
+  urlsApercu.push(url);
+  const fig = document.createElement('figure');
+  fig.className = face === 'verso' ? 'verso' : '';
+  const cadre = document.createElement('a');
+  cadre.className = 'planche';
+  cadre.href = url;
+  cadre.target = '_blank';
+  cadre.rel = 'noopener';
+  const img = document.createElement('img');
+  img.src = url;
+  img.alt = carte;
+  img.loading = 'lazy';
+  cadre.append(img);
+  const legende = document.createElement('figcaption');
+  legende.textContent = `${n} × ${carte}${face ? ` (${face})` : ''}`;
+  legende.title = fichier;
+  fig.append(cadre, legende);
+  $('#export-apercu').append(fig);
+}
 $('#export-lancer').addEventListener('click', async () => {
   const { p, v, sections } = etat.impression;
   const cartes = [
@@ -412,11 +441,13 @@ $('#export-lancer').addEventListener('click', async () => {
   const bouton = $('#export-lancer'), etatEl = $('#export-etat');
   bouton.disabled = true;
   etatEl.textContent = 'Préparation…';
+  viderApercu();
   try {
     const r = await Impression.exporter({
       projet: p.dossier, version: v.version, cartes, impression: p.impression,
       format: $('#export-format').value, type: $('#export-type').value,
       progression: (n, total) => { etatEl.textContent = `Cartes rendues : ${n} / ${total}`; },
+      apercu: ajouterApercu,
     });
     const lien = $('#export-lien');
     if (lien.href) URL.revokeObjectURL(lien.href);
