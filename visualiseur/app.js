@@ -215,11 +215,14 @@ function deck() {
       <h1>${esc(p.nom)}</h1>
       ${v.configurations.length > 1 ? `<div class="puces" role="group" aria-label="Commandant">${v.configurations.map((c, i) =>
         `<button type="button" data-config="${i}" aria-pressed="${c === cfg}">${esc(etiquetteCmd(c))}${c.ajouts.length ? `<small>+ ${esc(c.ajouts.map(nomFr).join(', '))}</small>` : ''}</button>`).join('')}</div>` : ''}
-      <div class="puces" role="group" aria-label="Version">${p.versions.map(x =>
-        `<button type="button" data-version="${esc(x.version)}" aria-pressed="${x === v}">${esc(x.version)}${x.actif ? '<small>active</small>' : x.proposition ? '<small>proposition</small>' : ''}</button>`).join('')}</div>
-      <label>Comparer avec
-        <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
-          `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
+      <div class="selecteurs">
+        <label>Version
+          <select id="version">${p.versions.map(x =>
+            `<option value="${esc(x.version)}" ${x === v ? 'selected' : ''}>${esc(x.version)}${x.actif ? ' (active)' : x.proposition ? ' (proposition)' : ''}</option>`).join('')}</select></label>
+        <label>Comparer avec
+          <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
+            `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
+      </div>
       <p class="intro">${esc(v.intro)}</p>
       <div class="chiffres">
         <div><b>${total + 1}</b><span>cartes avec le commandant</span></div>
@@ -285,7 +288,7 @@ $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#f
 
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-nom],[data-config],[data-version],#copier');
+  const t = e.target.closest('[data-nom],[data-config],#copier');
   if (!t) return;
   if (t.id === 'copier') {
     const p = projet(), v = version(p, etat.version), cfg = v.configurations[etat.config] || v.configurations[0];
@@ -293,11 +296,11 @@ $('#vue').addEventListener('click', async e => {
     try { await navigator.clipboard.writeText(texte); t.textContent = 'Liste copiée'; } catch (err) { t.textContent = 'Copie refusée'; }
     setTimeout(() => { t.textContent = 'Copier la liste'; }, 2000);
   } else if (t.dataset.config) { etat.config = +t.dataset.config; deck(); }
-  else if (t.dataset.version) { etat.version = t.dataset.version; if (etat.comparer === etat.version) etat.comparer = ''; await afficher(); }
   else if (t.dataset.nom) ouvrir(t.dataset.nom);
 });
 $('#vue').addEventListener('change', async e => {
   if (e.target.id === 'comparer') { etat.comparer = e.target.value; await afficher(); }
+  if (e.target.id === 'version') { etat.version = e.target.value; if (etat.comparer === etat.version) etat.comparer = ''; await afficher(); }
 });
 $('#vue').addEventListener('input', e => {
   if (e.target.id === 'recherche') { etat.recherche = e.target.value; filtrer(); }
