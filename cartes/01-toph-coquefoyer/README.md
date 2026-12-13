@@ -85,7 +85,7 @@
 | Distorsion chaotique | [v01](cartes/distorsion-v01.svg) | [Aperçu](apercus/distorsion-v01.png) |
 | Revendication par la nature | [v01](cartes/revendication-v01.svg) | [Aperçu](apercus/revendication-v01.png) |
 | Acte blasphématoire | [v01](cartes/acte-v01.svg) | [Aperçu](apercus/acte-v01.png) |
-| Nissa, celle qui fait trembler le monde | [v01](cartes/nissa-v01.svg) | [Aperçu](apercus/nissa-v01.png) |
+| Nissa, celle qui fait trembler le monde | [v02](cartes/nissa-v02.svg) | [Aperçu](apercus/nissa-v02.png) |
 | Marwyn, la préservatrice | [v01](cartes/marwyn-v01.svg) | [Aperçu](apercus/marwyn-v01.png) |
 | Dokai, tisseur de vie | [v01](cartes/dokai-v01.svg) | [Aperçu](apercus/dokai-v01.png) |
 
@@ -137,7 +137,7 @@ Les planches chroniques contiennent trois scènes indépendantes, une par face S
 ![Distorsion chaotique](apercus/distorsion-v01.png)
 ![Revendication par la nature](apercus/revendication-v01.png)
 ![Acte blasphématoire](apercus/acte-v01.png)
-![Nissa, celle qui fait trembler le monde](apercus/nissa-v01.png)
+![Nissa, celle qui fait trembler le monde](apercus/nissa-v02.png)
 ![Marwyn, la préservatrice](apercus/marwyn-v01.png)
 ![Dokai, tisseur de vie](apercus/dokai-v01.png)
 
@@ -230,3 +230,7 @@ Ouvrir les SVG dans Inkscape avec Liberation Serif après téléchargement du do
 Conserver le mot-clé Station sans le rappel entre parenthèses. Placer les capacités sans seuil au-dessus du titre Station. Donner à chaque seuil un cartouche chiffré à gauche et séparer les blocs par un filet cuivre. Les capacités des seuils atteints se cumulent. Modèles dans le groupe SVG station de Coquefoyer v04 (2+, 8+) et de Voyager v03 et v04 (8+).
 
 Pour les futures cartes de la liste v0.5, prévoir 3+ et 8+ pour Exploration Broodship, et une capacité d’arrivée puis 7+ pour Larval Scoutlander.
+
+### Gabarit des planeswalkers
+
+Utiliser [Nissa v02](cartes/nissa-v02.svg) comme modèle. Séparer chaque capacité par un filet. Laisser les capacités sans coût sur toute la largeur. Centrer à gauche de chaque capacité de loyauté un écusson pointant vers le haut pour un gain, vers le bas pour une dépense, à bords droits pour zéro. Réserver le blason à double liseré en bas à droite à la loyauté initiale.
