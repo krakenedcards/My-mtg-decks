@@ -405,6 +405,7 @@ $('#export-fermer').addEventListener('click', () => $('#export').close());
 $('#export').addEventListener('close', () => { exportEtat.jeton++; });
 $('#export-format').addEventListener('change', lancerApercu);
 $('#export-type').addEventListener('change', lancerApercu);
+$('#export-securite').addEventListener('change', lancerApercu);
 let urlsApercu = [];
 function viderApercu() {
   urlsApercu.forEach(u => URL.revokeObjectURL(u));
@@ -457,7 +458,7 @@ async function lancerApercu() {
   try {
     const r = await Impression.rendre({
       projet: p.dossier, version: v.version, cartes, impression: p.impression,
-      format: $('#export-format').value, type: $('#export-type').value,
+      format: $('#export-format').value, type: $('#export-type').value, securite: $('#export-securite').checked,
       progression: (n, total) => { if (jeton === exportEtat.jeton) etatEl.textContent = `Aperçu : ${n} / ${total} cartes`; },
       apercu: x => { if (jeton === exportEtat.jeton) ajouterApercu(x); },
       annule: () => jeton !== exportEtat.jeton,

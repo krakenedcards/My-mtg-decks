@@ -52,15 +52,86 @@ window.Impression = (() => {
     img.src = src;
   });
 
+  // Ramène le cadre et le texte dans la zone de sécurité (3 mm à l'intérieur de la coupe).
+  // L'illustration de fond et les bandes qui touchent deux bords opposés restent à pleine taille ;
+  // le reste est réduit autour du centre, juste assez pour tenir dans la zone. Rien n'est réécrit dans le dépôt.
+  let policesDoc = null;
+  async function adapterCadre(texte) {
+    const NS = 'http://www.w3.org/2000/svg';
+    policesDoc ??= policesCss().then(async c => {
+      const st = document.createElement('style'); st.textContent = c; document.head.append(st);
+      await Promise.all(POLICES.map(([famille, poids, style]) => document.fonts.load(`${style} ${poids} 16px "${famille}"`)));
+    });
+    await policesDoc;
+    const hote = document.createElement('div');
+    hote.style.cssText = 'position:fixed;left:-10000px;top:0;visibility:hidden';
+    hote.innerHTML = texte;
+    const svg = hote.querySelector('svg');
+    if (!svg) return { texte, echelle: 1 };
+    document.body.append(hote);
+    try {
+      const vb = (svg.getAttribute('viewBox') || '').trim().split(/[\s,]+/).map(Number);
+      const [ox, oy, L, H] = vb.length === 4 ? vb : [0, 0, +svg.getAttribute('width') || 630, +svg.getAttribute('height') || 880];
+      if (vb.length !== 4) svg.setAttribute('viewBox', `0 0 ${L} ${H}`);
+      svg.setAttribute('width', L); svg.setAttribute('height', H); svg.setAttribute('preserveAspectRatio', 'none');
+      const marge = 36 / COUPE.l * L + 3, cx = ox + L / 2, cy = oy + H / 2;
+      const sr = svg.getBoundingClientRect(), kx = L / sr.width, ky = H / sr.height;
+      const FORMES = 'rect,path,text,circle,ellipse,polygon,polyline,line,use';
+      const boite = el => {
+        let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+        for (const e of [el, ...el.querySelectorAll('*')]) {
+          if (!e.matches(FORMES)) continue;
+          const r = e.getBoundingClientRect(); if (!r.width && !r.height) continue;
+          x0 = Math.min(x0, ox + (r.left - sr.left) * kx); y0 = Math.min(y0, oy + (r.top - sr.top) * ky);
+          x1 = Math.max(x1, ox + (r.right - sr.left) * kx); y1 = Math.max(y1, oy + (r.bottom - sr.top) * ky);
+        }
+        return x1 < x0 ? null : { x0, y0, x1, y1 };
+      };
+      const fond = (b, el) => b && el.localName !== 'text' && !el.querySelector('text') &&
+        ((b.x0 <= ox + 2 && b.x1 >= ox + L - 2) || (b.y0 <= oy + 2 && b.y1 >= oy + H - 2));
+      const enfants = [...svg.children];
+      const iFond = enfants.findIndex(k => k.localName !== 'defs' && (k.localName === 'image' || k.querySelector('image')));
+      const aReduire = [];
+      const visiter = el => {
+        if (['defs', 'style', 'title', 'desc', 'metadata', 'clipPath', 'mask', 'linearGradient', 'radialGradient', 'filter', 'pattern', 'symbol'].includes(el.localName)) return;
+        const b = boite(el);
+        if (!b) { if (el.localName !== 'image') aReduire.push(el); return; }
+        if (fond(b, el)) return;
+        if (el.localName === 'g' && !el.getAttribute('transform') && [...el.children].some(k => fond(boite(k), k))) { [...el.children].forEach(visiter); return; }
+        aReduire.push(el);
+      };
+      enfants.slice(iFond + 1).forEach(visiter);
+      let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+      for (const el of aReduire) {
+        const b = boite(el); if (!b) continue;
+        x0 = Math.min(x0, b.x0); y0 = Math.min(y0, b.y0); x1 = Math.max(x1, b.x1); y1 = Math.max(y1, b.y1);
+      }
+      const echelle = x1 < x0 ? 1 : Math.min(1,
+        (L / 2 - marge) / Math.max(cx - x0, x1 - cx, 1),
+        (H / 2 - marge) / Math.max(cy - y0, y1 - cy, 1));
+      if (echelle >= 0.999) return { texte, echelle: 1 };
+      for (const el of aReduire) {
+        const g = document.createElementNS(NS, 'g');
+        g.setAttribute('transform', `translate(${cx} ${cy}) scale(${echelle.toFixed(4)}) translate(${-cx} ${-cy})`);
+        el.replaceWith(g); g.append(el);
+      }
+      return { texte: new XMLSerializer().serializeToString(svg), echelle };
+    } finally { hote.remove(); }
+  }
+
   // Rend un assemblage SVG à la taille de coupe, images liées et polices intégrées.
-  async function rendreSvg(url) {
+  async function rendreSvg(url, { securite = false } = {}) {
     let texte = await (await fetch(url)).text();
     const base = new URL(url, location.href);
     const liens = [...new Set([...texte.matchAll(/(?:xlink:)?href="([^"#][^"]*)"/g)].map(m => m[1]))]
       .filter(l => !l.startsWith('data:'));
     for (const lien of liens) texte = texte.split(`"${lien}"`).join(`"${await dataUrl(new URL(lien, base).href)}"`);
+    if (securite) texte = (await adapterCadre(texte)).texte;
     texte = texte.replace(/<svg\b([^>]*)>/, (m, attrs) => {
-      const a = attrs.replace(/\s(width|height|preserveAspectRatio)="[^"]*"/g, '');
+      // Sans viewBox, le dessin ne suivrait pas le changement de taille : on le reconstruit.
+      const dim = n => (attrs.match(new RegExp(`\\s${n}="([\\d.]+)`)) || [])[1];
+      const vb = /\sviewBox=/.test(attrs) ? '' : ` viewBox="0 0 ${dim('width') || 630} ${dim('height') || 880}"`;
+      const a = attrs.replace(/\s(width|height|preserveAspectRatio)="[^"]*"/g, '') + vb;
       return `<svg${a} width="${COUPE.l}" height="${COUPE.h}" preserveAspectRatio="none">`;
     });
     texte = texte.replace(/(<svg\b[^>]*>)/, `$1<style>${await policesCss()}</style>`);
@@ -96,7 +167,7 @@ window.Impression = (() => {
 
   // cartes : [{ nom, n, libelle, partage }] ; impression : { nom: [{ svg, png }] }.
   // Rend toutes les faces (aperçu), sans rien télécharger. annule() permet d'interrompre.
-  async function rendre({ projet, version, cartes, impression, format = 'mpc', type = 'png', progression = () => {}, apercu = () => {}, annule = () => false }) {
+  async function rendre({ projet, version, cartes, impression, format = 'mpc', type = 'png', securite = true, progression = () => {}, apercu = () => {}, annule = () => false }) {
     const f = FORMATS[format], ext = type === 'jpg' ? 'jpg' : 'png', mime = type === 'jpg' ? 'image/jpeg' : 'image/png';
     // Un fichier par face ; deux cartes qui partagent le même proxy (Plaine / Marais) n'en font qu'un.
     const fichiers = new Map(), sansProxy = [];
@@ -119,7 +190,7 @@ window.Impression = (() => {
         let img, source = 'svg';
         try {
           if (!face.svg) throw new Error('pas de SVG');
-          img = await rendreSvg(face.svg);
+          img = await rendreSvg(face.svg, { securite });
         } catch (e) {
           source = 'apercu-png';
           try { img = await charger(await dataUrl(face.png)); } catch (e2) { erreurs.push(`${carte.libelle} : ${e2.message}`); continue; }
