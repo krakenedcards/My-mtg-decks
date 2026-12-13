@@ -43,3 +43,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Panorama](illustrations/trone-v05.png). Azula sur son trône à gauche et Tasha avec son grimoire à droite. Cadres et textes v04 conservés.
 
 [Azula](apercus/azula-v05.png) · [SVG](cartes/azula-v05.svg) · [Tasha](apercus/tasha-v05.png) · [SVG](cartes/tasha-v05.svg)
+
+## v06 — Audience impériale
+
+[Panorama](illustrations/trone-v06.png). Le trône est adossé au mur à gauche sur une estrade. Les marches descendent vers Tasha à droite.
+
+[Azula](apercus/azula-v06.png) · [SVG](cartes/azula-v06.svg) · [Tasha](apercus/tasha-v06.png) · [SVG](cartes/tasha-v06.svg)
