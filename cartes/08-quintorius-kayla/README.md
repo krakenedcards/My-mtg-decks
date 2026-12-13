@@ -46,3 +46,7 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Étude v02 — Tablette de calcaire
 
 [Carte](essais/quintorius-fresque-v02.png) · [SVG](essais/quintorius-fresque-v02.svg) · [Calcaire](essais/calcaire-v01.png). Même fresque et texte, type intégré à la pierre, coûts de loyauté sculptés en marge. Variante hors visualiseur.
+
+## Étude v03 — Inscriptions sur calcaire
+
+[Carte](essais/quintorius-fresque-v03.png) · [SVG](essais/quintorius-fresque-v03.svg). Titre et règles sur calcaire, coûts en colonne, loyauté initiale dans le soleil gravé. Composition du texte revue à formulation constante. Essai hors visualiseur.
