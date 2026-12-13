@@ -74,3 +74,17 @@ Le [panorama](illustrations/terrains-v03.png) rapproche deux lieux éloignés da
 
 - 24 × Plaine · [SVG](cartes/plaine-10-v03.svg) · [Aperçu](apercus/plaine-10-v03.png)
 - 24 × Île · [SVG](cartes/ile-10-v03.svg) · [Aperçu](apercus/ile-10-v03.png)
+
+## v09 — Livre ouvert
+
+Types centrés sans symbole, pages ivoire, reliure et marque-page rouge. Les règles restent sur une seule colonne. [Illustration v08](illustrations/tour-v08.png) conservée. Whtz ne maîtrise aucun élément.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v09.svg) · [Aperçu](apercus/whtz-v09.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v09.svg) · [Aperçu](apercus/yorion-v09.png)
+
+## Terrains v04 — La régate des livres
+
+[Panorama](illustrations/terrains-v04.png) de gauche à droite. Une bourrasque emporte un lémurien ailé et les livres de Whtz. Les manchots-loutres les prennent pour des planches de surf.
+
+- 24 × Plaine · [SVG](cartes/plaine-10-v04.svg) · [Aperçu](apercus/plaine-10-v04.png)
+- 24 × Île · [SVG](cartes/ile-10-v04.svg) · [Aperçu](apercus/ile-10-v04.png)
