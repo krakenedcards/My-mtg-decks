@@ -145,7 +145,8 @@ function vueForge() {
   const premierGagne = avecPremier.filter(p => p.premier === p.gagnant).length;
   const anciennes = configs().filter(c => camp.configurations[c.cle] && versionJouee(camp, c.cle).ancienne);
 
-  const lignes = configs().map(c => ({ ...S.par[c.cle], nom: c.nom, ver: versionJouee(camp, c.cle) })).filter(l => l.n);
+  const lignes = configs().map(c => ({ ...S.par[c.cle], nom: c.nom, ver: versionJouee(camp, c.cle) }))
+    .filter(l => l.n && (!camp.cibles || camp.cibles.includes(l.cle)));
   const tri = etat.tri.forge;
   lignes.sort((a, b) => tri === 'nom' ? a.cle.localeCompare(b.cle) : tri === 'n' ? b.n - a.n
     : tri === 'tours' ? med(b.tours) - med(a.tours) : (b.v / b.n) - (a.v / a.n) || b.n - a.n);
@@ -167,6 +168,7 @@ function vueForge() {
   ${!S.retenues.length ? '<p>Aucune partie dans ce format pour cette campagne.</p>' : `
   <section class="bloc">
     <h2>Classement par taux de victoire</h2>
+    ${camp.cibles ? `<p class="discret">Cette série ne mesure que les configurations modifiées (${camp.cibles.map(k => esc(nomDe(k))).join(', ')}), chacune contre toutes les autres. Les adversaires n’apparaissent donc que dans la matrice.</p>` : ''}
     <p class="discret">Le point donne le taux de victoire, le trait l’intervalle de confiance à 95 % : plus il est long, moins il y a de parties. Le pointillé marque ${pc(attendu)}, le taux d’un deck moyen ${f === 2 ? 'en duel' : 'à quatre'}. Deux decks dont les traits se chevauchent ne sont pas vraiment départagés.</p>
     <div class="defile"><table class="sim">
       <thead><tr>${enteteTri('forge', 'nom', 'Configuration')}<th>Version jouée</th>${enteteTri('forge', 'n', 'Victoires', 'n')}${enteteTri('forge', 'taux', 'Taux', 'n')}<th>Intervalle 95 % (0 à 100 %)</th>${enteteTri('forge', 'tours', 'Tours (médiane)', 'n')}</tr></thead>
@@ -283,6 +285,7 @@ function vueComparaison() {
   const camp = campagne(), f = etat.format, S = statsForge(camp, f), H = D.heuristique;
   const points = H.configurations.map(h => {
     const s = S.par[h.cle];
+    if (camp.cibles && !camp.cibles.includes(h.cle)) return null;
     return s && s.n ? { cle: h.cle, nom: h.nom, x: (f === 2 ? h.duel : h.part4) / 100, y: s.v / s.n, n: s.n, v: s.v, ver: versionJouee(camp, h.cle) } : null;
   }).filter(Boolean);
   const ecarts = points.map(p => ({ ...p, e: p.y - p.x, ic: wilson(p.v, p.n) })).sort((a, b) => b.e - a.e);

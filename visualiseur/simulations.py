@@ -13,7 +13,7 @@ RACINE = Path(__file__).resolve().parents[1]
 SIM = RACINE / 'simulation'
 FORGE = SIM / 'forge'
 SORTIE = RACINE / 'visualiseur' / 'simulations.json'
-CAMPAGNES = [('exploration', 'Exploration v1'), ('pilote', 'Pilote')]
+CAMPAGNES = [('actualisation', 'Actualisation v2 (listes modifiées)'), ('exploration', 'Exploration v1'), ('pilote', 'Pilote')]
 
 
 def nombre(texte):
@@ -45,7 +45,7 @@ def heuristique(cles):
 
 def campagne(dossier, titre):
     base = FORGE / dossier
-    rapport = (base / 'resultats.md').read_text(encoding='utf-8')
+    rapport = (base / 'resultats.md').read_text(encoding='utf-8') if (base / 'resultats.md').exists() else ''
     versions = {m[1]: dict(commandant=m[2], version=m[3])
                 for m in re.finditer(r'^- (\d\d[ab]) · (.+) \((v[\d.]+)\)$', rapport, re.M)}
     parties, sources = [], {}
@@ -57,7 +57,8 @@ def campagne(dossier, titre):
                                 tours=g.get('turns'), premier=g.get('first'), lot=f.stem, n=n))
     plan = base / 'plan.json'
     prevues = sum(t[1] for t in json.loads(plan.read_text())['tasks']) if plan.exists() else None
-    return dict(id=dossier, titre=titre, prevues=prevues, configurations=versions, sources=sources, parties=parties)
+    cibles = json.loads(plan.read_text()).get('cibles') if plan.exists() else None
+    return dict(id=dossier, titre=titre, prevues=prevues, cibles=cibles, configurations=versions, sources=sources, parties=parties)
 
 
 def resume(donnees):
@@ -76,6 +77,12 @@ def resume(donnees):
                         version=camp['configurations'].get(c['cle'], {}).get('version'),
                         ancienne=bool(sha and sha != c['blob'])))[nom] = dict(
                         parties=len(jeux), victoires=sum(p['gagnant'] == c['cle'] for p in jeux))
+        # « actuel » : la première série (la plus récente) qui a joué la liste actuelle.
+        for camp in donnees['forge']:
+            f = r.get('forge', {}).get(camp['id'])
+            if f and not f['ancienne'] and (not camp['cibles'] or c['cle'] in camp['cibles']):
+                r['forge']['actuel'] = dict(f, campagne=camp['id'], titre=camp['titre'])
+                break
         sortie[c['cle']] = r
     return sortie
 
@@ -97,7 +104,7 @@ def main():
         configurations=[dict(cle=k, nom=noms[i], projet=k[:2], **{'version': actuelles[k[:2]]['version'],
                         'blob': actuelles[k[:2]]['blob'], 'liste': actuelles[k[:2]]['chemin']}) for i, k in enumerate(cles)],
         heuristique=heuristique(cles),
-        forge=[campagne(d, t) for d, t in CAMPAGNES if (FORGE / d / 'logs').is_dir()],
+        forge=[campagne(d, t) for d, t in CAMPAGNES if any((FORGE / d / 'logs').glob('*.json'))],
     )
     donnees['resume'] = resume(donnees)
     texte = json.dumps(donnees, ensure_ascii=False, separators=(',', ':'))

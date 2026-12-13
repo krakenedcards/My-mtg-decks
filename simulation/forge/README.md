@@ -66,3 +66,14 @@ python3 simulation/forge/campagne.py --run --jobs 2
 Sans --run, la commande valide le plan, relit les journaux et régénère les matrices. Avec --run, elle reprend les lots sans JSON. Pour un essai court, ajouter --max-lots 2. Le verrou local interdit deux lanceurs simultanés sur le même dossier. Les résultats sont stockés sous exploration/logs par lot terminé, puis agrégés tous les 20 lots et à la fin. Pour réagréger un instantané pendant le calcul, utiliser une copie du dossier de résultats et `python3 simulation/forge/parties.py matrix --out CHEMIN_DE_LA_COPIE`. Ne pas publier des lots incomplets. Refaire le contrôle des empreintes et committer les points de reprise avec les deux CSV et le rapport. La sauvegarde GitHub est distincte du calcul local.
 
 Si les listes ont changé, utiliser un worktree de la révision Git de cette campagne pour la terminer et créer une série distincte pour les nouvelles listes. Le lanceur refuse de modifier silencieusement le plan. Les fichiers de contrôle de Whtz restent hors des résultats. Aucune action GitHub payante ni modification de Foilwick n’est requise.
+
+## Actualisation v2 · listes du 13 décembre 2026
+
+[Plan figé](actualisation/plan.json) · [Résultats](actualisation/resultats.md) · [Duel](actualisation/duel.csv) · [Multijoueur](actualisation/multijoueur.csv)
+
+Série distincte pour les six configurations modifiées depuis l'exploration v1 : Toph et Coquefoyer v0.9, T'Challa et Everforger v0.3, Azula et Tasha v0.2. Chaque paire qui contient l'une d'elles joue deux duels dans chaque ordre (252 lots, 504 parties, 240 secondes) ; chaque configuration modifiée joue aussi six tables de quatre tirées au hasard (36 tables, 420 secondes). Même moteur, même lanceur et même copie corrigée pour Whtz que l'exploration v1. Les lignes des autres configurations ne comptent que leurs parties contre les configurations modifiées : ne pas les classer avec cette série.
+
+```sh
+python3 simulation/forge/actualisation.py            # contrôle et matrices
+python3 simulation/forge/actualisation.py --run --jobs 2
+```
