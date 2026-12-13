@@ -1,4 +1,4 @@
-# Matrice Commander — 2026-12-12
+# Matrice Commander — 2026-12-13
 
 Modèle heuristique heuristique-v1, non calibré. 25 configurations, 13 projets, 9680 tables distinctes de quatre configurations (sans ordre de siège). Les pourcentages sont des poids normalisés du modèle, pas des taux de victoire observés ni des parties jouées/simulées par un moteur de règles. Voir [méthode](README.md) et [profils](profils.json).
 
@@ -19,13 +19,13 @@ Chaque trio de projets adverses est équiprobable ; pour chaque projet, ses conf
 | 04 | Rashmi | v0.2 | 3.98 | 27.0 | 56.6 |
 | 24 | Olinda | v0.2 | 3.60 | 26.8 | 49.9 |
 | 13 | Azula | v0.1 | 3.53 | 25.4 | 49.6 |
-| 02 | Coquefoyer | v0.6 | 3.75 | 23.9 | 49.4 |
+| 02 | Coquefoyer | v0.7 | 3.75 | 23.9 | 49.4 |
 | 10 | Eriette | v0.2 | 3.55 | 22.6 | 45.9 |
 | 08 | Teysa | v0.1 | 3.65 | 22.0 | 46.4 |
 | 18 | Breena | v0.2 | 3.55 | 21.1 | 40.8 |
 | 22 | Worzel | v0.5 | 3.48 | 21.1 | 46.4 |
 | 09 | Killian | v0.2 | 3.48 | 20.7 | 41.5 |
-| 01 | Toph | v0.6 | 3.67 | 19.7 | 46.0 |
+| 01 | Toph | v0.7 | 3.67 | 19.7 | 46.0 |
 | 14 | Tasha | v0.1 | 3.43 | 19.5 | 43.4 |
 | 15 | Quintorius | v0.2 | 3.55 | 18.9 | 44.0 |
 | 23 | Nils | v0.5 | 3.30 | 18.4 | 39.9 |
@@ -100,8 +100,8 @@ Les deux autres projets sont tirés uniformément parmi les projets restants, le
 
 ## Légende et justification des profils
 
-- 01 **Toph** : 50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. ([liste](../decks/01-toph-coquefoyer/v0.6.md)).
-- 02 **Coquefoyer** : Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. ([liste](../decks/01-toph-coquefoyer/v0.6.md)).
+- 01 **Toph** : 50 terrains potentiels. Ba Sing Se renforce la maîtrise de la terre mais réduit l’accès au blanc. Gestion limitée. Taiga économise des points de vie à couleurs constantes. ([liste](../decks/01-toph-coquefoyer/v0.7.md)).
+- 02 **Coquefoyer** : Ba Sing Se alimente le sacrifice de terrains mais réduit l’accès au noir. Sensible à l’exil du cimetière. Taiga économise des points de vie à couleurs constantes. ([liste](../decks/01-toph-coquefoyer/v0.7.md)).
 - 03 **Saheeli** : v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), énergie renouvelée, Gadgeteer et Foundry, gestion accrue, Safekeeping et Welder, Hedron Detonator ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5. ([liste](../decks/02-saheeli-rashmi/v0.2.md)).
 - 04 **Rashmi** : v0.2 : 37 terrains et meilleure fixation, 10 rocks et 3 réducteurs (vitesse estimée -0,5), Gadgeteer, Amulet et Detonator utiles sans commandant ; gestion accrue, Safekeeping et Welder ; régularité +0,5, interaction +1, résilience +0,5, finition +0,5. ([liste](../decks/02-saheeli-rashmi/v0.2.md)).
 - 05 **T’Challa** : 15 accélérateurs/réducteurs, équipements et grosses machines. ([liste](../decks/03-black-panther-everforger/v0.2.md)).

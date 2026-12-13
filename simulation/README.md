@@ -21,3 +21,7 @@ Résultats : [classement et matrices](resultats.md), [duel CSV](duel.csv), [mult
 ### Toph et Coquefoyer · v0.6 · 12 décembre 2026
 
 Command Tower laisse place à Ba Sing Se. Pour ces deux profils, la régularité des couleurs est un peu moins bonne et le moteur de sacrifice gagne une activation de maîtrise de la terre. Un seul terrain sur 99 change et son activation demande trois manas en plus de l’engagement. Faute de mesures justifiant un demi-point sur un axe, les notes et les dépendances restent stables. Seule la référence commune et son empreinte changent. La série Forge antérieure ne mesure pas cette révision.
+
+### Toph et Coquefoyer · v0.7 · 13 décembre 2026
+
+Taiga conserve les types et couleurs de Stomping Ground. L’économie conditionnelle de 2 points de vie sur une seule carte ne justifie pas un demi-point sur les axes du modèle. Notes inchangées pour les deux configurations.

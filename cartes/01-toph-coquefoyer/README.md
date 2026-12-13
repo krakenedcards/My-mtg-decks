@@ -47,7 +47,7 @@
 | [Le Labyrinthe des chasseurs](https://scryfall.com/card/one/253/fr) | [v01](cartes/labyrinthe-v01.svg) | [Aperçu](apercus/labyrinthe-v01.png) |
 | [Ville d'Omashu](https://scryfall.com/card/tla/275/fr) | [v01](cartes/omashu-v01.svg) | [Aperçu](apercus/omashu-v01.png) |
 | [Yavimaya, berceau de croissance](https://scryfall.com/card/mh2/261/fr) | [v01](cartes/yavimaya-v01.svg) | [Aperçu](apercus/yavimaya-v01.png) |
-| [Terrain de prédilection](https://scryfall.com/card/trk/299/fr) | [v01](cartes/predilection-v01.svg) | [Aperçu](apercus/predilection-v01.png) |
+| [Taïga](https://scryfall.com/card/vma/317/taiga) | [v01](cartes/taiga-v01.svg) | [Aperçu](apercus/taiga-v01.png) |
 | [Boseiju, celui qui résiste](https://scryfall.com/card/neo/266/fr) | [v01](cartes/boseiju-v01.svg) | [Aperçu](apercus/boseiju-v01.png) |
 | [Zanarkand, ancienne métropole](https://scryfall.com/card/fin/293/fr) | [v01](cartes/zanarkand-v01.svg) | [Aperçu](apercus/zanarkand-v01.png) |
 | [Mammouth du Kazandou](https://scryfall.com/card/znr/189/fr) | [v01](cartes/mammouth-v01.svg) | [Aperçu](apercus/mammouth-v01.png) |
@@ -60,11 +60,11 @@
 
 La v02 forme un panorama imaginaire des abords d’Omashu. De gauche à droite, placer la Forêt, la carte Plaine / Marais, puis la Montagne.
 
-La v0.6 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
+La v0.7 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux noms sur la même face. Elle représente uniquement une Plaine avec Toph ou uniquement un Marais avec Coquefoyer. Symboles de mana issus de [Scryfall](https://scryfall.com/docs/api/card-symbols).
 
-## Terrains de la v0.6
+## Terrains de la v0.7
 
-Ba Sing Se remplace la Tour de commandement, conservée en archive. Les 50 emplacements incluent 48 terrains et deux cartes modales. Associer le Mammouth à la Vallée du Kazandou et la Récupération au Sanctuaire de Bala Ged. Priant illustre est une aventure sur la face de Zanarkand. Les rappels facultatifs sont abrégés. Les illustrations terres-0 à terres-9 sont des planches originales de trois scènes. Chaque SVG cadre une seule scène. Garder les dossiers cartes et illustrations voisins.
+Taïga remplace le Terrain de prédilection, conservé en archive. Ba Sing Se remplace la Tour de commandement, conservée en archive. Les 50 emplacements incluent 48 terrains et deux cartes modales. Associer le Mammouth à la Vallée du Kazandou et la Récupération au Sanctuaire de Bala Ged. Priant illustre est une aventure sur la face de Zanarkand. Les rappels facultatifs sont abrégés. Les illustrations terres-0 à terres-9 sont des planches originales de trois scènes. Chaque SVG cadre une seule scène. Garder les dossiers cartes et illustrations voisins.
 
 ## Galerie
 
@@ -88,7 +88,7 @@ Ba Sing Se remplace la Tour de commandement, conservée en archive. Les 50 empla
 ![Le Labyrinthe des chasseurs](apercus/labyrinthe-v01.png)
 ![Ville d'Omashu](apercus/omashu-v01.png)
 ![Yavimaya, berceau de croissance](apercus/yavimaya-v01.png)
-![Terrain de prédilection](apercus/predilection-v01.png)
+![Taïga](apercus/taiga-v01.png)
 ![Boseiju, celui qui résiste](apercus/boseiju-v01.png)
 ![Zanarkand, ancienne métropole](apercus/zanarkand-v01.png)
 ![Mammouth du Kazandou](apercus/mammouth-v01.png)
