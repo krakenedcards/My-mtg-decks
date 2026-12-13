@@ -25,3 +25,7 @@ Command Tower laisse place à Ba Sing Se. Pour ces deux profils, la régularité
 ### Toph et Coquefoyer · v0.7 · 13 décembre 2026
 
 Taiga conserve les types et couleurs de Stomping Ground. L’économie conditionnelle de 2 points de vie sur une seule carte ne justifie pas un demi-point sur les axes du modèle. Notes inchangées pour les deux configurations.
+
+### Azula et Tasha · v0.2 · 13 décembre 2026
+
+Dix échanges : Sol Ring, Prismatic Lens et Thought Vessel sortent (7 mana rocks), deux cartes à 7 mana et trois vols aléatoires laissent place à des vols moins chers, du ninjutsu et deux pioches supplémentaires. Régularité 3,5 → 4 pour les deux profils ; vitesse inchangée, la perte de Sol Ring compensant la courbe allégée. Interaction, moteur et dépendances inchangés. Estimation heuristique : Azula passe de 25,4 à 28,5 % en multijoueur (duel 49,6 → 53,3), Tasha de 19,5 à 22,0 % (duel 43,4 → 47,1). Les autres configurations perdent 0,1 à 0,4 point. La série Forge antérieure ne mesure pas cette révision.
