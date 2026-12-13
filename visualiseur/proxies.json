@@ -121,8 +121,8 @@
   "04-kambal-teysa": {
     "dossier": "cartes/04-kambal-teysa/apercus",
     "cartes": {
-      "Kambal, Profiteering Mayor": "kambal-v01",
-      "Teysa, Opulent Oligarch": "teysa-v01",
+      "Kambal, Profiteering Mayor": "kambal-cire-v01",
+      "Teysa, Opulent Oligarch": "teysa-cire-v01",
       "Plains": "plaine-04-v01",
       "Swamp": "marais-04-v01"
     }

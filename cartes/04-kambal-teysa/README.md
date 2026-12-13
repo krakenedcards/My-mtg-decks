@@ -1,13 +1,13 @@
-# Les actes d’Orzhov — proposition v01
+# Les actes d’Orzhov — cire rouge v01
 
-[Liste v0.1](../../decks/04-kambal-teysa/v0.1.md). Poser Kambal à gauche et Teysa à droite pour réunir les plateaux de la balance. Les deux SVG cadrent chacun la moitié de la [scène complète](illustrations/contrat-v01.png).
+[Liste v0.1](../../decks/04-kambal-teysa/v0.1.md). Poser Kambal à gauche et Teysa à droite pour réunir les plateaux de la balance. Les deux SVG cadrent chacun la moitié de la [scène complète](illustrations/contrat-cire-v01.png).
 
-Cadre pleine illustration sans bordure extérieure, en-tête ivoire marqué du soleil d’Orzhov, intitulé noir et or, clauses en Liberation Serif sur papier et force/endurance dans le cachet de cire rouge. Textes français adaptés de Scryfall, avec formulation courte des arrivées de jetons. Imprimer à 63 × 88 mm par carte.
+Cadre pleine illustration sans bordure extérieure, gravure en noir et blanc, rouge réservé aux cachets de cire, clauses en Liberation Serif sur papier et force/endurance dans le cachet de cire rouge. Textes français adaptés de Scryfall, avec formulation courte des arrivées de jetons. Imprimer à 63 × 88 mm par carte.
 
 | Commandant | Carte | Aperçu |
 |---|---|---|
-| Kambal, Profiteering Mayor | [SVG](cartes/kambal-v01.svg) | [PNG](apercus/kambal-v01.png) |
-| Teysa, Opulent Oligarch | [SVG](cartes/teysa-v01.svg) | [PNG](apercus/teysa-v01.png) |
+| Kambal, Profiteering Mayor | [SVG](cartes/kambal-cire-v01.svg) | [PNG](apercus/kambal-cire-v01.png) |
+| Teysa, Opulent Oligarch | [SVG](cartes/teysa-cire-v01.svg) | [PNG](apercus/teysa-cire-v01.png) |
 
 ## Terrains de base v01 — Les deux rives de la cité
 
@@ -24,9 +24,9 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 [Kambal](apercus/kambal-nb-v01.png) · [SVG](cartes/kambal-nb-v01.svg) · [Teysa](apercus/teysa-nb-v01.png) · [SVG](cartes/teysa-nb-v01.svg)
 
-## Essais de couleur sélective hors visualiseur
+## Variantes de couleur
 
-La cire rouge porte les statistiques. La seconde variante ajoute des dorures et un esprit cyan.
+La variante cire rouge seule est active pour les deux commandants. [Kambal en couleur](apercus/kambal-v01.png) et [Teysa en couleur](apercus/teysa-v01.png) restent archivés. La seconde variante ajoute des dorures et un esprit cyan.
 
 [Gravure cire](illustrations/contrat-cire-v01.png) · [Kambal](apercus/kambal-cire-v01.png) · [SVG](cartes/kambal-cire-v01.svg) · [Teysa](apercus/teysa-cire-v01.png) · [SVG](cartes/teysa-cire-v01.svg)
 
