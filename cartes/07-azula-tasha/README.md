@@ -18,3 +18,5 @@ Les SVG utilisent la maquette relative et Liberation Serif. Azula à gauche de T
 Filet or, titre aminci et dégradé sous les règles. Terrains v01 conservés.
 
 [Azula](apercus/azula-v02.png) · [SVG](cartes/azula-v02.svg) · [Tasha](apercus/tasha-v02.png) · [SVG](cartes/tasha-v02.svg)
+
+La v01 est de nouveau active pour les deux commandantes. La v02 reste archivée pour une reprise ultérieure.
