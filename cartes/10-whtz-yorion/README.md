@@ -84,7 +84,7 @@ Types centrés sans symbole, pages ivoire, reliure et marque-page rouge. Les rè
 
 ## Terrains v04 — La régate des livres
 
-[Panorama](illustrations/terrains-v04.png) de gauche à droite. Une bourrasque emporte un lémurien ailé et les livres de Whtz. Les manchots-loutres les prennent pour des planches de surf.
+Quantités de la [v0.5](../../decks/10-whtz-yorion/v0.5.md). [Panorama](illustrations/terrains-v04.png) de gauche à droite. Une bourrasque emporte un lémurien ailé et les livres de Whtz. Les manchots-loutres les prennent pour des planches de surf.
 
-- 24 × Plaine · [SVG](cartes/plaine-10-v04.svg) · [Aperçu](apercus/plaine-10-v04.png)
-- 24 × Île · [SVG](cartes/ile-10-v04.svg) · [Aperçu](apercus/ile-10-v04.png)
+- 23 × Plaine · [SVG](cartes/plaine-10-v04.svg) · [Aperçu](apercus/plaine-10-v04.png)
+- 22 × Île · [SVG](cartes/ile-10-v04.svg) · [Aperçu](apercus/ile-10-v04.png)
