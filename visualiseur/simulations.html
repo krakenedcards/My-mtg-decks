@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulations · Mes decks Commander</title>
+<meta name="description" content="Résultats des simulations des decks Commander : parties jouées par les IA de Forge et modèle heuristique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="simulations.css?v=1">
+</head>
+<body>
+<header class="haut sim-haut">
+  <a class="marque" href="simulations.html">Simulations</a>
+  <a class="retour" href="./">← Visualiseur de decks</a>
+</header>
+<main>
+  <div class="onglets" role="tablist" aria-label="Simulations">
+    <button type="button" role="tab" data-onglet="forge" aria-selected="true">Parties Forge</button>
+    <button type="button" role="tab" data-onglet="modele" aria-selected="false">Modèle heuristique</button>
+    <button type="button" role="tab" data-onglet="comparaison" aria-selected="false">Comparaison</button>
+  </div>
+  <div id="vue"><p class="attente">Chargement des résultats…</p></div>
+</main>
+<div id="bulle" class="bulle" role="tooltip" hidden></div>
+<dialog id="detail"><div class="detail"><div id="detail-corps"></div><button id="detail-fermer" type="button">Fermer</button></div></dialog>
+<footer class="bas">
+  Données lues dans le dossier <a href="https://github.com/krakenedcards/My-mtg-decks/tree/main/simulation"><code>simulation/</code></a>
+  et rassemblées par <code>visualiseur/simulations.py</code> à chaque envoi.
+  Les parties Forge opposent des IA, pas des joueurs humains ; le modèle heuristique repose sur des notes subjectives.
+</footer>
+<script src="simulations.js?v=1"></script>
+</body>
+</html>
