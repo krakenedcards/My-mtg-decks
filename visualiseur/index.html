@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes decks Commander</title>
+<meta name="description" content="Visualiseur des decks Commander du dépôt My-mtg-decks : cartes en images françaises, proxies, statistiques et comparaison des versions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut">
+  <a class="marque" href="#">Mes decks Commander</a>
+  <nav id="bandeau" class="bandeau" aria-label="Decks"></nav>
+</header>
+<main id="vue"><p class="attente">Chargement des listes…</p></main>
+<dialog id="fiche">
+  <div class="fiche">
+    <img id="fiche-img" alt="">
+    <div class="fiche-texte">
+      <h2 id="fiche-nom"></h2>
+      <p id="fiche-en" class="discret"></p>
+      <p id="fiche-type"></p>
+      <div class="actions">
+        <button id="fiche-retourner" type="button">Retourner</button>
+        <button id="fiche-source" type="button">Image officielle</button>
+        <a id="fiche-lien" target="_blank" rel="noopener">Voir sur Scryfall</a>
+        <button id="fiche-fermer" type="button">Fermer</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<footer class="bas">
+  Listes lues dans <a href="https://github.com/krakenedcards/My-mtg-decks">krakenedcards/My-mtg-decks</a>.
+  Images et données de cartes : <a href="https://scryfall.com">Scryfall</a>, mises en cache dans ce navigateur.
+  Proxies : dossier <code>cartes/</code>.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

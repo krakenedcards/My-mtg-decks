@@ -1,0 +1,142 @@
+"""Génère visualiseur/donnees.json et les miniatures de proxies à partir de decks/.
+
+Usage, depuis la racine du dépôt :  python3 visualiseur/generer.py
+Aucun accès réseau. Les listes ne sont jamais modifiées.
+Pillow est facultatif : sans lui, la page utilise directement les aperçus PNG.
+"""
+import json
+import re
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+RACINE = ICI.parent
+MINI = ICI / 'miniatures'
+
+# Rubriques qui ne décrivent pas la liste jouée.
+EXCLURE = re.compile(r'import|changement|entrées|sorties|coupes|historique|notes?\b|'
+                     r'orientation|règles|passage à|compagnon|vérification|tests?\b', re.I)
+LIGNE = re.compile(r'^([1-9]\d*)x?\s+(.+?)\s*$')
+
+
+def version_cle(path):
+    return tuple(int(x) for x in path.stem[1:].split('.'))
+
+
+def lire_sections(texte):
+    sections, h2, h3, dans_bloc, bloc = [], '', None, False, []
+    for ligne in texte.splitlines():
+        if dans_bloc:
+            if ligne.startswith('```'):
+                dans_bloc = False
+                cartes = [dict(n=int(m[1]), nom=m[2]) for m in map(LIGNE.match, bloc) if m]
+                total = sum(c['n'] for c in cartes)
+                titre = h3 or h2
+                if cartes and total < 98 and not EXCLURE.search(h2) and not EXCLURE.search(titre):
+                    sections.append(dict(titre=re.sub(r'\s*\(.*?\)\s*$', '', titre), cartes=cartes))
+            else:
+                bloc.append(ligne)
+        elif ligne.startswith('```text'):
+            dans_bloc, bloc = True, []
+        elif ligne.startswith('## '):
+            h2, h3 = ligne[3:].strip(), None
+        elif ligne.startswith('### '):
+            h3 = ligne[4:].strip()
+    return sections
+
+
+def nom_commandant(texte, motif):
+    m = re.search(motif + r' : (.+?)(?: \(| avec | seule|, hors|\.\s|\.$|;)', texte, re.M)
+    return m[1].strip() if m else None
+
+
+def commandants(texte, defaut):
+    """Liste de configurations : commandant, cartes ajoutées au noyau."""
+    paires = re.findall(r'1 (Plains|Swamp|Island|Mountain|Forest) et 1 ([^;.]+?)(?: en |\s*;|\.)', texte)
+    if paires:
+        return [dict(nom=nom.strip(), ajouts=[terrain]) for terrain, nom in paires]
+    principal = nom_commandant(texte, 'Commandant principal') or nom_commandant(texte, 'Commandant')
+    alt = nom_commandant(texte, 'Alternative')
+    noms = [n for n in (principal, alt) if n] or defaut
+    return [dict(nom=n, ajouts=[]) for n in noms]
+
+
+def miniatures(proxies):
+    try:
+        from PIL import Image
+    except ImportError:
+        return {}
+    MINI.mkdir(exist_ok=True)
+    chemins = {}
+    for projet, info in proxies.items():
+        for fichiers in info['cartes'].values():
+            for base in ([fichiers] if isinstance(fichiers, str) else fichiers):
+                source = RACINE / info['dossier'] / f'{base}.png'
+                cible = MINI / f'{base}.webp'
+                if not source.exists():
+                    print('Aperçu manquant :', source.relative_to(RACINE))
+                    continue
+                if not cible.exists() or cible.stat().st_mtime < source.stat().st_mtime:
+                    im = Image.open(source).convert('RGB')
+                    im.thumbnail((488, 680))
+                    im.save(cible, 'WEBP', quality=82)
+                chemins[(projet, base)] = f'miniatures/{base}.webp'
+    return chemins
+
+
+def main():
+    registre = json.loads((RACINE / 'foilwick/registry.json').read_text())
+    proxies = json.loads((ICI / 'proxies.json').read_text())
+    mini = miniatures(proxies)
+    actifs, defauts, compagnons = {}, {}, {}
+    for r in registre:
+        num = r['project'][:2]
+        actifs[num] = r['path']
+        defauts.setdefault(num, []).append(r['commander'])
+        if r.get('companion'):
+            compagnons[num] = r['companion']
+
+    projets = {}
+    for dossier in sorted((RACINE / 'decks').iterdir()):
+        if not dossier.is_dir():
+            continue
+        num = dossier.name[:2]
+        projet = projets.setdefault(num, dict(id=num, versions=[]))
+        for f in sorted(dossier.glob('v*.md'), key=version_cle):
+            texte = f.read_text()
+            lignes = texte.splitlines()
+            chemin = str(f.relative_to(RACINE))
+            projet['versions'].append(dict(
+                version=f.stem, chemin=chemin, dossier=dossier.name,
+                titre=lignes[0].lstrip('# ').strip(),
+                intro=next((l for l in lignes[1:] if l.strip()), ''),
+                proposition='proposition' in lignes[0].lower(),
+                actif=actifs.get(num) == chemin,
+                configurations=commandants(texte, defauts.get(num, [])),
+                sections=lire_sections(texte)))
+
+    for num, projet in projets.items():
+        projet['versions'].sort(key=lambda v: version_cle(Path(v['chemin'])))
+        actif = next((v for v in projet['versions'] if v['actif']), projet['versions'][-1])
+        projet['nom'] = actif['titre'].split(' — ')[0]
+        projet['dossier'] = actif['dossier']
+        projet['compagnon'] = compagnons.get(num)
+        projet['actif'] = actif['version']
+        info = proxies.get(actif['dossier'])
+        if info:
+            projet['proxies'] = {}
+            for nom, fichiers in info['cartes'].items():
+                bases = [fichiers] if isinstance(fichiers, str) else fichiers
+                projet['proxies'][nom] = [mini.get((actif['dossier'], b), f"../{info['dossier']}/{b}.png")
+                                          for b in bases]
+
+    sortie = dict(projets=list(projets.values()))
+    (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')
+    for p in sortie['projets']:
+        for v in p['versions']:
+            total = sum(c['n'] for s in v['sections'] for c in s['cartes'])
+            noms = ' / '.join(c['nom'] for c in v['configurations'])
+            print(f"{v['chemin']:45} {total:4} cartes  {noms}{'  ← actif' if v['actif'] else ''}")
+
+
+if __name__ == '__main__':
+    main()
