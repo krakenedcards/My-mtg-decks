@@ -8,3 +8,10 @@ Propositions pour la [v0.3](../../decks/03-black-panther-everforger/v0.3.md), en
 | The Everforger | [Forge du vibranium](illustrations/everforger-v01.png) | [Carte](cartes/everforger-v01.svg) | [PNG](apercus/everforger-v01.png) |
 
 [Étude initiale de la forge](illustrations/everforger-etude.png). Conserver le vibranium violet sur l’enclume et les deux masques issus de la copie dans les prochaines versions.
+
+## Essais v02 — planches pleine page
+
+Les cases se prolongent derrière les cartouches jusqu’aux chutes du Wakanda. Le Forgeur transforme le vibranium en masques.
+
+- T’Challa en costume — [Planche](illustrations/tchalla-v02.svg) · [Carte](cartes/tchalla-v02.svg) · [Aperçu](apercus/tchalla-v02.png). Case centrale reprise de [MSC 881, illustration d’Eli Minaya](https://scryfall.com/card/msc/881/tchalla-the-black-panther), via Scryfall, avec trame vectorielle. Maquette personnelle.
+- Le Forgeur éternel — [Planche](illustrations/everforger-v02.png) · [Carte](cartes/everforger-v02.svg) · [Aperçu](apercus/everforger-v02.png).
