@@ -36,3 +36,9 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
 
 - Quintorius · [SVG](cartes/quintorius-v03.svg) · [Aperçu](apercus/quintorius-v03.png)
+
+## Étude de fresque antique v01
+
+[Illustration](essais/fresque-v01.png) · [SVG](essais/quintorius-fresque-v01.svg) · [Carte](essais/quintorius-fresque-v01.png)
+
+Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit patiné. Essai hors visualiseur avec le texte v03.
