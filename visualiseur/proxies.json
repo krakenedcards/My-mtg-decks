@@ -140,5 +140,12 @@
       "Zimone, Infinite Analyst": "zimone-v04",
       "Tolabow, Loch Rascal": "tolabow-v04"
     }
+  },
+  "12-worzel-nils": {
+    "dossier": "cartes/12-worzel-nils/apercus",
+    "cartes": {
+      "Worzel, the Protector": "worzel-v01",
+      "Nils, Discipline Enforcer": "nils-v01"
+    }
   }
 }

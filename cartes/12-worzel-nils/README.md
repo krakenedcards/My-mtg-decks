@@ -1,7 +1,16 @@
 # Worzel / Nils — proxies
 
-Aucun proxy pour l’instant. [Listes du deck](../../decks/12-worzel-nils/).
+[Listes du deck](../../decks/12-worzel-nils/).
 
 ## Direction artistique
 
 Décision de David (13/12/2026) : tous les personnages du deck sont représentés en chats anthropomorphes, façon Ajani. Cela vaut pour les commandants Worzel et Nils, les planeswalkers, les créatures et les personnages des sorts. Garder la posture, les armes, les vêtements et les couleurs distinctifs de chaque personnage d’origine, transposés en félin humanoïde.
+
+## Proposition v01 — Les gardiens des arcades
+
+[Panorama](illustrations/leonins-v01.png) sous les arcades, écharpe blanche continue de gauche à droite. Cartouches vert profond et or, texte sur ivoire translucide. Référence visuelle [Ajani ECL 284](https://scryfall.com/card/ecl/284/ajani-outland-chaperone). Seule la représentation change, les types de jeu restent inchangés.
+
+- Worzel, the Protector — [SVG](cartes/worzel-v01.svg) · [Aperçu](apercus/worzel-v01.png). Traduction française maison du texte Oracle.
+- Nils, Discipline Enforcer — [SVG](cartes/nils-v01.svg) · [Aperçu](apercus/nils-v01.png). Texte français Scryfall.
+
+Les SVG de 63 × 88 mm chargent le panorama par chemin relatif. Conserver les deux dossiers ensemble.

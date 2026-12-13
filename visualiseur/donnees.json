@@ -13550,7 +13550,15 @@
    "nom": "Worzel / Nils",
    "dossier": "12-worzel-nils",
    "compagnon": null,
-   "actif": "v0.5"
+   "actif": "v0.5",
+   "proxies": {
+    "Worzel, the Protector": [
+     "miniatures/worzel-v01.webp"
+    ],
+    "Nils, Discipline Enforcer": [
+     "miniatures/nils-v01.webp"
+    ]
+   }
   },
   {
    "id": "13",
