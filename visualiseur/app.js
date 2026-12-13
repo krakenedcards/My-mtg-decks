@@ -326,7 +326,7 @@ async function afficher() {
 
 (async () => {
   try {
-    donnees = await (await fetch('donnees.json?v=titres3', { cache: 'no-cache' })).json();
+    donnees = await (await fetch('donnees.json?v=titres4', { cache: 'no-cache' })).json();
   } catch (e) {
     $('#vue').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages, ou lance un petit serveur local (python3 -m http.server) depuis la racine du dépôt.</p>';
     return;
