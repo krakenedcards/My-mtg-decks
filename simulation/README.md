@@ -41,3 +41,7 @@ Six échanges : Ugin, the Ineffable, The Mightstone and Weakstone, Mind's Eye, S
 ### Toph et Coquefoyer · v0.9 · 13 décembre 2026
 
 Lumra, Bellow of the Woods remplace Splendid Reclamation : même retour de tous les terrains du cimetière, avec en plus une créature à vigilance et portée de la taille du nombre de terrains, pour deux mana de plus. Une carte sur 99 : notes et dépendances inchangées pour les deux configurations. La série Forge antérieure ne mesure pas cette révision.
+
+### Whtz et Yorion · v0.4 · 13 décembre 2026
+
+Thème Avatar : seize échanges (Agna Qel'a, Abandoned Air Temple, Monk Gyatso, North Pole Patrol, Tui and La, Waterbender's Restoration, Appa, Steadfast Guardian, Airbender Ascension, Aang, Airbending Master, Waterbender Ascension, Katara, Waterbending Master, Spirit Water Revival, Wan Shi Tong, All-Knowing, Katara's Reversal, Aang, Swift Savior et Wan Shi Tong, Librarian). Chaque entrée reprend le rôle de la carte sortante (dégagement, blink, pioche, contresort, gestion) sur un deck de 200 cartes : notes inchangées, gains possibles en moteur et résilience non chiffrés avant essais. La série Forge antérieure ne mesure pas cette révision.

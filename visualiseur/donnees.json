@@ -10548,7 +10548,7 @@
      "titre": "Whtz / Yorion — v0.3",
      "intro": "200 cartes, commandant compris ; 74 terrains. Commandant : Whtz, the Bibliophile. Compagnon : Yorion, Sky Nomad, hors des 200 cartes. Sous-thème anges renforcé, pioche, dégagement, gains de vie et blink. Trois Fblthp et les deux Lyra conservés. Sans Sol Ring ni Worn Powerstone ; mana rocks classiques conservés. Aucun Game Changer identifié lors des vérifications précédentes ; éviter les tuteurs génériques. Bracket cible 3, à tester. Liste approuvée mais non testée en partie ni dans Moxfield.",
      "proposition": false,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "Whtz, the Bibliophile",
@@ -11210,12 +11210,690 @@
       }
      ],
      "presentation": "200 cartes, commandant compris ; 74 terrains. Commandant : Whtz, the Bibliophile. Compagnon : Yorion, Sky Nomad, hors des 200 cartes. Sous-thème anges renforcé, pioche, dégagement, gains de vie et blink. Trois Fblthp et les deux Lyra conservés. Sans Sol Ring ni Worn Powerstone ; mana rocks classiques conservés. Aucun Game Changer identifié lors des vérifications précédentes ; éviter les tuteurs génériques. Bracket cible 3, à tester. Liste approuvée mais non testée en partie ni dans Moxfield.\n## Historique\n\n- [v0.1](v0.1.md) — liste initiale.\n- [v0.2](v0.2.md) — 32 échanges, sous-thème anges et bibliothèque.\n- v0.3 — dix échanges supplémentaires approuvés par le joueur, dix anges intégrés.\n\n## Changements v0.2 → v0.3\n\n| Sortie | Entrée |\n| --- | --- |\n| Pilgrim's Eye | Lulu, Loyal Hollyphant |\n| Solemn Simulacrum | Starfield Shepherd |\n| Marble Diamond | Giada, Font of Hope |\n| Wall of Omens | Angelic Sleuth |\n| Reflector Mage | Angel of Finality |\n| Priest of Ancient Lore | Firemane Commando |\n| Aether Channeler | Battle Angels of Tyr |\n| Alhammarret's Archive | Exalted Sunborn |\n| Helpful Hunter | Angel of Vitality |\n| Mnemonic Wall | Angel of Indemnity |\n\n## Orientations et vérifications\n\n- Exactement 200 cartes dont Whtz, plus Yorion en compagnon hors du deck. Respecter les règles spécifiques Rulebreaker et vérifier leur prise en charge par le groupe et Moxfield. Battle of Wits reste exclu : la bibliothèque descend sous 200 après la mise en zone de commandement et la main initiale.\n- Whtz : dégagement via Sting, Drumbellower, Village Bell-Ringer, Pestermite et Lulu. Lulu demande qu'un permanent contrôlé ait quitté le champ de bataille avant le début de l'étape de fin ; elle dégage les créatures engagées et leur ajoute des marqueurs. Teferi's Ageless Insight reste le doubleur de pioche ; Alhammarret's Archive est remplacée par Exalted Sunborn, doubleur de jetons. Les deux Lyra, Exemplar of Light, Righteous Valkyrie, Angel of Vitality et Archangel of Thune relient pioche, vie et anges.\n- Giada accélère uniquement les sorts d'ange avec son mana et renforce les autres anges à leur arrivée. Starfield Shepherd apporte un accès spécialisé aux terrains ou petites créatures ; ce n'est pas une accélération directe. Sa distorsion et celle d'Exalted Sunborn se combinent avec le blink. La suppression de Solemn Simulacrum et Marble Diamond réduit l'accélération généraliste ; surveiller l'accès à Whtz au tour 3.\n- Angelic Sleuth valorise le départ de permanents portant des marqueurs ; Firemane Commando et Battle Angels of Tyr apportent des moteurs de pioche liés aux combats. Angel of Finality apporte de la gestion des cimetières ; Angel of Indemnity récupère des permanents. Les trois Fblthp, Errant and Giada et The Reality Chip conservent le thème bibliothèque. Fblthp, the Lost se remélange lorsqu'un sort le cible : privilégier les capacités de blink pour lui.\n- Yorion, Phelia, Abuelo, Guardian of Ghirapur et les autres effets de blink réutilisent les effets d'arrivée ; Panharmonicon les amplifie lorsqu'ils sont admissibles. Restoration Angel conservée, ne cible pas les anges. Ghostly Flicker reste exclu. Ne pas rechercher de boucles infinies intentionnelles ; vérifier les interactions restantes.\n- Divine Visitation peut remplacer les jetons de myriade et les tentacules par des anges ordinaires, faisant perdre leurs capacités spécifiques. Exalted Sunborn augmente la production de jetons, y compris les indices et trésors. Approach of the Second Sun, Psychosis Crawler, Twenty-Toed Toad, Triskaidekaphile et Fblthp, Impossibly Lost diversifient les conditions de victoire.\n- Tester la courbe, les couleurs, la vitesse de développement, la densité des anges et la fréquence de pioche pendant les tours adverses. Les nouveaux moteurs plus conditionnels remplacent plusieurs petites créatures à pioche immédiate : surveiller la régularité. Comptage et doublons contrôlés ; pas de nouvel audit exhaustif des Game Changers, des textes Oracle, de la légalité ou de l'identité couleur. Pas de test Moxfield ni de recalcul des matrices pour la v0.3.\n- Références de contrôle : https://magic.wizards.com/en/formats/commander ; https://commanderfox.com/game-changers ."
+    },
+    {
+     "version": "v0.4",
+     "chemin": "decks/10-whtz-yorion/v0.4.md",
+     "dossier": "10-whtz-yorion",
+     "titre": "Whtz / Yorion — v0.4",
+     "intro": "200 cartes, commandant compris ; 74 terrains. Commandant : Whtz, the Bibliophile. Compagnon : Yorion, Sky Nomad, hors des 200 cartes. Thème Avatar (maîtrise de l'air et de l'eau) ajouté sur les axes existants : pioche, dégagement, blink, anges, gains de vie et bibliothèque. Trois Fblthp et les deux Lyra conservés. Sans Sol Ring ni Worn Powerstone. Aucun Game Changer (liste officielle de 53 cartes vérifiée le 13 décembre 2026), pas de tuteur générique. Bracket cible 3, à tester. Liste approuvée par le joueur le 13 décembre 2026, non testée en partie.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Whtz, the Bibliophile",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 23,
+         "nom": "Plains"
+        },
+        {
+         "n": 23,
+         "nom": "Island"
+        },
+        {
+         "n": 1,
+         "nom": "Command Tower"
+        },
+        {
+         "n": 1,
+         "nom": "Hallowed Fountain"
+        },
+        {
+         "n": 1,
+         "nom": "Glacial Fortress"
+        },
+        {
+         "n": 1,
+         "nom": "Adarkar Wastes"
+        },
+        {
+         "n": 1,
+         "nom": "Sea of Clouds"
+        },
+        {
+         "n": 1,
+         "nom": "Deserted Beach"
+        },
+        {
+         "n": 1,
+         "nom": "Mystic Gate"
+        },
+        {
+         "n": 1,
+         "nom": "Prairie Stream"
+        },
+        {
+         "n": 1,
+         "nom": "Port Town"
+        },
+        {
+         "n": 1,
+         "nom": "Nimbus Maze"
+        },
+        {
+         "n": 1,
+         "nom": "Hengegate Pathway // Mistgate Pathway"
+        },
+        {
+         "n": 1,
+         "nom": "Seachrome Coast"
+        },
+        {
+         "n": 1,
+         "nom": "Meticulous Archive"
+        },
+        {
+         "n": 1,
+         "nom": "Floodfarm Verge"
+        },
+        {
+         "n": 1,
+         "nom": "Exotic Orchard"
+        },
+        {
+         "n": 1,
+         "nom": "Reflecting Pool"
+        },
+        {
+         "n": 1,
+         "nom": "Skycloud Expanse"
+        },
+        {
+         "n": 1,
+         "nom": "Eiganjo, Seat of the Empire"
+        },
+        {
+         "n": 1,
+         "nom": "Otawara, Soaring City"
+        },
+        {
+         "n": 1,
+         "nom": "Minamo, School at Water's Edge"
+        },
+        {
+         "n": 1,
+         "nom": "Reliquary Tower"
+        },
+        {
+         "n": 1,
+         "nom": "War Room"
+        },
+        {
+         "n": 1,
+         "nom": "Myriad Landscape"
+        },
+        {
+         "n": 1,
+         "nom": "Azorius Chancery"
+        },
+        {
+         "n": 1,
+         "nom": "Castle Vantress"
+        },
+        {
+         "n": 1,
+         "nom": "Castle Ardenvale"
+        },
+        {
+         "n": 1,
+         "nom": "Agna Qel'a"
+        },
+        {
+         "n": 1,
+         "nom": "Abandoned Air Temple"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération et accès aux terrains",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Claim Jumper"
+        },
+        {
+         "n": 1,
+         "nom": "Arcane Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Azorius Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Talisman of Progress"
+        },
+        {
+         "n": 1,
+         "nom": "Mind Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Thought Vessel"
+        },
+        {
+         "n": 1,
+         "nom": "Fellwar Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Giada, Font of Hope"
+        },
+        {
+         "n": 1,
+         "nom": "Sky Diamond"
+        },
+        {
+         "n": 1,
+         "nom": "Coldsteel Heart"
+        },
+        {
+         "n": 1,
+         "nom": "Prismatic Lens"
+        },
+        {
+         "n": 1,
+         "nom": "Everflowing Chalice"
+        },
+        {
+         "n": 1,
+         "nom": "Liquimetal Torque"
+        },
+        {
+         "n": 1,
+         "nom": "Midnight Clock"
+        },
+        {
+         "n": 1,
+         "nom": "Hedron Archive"
+        },
+        {
+         "n": 1,
+         "nom": "Archaeomancer's Map"
+        },
+        {
+         "n": 1,
+         "nom": "Starfield Shepherd"
+        }
+       ]
+      },
+      {
+       "titre": "Dégagement et protection de Whtz",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Magewright's Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Thousand-Year Elixir"
+        },
+        {
+         "n": 1,
+         "nom": "Patriar's Seal"
+        },
+        {
+         "n": 1,
+         "nom": "To Arms!"
+        },
+        {
+         "n": 1,
+         "nom": "Drumbellower"
+        },
+        {
+         "n": 1,
+         "nom": "Tui and La, Moon and Ocean"
+        },
+        {
+         "n": 1,
+         "nom": "North Pole Patrol"
+        },
+        {
+         "n": 1,
+         "nom": "Vizier of Tumbling Sands"
+        },
+        {
+         "n": 1,
+         "nom": "Kelpie Guide"
+        },
+        {
+         "n": 1,
+         "nom": "Corridor Monitor"
+        },
+        {
+         "n": 1,
+         "nom": "Pestermite"
+        },
+        {
+         "n": 1,
+         "nom": "Cerulean Wisps"
+        },
+        {
+         "n": 1,
+         "nom": "Teferi, Who Slows the Sunset"
+        },
+        {
+         "n": 1,
+         "nom": "Swiftfoot Boots"
+        },
+        {
+         "n": 1,
+         "nom": "Sting, the Glinting Dagger"
+        },
+        {
+         "n": 1,
+         "nom": "Village Bell-Ringer"
+        },
+        {
+         "n": 1,
+         "nom": "Lulu, Loyal Hollyphant"
+        },
+        {
+         "n": 1,
+         "nom": "Monk Gyatso"
+        }
+       ]
+      },
+      {
+       "titre": "Permanents à effets d'arrivée et récursivité",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Aang, Airbending Master"
+        },
+        {
+         "n": 1,
+         "nom": "Cloudblazer"
+        },
+        {
+         "n": 1,
+         "nom": "Mulldrifter"
+        },
+        {
+         "n": 1,
+         "nom": "Inspiring Overseer"
+        },
+        {
+         "n": 1,
+         "nom": "Loran of the Third Path"
+        },
+        {
+         "n": 1,
+         "nom": "Skyclave Apparition"
+        },
+        {
+         "n": 1,
+         "nom": "Venser, Shaper Savant"
+        },
+        {
+         "n": 1,
+         "nom": "Archaeomancer"
+        },
+        {
+         "n": 1,
+         "nom": "Angel of Indemnity"
+        },
+        {
+         "n": 1,
+         "nom": "Dour Port-Mage"
+        }
+       ]
+      },
+      {
+       "titre": "Blink et amplification des effets d'arrivée",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Ephemerate"
+        },
+        {
+         "n": 1,
+         "nom": "Cloudshift"
+        },
+        {
+         "n": 1,
+         "nom": "Airbender Ascension"
+        },
+        {
+         "n": 1,
+         "nom": "Momentary Blink"
+        },
+        {
+         "n": 1,
+         "nom": "Abuelo, Ancestral Echo"
+        },
+        {
+         "n": 1,
+         "nom": "Phelia, Exuberant Shepherd"
+        },
+        {
+         "n": 1,
+         "nom": "Planar Incision"
+        },
+        {
+         "n": 1,
+         "nom": "Blur"
+        },
+        {
+         "n": 1,
+         "nom": "Waterbender's Restoration"
+        },
+        {
+         "n": 1,
+         "nom": "Semester's End"
+        },
+        {
+         "n": 1,
+         "nom": "Soulherder"
+        },
+        {
+         "n": 1,
+         "nom": "Teleportation Circle"
+        },
+        {
+         "n": 1,
+         "nom": "Restoration Angel"
+        },
+        {
+         "n": 1,
+         "nom": "Panharmonicon"
+        },
+        {
+         "n": 1,
+         "nom": "Appa, Steadfast Guardian"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche et manipulation de bibliothèque",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Brainstorm"
+        },
+        {
+         "n": 1,
+         "nom": "Ponder"
+        },
+        {
+         "n": 1,
+         "nom": "Preordain"
+        },
+        {
+         "n": 1,
+         "nom": "Katara, Waterbending Master"
+        },
+        {
+         "n": 1,
+         "nom": "Enduring Curiosity"
+        },
+        {
+         "n": 1,
+         "nom": "Faerie Mastermind"
+        },
+        {
+         "n": 1,
+         "nom": "Teferi's Ageless Insight"
+        },
+        {
+         "n": 1,
+         "nom": "Fblthp, Lost on the Range"
+        },
+        {
+         "n": 1,
+         "nom": "Frantic Search"
+        },
+        {
+         "n": 1,
+         "nom": "The Reality Chip"
+        },
+        {
+         "n": 1,
+         "nom": "Fblthp, Impossibly Lost"
+        },
+        {
+         "n": 1,
+         "nom": "Wavebreak Hippocamp"
+        },
+        {
+         "n": 1,
+         "nom": "Spirit Water Revival"
+        },
+        {
+         "n": 1,
+         "nom": "Dig Through Time"
+        },
+        {
+         "n": 1,
+         "nom": "The Council of Four"
+        },
+        {
+         "n": 1,
+         "nom": "Errant and Giada"
+        },
+        {
+         "n": 1,
+         "nom": "Fblthp, the Lost"
+        },
+        {
+         "n": 1,
+         "nom": "Ephara, God of the Polis"
+        },
+        {
+         "n": 1,
+         "nom": "Angelic Sleuth"
+        },
+        {
+         "n": 1,
+         "nom": "Firemane Commando"
+        },
+        {
+         "n": 1,
+         "nom": "Battle Angels of Tyr"
+        },
+        {
+         "n": 1,
+         "nom": "Waterbender Ascension"
+        }
+       ]
+      },
+      {
+       "titre": "Gestion et défense",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Swords to Plowshares"
+        },
+        {
+         "n": 1,
+         "nom": "Path to Exile"
+        },
+        {
+         "n": 1,
+         "nom": "Generous Gift"
+        },
+        {
+         "n": 1,
+         "nom": "Pongify"
+        },
+        {
+         "n": 1,
+         "nom": "Rapid Hybridization"
+        },
+        {
+         "n": 1,
+         "nom": "Reality Shift"
+        },
+        {
+         "n": 1,
+         "nom": "Resculpt"
+        },
+        {
+         "n": 1,
+         "nom": "Fateful Absence"
+        },
+        {
+         "n": 1,
+         "nom": "Stroke of Midnight"
+        },
+        {
+         "n": 1,
+         "nom": "Disenchant"
+        },
+        {
+         "n": 1,
+         "nom": "Wan Shi Tong, All-Knowing"
+        },
+        {
+         "n": 1,
+         "nom": "Counterspell"
+        },
+        {
+         "n": 1,
+         "nom": "Arcane Denial"
+        },
+        {
+         "n": 1,
+         "nom": "Katara's Reversal"
+        },
+        {
+         "n": 1,
+         "nom": "Dovin's Veto"
+        },
+        {
+         "n": 1,
+         "nom": "Absorb"
+        },
+        {
+         "n": 1,
+         "nom": "Swan Song"
+        },
+        {
+         "n": 1,
+         "nom": "Aang, Swift Savior // Aang and La, Ocean's Fury"
+        },
+        {
+         "n": 1,
+         "nom": "Aetherize"
+        },
+        {
+         "n": 1,
+         "nom": "Supreme Verdict"
+        },
+        {
+         "n": 1,
+         "nom": "Austere Command"
+        },
+        {
+         "n": 1,
+         "nom": "Cleansing Nova"
+        },
+        {
+         "n": 1,
+         "nom": "Ghostly Prison"
+        },
+        {
+         "n": 1,
+         "nom": "Linvala, Shield of Sea Gate"
+        },
+        {
+         "n": 1,
+         "nom": "Touch the Spirit Realm"
+        },
+        {
+         "n": 1,
+         "nom": "Angel of Finality"
+        }
+       ]
+      },
+      {
+       "titre": "Anges, récompenses de pioche et victoire",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Alandra, Sky Dreamer"
+        },
+        {
+         "n": 1,
+         "nom": "Lyra, Archangel of Dawn"
+        },
+        {
+         "n": 1,
+         "nom": "Psychosis Crawler"
+        },
+        {
+         "n": 1,
+         "nom": "Righteous Valkyrie"
+        },
+        {
+         "n": 1,
+         "nom": "Toothy, Imaginary Friend"
+        },
+        {
+         "n": 1,
+         "nom": "Lyra, Tolarian Archangel"
+        },
+        {
+         "n": 1,
+         "nom": "Proft's Eidetic Memory"
+        },
+        {
+         "n": 1,
+         "nom": "Triskaidekaphile"
+        },
+        {
+         "n": 1,
+         "nom": "Approach of the Second Sun"
+        },
+        {
+         "n": 1,
+         "nom": "The Watcher in the Water"
+        },
+        {
+         "n": 1,
+         "nom": "Wan Shi Tong, Librarian"
+        },
+        {
+         "n": 1,
+         "nom": "Exemplar of Light"
+        },
+        {
+         "n": 1,
+         "nom": "Archangel of Thune"
+        },
+        {
+         "n": 1,
+         "nom": "Divine Visitation"
+        },
+        {
+         "n": 1,
+         "nom": "Twenty-Toed Toad"
+        },
+        {
+         "n": 1,
+         "nom": "Exalted Sunborn"
+        },
+        {
+         "n": 1,
+         "nom": "Angel of Vitality"
+        }
+       ]
+      }
+     ],
+     "presentation": "200 cartes, commandant compris ; 74 terrains. Commandant : Whtz, the Bibliophile. Compagnon : Yorion, Sky Nomad, hors des 200 cartes. Thème Avatar (maîtrise de l'air et de l'eau) ajouté sur les axes existants : pioche, dégagement, blink, anges, gains de vie et bibliothèque. Trois Fblthp et les deux Lyra conservés. Sans Sol Ring ni Worn Powerstone. Aucun Game Changer (liste officielle de 53 cartes vérifiée le 13 décembre 2026), pas de tuteur générique. Bracket cible 3, à tester. Liste approuvée par le joueur le 13 décembre 2026, non testée en partie.\n## Historique\n\n- [v0.1](v0.1.md) — liste initiale.\n- [v0.2](v0.2.md) — 32 échanges, sous-thème anges et bibliothèque.\n- [v0.3](v0.3.md) — dix échanges, dix anges intégrés.\n- v0.4 — seize échanges approuvés par le joueur : thème Avatar, maîtres de l'air et de l'eau, Ascensions et Wan Shi Tong.\n\n## Changements v0.3 → v0.4\n\n| Sortie | Entrée |\n| --- | --- |\n| 1 Island | Agna Qel'a |\n| 1 Plains | Abandoned Air Temple |\n| Wayfarer's Bauble | Monk Gyatso |\n| Aphetto Alchemist | North Pole Patrol |\n| Fatestitcher | Tui and La, Moon and Ocean |\n| Eerie Interlude | Waterbender's Restoration |\n| Guardian of Ghirapur | Appa, Steadfast Guardian |\n| Essence Flux | Airbender Ascension |\n| Spirited Companion | Aang, Airbending Master |\n| Omen of the Sea | Waterbender Ascension |\n| Opt | Katara, Waterbending Master |\n| Treasure Cruise | Spirit Water Revival |\n| Angel of the Ruins | Wan Shi Tong, All-Knowing |\n| Negate | Katara's Reversal |\n| Reprieve | Aang, Swift Savior // Aang and La, Ocean's Fury |\n| Mischievous Mystic | Wan Shi Tong, Librarian |\n\n## Orientations et vérifications\n\n- Exactement 200 cartes dont Whtz, plus Yorion en compagnon hors du deck. Respecter les règles Rulebreaker. Battle of Wits reste exclu.\n- Maîtrise de l'eau (waterbend) : en payant ce coût, chaque artefact ou créature engagé paie {1}. Waterbender's Restoration, Spirit Water Revival (coût optionnel de 6 : remélange le cimetière, pioche sept, pas de taille maximale de main), Waterbender Ascension et Aang, Swift Savior (transformation pour 8) l'utilisent. Les créatures engagées pour payer Waterbender's Restoration peuvent être celles qu'elle exile : elles reviennent dégagées à l'étape de fin. Tui and La pioche à chaque fois qu'elle devient engagée, y compris pour payer une maîtrise de l'eau, et grandit quand on la dégage. Payer avec Whtz lui fait perdre sa pioche : l'activer d'abord, puis la dégager.\n- Maîtrise de l'air (airbend) : le permanent est exilé et son propriétaire peut le lancer pour {2} au lieu de son coût. Comme un blink, mais il faut relancer la carte : les effets d'arrivée et « sort lancé » se déclenchent. Aang, Airbending Master gagne un marqueur d'expérience quand des créatures quittent le champ de bataille sans mourir (blinks, maîtrise de l'air) et crée un jeton Allié 1/1 par marqueur à chaque entretien. Appa, Steadfast Guardian met à l'abri n'importe quel nombre de nos permanents (réponse à un balayage) et crée un jeton à chaque sort lancé depuis l'exil. Airbender Ascension blinke une créature à chaque fin de tour à partir de quatre marqueurs de quête.\n- Monk Gyatso : quand une autre de nos créatures est ciblée, on peut la maîtriser par l'air ; c'est optionnel, à refuser pour nos propres blinks. Whtz ainsi exilé peut être relancé pour {2} depuis l'exil au lieu d'aller en zone de commandement (choix du propriétaire), ce qui évite la taxe de commandant.\n- Katara's Reversal contre jusqu'à quatre sorts ou capacités et dégage jusqu'à quatre artefacts ou créatures, dont Whtz. Katara, Waterbending Master gagne de l'expérience quand on lance un sort pendant le tour adverse (contresorts, flash).\n- Wan Shi Tong, All-Knowing replace un permanent dans la bibliothèque de son propriétaire (deuxième position ou dessous) et crée deux esprits chaque fois que des cartes sont mises dans une bibliothèque : Brainstorm, Fblthp, the Lost (remélangé quand un sort le cible) et les effets qui replacent une carte. Wan Shi Tong, Librarian (flash, X) pioche la moitié de X et pioche quand un adversaire fouille sa bibliothèque. Angel of the Ruins sort : une seule cible au lieu de deux et plus de recyclage en Plaine.\n- Agna Qel'a et Abandoned Air Temple arrivent dégagés si l'on contrôle un terrain de base (46 de base dans le deck). Wayfarer's Bauble sort : accélération généraliste encore réduite, à surveiller.\n- Boucles : North Pole Patrol, Kelpie Guide et les autres dégageurs ne créent pas de boucle infinie entre eux (chaque dégagement consomme un engagement). Ne pas rechercher de combinaison infinie.\n- Oracle des seize entrées contrôlé sur les fichiers Forge (éditions TLA et TLE). Brainstorm, Frantic Search, Cloudshift, Arcane Signet et Swiftfoot Boots existent aussi en version Avatar (TLE) pour les proxies. Comptage, singleton et identité de couleur blanc-bleu contrôlés.\n- Références de contrôle : https://magic.wizards.com/en/formats/commander ; https://commanderfox.com/game-changers ."
     }
    ],
    "nom": "Whtz / Yorion",
    "dossier": "10-whtz-yorion",
    "compagnon": "Yorion, Sky Nomad",
-   "actif": "v0.3",
+   "actif": "v0.4",
    "proxies": {
     "Whtz, the Bibliophile": [
      "miniatures/whtz-v03.webp"
@@ -15010,7 +15688,7 @@
      ]
     ],
     "rang": 4,
-    "version": "v0.3",
+    "version": "v0.4",
     "score": 3.73,
     "part": 31.6,
     "indiceDuel": 57.9
