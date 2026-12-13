@@ -116,3 +116,10 @@ Le ruban passe sous les deux premiers feuillets de droite et ressort au-dessus d
 
 - Whtz, the Bibliophile · [SVG](cartes/whtz-v13.svg) · [Aperçu](apercus/whtz-v13.png)
 - Yorion, Sky Nomad · [SVG](cartes/yorion-v13.svg) · [Aperçu](apercus/yorion-v13.png)
+
+## v14 — Courbure du livre
+
+Le bord supérieur des feuillets remonte à droite comme le bas de la page. Le filet sous les types suit le pli central. Le marque-page et les statistiques gardent leur position.
+
+- Whtz, the Bibliophile · [SVG](cartes/whtz-v14.svg) · [Aperçu](apercus/whtz-v14.png)
+- Yorion, Sky Nomad · [SVG](cartes/yorion-v14.svg) · [Aperçu](apercus/yorion-v14.png)
