@@ -127,6 +127,13 @@
       "Eriette of the Charmed Apple": "eriette-v03"
     }
   },
+  "06-smaug-prosper": {
+    "dossier": "cartes/06-smaug-prosper/apercus",
+    "cartes": {
+      "Smaug the Impenetrable": "smaug-v01",
+      "Prosper, Tome-Bound": "prosper-v01"
+    }
+  },
   "08-quintorius-kayla": {
     "dossier": "cartes/08-quintorius-kayla/apercus",
     "cartes": {

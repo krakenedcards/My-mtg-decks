@@ -6844,7 +6844,15 @@
    "nom": "Smaug / Prosper",
    "dossier": "06-smaug-prosper",
    "compagnon": null,
-   "actif": "v0.1"
+   "actif": "v0.1",
+   "proxies": {
+    "Smaug the Impenetrable": [
+     "miniatures/smaug-v01.webp"
+    ],
+    "Prosper, Tome-Bound": [
+     "miniatures/prosper-v01.webp"
+    ]
+   }
   },
   {
    "id": "07",
