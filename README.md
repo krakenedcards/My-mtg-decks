@@ -27,12 +27,13 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 | Éphémères à X, contrôle et jetons | Zimone, analyste de l'infini | Tolabow, Loch Rascal (confirmé, liste à tester, couleur supplémentaire : vert) |
 | Planeswalkers mono-blanc | Worzel, le Protecteur | Nils, Discipline Enforcer |
 | Rats, crimes et marqueurs d'odeur | Olinda the Oblivious | Seigneur Grouilleur, roi des égouts |
+| Nourriture | The Cabbage Merchant | Peregrin Took |
 
 ## Suivi
 
 Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026 ; Nils remplace Lae'zel comme commandant alternatif du projet mono-blanc le 10 décembre 2026. Les listes et la légalité des configurations restent à valider.
 
-- 13 projets de decks confirmés, 26 cartes de commandement/compagnon (25 commandants potentiels et 1 compagnon).
+- 14 projets de decks confirmés (Cabbage Merchant / Peregrin ajouté le 13 décembre 2026), 28 cartes de commandement/compagnon (27 commandants potentiels et 1 compagnon).
 - [Toph / Coquefoyer : v0.9](decks/01-toph-coquefoyer/v0.9.md) — Lumra, Bellow of the Woods remplace Splendid Reclamation dans les deux configurations. [Historique v0.8](decks/01-toph-coquefoyer/v0.8.md).
 - [Saheeli / Rashmi : v0.2](decks/02-saheeli-rashmi/v0.2.md) — 13 échanges approuvés, 37 terrains, énergie, petits artefacts, jetons, protection et récursivité renforcées ; Sol Ring conservé (exception artefacts). [v0.1](decks/02-saheeli-rashmi/v0.1.md) conservée.
 - [Black Panther / The Everforger : v0.3](decks/03-black-panther-everforger/v0.3.md) — 6 échanges : Ugin, the Ineffable, The Mightstone and Weakstone, Mind's Eye, Sword of Fire and Ice, Staff of Nin et Karn, Scion of Urza ; 36 terrains, pioche et gestion renforcées. [v0.2](decks/03-black-panther-everforger/v0.2.md) et [v0.1](decks/03-black-panther-everforger/v0.1.md) conservées.
@@ -46,7 +47,8 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Zimone / Tolabow : v0.2](decks/11-zimone-tolabow/v0.2.md) — 18 échanges approuvés sur la liste principale, 99 cartes communes sans substitution, 38 terrains, 28 sorts à X, protection renforcée, sans Sol Ring. [v0.1](decks/11-zimone-tolabow/v0.1.md) conservée.
 - [Worzel / Nils : v0.5](decks/12-worzel-nils/v0.5.md) — six Ajani, chats, prolifération, protection des planeswalkers et taxation politique ; Lae'zel dans le noyau commun, sans Sol Ring ni Norn's Choirmaster ; Proud Pack-Rhino remplace Sword of Truth and Justice. [v0.4](decks/12-worzel-nils/v0.4.md) conservée. [v0.3](decks/12-worzel-nils/v0.3.md) conservée. [v0.2](decks/12-worzel-laezel/v0.2.md) et [v0.1](decks/12-worzel-laezel/v0.1.md) conservées comme archives historiques.
 - [Olinda / Seigneur Grouilleur : v0.2](decks/13-olinda-skitter/v0.2.md) — 15 échanges approuvés, 37 terrains plus Malakir Rebirth, soutien tribal et gestion des cimetières renforcés ; sans Sol Ring, zéro Game Changer identifié. [v0.1](decks/13-olinda-skitter/v0.1.md) conservée.
-- Les 13 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
+- [Cabbage Merchant / Peregrin : v0.1](decks/14-cabbage-peregrin/v0.1.md) — mono-vert Nourriture (thème Avatar et Seigneur des Anneaux), validé le 13 décembre 2026 : les Nourritures servent de rampe, brouillards pour protéger les choux, finition en largeur ; 35 terrains, sans Sol Ring ni tuteur générique.
+- Les 14 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie approuvé en v0.2 ; tester les deux configurations.
 - Zimone / Tolabow : v0.2 approuvée ; vert choisi pour Rulebreaker, noyau unique de 99 cartes, tester les deux configurations.

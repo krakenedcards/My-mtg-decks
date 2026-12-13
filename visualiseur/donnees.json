@@ -15693,27 +15693,395 @@
      "miniatures/marais-13-c-v01.webp"
     ]
    }
+  },
+  {
+   "id": "14",
+   "versions": [
+    {
+     "version": "v0.1",
+     "chemin": "decks/14-cabbage-peregrin/v0.1.md",
+     "dossier": "14-cabbage-peregrin",
+     "titre": "Cabbage Merchant / Peregrin — v0.1",
+     "intro": "100 cartes, dont 1 commandant et 99 cartes communes. Mono-vert. Commandant principal : The Cabbage Merchant (Avatar, TLE). Alternative : Peregrin Took (remplacer uniquement le commandant). Validée par le joueur le 13 décembre 2026. 35 terrains + 1 carte modale (Bridgeworks Battle // Tanglespan Bridgeworks). Zéro Game Changer (liste commanderfox.com, 53 cartes, 13/12/2026). Sans Sol Ring, sans tuteur générique (seules recherches : terrains de base / Forêts). Oracle de chaque carte contrôlé sur les fichiers Forge. Liste non testée.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "The Cabbage Merchant",
+       "ajouts": []
+      },
+      {
+       "nom": "Peregrin Took",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 27,
+         "nom": "Forest"
+        },
+        {
+         "n": 1,
+         "nom": "Gingerbread Cabin"
+        },
+        {
+         "n": 1,
+         "nom": "The Shire"
+        },
+        {
+         "n": 1,
+         "nom": "Lair of the Hydra"
+        },
+        {
+         "n": 1,
+         "nom": "Castle Garenbrig"
+        },
+        {
+         "n": 1,
+         "nom": "Blighted Woodland"
+        },
+        {
+         "n": 1,
+         "nom": "War Room"
+        },
+        {
+         "n": 1,
+         "nom": "Myriad Landscape"
+        },
+        {
+         "n": 1,
+         "nom": "Rogue's Passage"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Gilded Goose"
+        },
+        {
+         "n": 1,
+         "nom": "Elvish Mystic"
+        },
+        {
+         "n": 1,
+         "nom": "Llanowar Elves"
+        },
+        {
+         "n": 1,
+         "nom": "Badgermole Cub"
+        },
+        {
+         "n": 1,
+         "nom": "Unlucky Cabbage Merchant"
+        },
+        {
+         "n": 1,
+         "nom": "Utopia Sprawl"
+        },
+        {
+         "n": 1,
+         "nom": "Wild Growth"
+        },
+        {
+         "n": 1,
+         "nom": "Many Partings"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Lore"
+        },
+        {
+         "n": 1,
+         "nom": "Three Visits"
+        },
+        {
+         "n": 1,
+         "nom": "Cultivate"
+        },
+        {
+         "n": 1,
+         "nom": "Heaped Harvest"
+        },
+        {
+         "n": 1,
+         "nom": "Emerald Medallion"
+        }
+       ]
+      },
+      {
+       "titre": "Moteur Nourriture",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Tireless Provisioner"
+        },
+        {
+         "n": 1,
+         "nom": "Academy Manufactor"
+        },
+        {
+         "n": 1,
+         "nom": "Stridehangar Automaton"
+        },
+        {
+         "n": 1,
+         "nom": "Quina, Qu Gourmet"
+        },
+        {
+         "n": 1,
+         "nom": "Gingerbrute"
+        },
+        {
+         "n": 1,
+         "nom": "Tough Cookie"
+        },
+        {
+         "n": 1,
+         "nom": "Syr Ginger, the Meal Ender"
+        },
+        {
+         "n": 1,
+         "nom": "Candy Trail"
+        },
+        {
+         "n": 1,
+         "nom": "Instant Ramen"
+        },
+        {
+         "n": 1,
+         "nom": "Lembas"
+        },
+        {
+         "n": 1,
+         "nom": "Trail of Crumbs"
+        },
+        {
+         "n": 1,
+         "nom": "Nuka-Cola Vending Machine"
+        },
+        {
+         "n": 1,
+         "nom": "Gourmand's Talent"
+        },
+        {
+         "n": 1,
+         "nom": "Night of the Sweets' Revenge"
+        },
+        {
+         "n": 1,
+         "nom": "Inspiring Statuary"
+        },
+        {
+         "n": 1,
+         "nom": "Bristlebud Farmer"
+        },
+        {
+         "n": 1,
+         "nom": "Elanor Gardner"
+        },
+        {
+         "n": 1,
+         "nom": "Teething Wurmlet"
+        },
+        {
+         "n": 1,
+         "nom": "Welcome to Sweettooth"
+        },
+        {
+         "n": 1,
+         "nom": "Second Harvest"
+        }
+       ]
+      },
+      {
+       "titre": "Touche Avatar",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Bosco, Just a Bear"
+        },
+        {
+         "n": 1,
+         "nom": "Bumi's Feast Lecture"
+        },
+        {
+         "n": 1,
+         "nom": "The Art of Tea"
+        },
+        {
+         "n": 1,
+         "nom": "Creeping Crystal Coating"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Beast Whisperer"
+        },
+        {
+         "n": 1,
+         "nom": "Guardian Project"
+        },
+        {
+         "n": 1,
+         "nom": "Idol of Oblivion"
+        },
+        {
+         "n": 1,
+         "nom": "Harmonize"
+        }
+       ]
+      },
+      {
+       "titre": "Gestion",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Beast Within"
+        },
+        {
+         "n": 1,
+         "nom": "Nature's Claim"
+        },
+        {
+         "n": 1,
+         "nom": "Pawpatch Formation"
+        },
+        {
+         "n": 1,
+         "nom": "Collective Resistance"
+        },
+        {
+         "n": 1,
+         "nom": "Song of the Dryads"
+        },
+        {
+         "n": 1,
+         "nom": "Haywire Mite"
+        },
+        {
+         "n": 1,
+         "nom": "Stew the Coneys"
+        },
+        {
+         "n": 1,
+         "nom": "Bridgeworks Battle // Tanglespan Bridgeworks"
+        },
+        {
+         "n": 1,
+         "nom": "Ezuri's Predation"
+        }
+       ]
+      },
+      {
+       "titre": "« Mes choux ! » : brouillards",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Moment's Peace"
+        },
+        {
+         "n": 1,
+         "nom": "Spore Frog"
+        },
+        {
+         "n": 1,
+         "nom": "Lull"
+        },
+        {
+         "n": 1,
+         "nom": "Galadhrim Ambush"
+        },
+        {
+         "n": 1,
+         "nom": "Arachnogenesis"
+        }
+       ]
+      },
+      {
+       "titre": "Protection",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Swiftfoot Boots"
+        },
+        {
+         "n": 1,
+         "nom": "Snakeskin Veil"
+        },
+        {
+         "n": 1,
+         "nom": "Heroic Intervention"
+        }
+       ]
+      },
+      {
+       "titre": "Finition et récursivité",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Giant Opportunity"
+        },
+        {
+         "n": 1,
+         "nom": "Feasting Troll King"
+        },
+        {
+         "n": 1,
+         "nom": "Generous Ent"
+        },
+        {
+         "n": 1,
+         "nom": "Overwhelming Stampede"
+        },
+        {
+         "n": 1,
+         "nom": "Return of the Wildspeaker"
+        },
+        {
+         "n": 1,
+         "nom": "Revive the Shire"
+        }
+       ]
+      }
+     ],
+     "presentation": "100 cartes, dont 1 commandant et 99 cartes communes. Mono-vert. Commandant principal : The Cabbage Merchant (Avatar, TLE). Alternative : Peregrin Took (remplacer uniquement le commandant). Validée par le joueur le 13 décembre 2026. 35 terrains + 1 carte modale (Bridgeworks Battle // Tanglespan Bridgeworks). Zéro Game Changer (liste commanderfox.com, 53 cartes, 13/12/2026). Sans Sol Ring, sans tuteur générique (seules recherches : terrains de base / Forêts). Oracle de chaque carte contrôlé sur les fichiers Forge. Liste non testée.\n## Plan de jeu\n\n- Le Marchand de choux crée une Nourriture chaque fois qu'un adversaire lance un sort non-créature, et deux Nourritures dégagées donnent un mana de n'importe quelle couleur : la Nourriture devient la rampe du deck.\n- Revers (fidèle à la série) : chaque créature qui nous inflige des dégâts de combat détruit un chou. D'où les brouillards et les bloqueurs.\n- On multiplie les jetons (Academy Manufactor, Stridehangar Automaton, Quina), on les recycle (Trail of Crumbs, Nuka-Cola, Unlucky Cabbage Merchant, Elanor), puis on gagne en largeur : Night of the Sweets' Revenge, Overwhelming Stampede, Return of the Wildspeaker, Giant Opportunity.\n- Peregrin Took : chaque création de jetons ajoute une Nourriture, et trois Nourritures sacrifiées piochent une carte. Plus proactif, moins dépendant des sorts adverses.\n\n## Historique\n\n- v0.1 — liste initiale proposée et validée le 13 décembre 2026 (« J'aime bien l'idée, c'est 2 personnages qui me plaisent »).\n\n## Points à surveiller\n\n- Le Marchand est une 2/2 fragile : garder Swiftfoot Boots et les brouillards pour lui.\n- Courbe basse et 13 sources d'accélération pour 35 terrains : à vérifier en partie (Forge ou Foilwick) avant toute v0.2.\n- Peregrin Took n'est pas dans les 99 quand le Marchand commande, et inversement.\n- Sources : https://edhrec.com/articles/the-cabbage-merchant-budget-commander-deck-tech ; https://commanderfox.com/game-changers ; fichiers Oracle Forge (raw.githubusercontent.com/Card-Forge/forge)."
+    }
+   ],
+   "nom": "Cabbage Merchant / Peregrin",
+   "dossier": "14-cabbage-peregrin",
+   "compagnon": null,
+   "actif": "v0.1"
   }
  ],
  "simulation": {
   "titre": "Matrice Commander — 2026-12-13",
-  "total": 25,
+  "total": 27,
   "configs": {
    "Toph, the First Metalbender": {
     "nom": "Toph",
     "cle": "01a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      64.02
+     ],
+     [
+      "Peregrin Took",
+      60.378
+     ],
+     [
       "Nils, Discipline Enforcer",
       56.985
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      54.829
-     ],
-     [
-      "Breena, the Demagogue",
-      54.829
      ]
     ],
     "pires": [
@@ -15733,24 +16101,24 @@
     "rang": 19,
     "version": "v0.9",
     "score": 3.67,
-    "part": 19.3,
-    "indiceDuel": 45.2
+    "part": 20.1,
+    "indiceDuel": 46.6
    },
    "Hearthhull, the Worldseed": {
     "nom": "Coquefoyer",
     "cle": "01b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      68.837
+     ],
+     [
+      "Peregrin Took",
+      65.419
+     ],
+     [
       "Nils, Discipline Enforcer",
       63.356
-     ],
-     [
-      "Killian, Decisive Mentor",
-      59.297
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      58.904
      ]
     ],
     "pires": [
@@ -15770,24 +16138,24 @@
     "rang": 12,
     "version": "v0.9",
     "score": 3.75,
-    "part": 23.5,
-    "indiceDuel": 48.7
+    "part": 24.5,
+    "indiceDuel": 50.1
    },
    "Saheeli, Radiant Creator": {
     "nom": "Saheeli",
     "cle": "02a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      76.179
+     ],
+     [
+      "Peregrin Took",
+      73.253
+     ],
+     [
       "T'Challa, the Black Panther",
       71.146
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      70.682
-     ],
-     [
-      "Breena, the Demagogue",
-      70.682
      ]
     ],
     "pires": [
@@ -15807,24 +16175,24 @@
     "rang": 9,
     "version": "v0.2",
     "score": 4.15,
-    "part": 27.7,
-    "indiceDuel": 58.6
+    "part": 28.8,
+    "indiceDuel": 59.9
    },
    "Rashmi and Ragavan": {
     "nom": "Rashmi",
     "cle": "02b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      73.909
+     ],
+     [
+      "Peregrin Took",
+      70.812
+     ],
+     [
       "Killian, Decisive Mentor",
       68.46
-     ],
-     [
-      "T'Challa, the Black Panther",
-      67.508
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      67.012
      ]
     ],
     "pires": [
@@ -15844,13 +16212,17 @@
     "rang": 10,
     "version": "v0.2",
     "score": 3.98,
-    "part": 26.5,
-    "indiceDuel": 56.0
+    "part": 27.6,
+    "indiceDuel": 57.2
    },
    "T'Challa, the Black Panther": {
     "nom": "T’Challa",
     "cle": "03a",
     "meilleurs": [
+     [
+      "The Cabbage Merchant",
+      56.464
+     ],
      [
       "Abigale, Poet Laureate // Heroic Stanza",
       53.183
@@ -15858,10 +16230,6 @@
      [
       "Breena, the Demagogue",
       53.183
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      49.125
      ]
     ],
     "pires": [
@@ -15881,24 +16249,24 @@
     "rang": 25,
     "version": "v0.3",
     "score": 3.6,
-    "part": 12.9,
-    "indiceDuel": 39.7
+    "part": 13.4,
+    "indiceDuel": 40.8
    },
    "The Everforger": {
     "nom": "Everforger",
     "cle": "03b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      61.686
+     ],
+     [
+      "Peregrin Took",
+      57.963
+     ],
+     [
       "Abigale, Poet Laureate // Heroic Stanza",
       57.291
-     ],
-     [
-      "Breena, the Demagogue",
-      57.291
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      55.756
      ]
     ],
     "pires": [
@@ -15918,24 +16286,24 @@
     "rang": 21,
     "version": "v0.3",
     "score": 3.68,
-    "part": 18.4,
-    "indiceDuel": 44.3
+    "part": 19.1,
+    "indiceDuel": 45.5
    },
    "Kambal, Profiteering Mayor": {
     "nom": "Kambal",
     "cle": "04a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      74.341
+     ],
+     [
+      "Peregrin Took",
+      71.274
+     ],
+     [
       "Nils, Discipline Enforcer",
       69.397
-     ],
-     [
-      "Killian, Decisive Mentor",
-      67.863
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      66.402
      ]
     ],
     "pires": [
@@ -15955,24 +16323,24 @@
     "rang": 3,
     "version": "v0.1",
     "score": 3.92,
-    "part": 35.2,
-    "indiceDuel": 57.9
+    "part": 36.2,
+    "indiceDuel": 59.1
    },
    "Teysa, Opulent Oligarch": {
     "nom": "Teysa",
     "cle": "04b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      63.123
+     ],
+     [
+      "Peregrin Took",
+      59.448
+     ],
+     [
       "Nils, Discipline Enforcer",
       56.033
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      55.107
-     ],
-     [
-      "Breena, the Demagogue",
-      55.107
      ]
     ],
     "pires": [
@@ -15992,24 +16360,24 @@
     "rang": 15,
     "version": "v0.1",
     "score": 3.65,
-    "part": 21.6,
-    "indiceDuel": 45.7
+    "part": 22.4,
+    "indiceDuel": 46.9
    },
    "Killian, Decisive Mentor": {
     "nom": "Killian",
     "cle": "05a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      63.79
+     ],
+     [
+      "Peregrin Took",
+      60.139
+     ],
+     [
       "Nils, Discipline Enforcer",
       55.509
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      53.339
-     ],
-     [
-      "Breena, the Demagogue",
-      53.339
      ]
     ],
     "pires": [
@@ -16026,27 +16394,27 @@
       31.083
      ]
     ],
-    "rang": 18,
+    "rang": 17,
     "version": "v0.2",
     "score": 3.48,
-    "part": 20.4,
-    "indiceDuel": 40.8
+    "part": 21.5,
+    "indiceDuel": 42.4
    },
    "Eriette of the Charmed Apple": {
     "nom": "Eriette",
     "cle": "05b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      68.622
+     ],
+     [
+      "Peregrin Took",
+      65.192
+     ],
+     [
       "Nils, Discipline Enforcer",
       61.952
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      57.444
-     ],
-     [
-      "Breena, the Demagogue",
-      57.444
      ]
     ],
     "pires": [
@@ -16066,24 +16434,24 @@
     "rang": 13,
     "version": "v0.2",
     "score": 3.55,
-    "part": 22.2,
-    "indiceDuel": 45.2
+    "part": 23.4,
+    "indiceDuel": 46.9
    },
    "Smaug the Impenetrable": {
     "nom": "Smaug",
     "cle": "06a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      75.837
+     ],
+     [
+      "Peregrin Took",
+      72.884
+     ],
+     [
       "T'Challa, the Black Panther",
       65.334
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      63.385
-     ],
-     [
-      "Quintorius, History Chaser",
-      62.51
      ]
     ],
     "pires": [
@@ -16103,24 +16471,24 @@
     "rang": 5,
     "version": "v0.1",
     "score": 3.53,
-    "part": 29.9,
-    "indiceDuel": 53.5
+    "part": 31.5,
+    "indiceDuel": 55.1
    },
    "Prosper, Tome-Bound": {
     "nom": "Prosper",
     "cle": "06b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      87.2
+     ],
+     [
+      "Peregrin Took",
+      85.368
+     ],
+     [
       "T'Challa, the Black Panther",
       80.357
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      78.98
-     ],
-     [
-      "Quintorius, History Chaser",
-      78.351
      ]
     ],
     "pires": [
@@ -16140,24 +16508,24 @@
     "rang": 1,
     "version": "v0.1",
     "score": 4.03,
-    "part": 46.7,
-    "indiceDuel": 71.0
+    "part": 48.4,
+    "indiceDuel": 72.2
    },
    "Azula, Cunning Usurper": {
     "nom": "Azula",
     "cle": "07a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      70.03
+     ],
+     [
+      "Peregrin Took",
+      66.68
+     ],
+     [
       "Killian, Decisive Mentor",
       64.164
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      63.501
-     ],
-     [
-      "Queen Kayla bin-Kroog",
-      62.627
      ]
     ],
     "pires": [
@@ -16174,27 +16542,27 @@
       40.432
      ]
     ],
-    "rang": 8,
+    "rang": 7,
     "version": "v0.2",
     "score": 3.63,
-    "part": 28.3,
-    "indiceDuel": 53.0
+    "part": 29.2,
+    "indiceDuel": 54.2
    },
    "Tasha, the Witch Queen": {
     "nom": "Tasha",
     "cle": "07b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      64.423
+     ],
+     [
+      "Peregrin Took",
+      60.796
+     ],
+     [
       "Queen Kayla bin-Kroog",
       57.719
-     ],
-     [
-      "T'Challa, the Black Panther",
-      57.047
-     ],
-     [
-      "Quintorius, History Chaser",
-      56.494
      ]
     ],
     "pires": [
@@ -16214,24 +16582,24 @@
     "rang": 14,
     "version": "v0.2",
     "score": 3.52,
-    "part": 21.9,
-    "indiceDuel": 46.7
+    "part": 22.6,
+    "indiceDuel": 47.9
    },
    "Quintorius, History Chaser": {
     "nom": "Quintorius",
     "cle": "08a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      64.164
+     ],
+     [
+      "Peregrin Took",
+      60.528
+     ],
+     [
       "Abigale, Poet Laureate // Heroic Stanza",
       54.983
-     ],
-     [
-      "Breena, the Demagogue",
-      54.983
-     ],
-     [
-      "T'Challa, the Black Panther",
-      54.302
      ]
     ],
     "pires": [
@@ -16251,24 +16619,24 @@
     "rang": 20,
     "version": "v0.2",
     "score": 3.55,
-    "part": 18.6,
-    "indiceDuel": 43.3
+    "part": 19.5,
+    "indiceDuel": 44.8
    },
    "Queen Kayla bin-Kroog": {
     "nom": "Kayla",
     "cle": "08b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      64.164
+     ],
+     [
+      "Peregrin Took",
+      60.528
+     ],
+     [
       "Abigale, Poet Laureate // Heroic Stanza",
       56.218
-     ],
-     [
-      "Breena, the Demagogue",
-      56.218
-     ],
-     [
-      "Killian, Decisive Mentor",
-      55.385
      ]
     ],
     "pires": [
@@ -16288,24 +16656,24 @@
     "rang": 23,
     "version": "v0.2",
     "score": 3.55,
-    "part": 17.2,
-    "indiceDuel": 43.4
+    "part": 18.1,
+    "indiceDuel": 44.9
    },
    "Abigale, Poet Laureate // Heroic Stanza": {
     "nom": "Abrise",
     "cle": "09a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      54.55
+     ],
+     [
       "Nils, Discipline Enforcer",
       50.937
      ],
      [
-      "Tasha, the Witch Queen",
-      47.222
-     ],
-     [
-      "T'Challa, the Black Panther",
-      46.817
+      "Peregrin Took",
+      50.687
      ]
     ],
     "pires": [
@@ -16325,24 +16693,24 @@
     "rang": 24,
     "version": "v0.2",
     "score": 3.55,
-    "part": 14.3,
-    "indiceDuel": 40.1
+    "part": 14.7,
+    "indiceDuel": 41.1
    },
    "Breena, the Demagogue": {
     "nom": "Breena",
     "cle": "09b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      54.55
+     ],
+     [
       "Nils, Discipline Enforcer",
       50.937
      ],
      [
-      "Tasha, the Witch Queen",
-      47.222
-     ],
-     [
-      "T'Challa, the Black Panther",
-      46.817
+      "Peregrin Took",
+      50.687
      ]
     ],
     "pires": [
@@ -16359,27 +16727,27 @@
       29.525
      ]
     ],
-    "rang": 16,
+    "rang": 18,
     "version": "v0.2",
     "score": 3.55,
-    "part": 20.8,
-    "indiceDuel": 40.1
+    "part": 21.2,
+    "indiceDuel": 41.1
    },
    "Whtz, the Bibliophile": {
     "nom": "Whtz + Yorion",
     "cle": "10a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      76.919
+     ],
+     [
+      "Peregrin Took",
+      74.053
+     ],
+     [
       "T'Challa, the Black Panther",
       67.782
-     ],
-     [
-      "Killian, Decisive Mentor",
-      67.645
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      67.012
      ]
     ],
     "pires": [
@@ -16399,24 +16767,24 @@
     "rang": 4,
     "version": "v0.5",
     "score": 3.73,
-    "part": 31.6,
-    "indiceDuel": 57.9
+    "part": 32.9,
+    "indiceDuel": 59.2
    },
    "Zimone, Infinite Analyst": {
     "nom": "Zimone",
     "cle": "11a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      82.527
+     ],
+     [
+      "Peregrin Took",
+      80.179
+     ],
+     [
       "T'Challa, the Black Panther",
       74.885
-     ],
-     [
-      "Nils, Discipline Enforcer",
-      74.221
-     ],
-     [
-      "Killian, Decisive Mentor",
-      72.835
      ]
     ],
     "pires": [
@@ -16436,24 +16804,24 @@
     "rang": 2,
     "version": "v0.2",
     "score": 3.95,
-    "part": 39.4,
-    "indiceDuel": 65.9
+    "part": 40.8,
+    "indiceDuel": 67.1
    },
    "Tolabow, Loch Rascal": {
     "nom": "Tolabow",
     "cle": "11b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      74.885
+     ],
+     [
+      "Peregrin Took",
+      71.859
+     ],
+     [
       "T'Challa, the Black Panther",
       66.43
-     ],
-     [
-      "Quintorius, History Chaser",
-      62.481
-     ],
-     [
-      "Queen Kayla bin-Kroog",
-      62.481
      ]
     ],
     "pires": [
@@ -16470,27 +16838,27 @@
       46.972
      ]
     ],
-    "rang": 7,
+    "rang": 6,
     "version": "v0.2",
     "score": 3.75,
-    "part": 28.3,
-    "indiceDuel": 55.3
+    "part": 29.5,
+    "indiceDuel": 56.7
    },
    "Worzel, the Protector": {
     "nom": "Worzel",
     "cle": "12a",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      64.937
+     ],
+     [
+      "Peregrin Took",
+      61.331
+     ],
+     [
       "T'Challa, the Black Panther",
       57.597
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      55.817
-     ],
-     [
-      "Breena, the Demagogue",
-      55.817
      ]
     ],
     "pires": [
@@ -16507,27 +16875,27 @@
       36.644
      ]
     ],
-    "rang": 17,
+    "rang": 16,
     "version": "v0.5",
     "score": 3.48,
-    "part": 20.7,
-    "indiceDuel": 45.7
+    "part": 21.5,
+    "indiceDuel": 47.0
    },
    "Nils, Discipline Enforcer": {
     "nom": "Nils",
     "cle": "12b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      58.54
+     ],
+     [
+      "Peregrin Took",
+      54.736
+     ],
+     [
       "T'Challa, the Black Panther",
       50.875
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
-      49.063
-     ],
-     [
-      "Breena, the Demagogue",
-      49.063
      ]
     ],
     "pires": [
@@ -16547,8 +16915,8 @@
     "rang": 22,
     "version": "v0.5",
     "score": 3.3,
-    "part": 18.0,
-    "indiceDuel": 39.2
+    "part": 18.8,
+    "indiceDuel": 40.6
    },
    "Olinda the Oblivious": {
     "nom": "Olinda",
@@ -16559,12 +16927,12 @@
       60.915
      ],
      [
-      "Quintorius, History Chaser",
-      58.115
+      "The Cabbage Merchant",
+      60.109
      ],
      [
-      "Nils, Discipline Enforcer",
-      57.811
+      "Quintorius, History Chaser",
+      58.115
      ]
     ],
     "pires": [
@@ -16584,23 +16952,23 @@
     "rang": 11,
     "version": "v0.2",
     "score": 3.6,
-    "part": 26.3,
-    "indiceDuel": 49.2
+    "part": 26.6,
+    "indiceDuel": 49.9
    },
    "Lord Skitter, Sewer King": {
     "nom": "Seigneur Grouilleur",
     "cle": "13b",
     "meilleurs": [
      [
+      "The Cabbage Merchant",
+      66.513
+     ],
+     [
       "Killian, Decisive Mentor",
       65.022
      ],
      [
       "Quintorius, History Chaser",
-      64.651
-     ],
-     [
-      "Abigale, Poet Laureate // Heroic Stanza",
       64.651
      ]
     ],
@@ -16618,11 +16986,85 @@
       45.605
      ]
     ],
-    "rang": 6,
+    "rang": 8,
     "version": "v0.2",
     "score": 3.88,
-    "part": 28.7,
-    "indiceDuel": 55.7
+    "part": 29.0,
+    "indiceDuel": 56.4
+   },
+   "The Cabbage Merchant": {
+    "nom": "Cabbage Merchant",
+    "cle": "14a",
+    "meilleurs": [
+     [
+      "Abigale, Poet Laureate // Heroic Stanza",
+      45.45
+     ],
+     [
+      "Breena, the Demagogue",
+      45.45
+     ],
+     [
+      "T'Challa, the Black Panther",
+      43.536
+     ]
+    ],
+    "pires": [
+     [
+      "Prosper, Tome-Bound",
+      12.8
+     ],
+     [
+      "Zimone, Infinite Analyst",
+      17.473
+     ],
+     [
+      "Whtz, the Bibliophile",
+      23.081
+     ]
+    ],
+    "rang": 27,
+    "version": "v0.1",
+    "score": 3.4,
+    "part": 12.9,
+    "indiceDuel": 32.0
+   },
+   "Peregrin Took": {
+    "nom": "Peregrin",
+    "cle": "14b",
+    "meilleurs": [
+     [
+      "Abigale, Poet Laureate // Heroic Stanza",
+      49.313
+     ],
+     [
+      "Breena, the Demagogue",
+      49.313
+     ],
+     [
+      "T'Challa, the Black Panther",
+      47.377
+     ]
+    ],
+    "pires": [
+     [
+      "Prosper, Tome-Bound",
+      14.632
+     ],
+     [
+      "Zimone, Infinite Analyst",
+      19.821
+     ],
+     [
+      "Whtz, the Bibliophile",
+      25.947
+     ]
+    ],
+    "rang": 26,
+    "version": "v0.1",
+    "score": 3.5,
+    "part": 12.9,
+    "indiceDuel": 35.4
    }
   }
  }

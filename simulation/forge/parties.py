@@ -20,6 +20,8 @@ JAR = 'forge-gui-desktop-2.0.16-jar-with-dependencies.jar'
 JHASH = '16b954c64eeb8444e99b109d91ec9c57ca394a0a07041b01b83b268e92d81a75'
 CHASH = '2716a3c91d0fa8ebf6c674d763c5b03bf9f369ff0af0ecd88dbfffd1b30190d2'
 decks = {r['key']: (r, cards) for r, cards in sources()}
+# Périmètre figé des séries antérieures au projet 14 (exploration v1, actualisation v2).
+PERIMETRE_13 = {k: v for k, v in decks.items() if int(k[:2]) <= 13}
 
 
 def face(name):
@@ -48,11 +50,11 @@ def audit(engine):
     for k in decks:
         missing = set(re.findall(r'^\d+ (.*)', export(k), re.M)) - names
         require(not missing, f'{k} {missing}')
-    print('25 listes, toutes les premières faces présentes dans les scripts')
+    print(f'{len(decks)} listes, toutes les premières faces présentes dans les scripts')
 
 
-def tables(size):
-    for group in itertools.combinations(decks, size):
+def tables(size, keys=None):
+    for group in itertools.combinations(keys or decks, size):
         if len({k[:2] for k in group}) == size:
             yield group
 
@@ -101,7 +103,8 @@ def record(dest, keys, count, seed, raw, limit=150):
     print(name, games)
 
 
-def matrix(dest):
+def matrix(dest, keys=None):
+    keys = keys or decks
     games = []
     seen = set()
     for path in sorted((dest/'logs').glob('*.json')):
@@ -148,9 +151,9 @@ def matrix(dest):
         file = 'duel.csv' if size==2 else 'multijoueur.csv'
         with (dest/file).open('w',newline='') as f:
             writer = csv.writer(f, delimiter=';',lineterminator='\n')
-            writer.writerow(['Configuration',*decks])
-            for i in decks:
-                writer.writerow([i+' '+decks[i][0]['commander'],*[cell(i,j,' sur ') for j in decks]])
+            writer.writerow(['Configuration',*keys])
+            for i in keys:
+                writer.writerow([i+' '+decks[i][0]['commander'],*[cell(i,j,' sur ') for j in keys]])
         print(name,len(valid),'valides sur',len(group))
         for i in active:
             lines.append('| '+i+' | '+' | '.join(cell(i,j,'/') or '·' for j in active)+' |')

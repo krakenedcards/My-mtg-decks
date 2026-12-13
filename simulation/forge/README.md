@@ -77,3 +77,16 @@ Série distincte pour les six configurations modifiées depuis l'exploration v1 
 python3 simulation/forge/actualisation.py            # contrôle et matrices
 python3 simulation/forge/actualisation.py --run --jobs 2
 ```
+
+## Série Nourriture · projet 14 · 13 décembre 2026
+
+[Plan figé](nourriture/plan.json) · [Résultats](nourriture/resultats.md) · [Duel](nourriture/duel.csv) · [Multijoueur](nourriture/multijoueur.csv)
+
+Série distincte pour The Cabbage Merchant (14a) et Peregrin Took (14b), v0.1. Chaque paire contenant l'une d'elles joue deux duels dans chaque ordre (100 lots, 200 parties, 240 secondes) ; chaque configuration joue aussi douze tables de quatre tirées au hasard (24 tables, 420 secondes). Même moteur, même lanceur et même copie corrigée pour Whtz. Les lignes des autres configurations ne comptent que leurs parties contre le projet 14 : ne pas les classer avec cette série.
+
+L'exploration v1 et l'actualisation v2 gardent leur périmètre figé de 25 configurations (`PERIMETRE_13` dans parties.py) ; les nouveaux projets n'entrent que dans des séries distinctes.
+
+```sh
+python3 simulation/forge/nourriture.py            # contrôle et matrices
+python3 simulation/forge/nourriture.py --run --jobs 2
+```

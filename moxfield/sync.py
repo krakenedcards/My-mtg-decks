@@ -11,6 +11,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REG = HERE / 'registry.json'
 BASICS = {'Plains', 'Island', 'Swamp', 'Mountain', 'Forest', 'Wastes'}
+PROJECTS = 14
+CONFIGS = 27  # deux configurations par projet, sauf Whtz (compagnon)
 
 
 def require(ok, message):
@@ -51,7 +53,7 @@ def sources():
     cfg = json.loads((ROOT / 'simulation/profils.json').read_text())
     active = re.findall(r'^- \[[^\]]+ : (v[\d.]+)\]\((decks/[^)]+)\)',
                         (ROOT / 'README.md').read_text(), re.M)
-    require(len(active) == len(cfg['sources']) == 13, 'Sources incomplètes')
+    require(len(active) == len(cfg['sources']) == PROJECTS, 'Sources incomplètes')
     for i, ((version, path), source) in enumerate(zip(active, cfg['sources']), 1):
         raw = (ROOT / path).read_bytes()
         sha = hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw).hexdigest()
@@ -114,14 +116,14 @@ def main():
                                 and not args.dry_run), 'Enregistrement individuel uniquement')
     old = json.loads(REG.read_text()) if REG.exists() else []
     index = {r['key']: r for r in old}
-    require(len(index) == len(old) and (len(old) == 25 or not REG.exists()), 'Registre incomplet')
+    require(len(index) == len(old) and len(old) <= CONFIGS, 'Registre incomplet')
     rows, seen, selected = [], set(), []
     for source, cards in sources():
         key = source['key']
         row = index.get(key, dict(moxfieldId=None, url=None, syncedVersion=None,
                                   syncedHash=None, syncedAt=None, status='unknown',
                                   differences=[], error=None))
-        require(not old or (key in index and row['commander'] == source['commander']), key)
+        require(key not in index or row['commander'] == source['commander'], key)
         if row.get('githubHash') != source['githubHash'] and row['status'] == 'verified':
             row['status'] = 'pending'
         row.update(source)
@@ -135,7 +137,7 @@ def main():
         rows.append(row)
         if args.key in ('all', key):
             selected.append((row, cards))
-    require(selected and len(rows) == len({r['commander'] for r in rows}) == 25, 'Configuration inconnue')
+    require(selected and len(rows) == len({r['commander'] for r in rows}) == CONFIGS, 'Configuration inconnue')
     if args.action == 'refresh':
         if not args.dry_run:
             save(rows)

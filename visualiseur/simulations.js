@@ -389,8 +389,8 @@ function vueTiers() {
   return `<div class="panneau">
   <div class="controles">${bascule('source', [['forge', 'Parties Forge'], ['modele', 'Modèle heuristique']], etat.source)}</div>
   <p class="discret" style="max-width:85ch">${forge
-    ? 'Classement d’après les parties jouées par les IA de Forge sur la liste actuelle de chaque deck (série la plus récente : Actualisation v2 pour les decks modifiés, Exploration v1 pour les autres). L’indice compare les victoires obtenues à celles d’un deck moyen : 1,00 = moyenne, 1,30 = 30 % de victoires en plus. Duels et parties à quatre comptent ensemble, une victoire à quatre valant deux victoires de duel.'
-    : 'Classement d’après le modèle heuristique (notes données à la main) : part estimée des victoires à quatre, rapportée à la moyenne des 25 configurations. Aucune partie jouée.'}
+    ? 'Classement d’après les parties jouées par les IA de Forge sur la liste actuelle de chaque deck (série la plus récente : Nourriture pour le projet 14, Actualisation v2 pour les decks modifiés, Exploration v1 pour les autres). L’indice compare les victoires obtenues à celles d’un deck moyen : 1,00 = moyenne, 1,30 = 30 % de victoires en plus. Duels et parties à quatre comptent ensemble, une victoire à quatre valant deux victoires de duel.'
+    : 'Classement d’après le modèle heuristique (notes données à la main) : part estimée des victoires à quatre, rapportée à la moyenne de toutes les configurations. Aucune partie jouée.'}
     Seuils : S ≥ 1,30 · A ≥ 1,10 · B ≥ 0,90 · C ≥ 0,70 · D en dessous. Survoler un deck pour le détail.</p>
   <div class="tiers">${TIERS.map(([k, , lib]) => {
     const membres = liste.filter(x => tierDe(x.indice)[0] === k), f = fond(k);
