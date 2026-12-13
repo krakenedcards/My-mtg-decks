@@ -37,3 +37,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Panorama ukiyo-e](illustrations/trone-v04.png) avec Azula à gauche et Tasha à droite. Papier washi, contours encrés, vermillon et indigo. Textes et coûts v03 conservés. Terrains inchangés.
 
 [Azula](apercus/azula-v04.png) · [SVG](cartes/azula-v04.svg) · [Tasha](apercus/tasha-v04.png) · [SVG](cartes/tasha-v04.svg)
+
+## v05 — Face à face
+
+[Panorama](illustrations/trone-v05.png). Azula sur son trône à gauche et Tasha avec son grimoire à droite. Cadres et textes v04 conservés.
+
+[Azula](apercus/azula-v05.png) · [SVG](cartes/azula-v05.svg) · [Tasha](apercus/tasha-v05.png) · [SVG](cartes/tasha-v05.svg)
