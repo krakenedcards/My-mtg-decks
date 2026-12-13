@@ -55,31 +55,31 @@
 | [Récupération de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/recuperation-v01.svg) | [Aperçu](apercus/recuperation-v01.png) |
 | [Sanctuaire de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/sanctuaire-v01.svg) | [Aperçu](apercus/sanctuaire-v01.png) |
 | [Ba Sing Se](https://scryfall.com/card/tla/266/fr) | [v01](cartes/ba-sing-se-v01.svg) | [Aperçu](apercus/ba-sing-se-v01.png) |
-| Exploration | [v01](cartes/exploration-v01.svg) | [Aperçu](apercus/exploration-v01.png) |
-| Dryade du bosquet ilyséen | [v01](cartes/dryade-v01.svg) | [Aperçu](apercus/dryade-v01.png) |
+| Exploration | [v02](cartes/exploration-v02.svg) | [Aperçu](apercus/exploration-v02.png) |
+| Dryade du bosquet ilyséen | [v02](cartes/dryade-v02.svg) | [Aperçu](apercus/dryade-v02.png) |
 | Bourgeonnement | [v01](cartes/bourgeonnement-v01.svg) | [Aperçu](apercus/bourgeonnement-v01.png) |
 | Spéléologie | [v01](cartes/speleologie-v01.svg) | [Aperçu](apercus/speleologie-v01.png) |
 | Forgeuse de simulacre | [v01](cartes/forgeuse-v01.svg) | [Aperçu](apercus/forgeuse-v01.png) |
 | Première année studieuse | [v01](cartes/etudiante-v01.svg) | [Aperçu](apercus/etudiante-v01.png) |
 | Jardinier budoka | [v01](cartes/jardinier-v01.svg) | [Aperçu](apercus/jardinier-v01.png) |
 | Trois visites | [v01](cartes/visites-v01.svg) | [Aperçu](apercus/visites-v01.png) |
-| Sapience naturaliste | [v01](cartes/sapience-v01.svg) | [Aperçu](apercus/sapience-v01.png) |
+| Sapience naturaliste | [v02](cartes/sapience-v02.svg) | [Aperçu](apercus/sapience-v02.png) |
 | Toph, maître de la Terre | [v01](cartes/toph-maitre-v01.svg) | [Aperçu](apercus/toph-maitre-v01.png) |
 | Toph, professeure obstinée | [v01](cartes/toph-prof-v01.svg) | [Aperçu](apercus/toph-prof-v01.png) |
 | Toph, la Fripouille aveugle | [v01](cartes/toph-bandit-v01.svg) | [Aperçu](apercus/toph-bandit-v01.png) |
 | Ascension du maître de la Terre | [v01](cartes/ascension-v01.svg) | [Aperçu](apercus/ascension-v01.png) |
 | Le Roi de la Terre | [v01](cartes/roi-v01.svg) | [Aperçu](apercus/roi-v01.png) |
-| Le Roc, paré au combat | [v01](cartes/roc-v01.svg) | [Aperçu](apercus/roc-v01.png) |
+| Le Roc, paré au combat | [v02](cartes/roc-v02.svg) | [Aperçu](apercus/roc-v02.png) |
 | Traqueuse infatigable | [v01](cartes/traqueuse-v01.svg) | [Aperçu](apercus/traqueuse-v01.png) |
-| Exploration de Valakut | [v01](cartes/valakut-v01.svg) | [Aperçu](apercus/valakut-v01.png) |
-| Multani, avatar de la Yavimaya | [v01](cartes/multani-v01.svg) | [Aperçu](apercus/multani-v01.png) |
+| Exploration de Valakut | [v02](cartes/valakut-v02.svg) | [Aperçu](apercus/valakut-v02.png) |
+| Multani, avatar de la Yavimaya | [v02](cartes/multani-v02.svg) | [Aperçu](apercus/multani-v02.png) |
 | Kraken verdoyant | [v01](cartes/kraken-v01.svg) | [Aperçu](apercus/kraken-v01.png) |
-| Éveil des bois | [v01](cartes/eveil-v01.svg) | [Aperçu](apercus/eveil-v01.png) |
-| Explorateur laboureur de glace | [v01](cartes/explorateur-v01.svg) | [Aperçu](apercus/explorateur-v01.png) |
+| Éveil des bois | [v02](cartes/eveil-v02.svg) | [Aperçu](apercus/eveil-v02.png) |
+| Explorateur laboureur de glace | [v02](cartes/explorateur-v02.svg) | [Aperçu](apercus/explorateur-v02.png) |
 | Gardien vert ancien | [v01](cartes/gardien-v01.svg) | [Aperçu](apercus/gardien-v01.png) |
 | Vie du terreau | [v01](cartes/terreau-v01.svg) | [Aperçu](apercus/terreau-v01.png) |
 | Orbe zuranienne | [v01](cartes/orbe-v01.svg) | [Aperçu](apercus/orbe-v01.png) |
-| Bombardement des gobelins | [v01](cartes/bombardement-v01.svg) | [Aperçu](apercus/bombardement-v01.png) |
+| Bombardement des gobelins | [v02](cartes/bombardement-v02.svg) | [Aperçu](apercus/bombardement-v02.png) |
 | Titania, protectrice d'Argoth | [v01](cartes/titania-v01.svg) | [Aperçu](apercus/titania-v01.png) |
 | Réveiller la bête | [v01](cartes/bete-v01.svg) | [Aperçu](apercus/bete-v01.png) |
 | Distorsion chaotique | [v01](cartes/distorsion-v01.svg) | [Aperçu](apercus/distorsion-v01.png) |
@@ -105,31 +105,31 @@ Taïga remplace le Terrain de prédilection, conservé en archive. Ba Sing Se re
 
 Les planches chroniques contiennent trois scènes indépendantes, une par face SVG. Le Jardinier budoka et Dokai sont deux états de la même carte à inversion. Les deux faces séparées permettent de les consulter sur téléphone. Première année studieuse conserve son sort préparé sur la carte. Les rappels facultatifs ont été abrégés.
 
-![Exploration](apercus/exploration-v01.png)
-![Dryade du bosquet ilyséen](apercus/dryade-v01.png)
+![Exploration](apercus/exploration-v02.png)
+![Dryade du bosquet ilyséen](apercus/dryade-v02.png)
 ![Bourgeonnement](apercus/bourgeonnement-v01.png)
 ![Spéléologie](apercus/speleologie-v01.png)
 ![Forgeuse de simulacre](apercus/forgeuse-v01.png)
 ![Première année studieuse](apercus/etudiante-v01.png)
 ![Jardinier budoka](apercus/jardinier-v01.png)
 ![Trois visites](apercus/visites-v01.png)
-![Sapience naturaliste](apercus/sapience-v01.png)
+![Sapience naturaliste](apercus/sapience-v02.png)
 ![Toph, maître de la Terre](apercus/toph-maitre-v01.png)
 ![Toph, professeure obstinée](apercus/toph-prof-v01.png)
 ![Toph, la Fripouille aveugle](apercus/toph-bandit-v01.png)
 ![Ascension du maître de la Terre](apercus/ascension-v01.png)
 ![Le Roi de la Terre](apercus/roi-v01.png)
-![Le Roc, paré au combat](apercus/roc-v01.png)
+![Le Roc, paré au combat](apercus/roc-v02.png)
 ![Traqueuse infatigable](apercus/traqueuse-v01.png)
-![Exploration de Valakut](apercus/valakut-v01.png)
-![Multani, avatar de la Yavimaya](apercus/multani-v01.png)
+![Exploration de Valakut](apercus/valakut-v02.png)
+![Multani, avatar de la Yavimaya](apercus/multani-v02.png)
 ![Kraken verdoyant](apercus/kraken-v01.png)
-![Éveil des bois](apercus/eveil-v01.png)
-![Explorateur laboureur de glace](apercus/explorateur-v01.png)
+![Éveil des bois](apercus/eveil-v02.png)
+![Explorateur laboureur de glace](apercus/explorateur-v02.png)
 ![Gardien vert ancien](apercus/gardien-v01.png)
 ![Vie du terreau](apercus/terreau-v01.png)
 ![Orbe zuranienne](apercus/orbe-v01.png)
-![Bombardement des gobelins](apercus/bombardement-v01.png)
+![Bombardement des gobelins](apercus/bombardement-v02.png)
 ![Titania, protectrice d'Argoth](apercus/titania-v01.png)
 ![Réveiller la bête](apercus/bete-v01.png)
 ![Distorsion chaotique](apercus/distorsion-v01.png)
