@@ -179,5 +179,17 @@
       "Nils, Discipline Enforcer": "nils-v02",
       "Plains": "plaine-12-v01"
     }
+  },
+  "13-olinda-skitter": {
+    "dossier": "cartes/13-olinda-skitter/apercus",
+    "cartes": {
+      "Olinda the Oblivious": "olinda-v01",
+      "Lord Skitter, Sewer King": "grouilleur-v01",
+      "Swamp": [
+        "marais-13-a-v01",
+        "marais-13-b-v01",
+        "marais-13-c-v01"
+      ]
+    }
   }
 }

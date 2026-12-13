@@ -15665,7 +15665,20 @@
    "nom": "Olinda / Seigneur Grouilleur",
    "dossier": "13-olinda-skitter",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Olinda the Oblivious": [
+     "miniatures/olinda-v01.webp"
+    ],
+    "Lord Skitter, Sewer King": [
+     "miniatures/grouilleur-v01.webp"
+    ],
+    "Swamp": [
+     "miniatures/marais-13-a-v01.webp",
+     "miniatures/marais-13-b-v01.webp",
+     "miniatures/marais-13-c-v01.webp"
+    ]
+   }
   }
  ],
  "simulation": {

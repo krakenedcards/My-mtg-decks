@@ -379,11 +379,13 @@ function majFiche() {
   $('#fiche-en').textContent = c.fr ? fiche.nom : '';
   $('#fiche-type').textContent = c.frType || c.type || '';
   $('#fiche-retourner').hidden = faces < 2;
+  fiche.nombreFaces = faces;
+  document.getElementById("fiche-retourner").textContent = fiche.nom === 'Swamp' && !fiche.officielle ? 'Illustration suivante' : 'Retourner';
   $('#fiche-source').hidden = !prox;
   $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
   $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
 }
-$('#fiche-retourner').addEventListener('click', () => { fiche.face = fiche.face ? 0 : 1; majFiche(); });
+$('#fiche-retourner').addEventListener('click', () => { fiche.face = (fiche.face + 1) % fiche.nombreFaces; majFiche(); });
 $('#fiche-source').addEventListener('click', () => { fiche.officielle = !fiche.officielle; fiche.face = 0; majFiche(); });
 $('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
 $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#fiche').close(); });
