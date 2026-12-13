@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="63mm" height="88mm" viewBox="0 0 630 880">
+<defs>
+ <linearGradient id="or" x2="0" y2="1"><stop stop-color="#fff4c2"/><stop offset=".22" stop-color="#f4c862"/><stop offset=".5" stop-color="#b9801f"/><stop offset=".78" stop-color="#f7d57a"/><stop offset="1" stop-color="#7d4b10"/></linearGradient>
+ <linearGradient id="or-h"><stop stop-color="#8a5514"/><stop offset=".2" stop-color="#ffe7a0"/><stop offset=".5" stop-color="#c38a24"/><stop offset=".8" stop-color="#ffeaa8"/><stop offset="1" stop-color="#8a5514"/></linearGradient>
+ <linearGradient id="lingot" x2="0" y2="1"><stop stop-color="#fff0b5"/><stop offset=".35" stop-color="#eab955"/><stop offset=".7" stop-color="#c48a26"/><stop offset="1" stop-color="#8f5a17"/></linearGradient>
+ <linearGradient id="obsidienne" x2="0" y2="1"><stop stop-color="#2b0f0b"/><stop offset=".55" stop-color="#160706"/><stop offset="1" stop-color="#0a0303"/></linearGradient>
+ <linearGradient id="braise"><stop stop-color="#6e0f08"/><stop offset=".5" stop-color="#e2521d"/><stop offset="1" stop-color="#6e0f08"/></linearGradient>
+ <radialGradient id="doublon" cx=".38" cy=".32" r=".75"><stop stop-color="#fff6cf"/><stop offset=".35" stop-color="#f2c65e"/><stop offset=".75" stop-color="#b47b1e"/><stop offset="1" stop-color="#6f420d"/></radialGradient>
+ <g id="piece">
+  <circle r="13" fill="url(#doublon)" stroke="#5a3408" stroke-width="1.5"/>
+  <circle r="9.5" fill="none" stroke="#7d4b10" stroke-width="1"/>
+  <path d="M-7 0Q0 -6.5 7 0Q0 6.5 -7 0Z" fill="#7a1b0a" stroke="#4a2205" stroke-width=".8"/>
+  <path d="M0 -4.2Q1.6 0 0 4.2Q-1.6 0 0 -4.2Z" fill="#1a0804"/>
+ </g>
+ <g id="pile">
+  <ellipse cx="0" cy="12" rx="17" ry="5.5" fill="#6f420d"/><ellipse cx="0" cy="9" rx="17" ry="5.5" fill="url(#doublon)" stroke="#5a3408"/>
+  <ellipse cx="0" cy="3" rx="17" ry="5.5" fill="#6f420d"/><ellipse cx="0" cy="0" rx="17" ry="5.5" fill="url(#doublon)" stroke="#5a3408"/>
+  <ellipse cx="2" cy="-6" rx="17" ry="5.5" fill="#6f420d"/><ellipse cx="2" cy="-9" rx="17" ry="5.5" fill="url(#doublon)" stroke="#5a3408"/>
+ </g>
+</defs>
+<g id="titre">
+ <path d="M14 44L32 16H598L616 44L598 72H32Z" fill="url(#obsidienne)" fill-opacity=".93" stroke="url(#or-h)" stroke-width="3.5"/>
+ <path d="M26 44L39 24H591L604 44L591 64H39Z" fill="none" stroke="url(#braise)" stroke-width="1.6"/>
+ <use xlink:href="#piece" transform="translate(46 44) scale(1.25)"/>
+</g>
+<g id="texte">
+ <path d="M22 582H608V820L590 838H40L22 820Z" fill="url(#obsidienne)" fill-opacity=".9" stroke="url(#or-h)" stroke-width="3"/>
+ <path d="M32 590H598V814L584 828H46L32 814Z" fill="none" stroke="url(#braise)" stroke-width="1.4"/>
+ <use xlink:href="#piece" transform="translate(315 838) scale(.8)"/>
+ <use xlink:href="#pile" transform="translate(42 840) scale(.9)"/>
+</g>
+<g id="type" transform="translate(0 -22)">
+ <path d="M10 583L26 562H604L620 583L604 604H26Z" fill="url(#lingot)" stroke="#5a3408" stroke-width="2.5"/>
+ <path d="M30 567H600M30 599H600" stroke="#fff3c4" stroke-opacity=".6"/>
+</g>
+<g id="fe" transform="translate(560 812)">
+ <path d="M47.0 0.0L43.1 5.7L45.4 12.2L40.2 16.6L40.7 23.5L34.5 26.5L33.2 33.2L26.5 34.5L23.5 40.7L16.6 40.2L12.2 45.4L5.7 43.1L0.0 47.0L-5.7 43.1L-12.2 45.4L-16.6 40.2L-23.5 40.7L-26.5 34.5L-33.2 33.2L-34.5 26.5L-40.7 23.5L-40.2 16.6L-45.4 12.2L-43.1 5.7L-47.0 0.0L-43.1 -5.7L-45.4 -12.2L-40.2 -16.6L-40.7 -23.5L-34.5 -26.5L-33.2 -33.2L-26.5 -34.5L-23.5 -40.7L-16.6 -40.2L-12.2 -45.4L-5.7 -43.1L-0.0 -47.0L5.7 -43.1L12.2 -45.4L16.6 -40.2L23.5 -40.7L26.5 -34.5L33.2 -33.2L34.5 -26.5L40.7 -23.5L40.2 -16.6L45.4 -12.2L43.1 -5.7Z" fill="url(#doublon)" stroke="#4a2a06" stroke-width="2"/>
+ <circle r="35" fill="none" stroke="#7d4b10" stroke-width="2"/>
+ <circle r="31" fill="none" stroke="#fff0b8" stroke-opacity=".55"/>
+ <text y="11" text-anchor="middle" font-family="Liberation Serif" font-weight="700" font-size="31" fill="#2a1206"> </text>
+</g>
+</svg>
