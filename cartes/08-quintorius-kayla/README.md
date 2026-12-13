@@ -14,3 +14,10 @@ Décision de David (13/12/2026) : tous les personnages du deck sont représenté
 - Queen Kayla bin-Kroog — [SVG](cartes/kayla-v01.svg) · [Aperçu](apercus/kayla-v01.png). Texte français Scryfall.
 
 Les SVG de 63 × 88 mm chargent le panorama par chemin relatif.
+
+## v02 — Ciel dégagé et capacités espacées
+
+[Panorama sans les tubes en haut à gauche](illustrations/loxodontes-v02.png). Interligne accru et marges plus larges autour des coûts de loyauté de Quintorius. Mise en page de Kayla et textes inchangés.
+
+- Quintorius, History Chaser — [SVG](cartes/quintorius-v02.svg) · [Aperçu](apercus/quintorius-v02.png)
+- Queen Kayla bin-Kroog — [SVG](cartes/kayla-v02.svg) · [Aperçu](apercus/kayla-v02.png)
