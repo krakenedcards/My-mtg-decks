@@ -15,3 +15,10 @@ Conserver le cadre v01 à l’identique. Pour chaque future illustration du deck
 
 - Whtz · [Illustration](illustrations/whtz-v02.png) · [Carte](cartes/whtz-v02.svg) · [Aperçu](apercus/whtz-v02.png)
 - Yorion · [Illustration](illustrations/yorion-v02.png) · [Carte](cartes/yorion-v02.svg) · [Aperçu](apercus/yorion-v02.png)
+
+## v03 — La chute des livres
+
+Aligner Whtz au-dessus de Yorion. Les deux cadres restent identiques à la v01. Le [panorama vertical](illustrations/tour-v03.png) est commun aux deux cartes. Le décalage entre les deux vues doit rester de 880 unités. Whtz est debout derrière l’appui de fenêtre, Yorion passe sous la fenêtre de cette même tour.
+
+- Whtz · [SVG](cartes/whtz-v03.svg) · [Aperçu](apercus/whtz-v03.png)
+- Yorion · [SVG](cartes/yorion-v03.svg) · [Aperçu](apercus/yorion-v03.png)
