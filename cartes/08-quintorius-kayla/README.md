@@ -62,3 +62,7 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Terrains en fresque v02
 
 [Plaine](essais/plaine-fresque-v02.png) · [Montagne](essais/montagne-fresque-v02.png). Le cartouche inférieur des terrains de base contient uniquement la ligne de type et le symbole de mana. Panorama inchangé. Étude hors visualiseur.
+
+## Terrains en fresque v03
+
+[Plaine](essais/plaine-fresque-v03.png) · [Montagne](essais/montagne-fresque-v03.png). Garder uniquement le nom court et le symbole de mana, en laissant une marge au-dessus de la frise. Étude hors visualiseur.
