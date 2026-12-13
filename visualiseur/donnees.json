@@ -9156,14 +9156,14 @@
     ],
     "Plains": [
      {
-      "png": "../cartes/08-quintorius-kayla/apercus/plaine-08-v01.png",
-      "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-v01.svg"
+      "png": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v04.png",
+      "svg": null
      }
     ],
     "Mountain": [
      {
-      "png": "../cartes/08-quintorius-kayla/apercus/montagne-08-v01.png",
-      "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-v01.svg"
+      "png": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png",
+      "svg": null
      }
     ]
    }
