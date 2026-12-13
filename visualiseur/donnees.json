@@ -3801,7 +3801,15 @@
    "nom": "Saheeli / Rashmi et Ragavan",
    "dossier": "02-saheeli-rashmi",
    "compagnon": null,
-   "actif": "v0.2"
+   "actif": "v0.2",
+   "proxies": {
+    "Saheeli, Radiant Creator": [
+     "miniatures/saheeli-v01.webp"
+    ],
+    "Rashmi and Ragavan": [
+     "miniatures/rashmi-v01.webp"
+    ]
+   }
   },
   {
    "id": "03",

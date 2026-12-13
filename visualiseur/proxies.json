@@ -112,5 +112,12 @@
       "Killian, Decisive Mentor": "killian-v03",
       "Eriette of the Charmed Apple": "eriette-v03"
     }
+  },
+  "02-saheeli-rashmi": {
+    "dossier": "cartes/02-saheeli-rashmi/apercus",
+    "cartes": {
+      "Saheeli, Radiant Creator": "saheeli-v01",
+      "Rashmi and Ragavan": "rashmi-v01"
+    }
   }
 }
