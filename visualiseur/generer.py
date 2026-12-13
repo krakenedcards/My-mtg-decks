@@ -75,7 +75,7 @@ def miniatures(proxies):
                 if not source.exists():
                     print('Aperçu manquant :', source.relative_to(RACINE))
                     continue
-                if not cible.exists() or cible.stat().st_mtime < source.stat().st_mtime:
+                if not cible.exists():  # aperçus versionnés : un nom ne change jamais de contenu
                     im = Image.open(source).convert('RGB')
                     im.thumbnail((488, 680))
                     im.save(cible, 'WEBP', quality=82)
