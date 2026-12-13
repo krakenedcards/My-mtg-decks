@@ -44,6 +44,23 @@ def lire_sections(texte):
     return sections
 
 
+def lire_presentation(texte):
+    """Texte explicatif du fichier (rubriques ## hors listes de cartes et imports), en Markdown."""
+    listes = {s['titre'] for s in lire_sections(texte)}
+    blocs, garder = [], False
+    for ligne in texte.splitlines()[1:]:
+        if ligne.startswith('## '):
+            titre = ligne[3:].strip()
+            nu = re.sub(r'\s*\(.*?\)\s*$', '', titre)
+            garder = nu not in listes and not re.search(r'import|zone séparée', titre, re.I)
+        elif not blocs and not ligne.startswith('#') and ligne.strip():
+            blocs.append(ligne)  # paragraphe d'introduction
+            continue
+        if garder:
+            blocs.append(ligne)
+    return '\n'.join(blocs).strip()
+
+
 def nom_commandant(texte, motif):
     m = re.search(motif + r' : (.+?)(?: \(| avec | seule|, hors|\.\s|\.$|;)', texte, re.M)
     return m[1].strip() if m else None
@@ -112,7 +129,8 @@ def main():
                 proposition='proposition' in lignes[0].lower(),
                 actif=actifs.get(num) == chemin,
                 configurations=commandants(texte, defauts.get(num, [])),
-                sections=lire_sections(texte)))
+                sections=lire_sections(texte),
+                presentation=lire_presentation(texte)))
 
     for num, projet in projets.items():
         projet['versions'].sort(key=lambda v: version_cle(Path(v['chemin'])))
