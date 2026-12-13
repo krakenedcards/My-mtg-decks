@@ -15,3 +15,9 @@ Les cases se prolongent derrière les cartouches jusqu’aux chutes du Wakanda. 
 
 - T’Challa en costume — [Planche](illustrations/tchalla-v02.svg) · [Carte](cartes/tchalla-v02.svg) · [Aperçu](apercus/tchalla-v02.png). Case centrale reprise de [MSC 881, illustration d’Eli Minaya](https://scryfall.com/card/msc/881/tchalla-the-black-panther), via Scryfall, avec trame vectorielle. Maquette personnelle.
 - Le Forgeur éternel — [Planche](illustrations/everforger-v02.png) · [Carte](cartes/everforger-v02.svg) · [Aperçu](apercus/everforger-v02.png).
+
+## T’Challa v03 — masque en contre-jour
+
+[Planche](illustrations/tchalla-v03.svg) · [Carte](cartes/tchalla-v03.svg) · [Aperçu](apercus/tchalla-v03.png)
+
+Portrait vectoriel original sur soleil tramé. La référence MSC 881 inspire le costume uniquement. Les cases latérales et le panorama réutilisent les illustrations de T’Challa v01 et du Forgeur v02. Pour les prochaines versions, dessiner une scène originale sans insérer l’illustration de la carte de référence.
