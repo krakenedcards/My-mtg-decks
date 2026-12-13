@@ -5285,7 +5285,15 @@
    "nom": "Kambal / Teysa",
    "dossier": "04-kambal-teysa",
    "compagnon": null,
-   "actif": "v0.1"
+   "actif": "v0.1",
+   "proxies": {
+    "Kambal, Profiteering Mayor": [
+     "miniatures/kambal-v01.webp"
+    ],
+    "Teysa, Opulent Oligarch": [
+     "miniatures/teysa-v01.webp"
+    ]
+   }
   },
   {
    "id": "05",

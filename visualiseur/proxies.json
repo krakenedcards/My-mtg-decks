@@ -119,5 +119,12 @@
       "Saheeli, Radiant Creator": "saheeli-v03",
       "Rashmi and Ragavan": "rashmi-v03"
     }
+  },
+  "04-kambal-teysa": {
+    "dossier": "cartes/04-kambal-teysa/apercus",
+    "cartes": {
+      "Kambal, Profiteering Mayor": "kambal-v01",
+      "Teysa, Opulent Oligarch": "teysa-v01"
+    }
   }
 }
