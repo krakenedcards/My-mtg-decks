@@ -15,7 +15,7 @@ const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
 
 let donnees, cache = {};
-const etat = { projet: null, version: null, config: 0, comparer: '', recherche: '', onglet: 'cartes' };
+const etat = { projet: null, version: null, comparer: null, recherche: '', onglet: 'cartes' };
 
 try {
   const brut = JSON.parse(localStorage.getItem(CLE) || '{}');
@@ -221,55 +221,61 @@ function deck() {
   const p = projet();
   const v = version(p, etat.version) || version(p, p.actif);
   etat.version = v.version;
-  const cfg = v.configurations[Math.min(etat.config, v.configurations.length - 1)];
+  const cfg = v.configurations[0];
   const cartes = liste(v, cfg);
   const s = stats([...cartes, { nom: cfg.nom, n: 1 }]);
   const total = cartes.reduce((a, c) => a + c.n, 0);
   const avecProxy = p.proxies ? [...cartes, { nom: cfg.nom, n: 1 }].filter(c => p.proxies[c.nom]).reduce((a, c) => a + c.n, 0) : 0;
 
-  let diff = '', nouveaux = new Set();
+  let diff = '<p class="discret">Cette version est la seule de ce deck.</p>';
   const autre = etat.comparer && version(p, etat.comparer);
   if (autre) {
     const a = compte(liste(autre, autre.configurations[0])), b = compte(liste(v, v.configurations[0]));
     const entre = [...b].filter(([k, n]) => n > (a.get(k) || 0)).map(([k, n]) => [k, n - (a.get(k) || 0)]);
     const sort = [...a].filter(([k, n]) => n > (b.get(k) || 0)).map(([k, n]) => [k, n - (b.get(k) || 0)]);
-    nouveaux = new Set(entre.map(e => e[0]));
-    const li = l => l.length ? l.map(([k, n]) => `<li data-nom="${esc(k)}">${n > 1 ? n + ' × ' : ''}${esc(nomFr(k))}</li>`).join('') : '<li>Aucune</li>';
-    diff = `<div class="diff"><div class="entre"><h3>Entrées depuis ${esc(autre.version)} (${entre.reduce((x, e) => x + e[1], 0)})</h3><ul>${li(entre)}</ul></div>
-      <div class="sort"><h3>Sorties depuis ${esc(autre.version)} (${sort.reduce((x, e) => x + e[1], 0)})</h3><ul>${li(sort)}</ul></div></div>`;
-  }
+    const grille = l => l.length ? `<div class="grille">${l.map(([k, n]) => carteHtml(p, k, n, false)).join('')}</div>` : '<p class="discret">Aucune</p>';
+    const somme = l => l.reduce((x, e) => x + e[1], 0);
+    diff = `<section class="entre"><h2>Entrées <small>${somme(entre)}</small></h2>${grille(entre)}</section>
+      <section class="sort"><h2>Sorties <small>${somme(sort)}</small></h2>${grille(sort)}</section>`;
+  } else if (p.versions.length > 1) diff = '<p class="discret">Choisis une version à comparer.</p>';
 
   const etiquetteCmd = c => nomFr(c.nom).split(',')[0];
   // Carte propre à une configuration (Plaine ou Marais) : rangée avec les terrains de base.
   // Si toutes les configurations partagent le même proxy, une seule carte « Plaine / Marais ».
   const sections = v.sections.map(sec => ({ ...sec, cartes: [...sec.cartes] }));
-  if (cfg.ajouts.length) {
+  const tousAjouts = v.configurations.flatMap(c => c.ajouts);
+  if (tousAjouts.length) {
     const base = /^(Plains|Island|Swamp|Mountain|Forest|Wastes)$/;
     const cible = sections.find(sec => sec.cartes.some(c => base.test(c.nom))) || sections[0];
     const tous = v.configurations.flatMap(c => c.ajouts);
     const partage = tous.length > 1 && p.proxies && new Set(tous.map(n => p.proxies[n]?.[0])).size === 1 && p.proxies[tous[0]];
-    cfg.ajouts.forEach(nom => cible.cartes.push({ n: 1, nom, libelle: partage ? tous.map(nomFr).join(' / ') : nomFr(nom) }));
+    if (partage) cible.cartes.push({ n: 1, nom: tous[0], libelle: tous.map(nomFr).join(' / ') });
+    else tous.forEach(nom => cible.cartes.push({ n: 1, nom }));
   }
   $('#vue').innerHTML = `
   <div class="heros">
     <div>
       <h1>${esc(p.nom)}</h1>
-      ${v.configurations.length > 1 ? `<div class="puces" role="group" aria-label="Commandant">${v.configurations.map((c, i) =>
-        `<button type="button" data-config="${i}" aria-pressed="${c === cfg}">${esc(etiquetteCmd(c))}${c.ajouts.length ? `<small>+ ${esc(c.ajouts.map(nomFr).join(', '))}</small>` : ''}</button>`).join('')}</div>` : ''}
       <div class="selecteurs">
         <label>Version
           <select id="version">${p.versions.map(x =>
             `<option value="${esc(x.version)}" ${x === v ? 'selected' : ''}>${esc(x.version)}${x.actif ? ' (active)' : x.proposition ? ' (proposition)' : ''}</option>`).join('')}</select></label>
-        <label>Comparer avec
-          <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
-            `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
       </div>
     </div>
   </div>
   <div class="onglets" role="tablist" aria-label="Affichage">
     <button type="button" role="tab" data-onglet="cartes" aria-selected="${etat.onglet === 'cartes'}">Cartes</button>
     <button type="button" role="tab" data-onglet="stats" aria-selected="${etat.onglet === 'stats'}">Statistiques</button>
+    <button type="button" role="tab" data-onglet="comparaison" aria-selected="${etat.onglet === 'comparaison'}">Comparaison</button>
     <button type="button" role="tab" data-onglet="presentation" aria-selected="${etat.onglet === 'presentation'}">Présentation</button>
+  </div>
+  <div id="panneau-comparaison" role="tabpanel" ${etat.onglet === 'comparaison' ? '' : 'hidden'}>
+    ${p.versions.length > 1 ? `<div class="selecteurs">
+      <label>Version ${esc(v.version)} comparée à
+        <select id="comparer"><option value="">aucune version</option>${p.versions.filter(x => x !== v).map(x =>
+          `<option value="${esc(x.version)}" ${x === autre ? 'selected' : ''}>${esc(x.version)}</option>`).join('')}</select></label>
+    </div>` : ''}
+    ${diff}
   </div>
   <div id="panneau-presentation" role="tabpanel" class="texte" ${etat.onglet === 'presentation' ? '' : 'hidden'}>
     ${markdown(v.presentation || v.intro, v.chemin)}
@@ -292,15 +298,14 @@ function deck() {
   </div>
   </div>
   <div id="panneau-cartes" role="tabpanel" ${etat.onglet === 'cartes' ? '' : 'hidden'}>
-  ${diff}
   <div class="outils">
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
-    <button id="copier" type="button">Copier la liste</button>
+    ${v.configurations.map((c, i) => `<button type="button" data-copier="${i}">Copier${v.configurations.length > 1 ? ' pour ' + esc(etiquetteCmd(c)) : ' la liste'}</button>`).join('')}
   </div>
-  <section><h2>Commandant${p.compagnon ? ' et compagnon' : ''} <small>${p.compagnon ? 2 : 1}</small></h2>
-    <div class="grille">${carteHtml(p, cfg.nom, 1, false)}${p.compagnon ? carteHtml(p, p.compagnon, 1, false) : ''}</div></section>
+  <section><h2>${v.configurations.length > 1 ? 'Commandants' : 'Commandant'}${p.compagnon ? ' et compagnon' : ''} <small>${v.configurations.length + (p.compagnon ? 1 : 0)}</small></h2>
+    <div class="grille">${v.configurations.map(c => carteHtml(p, c.nom, 1, false)).join('')}${p.compagnon ? carteHtml(p, p.compagnon, 1, false) : ''}</div></section>
   ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
-    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, nouveaux.has(c.nom), c.libelle)).join('')}</div></section>`).join('')}
+    <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, false, c.libelle)).join('')}</div></section>`).join('')}
   </div>`;
   filtrer();
 }
@@ -342,25 +347,26 @@ $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#f
 
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-nom],[data-config],[data-onglet],#copier');
+  const t = e.target.closest('[data-nom],[data-onglet],[data-copier]');
   if (!t) return;
-  if (t.id === 'copier') {
-    const p = projet(), v = version(p, etat.version), cfg = v.configurations[etat.config] || v.configurations[0];
+  if (t.dataset.copier) {
+    const p = projet(), v = version(p, etat.version), cfg = v.configurations[+t.dataset.copier] || v.configurations[0];
+    const libelle = t.textContent;
     const texte = [`1 ${cfg.nom}`, ...[...compte(liste(v, cfg))].map(([k, n]) => `${n} ${k}`)].join('\n');
     try { await navigator.clipboard.writeText(texte); t.textContent = 'Liste copiée'; } catch (err) { t.textContent = 'Copie refusée'; }
-    setTimeout(() => { t.textContent = 'Copier la liste'; }, 2000);
+    setTimeout(() => { t.textContent = libelle; }, 2000);
   } else if (t.dataset.onglet) {
     etat.onglet = t.dataset.onglet;
     for (const b of document.querySelectorAll('[data-onglet]')) b.setAttribute('aria-selected', b === t);
     $('#panneau-cartes').hidden = etat.onglet !== 'cartes';
     $('#panneau-stats').hidden = etat.onglet !== 'stats';
     $('#panneau-presentation').hidden = etat.onglet !== 'presentation';
-  } else if (t.dataset.config) { etat.config = +t.dataset.config; deck(); }
-  else if (t.dataset.nom) ouvrir(t.dataset.nom);
+    $('#panneau-comparaison').hidden = etat.onglet !== 'comparaison';
+  } else if (t.dataset.nom) ouvrir(t.dataset.nom);
 });
 $('#vue').addEventListener('change', async e => {
   if (e.target.id === 'comparer') { etat.comparer = e.target.value; await afficher(); }
-  if (e.target.id === 'version') { etat.version = e.target.value; if (etat.comparer === etat.version) etat.comparer = ''; await afficher(); }
+  if (e.target.id === 'version') { etat.version = e.target.value; etat.comparer = null; await afficher(); }
 });
 $('#vue').addEventListener('input', e => {
   if (e.target.id === 'recherche') { etat.recherche = e.target.value; filtrer(); }
@@ -369,10 +375,11 @@ $('#vue').addEventListener('input', e => {
 async function afficher() {
   const id = decodeURIComponent(location.hash.slice(1));
   const p = donnees.projets.find(x => x.dossier === id || x.id === id);
-  if (p?.id !== etat.projet) Object.assign(etat, { projet: p?.id || null, version: p?.actif || null, config: 0, comparer: '', recherche: '' });
+  if (p?.id !== etat.projet) Object.assign(etat, { projet: p?.id || null, version: p?.actif || null, comparer: null, recherche: '' });
   bandeau();
   if (!p) { accueil(); return; }
   const v = version(p, etat.version) || version(p, p.actif);
+  if (etat.comparer === null) etat.comparer = p.versions[p.versions.indexOf(v) - 1]?.version || '';
   const noms = [...liste(v).map(c => c.nom), ...v.configurations.flatMap(c => [c.nom, ...c.ajouts]), p.compagnon].filter(Boolean);
   if (etat.comparer) noms.push(...liste(version(p, etat.comparer)).map(c => c.nom));
   const manque = noms.some(n => !trouver(n) || !trouver(n).frCherche);
