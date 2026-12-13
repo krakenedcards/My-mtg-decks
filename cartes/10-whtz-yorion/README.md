@@ -31,3 +31,17 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 24 × Plaine (Plains) · [SVG](cartes/plaine-10-v01.svg) · [Aperçu](apercus/plaine-10-v01.png)
 - 24 × Île (Island) · [SVG](cartes/ile-10-v01.svg) · [Aperçu](apercus/ile-10-v01.png)
+
+## v04 — Avatar, l’eau et l’air
+
+[Illustration verticale](illustrations/tour-v04.png). Whtz, homoncule de la Tribu de l’Eau, tente de retenir ses livres. Sous la fenêtre, Yorion, esprit de l’air, reçoit le livre rouge sur la corne. Les cadrages se chevauchent pour laisser le livre visible dans chaque scène. Cartouches ivoire et bleu profond, vague et souffle safran. Proposition limitée au commandant et au compagnon. Les terrains existants restent inchangés.
+
+- Whtz, the Bibliophile — [SVG](cartes/whtz-v04.svg) · [Aperçu](apercus/whtz-v04.png)
+- Yorion, Sky Nomad — [SVG](cartes/yorion-v04.svg) · [Aperçu](apercus/yorion-v04.png)
+
+## v05 — Eau et air, dessin animé
+
+[Scène verticale](illustrations/tour-v05.png) avec contours encrés, ombres en aplats, bleus assourdis et écharpe ocre. Même gag et mêmes textes que la v04.
+
+- Whtz, the Bibliophile — [SVG](cartes/whtz-v05.svg) · [Aperçu](apercus/whtz-v05.png)
+- Yorion, Sky Nomad — [SVG](cartes/yorion-v05.svg) · [Aperçu](apercus/yorion-v05.png)
