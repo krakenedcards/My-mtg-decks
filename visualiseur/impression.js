@@ -95,7 +95,7 @@ window.Impression = (() => {
   const nomFichier = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w.-]+/g, '-');
 
   // cartes : [{ nom, n, libelle, partage }] ; impression : { nom: [{ svg, png }] }.
-  async function exporter({ projet, version, cartes, impression, format = 'mpc', type = 'png', progression = () => {} }) {
+  async function exporter({ projet, version, cartes, impression, format = 'mpc', type = 'png', progression = () => {}, apercu = () => {} }) {
     const f = FORMATS[format], ext = type === 'jpg' ? 'jpg' : 'png', mime = type === 'jpg' ? 'image/jpeg' : 'image/png';
     // Un fichier par face ; deux cartes qui partagent le même proxy (Plaine / Marais) n'en font qu'un.
     const fichiers = new Map(), sansProxy = [];
@@ -126,7 +126,9 @@ window.Impression = (() => {
           source = 'apercu-png';
           try { img = await charger(await dataUrl(face.png)); } catch (e2) { erreurs.push(`${carte.libelle} : ${e2.message}`); continue; }
         }
-        zip.file(`${dossier}/${nom}`, await enBlob(avecFondPerdu(img, f), mime));
+        const blob = await enBlob(avecFondPerdu(img, f), mime);
+        zip.file(`${dossier}/${nom}`, blob);
+        apercu({ blob, fichier: nom, carte: carte.libelle, n: carte.n, face: carte.faces.length > 1 ? (i ? 'verso' : 'recto') : null, source });
         lignes.push([nom, carte.n, carte.libelle, carte.faces.length > 1 ? (i ? 'verso' : 'recto') : 'unique', source].join(';'));
       }
       progression(++fait, liste.length);
