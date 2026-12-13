@@ -11,7 +11,7 @@ Chaque trio de projets adverses est équiprobable ; pour chaque projet, ses conf
 | 12 | Prosper | v0.1 | 4.03 | 46.7 | 71.0 |
 | 20 | Zimone | v0.2 | 3.95 | 39.4 | 65.9 |
 | 07 | Kambal | v0.1 | 3.92 | 35.2 | 57.9 |
-| 19 | Whtz + Yorion | v0.4 | 3.73 | 31.6 | 57.9 |
+| 19 | Whtz + Yorion | v0.5 | 3.73 | 31.6 | 57.9 |
 | 11 | Smaug | v0.1 | 3.53 | 29.9 | 53.5 |
 | 25 | Seigneur Grouilleur | v0.2 | 3.88 | 28.7 | 55.7 |
 | 21 | Tolabow | v0.2 | 3.75 | 28.3 | 55.3 |
@@ -118,7 +118,7 @@ Les deux autres projets sont tirés uniformément parmi les projets restants, le
 - 16 **Kayla** : Activation à 4 et défausse; petits permanents récursifs. ([liste](../decks/08-quintorius-kayla/v0.2.md)).
 - 17 **Abrise** : Héroïsme et réplique, ciblages bon marché, protection; sensible aux balayages. ([liste](../decks/09-abrise-breena/v0.2.md)).
 - 18 **Breena** : Marqueurs et politique, capacité inactive en duel; avantage à quatre. ([liste](../decks/09-abrise-breena/v0.2.md)).
-- 19 **Whtz + Yorion** : 200 cartes, 74 terrains, dégagement/blink, anges, conditions alternatives; dilution. v0.4 : thème Avatar (maîtrise de l'air et de l'eau), 16 échanges à rôles équivalents ; notes inchangées. ([liste](../decks/10-whtz-yorion/v0.4.md)).
+- 19 **Whtz + Yorion** : 200 cartes, 74 terrains, dégagement/blink, anges, conditions alternatives; dilution. v0.4 : thème Avatar (maîtrise de l'air et de l'eau), 16 échanges à rôles équivalents ; notes inchangées. v0.5 : 73 terrains, deux pierres de mana en moins, trois dégageurs/pioche en plus. ([liste](../decks/10-whtz-yorion/v0.5.md)).
 - 20 **Zimone** : v0.2 : 99 cartes communes avec Tolabow, 38 terrains, 28 sorts X, protection instantanée renforcée et Pest Infestation ; vitesse -0,5 (Sol Ring et accélérateurs colorés retirés), régularité +0,5, interaction +0,5, résilience +1 ; finition inchangée. ([liste](../decks/11-zimone-tolabow/v0.2.md)).
 - 21 **Tolabow** : v0.2 : noyau unique de 99 cartes, 38 terrains et 28 sorts X, fixation par terrains de base et fetchs, protection et Biomass Mutation ; vitesse -0,5 (sans Sol Ring), régularité +0,5, interaction +0,5, résilience +1, finition +0,5. Toujours dépendant de Rulebreaker pour le vert. ([liste](../decks/11-zimone-tolabow/v0.2.md)).
 - 22 **Worzel** : 18 planeswalkers, prolifération, défense et jetons. ([liste](../decks/12-worzel-nils/v0.5.md)).
