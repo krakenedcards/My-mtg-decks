@@ -2450,7 +2450,7 @@
      "miniatures/module-v01.webp"
     ],
     "U.S.S. Voyager, Lone Wanderer": [
-     "miniatures/voyager-v03.webp"
+     "miniatures/voyager-v04.webp"
     ],
     "Exploration Broodship": [
      "miniatures/couvee-v01.webp"
@@ -2468,7 +2468,7 @@
      "miniatures/baloths-v02.webp"
     ],
     "Will Riker, First in the Field": [
-     "miniatures/will-riker-v01.webp"
+     "miniatures/will-riker-v05.webp"
     ],
     "Crucible of Worlds": [
      "miniatures/creuset-v01.webp"
@@ -2481,6 +2481,106 @@
     ],
     "Heroic Intervention": [
      "miniatures/intervention-v02.webp"
+    ],
+    "Exploration": [
+     "miniatures/exploration-v01.webp"
+    ],
+    "Dryad of the Ilysian Grove": [
+     "miniatures/dryade-v01.webp"
+    ],
+    "Burgeoning": [
+     "miniatures/bourgeonnement-v01.webp"
+    ],
+    "Spelunking": [
+     "miniatures/speleologie-v01.webp"
+    ],
+    "Simulacrum Shaper": [
+     "miniatures/forgeuse-v01.webp"
+    ],
+    "Studious First-Year": [
+     "miniatures/etudiante-v01.webp"
+    ],
+    "Budoka Gardener // Dokai, Weaver of Life": [
+     "miniatures/jardinier-v01.webp",
+     "miniatures/dokai-v01.webp"
+    ],
+    "Three Visits": [
+     "miniatures/visites-v01.webp"
+    ],
+    "Nature's Lore": [
+     "miniatures/sapience-v01.webp"
+    ],
+    "Toph, Earthbending Master": [
+     "miniatures/toph-maitre-v01.webp"
+    ],
+    "Toph, Hardheaded Teacher": [
+     "miniatures/toph-prof-v01.webp"
+    ],
+    "Toph, the Blind Bandit": [
+     "miniatures/toph-bandit-v01.webp"
+    ],
+    "Earthbender Ascension": [
+     "miniatures/ascension-v01.webp"
+    ],
+    "The Earth King": [
+     "miniatures/roi-v01.webp"
+    ],
+    "The Boulder, Ready to Rumble": [
+     "miniatures/roc-v01.webp"
+    ],
+    "Tireless Tracker": [
+     "miniatures/traqueuse-v01.webp"
+    ],
+    "Valakut Exploration": [
+     "miniatures/valakut-v01.webp"
+    ],
+    "Multani, Yavimaya's Avatar": [
+     "miniatures/multani-v01.webp"
+    ],
+    "Verdant Kraken": [
+     "miniatures/kraken-v01.webp"
+    ],
+    "Awaken the Woods": [
+     "miniatures/eveil-v01.webp"
+    ],
+    "Icetill Explorer": [
+     "miniatures/explorateur-v01.webp"
+    ],
+    "Ancient Greenwarden": [
+     "miniatures/gardien-v01.webp"
+    ],
+    "Life from the Loam": [
+     "miniatures/terreau-v01.webp"
+    ],
+    "Zuran Orb": [
+     "miniatures/orbe-v01.webp"
+    ],
+    "Goblin Bombardment": [
+     "miniatures/bombardement-v01.webp"
+    ],
+    "Titania, Protector of Argoth": [
+     "miniatures/titania-v01.webp"
+    ],
+    "Beast Within": [
+     "miniatures/bete-v01.webp"
+    ],
+    "Chaos Warp": [
+     "miniatures/distorsion-v01.webp"
+    ],
+    "Nature's Claim": [
+     "miniatures/revendication-v01.webp"
+    ],
+    "Blasphemous Act": [
+     "miniatures/acte-v01.webp"
+    ],
+    "Nissa, Who Shakes the World": [
+     "miniatures/nissa-v01.webp"
+    ],
+    "Marwyn, the Preserver": [
+     "miniatures/marwyn-v01.webp"
+    ],
+    "Scapeshift": [
+     "miniatures/changelieu-v01.webp"
     ]
    }
   },

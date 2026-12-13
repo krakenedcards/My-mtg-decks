@@ -55,6 +55,39 @@
 | [Récupération de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/recuperation-v01.svg) | [Aperçu](apercus/recuperation-v01.png) |
 | [Sanctuaire de Bala Ged](https://scryfall.com/card/znr/180/fr) | [v01](cartes/sanctuaire-v01.svg) | [Aperçu](apercus/sanctuaire-v01.png) |
 | [Ba Sing Se](https://scryfall.com/card/tla/266/fr) | [v01](cartes/ba-sing-se-v01.svg) | [Aperçu](apercus/ba-sing-se-v01.png) |
+| Exploration | [v01](cartes/exploration-v01.svg) | [Aperçu](apercus/exploration-v01.png) |
+| Dryade du bosquet ilyséen | [v01](cartes/dryade-v01.svg) | [Aperçu](apercus/dryade-v01.png) |
+| Bourgeonnement | [v01](cartes/bourgeonnement-v01.svg) | [Aperçu](apercus/bourgeonnement-v01.png) |
+| Spéléologie | [v01](cartes/speleologie-v01.svg) | [Aperçu](apercus/speleologie-v01.png) |
+| Forgeuse de simulacre | [v01](cartes/forgeuse-v01.svg) | [Aperçu](apercus/forgeuse-v01.png) |
+| Première année studieuse | [v01](cartes/etudiante-v01.svg) | [Aperçu](apercus/etudiante-v01.png) |
+| Jardinier budoka | [v01](cartes/jardinier-v01.svg) | [Aperçu](apercus/jardinier-v01.png) |
+| Trois visites | [v01](cartes/visites-v01.svg) | [Aperçu](apercus/visites-v01.png) |
+| Sapience naturaliste | [v01](cartes/sapience-v01.svg) | [Aperçu](apercus/sapience-v01.png) |
+| Toph, maître de la Terre | [v01](cartes/toph-maitre-v01.svg) | [Aperçu](apercus/toph-maitre-v01.png) |
+| Toph, professeure obstinée | [v01](cartes/toph-prof-v01.svg) | [Aperçu](apercus/toph-prof-v01.png) |
+| Toph, la Fripouille aveugle | [v01](cartes/toph-bandit-v01.svg) | [Aperçu](apercus/toph-bandit-v01.png) |
+| Ascension du maître de la Terre | [v01](cartes/ascension-v01.svg) | [Aperçu](apercus/ascension-v01.png) |
+| Le Roi de la Terre | [v01](cartes/roi-v01.svg) | [Aperçu](apercus/roi-v01.png) |
+| Le Roc, paré au combat | [v01](cartes/roc-v01.svg) | [Aperçu](apercus/roc-v01.png) |
+| Traqueuse infatigable | [v01](cartes/traqueuse-v01.svg) | [Aperçu](apercus/traqueuse-v01.png) |
+| Exploration de Valakut | [v01](cartes/valakut-v01.svg) | [Aperçu](apercus/valakut-v01.png) |
+| Multani, avatar de la Yavimaya | [v01](cartes/multani-v01.svg) | [Aperçu](apercus/multani-v01.png) |
+| Kraken verdoyant | [v01](cartes/kraken-v01.svg) | [Aperçu](apercus/kraken-v01.png) |
+| Éveil des bois | [v01](cartes/eveil-v01.svg) | [Aperçu](apercus/eveil-v01.png) |
+| Explorateur laboureur de glace | [v01](cartes/explorateur-v01.svg) | [Aperçu](apercus/explorateur-v01.png) |
+| Gardien vert ancien | [v01](cartes/gardien-v01.svg) | [Aperçu](apercus/gardien-v01.png) |
+| Vie du terreau | [v01](cartes/terreau-v01.svg) | [Aperçu](apercus/terreau-v01.png) |
+| Orbe zuranienne | [v01](cartes/orbe-v01.svg) | [Aperçu](apercus/orbe-v01.png) |
+| Bombardement des gobelins | [v01](cartes/bombardement-v01.svg) | [Aperçu](apercus/bombardement-v01.png) |
+| Titania, protectrice d'Argoth | [v01](cartes/titania-v01.svg) | [Aperçu](apercus/titania-v01.png) |
+| Réveiller la bête | [v01](cartes/bete-v01.svg) | [Aperçu](apercus/bete-v01.png) |
+| Distorsion chaotique | [v01](cartes/distorsion-v01.svg) | [Aperçu](apercus/distorsion-v01.png) |
+| Revendication par la nature | [v01](cartes/revendication-v01.svg) | [Aperçu](apercus/revendication-v01.png) |
+| Acte blasphématoire | [v01](cartes/acte-v01.svg) | [Aperçu](apercus/acte-v01.png) |
+| Nissa, celle qui fait trembler le monde | [v01](cartes/nissa-v01.svg) | [Aperçu](apercus/nissa-v01.png) |
+| Marwyn, la préservatrice | [v01](cartes/marwyn-v01.svg) | [Aperçu](apercus/marwyn-v01.png) |
+| Dokai, tisseur de vie | [v01](cartes/dokai-v01.svg) | [Aperçu](apercus/dokai-v01.png) |
 
 ## Terrains de base pleine illustration
 
@@ -67,6 +100,44 @@ La v0.7 utilise 20 Forêts et 2 Montagnes. La carte centrale v04 porte les deux 
 Taïga remplace le Terrain de prédilection, conservé en archive. Ba Sing Se remplace la Tour de commandement, conservée en archive. Les 50 emplacements incluent 48 terrains et deux cartes modales. Associer le Mammouth à la Vallée du Kazandou et la Récupération au Sanctuaire de Bala Ged. Priant illustre est une aventure sur la face de Zanarkand. Les rappels facultatifs sont abrégés. Les illustrations terres-0 à terres-9 sont des planches originales de trois scènes. Chaque SVG cadre une seule scène. Garder les dossiers cartes et illustrations voisins.
 
 ## Galerie
+
+[Visualiseur des cartes préparées](../../visualiseur/atelier.html)
+
+Les planches chroniques contiennent trois scènes indépendantes, une par face SVG. Le Jardinier budoka et Dokai sont deux états de la même carte à inversion. Les deux faces séparées permettent de les consulter sur téléphone. Première année studieuse conserve son sort préparé sur la carte. Les rappels facultatifs ont été abrégés.
+
+![Exploration](apercus/exploration-v01.png)
+![Dryade du bosquet ilyséen](apercus/dryade-v01.png)
+![Bourgeonnement](apercus/bourgeonnement-v01.png)
+![Spéléologie](apercus/speleologie-v01.png)
+![Forgeuse de simulacre](apercus/forgeuse-v01.png)
+![Première année studieuse](apercus/etudiante-v01.png)
+![Jardinier budoka](apercus/jardinier-v01.png)
+![Trois visites](apercus/visites-v01.png)
+![Sapience naturaliste](apercus/sapience-v01.png)
+![Toph, maître de la Terre](apercus/toph-maitre-v01.png)
+![Toph, professeure obstinée](apercus/toph-prof-v01.png)
+![Toph, la Fripouille aveugle](apercus/toph-bandit-v01.png)
+![Ascension du maître de la Terre](apercus/ascension-v01.png)
+![Le Roi de la Terre](apercus/roi-v01.png)
+![Le Roc, paré au combat](apercus/roc-v01.png)
+![Traqueuse infatigable](apercus/traqueuse-v01.png)
+![Exploration de Valakut](apercus/valakut-v01.png)
+![Multani, avatar de la Yavimaya](apercus/multani-v01.png)
+![Kraken verdoyant](apercus/kraken-v01.png)
+![Éveil des bois](apercus/eveil-v01.png)
+![Explorateur laboureur de glace](apercus/explorateur-v01.png)
+![Gardien vert ancien](apercus/gardien-v01.png)
+![Vie du terreau](apercus/terreau-v01.png)
+![Orbe zuranienne](apercus/orbe-v01.png)
+![Bombardement des gobelins](apercus/bombardement-v01.png)
+![Titania, protectrice d'Argoth](apercus/titania-v01.png)
+![Réveiller la bête](apercus/bete-v01.png)
+![Distorsion chaotique](apercus/distorsion-v01.png)
+![Revendication par la nature](apercus/revendication-v01.png)
+![Acte blasphématoire](apercus/acte-v01.png)
+![Nissa, celle qui fait trembler le monde](apercus/nissa-v01.png)
+![Marwyn, la préservatrice](apercus/marwyn-v01.png)
+![Dokai, tisseur de vie](apercus/dokai-v01.png)
 
 ![Contreforts boisés](apercus/contreforts-v01.png)
 ![Lande venteuse](apercus/lande-v01.png)
