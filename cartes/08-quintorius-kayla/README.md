@@ -42,3 +42,7 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Illustration](essais/fresque-v01.png) · [SVG](essais/quintorius-fresque-v01.svg) · [Carte](essais/quintorius-fresque-v01.png)
 
 Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit patiné. Essai hors visualiseur avec le texte v03.
+
+## Étude v02 — Tablette de calcaire
+
+[Carte](essais/quintorius-fresque-v02.png) · [SVG](essais/quintorius-fresque-v02.svg) · [Calcaire](essais/calcaire-v01.png). Même fresque et texte, type intégré à la pierre, coûts de loyauté sculptés en marge. Variante hors visualiseur.
