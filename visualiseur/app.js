@@ -285,13 +285,14 @@ function deck() {
   // Carte propre à une configuration (Plaine ou Marais) : rangée avec les terrains de base.
   // Si toutes les configurations partagent le même proxy, une seule carte « Plaine / Marais ».
   const sections = v.sections.map(sec => ({ ...sec, cartes: [...sec.cartes] }));
+  etat.impression = { p, v, sections };
   const tousAjouts = v.configurations.flatMap(c => c.ajouts);
   if (tousAjouts.length) {
     const base = /^(Plains|Island|Swamp|Mountain|Forest|Wastes)$/;
     const cible = sections.find(sec => sec.cartes.some(c => base.test(c.nom))) || sections[0];
     const tous = v.configurations.flatMap(c => c.ajouts);
     const partage = tous.length > 1 && p.proxies && new Set(tous.map(n => p.proxies[n]?.[0])).size === 1 && p.proxies[tous[0]];
-    if (partage) cible.cartes.push({ n: 1, nom: tous[0], libelle: tous.map(nomFr).join(' / ') });
+    if (partage) cible.cartes.push({ n: 1, nom: tous[0], libelle: tous.map(nomFr).join(' / '), partage: true });
     else tous.forEach(nom => cible.cartes.push({ n: 1, nom }));
   }
   $('#vue').innerHTML = `
@@ -343,6 +344,7 @@ function deck() {
   <div id="panneau-cartes" role="tabpanel" ${etat.onglet === 'cartes' ? '' : 'hidden'}>
   <div class="outils">
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
+    ${p.impression ? '<button type="button" data-export="1">Export impression</button>' : ''}
     ${v.configurations.map((c, i) => `<button type="button" data-copier="${i}">Copier${v.configurations.length > 1 ? ' pour ' + esc(etiquetteCmd(c)) : ' la liste'}</button>`).join('')}
   </div>
   <section><h2>${v.configurations.length > 1 ? 'Commandants' : 'Commandant'}${p.compagnon ? ' et compagnon' : ''} <small>${v.configurations.length + (p.compagnon ? 1 : 0)}</small></h2>
@@ -390,11 +392,53 @@ $('#fiche-source').addEventListener('click', () => { fiche.officielle = !fiche.o
 $('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
 $('#fiche').addEventListener('click', e => { if (e.target === $('#fiche')) $('#fiche').close(); });
 
+// ---------- Export impression ----------
+function ouvrirExport() {
+  const { p, v } = etat.impression;
+  $('#export-titre').textContent = `Export impression · ${p.nom} ${v.version}`;
+  $('#export-etat').textContent = '';
+  $('#export-lien').hidden = true;
+  $('#export-lancer').disabled = false;
+  $('#export').showModal();
+}
+$('#export-fermer').addEventListener('click', () => $('#export').close());
+$('#export-lancer').addEventListener('click', async () => {
+  const { p, v, sections } = etat.impression;
+  const cartes = [
+    ...v.configurations.map(c => ({ nom: c.nom, n: 1 })),
+    ...(p.compagnon ? [{ nom: p.compagnon, n: 1 }] : []),
+    ...sections.flatMap(s => s.cartes),
+  ].map(c => ({ ...c, libelle: c.libelle || nomFr(c.nom) }));
+  const bouton = $('#export-lancer'), etatEl = $('#export-etat');
+  bouton.disabled = true;
+  etatEl.textContent = 'Préparation…';
+  try {
+    const r = await Impression.exporter({
+      projet: p.dossier, version: v.version, cartes, impression: p.impression,
+      format: $('#export-format').value, type: $('#export-type').value,
+      progression: (n, total) => { etatEl.textContent = `Cartes rendues : ${n} / ${total}`; },
+    });
+    const lien = $('#export-lien');
+    if (lien.href) URL.revokeObjectURL(lien.href);
+    lien.href = URL.createObjectURL(r.blob);
+    lien.download = r.nom;
+    lien.textContent = `Télécharger ${r.nom} (${(r.blob.size / 1048576).toFixed(0)} Mo)`;
+    lien.hidden = false;
+    etatEl.textContent = `${r.cartes} cartes différentes, ${r.exemplaires} exemplaires.` +
+      (r.sansProxy ? ` ${r.sansProxy} cartes sans proxy, listées dans sans-proxy.txt.` : '') +
+      (r.erreurs.length ? ` ${r.erreurs.length} erreurs, voir LISEZMOI.txt.` : '');
+  } catch (err) {
+    etatEl.textContent = `Échec de l'export : ${err.message}`;
+  }
+  bouton.disabled = false;
+});
+
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-nom],[data-onglet],[data-copier]');
+  const t = e.target.closest('[data-nom],[data-onglet],[data-copier],[data-export]');
   if (!t) return;
-  if (t.dataset.copier) {
+  if (t.dataset.export) ouvrirExport();
+  else if (t.dataset.copier) {
     const p = projet(), v = version(p, etat.version), cfg = v.configurations[+t.dataset.copier] || v.configurations[0];
     const libelle = t.textContent;
     const texte = [`1 ${cfg.nom}`, ...[...compte(liste(v, cfg))].map(([k, n]) => `${n} ${k}`)].join('\n');

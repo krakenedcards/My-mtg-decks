@@ -121,3 +121,5 @@ dialog::backdrop { background: #000b; }
 .sim .chiffres small { font-size: 14px; color: var(--doux); }
 .sim p { margin: 6px 0; font-size: 15px; }
 .lien-haut { margin-left: 16px; font-size: 15px; font-weight: 600; }
+.fiche.export { grid-template-columns: minmax(0, 1fr); max-width: 640px; margin: 0 auto; }
+.export h2 { margin-top: 0; }
