@@ -13,7 +13,7 @@ RACINE = Path(__file__).resolve().parents[1]
 SIM = RACINE / 'simulation'
 FORGE = SIM / 'forge'
 SORTIE = RACINE / 'visualiseur' / 'simulations.json'
-CAMPAGNES = [('actualisation', 'Actualisation v2 (listes modifiées)'), ('exploration', 'Exploration v1'), ('pilote', 'Pilote')]
+CAMPAGNES = [('nourriture', 'Nourriture (projet 14)'), ('actualisation', 'Actualisation v2 (listes modifiées)'), ('exploration', 'Exploration v1'), ('pilote', 'Pilote')]
 
 
 def nombre(texte):

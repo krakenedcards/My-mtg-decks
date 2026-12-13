@@ -54,6 +54,10 @@
     {
       "path": "decks/13-olinda-skitter/v0.2.md",
       "blob": "23b7daf922aeb7d411da2fcce6b57416e59ecc5e"
+    },
+    {
+      "path": "decks/14-cabbage-peregrin/v0.1.md",
+      "blob": "8053b6ace6f6390724968159b9a182f50a32c798"
     }
   ],
   "dims": [
@@ -781,6 +785,62 @@
       ],
       "multiplayer": 0.15,
       "note": "Rats récurrents, Roaming Throne et deux Rat King; crimes et exils répétables."
+    },
+    {
+      "project": 14,
+      "name": "Cabbage Merchant",
+      "scores": [
+        3.5,
+        4,
+        3.5,
+        2.5,
+        3,
+        3.5
+      ],
+      "counters": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "dependence": [
+        2,
+        3,
+        0,
+        3,
+        1
+      ],
+      "multiplayer": 0.25,
+      "note": "Nourritures créées par les sorts non-créatures adverses et transformées en mana ; brouillards pour protéger les choux, finition en largeur. Commandant 2/2 fragile."
+    },
+    {
+      "project": 14,
+      "name": "Peregrin",
+      "scores": [
+        3.5,
+        4,
+        4,
+        2.5,
+        3,
+        3.5
+      ],
+      "counters": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "dependence": [
+        2,
+        3,
+        0,
+        3,
+        1
+      ],
+      "multiplayer": 0.1,
+      "note": "Chaque création de jetons ajoute une Nourriture ; trois Nourritures sacrifiées piochent une carte. Plus proactif, moins politique."
     }
   ]
 }

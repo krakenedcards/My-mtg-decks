@@ -550,5 +550,43 @@
     "folder": "synchro_github",
     "name": "13B - Lord Skitter - v0.2",
     "visibility": "private"
+  },
+  {
+    "foilwickId": null,
+    "url": null,
+    "syncedVersion": null,
+    "syncedHash": null,
+    "syncedAt": null,
+    "status": "unknown",
+    "differences": [],
+    "error": null,
+    "key": "14a",
+    "project": "14-cabbage-peregrin",
+    "commander": "The Cabbage Merchant",
+    "companion": null,
+    "path": "decks/14-cabbage-peregrin/v0.1.md",
+    "version": "v0.1",
+    "sourceBlob": "8053b6ace6f6390724968159b9a182f50a32c798",
+    "githubHash": "4b20d0f75a44b32e0309594caa13f0f41aedceff9973e07a56026460e4343a38",
+    "proposal": false
+  },
+  {
+    "foilwickId": null,
+    "url": null,
+    "syncedVersion": null,
+    "syncedHash": null,
+    "syncedAt": null,
+    "status": "unknown",
+    "differences": [],
+    "error": null,
+    "key": "14b",
+    "project": "14-cabbage-peregrin",
+    "commander": "Peregrin Took",
+    "companion": null,
+    "path": "decks/14-cabbage-peregrin/v0.1.md",
+    "version": "v0.1",
+    "sourceBlob": "8053b6ace6f6390724968159b9a182f50a32c798",
+    "githubHash": "9ee424359a3c026976cbae459d698c2ad56aa0412f55f636eca1cb20040a20ac",
+    "proposal": false
   }
 ]

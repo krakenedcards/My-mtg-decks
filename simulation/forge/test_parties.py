@@ -1,11 +1,11 @@
 import unittest
-from parties import tables, parse, export
+from parties import tables, parse, export, PERIMETRE_13
 
 
 class Tests(unittest.TestCase):
     def test_tables(self):
-        for size, count in [(2,288),(4,9680)]:
-            plan = list(tables(size))
+        for size, count, keys in [(2,338,None),(4,13728,None),(2,288,PERIMETRE_13),(4,9680,PERIMETRE_13)]:
+            plan = list(tables(size, keys))
             self.assertEqual(len(set(plan)),count)
             self.assertTrue(all(len({k[:2] for k in g})==size for g in plan))
 

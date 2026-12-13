@@ -5,7 +5,7 @@ from pathlib import Path
 
 here = Path(__file__).resolve().parent
 sys.path.insert(0, str(here.parent / 'moxfield'))
-from sync import sources, require
+from sync import sources, require, CONFIGS
 
 path = here / 'registry.json'
 old = json.loads(path.read_text()) if path.exists() else []
@@ -17,14 +17,14 @@ for source, cards in sources():
     row = index.get(key, dict(foilwickId=None, url=None, syncedVersion=None,
                               syncedHash=None, syncedAt=None, status='unknown',
                               differences=[], error=None))
-    require(not path.exists() or row.get('commander') == source['commander'], key)
+    require(key not in index or row.get('commander') == source['commander'], key)
     if row['foilwickId'] is not None:
         require(row['foilwickId'] and row['foilwickId'] not in ids, key)
         ids.add(row['foilwickId'])
     if row['status'] in ('verified', 'verified_with_limitation') and row['syncedHash'] != source['githubHash']:
         row['status'] = 'pending'
     rows.append({**row, **source})
-require(len(rows) == 25 and (not path.exists() or len(old) == len(index) == 25), 'Registre incomplet')
+require(len(rows) == CONFIGS and len(old) == len(index) <= CONFIGS, 'Registre incomplet')
 tmp = path.with_suffix('.tmp')
 tmp.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + '\n')
 tmp.replace(path)

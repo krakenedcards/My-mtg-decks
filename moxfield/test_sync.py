@@ -29,7 +29,7 @@ class Pilot(unittest.TestCase):
 
             run('refresh')
             rows = json.loads(registry.read_text())
-            self.assertEqual(len(rows), 25)
+            self.assertEqual(len(rows), 27)
             rows[0].update(moxfieldId='fixture', url='https://moxfield.com/decks/fixture')
             registry.write_text(json.dumps(rows))
             run('generate', '01a')

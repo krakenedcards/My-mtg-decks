@@ -9,7 +9,18 @@ import shutil
 import subprocess
 import tempfile
 from pathlib import Path
-from parties import HERE, decks, tables, audit, export, record, matrix, require, JAR, JHASH
+from parties import HERE, audit, export, record, require, JAR, JHASH
+import parties
+# Séries figées : périmètre des 13 premiers projets, sans les projets ajoutés ensuite.
+decks = parties.PERIMETRE_13
+
+
+def tables(size):
+    return parties.tables(size, decks)
+
+
+def matrix(dest):
+    return parties.matrix(dest, decks)
 from whtz import ARCHIVE
 import hashlib
 
