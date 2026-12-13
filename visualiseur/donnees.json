@@ -3173,7 +3173,7 @@
      "miniatures/paysage-v01.webp"
     ],
     "Urza's Cave": [
-     "miniatures/caverne-v01.webp"
+     "miniatures/caverne-v02.webp"
     ],
     "Horizon of Progress": [
      "miniatures/horizon-v01.webp"
@@ -4192,10 +4192,10 @@
    "actif": "v0.2",
    "proxies": {
     "Saheeli, Radiant Creator": [
-     "miniatures/saheeli-v03.webp"
+     "miniatures/saheeli-v04.webp"
     ],
     "Rashmi and Ragavan": [
-     "miniatures/rashmi-v03.webp"
+     "miniatures/rashmi-v04.webp"
     ],
     "Forest": [
      "miniatures/foret-02-v01.webp"
@@ -5282,10 +5282,10 @@
    "actif": "v0.3",
    "proxies": {
     "T'Challa, the Black Panther": [
-     "miniatures/tchalla-v04.webp"
+     "miniatures/tchalla-v05.webp"
     ],
     "The Everforger": [
-     "miniatures/everforger-v02.webp"
+     "miniatures/everforger-v03.webp"
     ],
     "Forest": [
      "miniatures/foret-03-v01.webp"
@@ -5691,10 +5691,10 @@
    "actif": "v0.1",
    "proxies": {
     "Kambal, Profiteering Mayor": [
-     "miniatures/kambal-cire-v02.webp"
+     "miniatures/kambal-cire-v03.webp"
     ],
     "Teysa, Opulent Oligarch": [
-     "miniatures/teysa-cire-v02.webp"
+     "miniatures/teysa-cire-v03.webp"
     ],
     "Plains": [
      "miniatures/plaine-04-v03.webp"
@@ -7651,10 +7651,10 @@
    "actif": "v0.2",
    "proxies": {
     "Azula, Cunning Usurper": [
-     "miniatures/azula-v01.webp"
+     "miniatures/azula-v03.webp"
     ],
     "Tasha, the Witch Queen": [
-     "miniatures/tasha-v01.webp"
+     "miniatures/tasha-v03.webp"
     ],
     "Island": [
      "miniatures/ile-07-v01.webp"
@@ -8428,7 +8428,7 @@
    "actif": "v0.2",
    "proxies": {
     "Quintorius, History Chaser": [
-     "miniatures/quintorius-v02.webp"
+     "miniatures/quintorius-v03.webp"
     ],
     "Queen Kayla bin-Kroog": [
      "miniatures/kayla-v02.webp"
@@ -12600,10 +12600,10 @@
    "actif": "v0.5",
    "proxies": {
     "Whtz, the Bibliophile": [
-     "miniatures/whtz-v15.webp"
+     "miniatures/whtz-v16.webp"
     ],
     "Yorion, Sky Nomad": [
-     "miniatures/yorion-v15.webp"
+     "miniatures/yorion-v16.webp"
     ],
     "Plains": [
      "miniatures/plaine-10-v04.webp"
@@ -13299,10 +13299,10 @@
    "actif": "v0.2",
    "proxies": {
     "Zimone, Infinite Analyst": [
-     "miniatures/zimone-v04.webp"
+     "miniatures/zimone-v05.webp"
     ],
     "Tolabow, Loch Rascal": [
-     "miniatures/tolabow-v04.webp"
+     "miniatures/tolabow-v05.webp"
     ],
     "Island": [
      "miniatures/ile-11-v01.webp"
@@ -15002,7 +15002,7 @@
    "actif": "v0.5",
    "proxies": {
     "Worzel, the Protector": [
-     "miniatures/worzel-v02.webp"
+     "miniatures/worzel-v03.webp"
     ],
     "Nils, Discipline Enforcer": [
      "miniatures/nils-v02.webp"
@@ -15690,10 +15690,10 @@
    "actif": "v0.2",
    "proxies": {
     "Olinda the Oblivious": [
-     "miniatures/olinda-v02.webp"
+     "miniatures/olinda-v03.webp"
     ],
     "Lord Skitter, Sewer King": [
-     "miniatures/grouilleur-v01.webp"
+     "miniatures/grouilleur-v02.webp"
     ],
     "Swamp": [
      "miniatures/marais-13-a-v01.webp",
