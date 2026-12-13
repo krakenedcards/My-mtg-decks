@@ -50,3 +50,7 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 ## Étude v03 — Inscriptions sur calcaire
 
 [Carte](essais/quintorius-fresque-v03.png) · [SVG](essais/quintorius-fresque-v03.svg). Titre et règles sur calcaire, coûts en colonne, loyauté initiale dans le soleil gravé. Composition du texte revue à formulation constante. Essai hors visualiseur.
+
+## Étude v04 — Loyauté
+
+[Carte](essais/quintorius-fresque-v04.png) · [SVG](essais/quintorius-fresque-v04.svg). Le +1 pointe vers le haut et le −4 vers le bas. Le 5 initial figure dans un écusson distinct. Texte et fresque inchangés. Variante hors visualiseur.
