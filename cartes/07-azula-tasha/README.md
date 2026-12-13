@@ -55,3 +55,9 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [Estampe panoramique](illustrations/baie-v02.png). Placer l’Île à gauche et le Marais à droite pour raccorder le pont. Cartouches en bas.
 
 11 [Îles](apercus/ile-07-v02.png) · [SVG](cartes/ile-07-v02.svg) · 10 [Marais](apercus/marais-07-v02.png) · [SVG](cartes/marais-07-v02.svg)
+
+## Terrains v03 — Symboles de mana
+
+Symboles bleu et noir repris des commandantes et placés à droite du nom dans le cartouche inférieur. Panorama v02 inchangé.
+
+11 [Îles](apercus/ile-07-v03.png) · [SVG](cartes/ile-07-v03.svg) · 10 [Marais](apercus/marais-07-v03.png) · [SVG](cartes/marais-07-v03.svg)
