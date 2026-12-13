@@ -47,6 +47,7 @@ Dans l'onglet Cartes d'un deck qui a des proxies, le bouton « Export impression
 
 - une image par face de proxy, rendue depuis l'assemblage SVG à 300 dpi avec les polices Liberation embarquées (`polices/`, licence OFL), ou depuis l'aperçu PNG si le SVG manque ;
 - taille de coupe 750 × 1050 px (63,5 × 88,9 mm) et fond perdu en miroir : 822 × 1122 px pour MakePlayingCards / PrinterStudio, 825 × 1125 px pour DriveThruCards ;
+- par défaut, le cadre et le texte sont réduits autour du centre (souvent de 5 à 10 %) pour tenir dans la zone de sécurité, 3 mm à l'intérieur de la coupe ; l'illustration de fond et les bandes qui vont d'un bord à l'autre restent à pleine taille. La case « Ramener les cadres dans la zone de sécurité » rend les cadres d'origine. Les SVG du dépôt ne sont pas modifiés ;
 - la quantité à commander en tête de chaque nom de fichier, `quantites.csv`, `sans-proxy.txt` et `LISEZMOI.txt`.
 
 Les deux commandants et, pour Toph et Coquefoyer, une seule carte Plaine / Marais sont inclus. Les dos de cartes ne le sont pas. Tout se fait dans le navigateur ; JSZip est chargé depuis cdnjs au premier export.
