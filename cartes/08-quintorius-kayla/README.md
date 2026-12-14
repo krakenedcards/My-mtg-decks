@@ -87,3 +87,7 @@ Tablettes et textes inchangés. Variantes hors visualiseur.
 ## Étude C — Bas-relief polychrome
 
 [Quintorius](essais/quintorius-portrait-c-v01.png) · [Kayla](essais/kayla-portrait-c-v01.png) · [Source](essais/portraits-c-v01.png). Pierre sculptée et pigments antiques, deux défenses cerclées d’or pour Kayla. Variante hors visualiseur.
+
+## Étude D — Diptyque de la vallée
+
+[Quintorius à gauche](essais/quintorius-portrait-d-v01.png) · [Kayla à droite](essais/kayla-portrait-d-v01.png) · [Panorama](essais/portraits-d-v01.png). Personnages et invocations sculptés sur un paysage peint inspiré de la Plaine et de la Montagne. Tablettes inchangées. Étude hors visualiseur.
