@@ -91,3 +91,7 @@ Tablettes et textes inchangés. Variantes hors visualiseur.
 ## Étude D — Diptyque de la vallée
 
 [Quintorius à gauche](essais/quintorius-portrait-d-v01.png) · [Kayla à droite](essais/kayla-portrait-d-v01.png) · [Panorama](essais/portraits-d-v01.png). Personnages et invocations sculptés sur un paysage peint inspiré de la Plaine et de la Montagne. Tablettes inchangées. Étude hors visualiseur.
+
+## Étude E — Le palais
+
+[Quintorius](essais/quintorius-portrait-e-v01.png) · [Kayla](essais/kayla-portrait-e-v01.png) · [Diptyque](essais/portraits-e-v01.png). Les colonnes et les portes du palais reprennent la palette des terrains. Alignement sur le centre de la double porte. Variante hors visualiseur.
