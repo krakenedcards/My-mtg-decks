@@ -2279,6 +2279,114 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Ajani Goldmane",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani Goldmane"
+   ],
+   "fichiers": [
+    "ajani-goldmane-v01"
+   ],
+   "empreinte": "04bbfbf35a05bb48",
+   "images": [
+    "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Ajani Resolute",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani Resolute"
+   ],
+   "fichiers": [
+    "ajani-resolute-v01"
+   ],
+   "empreinte": "6dae9ed3f4a2c51d",
+   "images": [
+    "miniatures/ajani-resolute-v01.webp?v=6dae9ed3"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Ajani Steadfast",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani Steadfast"
+   ],
+   "fichiers": [
+    "ajani-steadfast-v01"
+   ],
+   "empreinte": "75dd432fdc2bc7af",
+   "images": [
+    "miniatures/ajani-steadfast-v01.webp?v=75dd432f"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Ajani, Caller of the Pride",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani, Caller of the Pride"
+   ],
+   "fichiers": [
+    "ajani-caller-v01"
+   ],
+   "empreinte": "f75e43bfd9cc5fe4",
+   "images": [
+    "miniatures/ajani-caller-v01.webp?v=f75e43bf"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Ajani, Outland Chaperone",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani, Outland Chaperone"
+   ],
+   "fichiers": [
+    "ajani-chaperone-v01"
+   ],
+   "empreinte": "36e36071985a946a",
+   "images": [
+    "miniatures/ajani-chaperone-v01.webp?v=36e36071"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Ajani, Strength of the Pride",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ajani, Strength of the Pride"
+   ],
+   "fichiers": [
+    "ajani-strength-v01"
+   ],
+   "empreinte": "fe1e7fe13a6a5cb0",
+   "images": [
+    "miniatures/ajani-strength-v01.webp?v=fe1e7fe1"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Nils, Discipline Enforcer",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",

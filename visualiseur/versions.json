@@ -139,23 +139,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|recuperation",
-     "souche": "recuperation",
-     "cartes": [
-      "Bala Ged Recovery // Bala Ged Sanctuary"
-     ],
-     "versions": [
-      {
-       "fichier": "recuperation-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "24b623801e9a94ac",
-       "image": "miniatures/recuperation-v01.webp?v=24b62380",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|sanctuaire",
      "souche": "sanctuaire",
      "cartes": [
@@ -169,6 +152,23 @@
        "empreinte": "1c6d4c2c30bba02e",
        "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
        "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|recuperation",
+     "souche": "recuperation",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "recuperation-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "24b623801e9a94ac",
+       "image": "miniatures/recuperation-v01.webp?v=24b62380",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png"
       }
      ]
     },
@@ -241,23 +241,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|jardinier",
-     "souche": "jardinier",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "jardinier-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "3ac490f4a04f800d",
-       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|dokai",
      "souche": "dokai",
      "cartes": [
@@ -271,6 +254,23 @@
        "empreinte": "b9b19420b2ca54c5",
        "image": "miniatures/dokai-v01.webp?v=b9b19420",
        "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|jardinier",
+     "souche": "jardinier",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "jardinier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ac490f4a04f800d",
+       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
       }
      ]
     },
@@ -3397,6 +3397,108 @@
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
    "cartes": [
+    {
+     "cle": "12-worzel-nils|ajani-goldmane",
+     "souche": "ajani-goldmane",
+     "cartes": [
+      "Ajani Goldmane"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-goldmane-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "04bbfbf35a05bb48",
+       "image": "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|ajani-resolute",
+     "souche": "ajani-resolute",
+     "cartes": [
+      "Ajani Resolute"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-resolute-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6dae9ed3f4a2c51d",
+       "image": "miniatures/ajani-resolute-v01.webp?v=6dae9ed3",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|ajani-steadfast",
+     "souche": "ajani-steadfast",
+     "cartes": [
+      "Ajani Steadfast"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-steadfast-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "75dd432fdc2bc7af",
+       "image": "miniatures/ajani-steadfast-v01.webp?v=75dd432f",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|ajani-caller",
+     "souche": "ajani-caller",
+     "cartes": [
+      "Ajani, Caller of the Pride"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-caller-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f75e43bfd9cc5fe4",
+       "image": "miniatures/ajani-caller-v01.webp?v=f75e43bf",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|ajani-chaperone",
+     "souche": "ajani-chaperone",
+     "cartes": [
+      "Ajani, Outland Chaperone"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-chaperone-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "36e36071985a946a",
+       "image": "miniatures/ajani-chaperone-v01.webp?v=36e36071",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|ajani-strength",
+     "souche": "ajani-strength",
+     "cartes": [
+      "Ajani, Strength of the Pride"
+     ],
+     "versions": [
+      {
+       "fichier": "ajani-strength-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fe1e7fe13a6a5cb0",
+       "image": "miniatures/ajani-strength-v01.webp?v=fe1e7fe1",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png"
+      }
+     ]
+    },
     {
      "cle": "12-worzel-nils|nils",
      "souche": "nils",
