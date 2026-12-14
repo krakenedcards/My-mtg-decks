@@ -57,6 +57,8 @@ Illustrations [I](illustrations/ajani-i-v01.png) et [II](illustrations/ajani-ii-
 
 ## Planeswalkers webtoon — douze nouveaux portraits et six Ajani v02
 
+**Visuels validés le 14 décembre 2026.** Les six Ajani v02 et les douze autres planeswalkers v01 ci-dessous sont les versions de référence pour Worzel et Nils. Conserver les illustrations pleine carte sans bordure, les drapés blancs et dorés et les marqueurs de loyauté distincts.
+
 Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandants en prolongement de la scène sous les règles. Les versions antérieures des Ajani sont conservées. Textes français imprimés, ultime de la Chevalière errante actualisé selon Oracle (emblème).
 
 - [Ajani Crinièredor](apercus/ajani-goldmane-v02.png) · [SVG](cartes/ajani-goldmane-v02.svg) · [FR](https://scryfall.com/card/m11/1/fr)
