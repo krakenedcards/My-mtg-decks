@@ -2286,14 +2286,14 @@
     "Ajani Goldmane"
    ],
    "fichiers": [
-    "ajani-goldmane-v01"
+    "ajani-goldmane-v02"
    ],
-   "empreinte": "04bbfbf35a05bb48",
+   "empreinte": "f01b5b32be08b690",
    "images": [
-    "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3"
+    "miniatures/ajani-goldmane-v02.webp?v=f01b5b32"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-goldmane-v02.png"
    ]
   },
   {
@@ -2304,14 +2304,14 @@
     "Ajani Resolute"
    ],
    "fichiers": [
-    "ajani-resolute-v01"
+    "ajani-resolute-v02"
    ],
-   "empreinte": "6dae9ed3f4a2c51d",
+   "empreinte": "47a7fdc724062ef3",
    "images": [
-    "miniatures/ajani-resolute-v01.webp?v=6dae9ed3"
+    "miniatures/ajani-resolute-v02.webp?v=47a7fdc7"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-resolute-v02.png"
    ]
   },
   {
@@ -2322,14 +2322,14 @@
     "Ajani Steadfast"
    ],
    "fichiers": [
-    "ajani-steadfast-v01"
+    "ajani-steadfast-v02"
    ],
-   "empreinte": "75dd432fdc2bc7af",
+   "empreinte": "95907c7095cf5d45",
    "images": [
-    "miniatures/ajani-steadfast-v01.webp?v=75dd432f"
+    "miniatures/ajani-steadfast-v02.webp?v=95907c70"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-steadfast-v02.png"
    ]
   },
   {
@@ -2340,14 +2340,14 @@
     "Ajani, Caller of the Pride"
    ],
    "fichiers": [
-    "ajani-caller-v01"
+    "ajani-caller-v02"
    ],
-   "empreinte": "f75e43bfd9cc5fe4",
+   "empreinte": "3a9d4ed034599c19",
    "images": [
-    "miniatures/ajani-caller-v01.webp?v=f75e43bf"
+    "miniatures/ajani-caller-v02.webp?v=3a9d4ed0"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png"
    ]
   },
   {
@@ -2358,14 +2358,14 @@
     "Ajani, Outland Chaperone"
    ],
    "fichiers": [
-    "ajani-chaperone-v01"
+    "ajani-chaperone-v02"
    ],
-   "empreinte": "36e36071985a946a",
+   "empreinte": "65fae64de30a5207",
    "images": [
-    "miniatures/ajani-chaperone-v01.webp?v=36e36071"
+    "miniatures/ajani-chaperone-v02.webp?v=65fae64d"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png"
    ]
   },
   {
@@ -2376,14 +2376,158 @@
     "Ajani, Strength of the Pride"
    ],
    "fichiers": [
-    "ajani-strength-v01"
+    "ajani-strength-v02"
    ],
-   "empreinte": "fe1e7fe13a6a5cb0",
+   "empreinte": "ed98508eeddc77b8",
    "images": [
-    "miniatures/ajani-strength-v01.webp?v=fe1e7fe1"
+    "miniatures/ajani-strength-v02.webp?v=ed98508e"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png"
+    "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Archangel Elspeth",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Archangel Elspeth"
+   ],
+   "fichiers": [
+    "pw-elspeth-archange-v01"
+   ],
+   "empreinte": "fa8ceb5c0276d5ee",
+   "images": [
+    "miniatures/pw-elspeth-archange-v01.webp?v=fa8ceb5c"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-elspeth-archange-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Basri Ket",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Basri Ket"
+   ],
+   "fichiers": [
+    "pw-basri-v01"
+   ],
+   "empreinte": "23481d92dedc25ca",
+   "images": [
+    "miniatures/pw-basri-v01.webp?v=23481d92"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-basri-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Elspeth Resplendent",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Elspeth Resplendent"
+   ],
+   "fichiers": [
+    "pw-elspeth-resplendissante-v01"
+   ],
+   "empreinte": "e778b728ead95f02",
+   "images": [
+    "miniatures/pw-elspeth-resplendissante-v01.webp?v=e778b728"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-elspeth-resplendissante-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Elspeth, Knight-Errant",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Elspeth, Knight-Errant"
+   ],
+   "fichiers": [
+    "pw-elspeth-errante-v01"
+   ],
+   "empreinte": "da787f48b3e731ff",
+   "images": [
+    "miniatures/pw-elspeth-errante-v01.webp?v=da787f48"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-elspeth-errante-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Elspeth, Storm Slayer",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Elspeth, Storm Slayer"
+   ],
+   "fichiers": [
+    "pw-elspeth-tempetes-v01"
+   ],
+   "empreinte": "42cb14fd780b86be",
+   "images": [
+    "miniatures/pw-elspeth-tempetes-v01.webp?v=42cb14fd"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-elspeth-tempetes-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Elspeth, Sun's Champion",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Elspeth, Sun's Champion"
+   ],
+   "fichiers": [
+    "pw-elspeth-soleil-v01"
+   ],
+   "empreinte": "1191e7a018dfd623",
+   "images": [
+    "miniatures/pw-elspeth-soleil-v01.webp?v=1191e7a0"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-elspeth-soleil-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Gideon Jura",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Gideon Jura"
+   ],
+   "fichiers": [
+    "pw-gideon-jura-v01"
+   ],
+   "empreinte": "da296e83902ad1df",
+   "images": [
+    "miniatures/pw-gideon-jura-v01.webp?v=da296e83"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-gideon-jura-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Gideon, Ally of Zendikar",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Gideon, Ally of Zendikar"
+   ],
+   "fichiers": [
+    "pw-gideon-allie-v01"
+   ],
+   "empreinte": "95cc35e49f1e5890",
+   "images": [
+    "miniatures/pw-gideon-allie-v01.webp?v=95cc35e4"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-gideon-allie-v01.png"
    ]
   },
   {
@@ -2420,6 +2564,78 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/plaine-12-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Serra the Benevolent",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Serra the Benevolent"
+   ],
+   "fichiers": [
+    "pw-serra-v01"
+   ],
+   "empreinte": "1a82e57a93b6d5bb",
+   "images": [
+    "miniatures/pw-serra-v01.webp?v=1a82e57a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-serra-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Teyo, Geometric Tactician",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Teyo, Geometric Tactician"
+   ],
+   "fichiers": [
+    "pw-teyo-v01"
+   ],
+   "empreinte": "89acd47a52eba7cd",
+   "images": [
+    "miniatures/pw-teyo-v01.webp?v=89acd47a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|The Eternal Wanderer",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "The Eternal Wanderer"
+   ],
+   "fichiers": [
+    "pw-vagabonde-v01"
+   ],
+   "empreinte": "9359224b3544be8f",
+   "images": [
+    "miniatures/pw-vagabonde-v01.webp?v=9359224b"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-vagabonde-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|The Wandering Emperor",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "The Wandering Emperor"
+   ],
+   "fichiers": [
+    "pw-imperatrice-v01"
+   ],
+   "empreinte": "b6193855cb454f1a",
+   "images": [
+    "miniatures/pw-imperatrice-v01.webp?v=b6193855"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/pw-imperatrice-v01.png"
    ]
   },
   {
