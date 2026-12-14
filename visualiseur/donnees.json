@@ -7103,6 +7103,9 @@
     "Killian, Decisive Mentor": [
      "miniatures/killian-v03.webp"
     ],
+    "Scriv, the Obligator": [
+     "miniatures/scriv-v01.webp"
+    ],
     "Eriette of the Charmed Apple": [
      "miniatures/eriette-v03.webp"
     ],
@@ -7118,6 +7121,12 @@
      {
       "png": "../cartes/05-killian-eriette/apercus/killian-v03.png",
       "svg": "../cartes/05-killian-eriette/cartes/killian-v03.svg"
+     }
+    ],
+    "Scriv, the Obligator": [
+     {
+      "png": "../cartes/05-killian-eriette/apercus/scriv-v01.png",
+      "svg": "../cartes/05-killian-eriette/cartes/scriv-v01.svg"
      }
     ],
     "Eriette of the Charmed Apple": [

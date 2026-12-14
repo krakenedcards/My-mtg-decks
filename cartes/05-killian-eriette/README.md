@@ -31,3 +31,7 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 12 × Plaine (Plains) · [SVG](cartes/plaine-05-v01.svg) · [Aperçu](apercus/plaine-05-v01.png)
 - 9 × Marais (Swamp) · [SVG](cartes/marais-05-v01.svg) · [Aperçu](apercus/marais-05-v01.png)
+
+## Scriv, l’obligateur v01
+
+[Illustration](illustrations/scriv-v01.png) · [SVG](cartes/scriv-v01.svg) · [Aperçu](apercus/scriv-v01.png) · [Texte français SOC 9](https://scryfall.com/card/soc/9/fr). Scriv, the Obligator est déjà dans la v0.2. Ailes de contrats, queue en traits d’encre et roses sous la lune.
