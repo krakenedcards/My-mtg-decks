@@ -50,3 +50,19 @@ details.attente-rang summary { cursor: pointer; color: var(--doux); padding: 8px
 .fiche-duel h2 { font-size: 20px; margin: 0 0 6px; }
 .fiche-duel .actions-duel { justify-content: flex-start; align-items: center; }
 @media (max-width: 560px) { .fiche-duel { grid-template-columns: 1fr; } }
+
+.cote { display: flex; flex-direction: column; gap: 8px; }
+.avis-choix { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.avis-choix button { min-height: 32px; padding: 3px 9px; font-size: 13px; border-radius: 16px; }
+.avis-choix button[aria-pressed=true] { color: #fff; border-color: transparent; }
+.avis-choix button[data-c=bravo][aria-pressed=true], .rang[data-a=bravo] > b, .mini .pastille[data-c=bravo] { background: #2f8a55; }
+.avis-choix button[data-c=chemin][aria-pressed=true], .rang[data-a=chemin] > b, .mini .pastille[data-c=chemin] { background: #2f72b8; }
+.avis-choix button[data-c=mouais][aria-pressed=true], .rang[data-a=mouais] > b, .mini .pastille[data-c=mouais] { background: #b7811d; }
+.avis-choix button[data-c=non][aria-pressed=true], .rang[data-a=non] > b, .mini .pastille[data-c=non] { background: #b23a3a; }
+.fiche-avis { justify-content: flex-start; margin: 0 0 12px; }
+.rang[data-a] { grid-template-columns: 120px 1fr; }
+.rang[data-a] > b { color: #fff; font-size: 17px; flex-direction: column; text-align: center; padding: 6px; gap: 4px; display: flex; justify-content: center; align-items: center; }
+.rang[data-a] > b small { font: 400 12px/1.2 "Source Sans 3", sans-serif; opacity: .9; }
+.rang[data-a="?"] > b { background: var(--trait); color: var(--ink); }
+.mini .pastille { position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; }
+@media (max-width: 520px) { .rang[data-a] { grid-template-columns: 84px 1fr; } }

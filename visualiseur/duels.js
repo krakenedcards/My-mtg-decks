@@ -4,6 +4,12 @@
 'use strict';
 
 const CLE = 'duels-proxies-v1';
+const AVIS = [
+  ['bravo', 'Bravo', 'Le design me plaît, on tient quelque chose'],
+  ['chemin', 'Chemin', 'Le design me plaît, on est sur la bonne voie'],
+  ['mouais', 'Mouais', 'Pas horrible mais à revoir'],
+  ['non', 'Non', "C'est clairement pas possible"],
+];
 const TIERS = [['S', .10], ['A', .30], ['B', .70], ['C', .90], ['D', 1]];
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -11,15 +17,42 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 let proxies = [];       // depuis duels.json
 let parId = new Map();
 let duels = [];         // { a, ea, b, eb, r, t } ; r = 1 si a gagne, 0 si b gagne, 0.5 égalité
+let avis = {};          // id → { c: catégorie, e: empreinte, t }
 let scores = new Map(); // id → { note, n, v, d, e }
 let enCours = null;     // [proxyGauche, proxyDroite]
 let dernierePaire = '';
 
 function lire() {
-  try { return JSON.parse(localStorage.getItem(CLE))?.duels || []; } catch { return []; }
+  try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch { return {}; }
 }
 function enregistrer() {
-  localStorage.setItem(CLE, JSON.stringify({ version: 1, duels }));
+  localStorage.setItem(CLE, JSON.stringify({ version: 1, duels, avis }));
+}
+
+// Garde les catégories dont le proxy existe encore avec la même image.
+function nettoyerAvis(liste) {
+  const garde = {}, touches = [];
+  for (const [id, a] of Object.entries(liste || {})) {
+    if (!a || !AVIS.some(([c]) => c === a.c)) continue;
+    if (parId.get(id)?.empreinte === a.e) garde[id] = a;
+    else if (parId.has(id)) touches.push(id);
+  }
+  return { garde, touches };
+}
+
+function choixAvisHTML(p) {
+  const actuel = avis[p.id]?.c;
+  return AVIS.map(([c, nom, desc]) => `<button type="button" data-c="${c}" data-id="${esc(p.id)}" title="${esc(desc)}" aria-pressed="${actuel === c}">${nom}</button>`).join('');
+}
+
+function classer(id, c) {
+  const p = parId.get(id);
+  if (!p) return;
+  if (avis[id]?.c === c) delete avis[id];  // second clic : retire la catégorie
+  else avis[id] = { c, e: p.empreinte, t: Date.now() };
+  enregistrer();
+  document.querySelectorAll(`.avis-choix button[data-id="${CSS.escape(id)}"]`).forEach(b => b.setAttribute('aria-pressed', avis[id]?.c === b.dataset.c));
+  afficherTiers();
 }
 
 // Retire les duels d'un proxy disparu ou régénéré, et dit lesquels.
@@ -108,6 +141,7 @@ function afficherDuel() {
   const arene = $('#arene');
   arene.hidden = !enCours;
   if (!enCours) return;
+  arene.querySelectorAll('.avis-choix').forEach((el, i) => { el.innerHTML = choixAvisHTML(enCours[i]); });
   arene.querySelectorAll('.combattant').forEach((el, i) => {
     el.classList.remove('gagne');
     el.innerHTML = carteHTML(enCours[i]);
@@ -151,8 +185,15 @@ function afficherTiers() {
   const mini = p => {
     const s = scores.get(p.id);
     const titre = `${p.cartes.join(' / ')} — ${p.deck}` + (s.n ? ` — score ${Math.round(s.note)}, ${s.v} V / ${s.d} D${s.e ? ` / ${s.e} N` : ''}` : ' — aucun duel');
-    return `<button type="button" class="mini" data-id="${esc(p.id)}" title="${esc(titre)}"><img src="${esc(p.images[0])}" alt="${esc(p.cartes[0])}" loading="lazy">${s.n ? `<small>${Math.round(s.note)}</small>` : ''}</button>`;
+    const a = AVIS.find(([c]) => c === avis[p.id]?.c);
+    return `<button type="button" class="mini" data-id="${esc(p.id)}" title="${esc(titre + (a ? ` — ${a[1]}` : ''))}"><img src="${esc(p.images[0])}" alt="${esc(p.cartes[0])}" loading="lazy">${a ? `<i class="pastille" data-c="${a[0]}"></i>` : ''}${s.n ? `<small>${Math.round(s.note)}</small>` : ''}</button>`;
   };
+  const sansAvis = pool.filter(p => !avis[p.id]);
+  $('#avis').innerHTML = AVIS.map(([c, nom, desc]) => {
+    const liste = pool.filter(p => avis[p.id]?.c === c);
+    return `<div class="rang" data-a="${c}"><b>${nom}<small>${esc(desc)}</small></b><div class="ligne">${liste.map(mini).join('') || '<span class="vide">—</span>'}</div></div>`;
+  }).join('') + (sansAvis.length ? `<details class="attente-rang"><summary>Sans catégorie : ${sansAvis.length} proxie${sansAvis.length > 1 ? 's' : ''}</summary>
+      <div class="rang" data-a="?"><b>À classer</b><div class="ligne">${sansAvis.map(mini).join('')}</div></div></details>` : '');
   $('#tiers').innerHTML = TIERS.map(([t]) => `<div class="rang" data-t="${t}"><b>${t}</b><div class="ligne">${
     rangs[t].map(mini).join('') || '<span class="vide">—</span>'}</div></div>`).join('') +
     (sans.length ? `<details class="attente-rang"${classes.length ? '' : ' open'}><summary>Sans duel pour l'instant : ${sans.length} proxie${sans.length > 1 ? 's' : ''}</summary>
@@ -178,6 +219,7 @@ function ouvrirFiche(id) {
     ? `Score ${Math.round(s.note)} · ${s.n} duel${s.n > 1 ? 's' : ''} : ${s.v} victoire${s.v > 1 ? 's' : ''}, ${s.d} défaite${s.d > 1 ? 's' : ''}${s.e ? `, ${s.e} égalité${s.e > 1 ? 's' : ''}` : ''}`
     : 'Aucun duel pour l\'instant.';
   $('#fiche-img').alt = p.cartes[0];
+  $('#fiche-avis').innerHTML = choixAvisHTML(p);
   const ret = $('#fiche-retourner');
   ret.hidden = p.images.length < 2;
   ret.onclick = () => { face = 1 - face; montrer(); };
@@ -186,7 +228,7 @@ function ouvrirFiche(id) {
 }
 
 function exporter() {
-  const blob = new Blob([JSON.stringify({ version: 1, exporte: new Date().toISOString(), duels }, null, 1)], { type: 'application/json' });
+  const blob = new Blob([JSON.stringify({ version: 1, exporte: new Date().toISOString(), duels, avis }, null, 1)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
   a.download = `duels-proxies-${new Date().toISOString().slice(0, 10)}.json`;
@@ -201,11 +243,16 @@ async function importer(fichier) {
     const nouveaux = (data.duels || []).filter(d => d && d.a && d.b && typeof d.r === 'number' && !vus.has(`${d.t}|${d.a}|${d.b}`));
     const { garde, retires } = nettoyer(nouveaux);
     duels = [...duels, ...garde].sort((x, y) => x.t - y.t);
+    const recus = nettoyerAvis(data.avis).garde;
+    let nbAvis = 0;
+    for (const [id, a] of Object.entries(recus)) if (!avis[id] || avis[id].t < a.t) { avis[id] = a; nbAvis++; }
     enregistrer();
+    if (enCours) afficherDuel();
     calculer();
     afficherTiers();
     alerte(`${garde.length} duel${garde.length > 1 ? 's' : ''} importé${garde.length > 1 ? 's' : ''}` +
-      (retires ? `, ${retires} ignoré${retires > 1 ? 's' : ''} (proxy régénéré ou retiré depuis).` : '.'));
+      (retires ? `, ${retires} ignoré${retires > 1 ? 's' : ''} (proxy régénéré ou retiré depuis)` : '') +
+      `, ${nbAvis} catégorie${nbAvis > 1 ? 's' : ''} mise${nbAvis > 1 ? 's' : ''} à jour.`);
   } catch {
     alerte('Fichier illisible : choisis un fichier exporté depuis cette page.');
   }
@@ -215,13 +262,18 @@ async function demarrer() {
   const rep = await fetch('duels.json', { cache: 'no-cache' });
   proxies = (await rep.json()).proxies;
   parId = new Map(proxies.map(p => [p.id, p]));
-  const { garde, retires, touches } = nettoyer(lire());
+  const stock = lire();
+  const { garde, retires, touches } = nettoyer(stock.duels || []);
+  const av = nettoyerAvis(stock.avis);
   duels = garde;
-  if (retires) {
+  avis = av.garde;
+  if (retires || av.touches.length || Object.keys(stock.avis || {}).length !== Object.keys(avis).length) {
     enregistrer();
-    const noms = touches.map(id => parId.get(id).cartes.join(' / '));
-    alerte(`${retires} duel${retires > 1 ? 's' : ''} effacé${retires > 1 ? 's' : ''}` +
-      (noms.length ? ` : proxy régénéré, remis à zéro (${noms.join(', ')}).` : ' : proxy retiré.'));
+    const noms = [...new Set([...touches, ...av.touches])].map(id => parId.get(id).cartes.join(' / '));
+    const morceaux = [];
+    if (retires) morceaux.push(`${retires} duel${retires > 1 ? 's' : ''} effacé${retires > 1 ? 's' : ''}`);
+    if (av.touches.length) morceaux.push(`${av.touches.length} catégorie${av.touches.length > 1 ? 's' : ''} retirée${av.touches.length > 1 ? 's' : ''}`);
+    if (morceaux.length) alerte(morceaux.join(', ') + (noms.length ? ` : proxy régénéré, remis à zéro (${noms.join(', ')}).` : ' : proxy retiré.'));
   }
   const decks = [...new Map(proxies.map(p => [p.projet, p.deck])).entries()];
   $('#portee').insertAdjacentHTML('beforeend', decks.map(([id, nom]) =>
@@ -241,13 +293,16 @@ $('#egalite').addEventListener('click', () => voter(0.5));
 $('#passer').addEventListener('click', nouveauDuel);
 $('#annuler').addEventListener('click', annuler);
 $('#tiers').addEventListener('click', e => { const m = e.target.closest('.mini'); if (m) ouvrirFiche(m.dataset.id); });
+$('#avis').addEventListener('click', e => { const m = e.target.closest('.mini'); if (m) ouvrirFiche(m.dataset.id); });
+document.addEventListener('click', e => { const b = e.target.closest('.avis-choix button'); if (b) classer(b.dataset.id, b.dataset.c); });
 $('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
 $('#fiche').addEventListener('click', e => { if (e.target.id === 'fiche') $('#fiche').close(); });
 $('#exporter').addEventListener('click', exporter);
 $('#importer').addEventListener('change', e => { if (e.target.files[0]) importer(e.target.files[0]); e.target.value = ''; });
 $('#effacer').addEventListener('click', () => {
-  if (!duels.length || !confirm(`Effacer les ${duels.length} duels enregistrés dans ce navigateur ?`)) return;
-  duels = []; enregistrer(); calculer(); afficherTiers(); alerte('');
+  const nb = Object.keys(avis).length;
+  if ((!duels.length && !nb) || !confirm(`Effacer les ${duels.length} duels et les ${nb} catégories enregistrés dans ce navigateur ?`)) return;
+  duels = []; avis = {}; if (enCours) afficherDuel(); enregistrer(); calculer(); afficherTiers(); alerte('');
 });
 document.addEventListener('keydown', e => {
   if (!enCours || $('#fiche').open || e.target.closest('input, select, textarea')) return;
