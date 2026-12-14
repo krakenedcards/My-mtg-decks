@@ -1,6 +1,8 @@
 // Duels de proxies : deux proxies tirés au hasard, on garde le préféré, la tier list se construit.
 // Les duels sont stockés dans ce navigateur (localStorage). Chaque duel retient l'empreinte des
-// deux images : quand un proxy est régénéré, son empreinte change et ses duels sont effacés.
+// deux images : quand un proxy est régénéré, sa nouvelle version repart de zéro. Rien n'est effacé :
+// l'ancienne version reste un joueur à part dans le calcul, ce qui garde la valeur des duels gagnés
+// ou perdus contre elle par les autres proxies.
 'use strict';
 
 const CLE = 'duels-proxies-v1';
@@ -17,7 +19,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 let proxies = [];       // depuis duels.json
 let parId = new Map();
 let duels = [];         // { a, ea, b, eb, r, t } ; r = 1 si a gagne, 0 si b gagne, 0.5 égalité
-let avis = {};          // id → { c: catégorie, e: empreinte, t }
+let avis = {};          // id → { c: catégorie, e: empreinte, t } ; ne compte que si e = empreinte actuelle
+let vus = {};           // id → empreinte vue à la dernière visite, pour signaler les proxies régénérés
 let scores = new Map(); // id → { note, n, v, d, e }
 let enCours = null;     // [proxyGauche, proxyDroite]
 let dernierePaire = '';
@@ -26,62 +29,59 @@ function lire() {
   try { return JSON.parse(localStorage.getItem(CLE)) || {}; } catch { return {}; }
 }
 function enregistrer() {
-  localStorage.setItem(CLE, JSON.stringify({ version: 1, duels, avis }));
+  localStorage.setItem(CLE, JSON.stringify({ version: 1, duels, avis, vus }));
 }
 
-// Garde les catégories dont le proxy existe encore avec la même image.
-function nettoyerAvis(liste) {
-  const garde = {}, touches = [];
-  for (const [id, a] of Object.entries(liste || {})) {
-    if (!a || !AVIS.some(([c]) => c === a.c)) continue;
-    if (parId.get(id)?.empreinte === a.e) garde[id] = a;
-    else if (parId.has(id)) touches.push(id);
-  }
-  return { garde, touches };
+const noeud = (id, e) => `${id}#${e}`;
+const actuel = p => noeud(p.id, p.empreinte);
+// Catégorie du proxy, seulement si elle a été donnée à son image actuelle.
+const avisDe = p => (avis[p.id]?.e === p.empreinte ? avis[p.id].c : undefined);
+
+// Garde les duels et catégories bien formés, sans rien retirer d'autre : un proxy absent un
+// moment de duels.json (envoi partiel, carte retirée puis remise) retrouve ses duels ensuite.
+const duelValide = d => d && typeof d.a === 'string' && typeof d.b === 'string' && typeof d.ea === 'string' &&
+  typeof d.eb === 'string' && [0, 0.5, 1].includes(d.r) && typeof d.t === 'number';
+function avisValides(liste) {
+  const garde = {};
+  for (const [id, a] of Object.entries(liste || {})) if (a && typeof a.e === 'string' && AVIS.some(([c]) => c === a.c)) garde[id] = a;
+  return garde;
 }
 
 function choixAvisHTML(p) {
-  const actuel = avis[p.id]?.c;
+  const actuel = avisDe(p);
   return AVIS.map(([c, nom, desc]) => `<button type="button" data-c="${c}" data-id="${esc(p.id)}" title="${esc(desc)}" aria-pressed="${actuel === c}">${nom}</button>`).join('');
 }
 
 function classer(id, c) {
   const p = parId.get(id);
   if (!p) return;
-  if (avis[id]?.c === c) delete avis[id];  // second clic : retire la catégorie
+  if (avisDe(p) === c) delete avis[id];  // second clic : retire la catégorie
   else avis[id] = { c, e: p.empreinte, t: Date.now() };
   enregistrer();
-  document.querySelectorAll(`.avis-choix button[data-id="${CSS.escape(id)}"]`).forEach(b => b.setAttribute('aria-pressed', avis[id]?.c === b.dataset.c));
+  document.querySelectorAll(`.avis-choix button[data-id="${CSS.escape(id)}"]`).forEach(b => b.setAttribute('aria-pressed', avisDe(p) === b.dataset.c));
   afficherTiers();
-}
-
-// Retire les duels d'un proxy disparu ou régénéré, et dit lesquels.
-function nettoyer(liste) {
-  const valide = (id, e) => parId.get(id)?.empreinte === e;
-  const garde = [], touches = new Set();
-  for (const d of liste) {
-    if (valide(d.a, d.ea) && valide(d.b, d.eb)) garde.push(d);
-    else {
-      if (!valide(d.a, d.ea) && parId.has(d.a)) touches.add(d.a);
-      if (!valide(d.b, d.eb) && parId.has(d.b)) touches.add(d.b);
-    }
-  }
-  return { garde, retires: liste.length - garde.length, touches: [...touches] };
 }
 
 // Modèle de Bradley-Terry (algorithme MM), avec un adversaire fictif de force 1 contre lequel
 // chaque proxy a fait une victoire et une défaite : évite les notes infinies après 1 ou 2 duels.
+// Chaque version d'image (id + empreinte) est un joueur : les anciennes versions et les proxies
+// retirés restent dans le calcul sans être affichés.
 function calculer() {
   const s = new Map();
-  for (const p of proxies) s.set(p.id, { force: 1, n: 0, v: 0, d: 0, e: 0, gains: 1, adv: new Map() });
+  const joueur = k => {
+    if (!s.has(k)) s.set(k, { force: 1, n: 0, v: 0, d: 0, e: 0, gains: 1, adv: new Map() });
+    return s.get(k);
+  };
+  for (const p of proxies) joueur(actuel(p));
   for (const d of duels) {
-    const A = s.get(d.a), B = s.get(d.b);
-    if (!A || !B) continue;
+    const ka = noeud(d.a, d.ea), kb = noeud(d.b, d.eb);
+    if (ka === kb) continue;
+    const A = joueur(ka), B = joueur(kb);
     A.n++; B.n++;
     A.gains += d.r; B.gains += 1 - d.r;
     if (d.r === 1) { A.v++; B.d++; } else if (d.r === 0) { B.v++; A.d++; } else { A.e++; B.e++; }
-    A.adv.set(d.b, (A.adv.get(d.b) || 0) + 1);
-    B.adv.set(d.a, (B.adv.get(d.a) || 0) + 1);
+    A.adv.set(kb, (A.adv.get(kb) || 0) + 1);
+    B.adv.set(ka, (B.adv.get(ka) || 0) + 1);
   }
   const actifs = [...s.values()].filter(x => x.n);
   for (let it = 0; it < 200; it++) {
@@ -95,7 +95,10 @@ function calculer() {
     if (ecart < 1e-7) break;
   }
   scores = new Map();
-  for (const [id, x] of s) scores.set(id, { note: x.n ? 1500 + 400 * Math.log10(x.force) : null, n: x.n, v: x.v, d: x.d, e: x.e });
+  for (const p of proxies) {
+    const x = s.get(actuel(p));
+    scores.set(p.id, { note: x.n ? 1500 + 400 * Math.log10(x.force) : null, n: x.n, v: x.v, d: x.d, e: x.e });
+  }
 }
 
 function filtre() {
@@ -170,7 +173,7 @@ function annuler() {
   calculer();
   afficherTiers();
   const a = parId.get(d.a), b = parId.get(d.b);
-  if (a && b) { enCours = [a, b]; afficherDuel(); }
+  if (a && b && a.empreinte === d.ea && b.empreinte === d.eb) { enCours = [a, b]; afficherDuel(); }
 }
 
 function afficherTiers() {
@@ -185,12 +188,12 @@ function afficherTiers() {
   const mini = p => {
     const s = scores.get(p.id);
     const titre = `${p.cartes.join(' / ')} — ${p.deck}` + (s.n ? ` — score ${Math.round(s.note)}, ${s.v} V / ${s.d} D${s.e ? ` / ${s.e} N` : ''}` : ' — aucun duel');
-    const a = AVIS.find(([c]) => c === avis[p.id]?.c);
+    const a = AVIS.find(([c]) => c === avisDe(p));
     return `<button type="button" class="mini" data-id="${esc(p.id)}" title="${esc(titre + (a ? ` — ${a[1]}` : ''))}"><img src="${esc(p.images[0])}" alt="${esc(p.cartes[0])}" loading="lazy">${a ? `<i class="pastille" data-c="${a[0]}"></i>` : ''}${s.n ? `<small>${Math.round(s.note)}</small>` : ''}</button>`;
   };
-  const sansAvis = pool.filter(p => !avis[p.id]);
+  const sansAvis = pool.filter(p => !avisDe(p));
   $('#avis').innerHTML = AVIS.map(([c, nom, desc]) => {
-    const liste = pool.filter(p => avis[p.id]?.c === c);
+    const liste = pool.filter(p => avisDe(p) === c);
     return `<div class="rang" data-a="${c}"><b>${nom}<small>${esc(desc)}</small></b><div class="ligne">${liste.map(mini).join('') || '<span class="vide">—</span>'}</div></div>`;
   }).join('') + (sansAvis.length ? `<details class="attente-rang"><summary>Sans catégorie : ${sansAvis.length} proxie${sansAvis.length > 1 ? 's' : ''}</summary>
       <div class="rang" data-a="?"><b>À classer</b><div class="ligne">${sansAvis.map(mini).join('')}</div></div></details>` : '');
@@ -198,7 +201,8 @@ function afficherTiers() {
     rangs[t].map(mini).join('') || '<span class="vide">—</span>'}</div></div>`).join('') +
     (sans.length ? `<details class="attente-rang"${classes.length ? '' : ' open'}><summary>Sans duel pour l'instant : ${sans.length} proxie${sans.length > 1 ? 's' : ''}</summary>
       <div class="rang" data-t="?"><b>0 duel</b><div class="ligne">${sans.map(mini).join('')}</div></div></details>` : '');
-  const nb = duels.filter(d => pool.some(p => p.id === d.a) || pool.some(p => p.id === d.b)).length;
+  const dansPool = new Set(pool.map(actuel));
+  const nb = duels.filter(d => dansPool.has(noeud(d.a, d.ea)) || dansPool.has(noeud(d.b, d.eb))).length;
   $('#annuler').disabled = !duels.length;
   $('#compteur').textContent = `${nb} duel${nb > 1 ? 's' : ''} · ${classes.length} / ${pool.length} proxies classés`;
 }
@@ -240,18 +244,19 @@ async function importer(fichier) {
   try {
     const data = JSON.parse(await fichier.text());
     const vus = new Set(duels.map(d => `${d.t}|${d.a}|${d.b}`));
-    const nouveaux = (data.duels || []).filter(d => d && d.a && d.b && typeof d.r === 'number' && !vus.has(`${d.t}|${d.a}|${d.b}`));
-    const { garde, retires } = nettoyer(nouveaux);
-    duels = [...duels, ...garde].sort((x, y) => x.t - y.t);
-    const recus = nettoyerAvis(data.avis).garde;
+    const nouveaux = (data.duels || []).filter(d => duelValide(d) && !vus.has(`${d.t}|${d.a}|${d.b}`));
+    duels = [...duels, ...nouveaux].sort((x, y) => x.t - y.t);
+    const anciens = nouveaux.filter(d => parId.get(d.a)?.empreinte !== d.ea || parId.get(d.b)?.empreinte !== d.eb).length;
+    const recus = avisValides(data.avis);
     let nbAvis = 0;
     for (const [id, a] of Object.entries(recus)) if (!avis[id] || avis[id].t < a.t) { avis[id] = a; nbAvis++; }
     enregistrer();
     if (enCours) afficherDuel();
     calculer();
     afficherTiers();
-    alerte(`${garde.length} duel${garde.length > 1 ? 's' : ''} importé${garde.length > 1 ? 's' : ''}` +
-      (retires ? `, ${retires} ignoré${retires > 1 ? 's' : ''} (proxy régénéré ou retiré depuis)` : '') +
+    const n = nouveaux.length;
+    alerte(`${n} duel${n > 1 ? 's' : ''} importé${n > 1 ? 's' : ''}` +
+      (anciens ? `, dont ${anciens} avec une ancienne version d'un proxy (gardé${anciens > 1 ? 's' : ''} comme référence)` : '') +
       `, ${nbAvis} catégorie${nbAvis > 1 ? 's' : ''} mise${nbAvis > 1 ? 's' : ''} à jour.`);
   } catch {
     alerte('Fichier illisible : choisis un fichier exporté depuis cette page.');
@@ -263,18 +268,20 @@ async function demarrer() {
   proxies = (await rep.json()).proxies;
   parId = new Map(proxies.map(p => [p.id, p]));
   const stock = lire();
-  const { garde, retires, touches } = nettoyer(stock.duels || []);
-  const av = nettoyerAvis(stock.avis);
-  duels = garde;
-  avis = av.garde;
-  if (retires || av.touches.length || Object.keys(stock.avis || {}).length !== Object.keys(avis).length) {
-    enregistrer();
-    const noms = [...new Set([...touches, ...av.touches])].map(id => parId.get(id).cartes.join(' / '));
-    const morceaux = [];
-    if (retires) morceaux.push(`${retires} duel${retires > 1 ? 's' : ''} effacé${retires > 1 ? 's' : ''}`);
-    if (av.touches.length) morceaux.push(`${av.touches.length} catégorie${av.touches.length > 1 ? 's' : ''} retirée${av.touches.length > 1 ? 's' : ''}`);
-    if (morceaux.length) alerte(morceaux.join(', ') + (noms.length ? ` : proxy régénéré, remis à zéro (${noms.join(', ')}).` : ' : proxy retiré.'));
-  }
+  duels = (stock.duels || []).filter(duelValide);
+  avis = avisValides(stock.avis);
+  vus = stock.vus && typeof stock.vus === 'object' ? stock.vus : {};
+  // Proxies régénérés depuis la dernière visite qui avaient déjà des duels ou une catégorie.
+  const anciennes = new Set(duels.flatMap(d => [noeud(d.a, d.ea), noeud(d.b, d.eb)]));
+  for (const [id, a] of Object.entries(avis)) anciennes.add(noeud(id, a.e));
+  const regeneres = proxies.filter(p => {
+    const avant = vus[p.id] ?? [...anciennes].find(k => k.startsWith(p.id + '#'))?.slice(p.id.length + 1);
+    return avant && avant !== p.empreinte && anciennes.has(noeud(p.id, avant));
+  });
+  for (const p of proxies) vus[p.id] = p.empreinte;
+  enregistrer();
+  if (regeneres.length) alerte(`Proxy régénéré, sa nouvelle version repart de zéro : ${regeneres.map(p => p.cartes.join(' / ')).join(', ')}. ` +
+    'Les duels de l\'ancienne version restent comme référence pour classer ses adversaires.');
   const decks = [...new Map(proxies.map(p => [p.projet, p.deck])).entries()];
   $('#portee').insertAdjacentHTML('beforeend', decks.map(([id, nom]) =>
     `<option value="${esc(id)}">${esc(nom)} (${proxies.filter(p => p.projet === id).length})</option>`).join(''));

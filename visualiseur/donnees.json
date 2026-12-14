@@ -3110,265 +3110,265 @@
    "actif": "v0.9",
    "proxies": {
     "Toph, the First Metalbender": [
-     "miniatures/toph-v03.webp"
+     "miniatures/toph-v03.webp?v=d792a34a"
     ],
     "Hearthhull, the Worldseed": [
-     "miniatures/coquefoyer-v04.webp"
+     "miniatures/coquefoyer-v04.webp?v=ff782eb7"
     ],
     "Forest": [
-     "miniatures/foret-v02.webp"
+     "miniatures/foret-v02.webp?v=ca8f5c0c"
     ],
     "Mountain": [
-     "miniatures/montagne-v02.webp"
+     "miniatures/montagne-v02.webp?v=eca3c186"
     ],
     "Plains": [
-     "miniatures/plaine-marais-v04.webp"
+     "miniatures/plaine-marais-v04.webp?v=53e02bfe"
     ],
     "Swamp": [
-     "miniatures/plaine-marais-v04.webp"
+     "miniatures/plaine-marais-v04.webp?v=53e02bfe"
     ],
     "Wooded Foothills": [
-     "miniatures/contreforts-v01.webp"
+     "miniatures/contreforts-v01.webp?v=d4798953"
     ],
     "Windswept Heath": [
-     "miniatures/lande-v01.webp"
+     "miniatures/lande-v01.webp?v=1eb099d1"
     ],
     "Verdant Catacombs": [
-     "miniatures/catacombes-v01.webp"
+     "miniatures/catacombes-v01.webp?v=5d4536b8"
     ],
     "Misty Rainforest": [
-     "miniatures/foret-pluviale-v01.webp"
+     "miniatures/foret-pluviale-v01.webp?v=ffd0feb6"
     ],
     "Prismatic Vista": [
-     "miniatures/vue-v01.webp"
+     "miniatures/vue-v01.webp?v=79d067e2"
     ],
     "Fabled Passage": [
-     "miniatures/passage-merveilleux-v01.webp"
+     "miniatures/passage-merveilleux-v01.webp?v=cd5b2a00"
     ],
     "Evolving Wilds": [
-     "miniatures/etendues-v04.webp"
+     "miniatures/etendues-v04.webp?v=bb7026ac"
     ],
     "Terramorphic Expanse": [
-     "miniatures/immensite-v01.webp"
+     "miniatures/immensite-v01.webp?v=8b62a11b"
     ],
     "Escape Tunnel": [
-     "miniatures/tunnel-v01.webp"
+     "miniatures/tunnel-v01.webp?v=fd371cc1"
     ],
     "Cabaretti Courtyard": [
-     "miniatures/cour-v01.webp"
+     "miniatures/cour-v01.webp?v=c8db0903"
     ],
     "Riveteers Overlook": [
-     "miniatures/surplomb-v01.webp"
+     "miniatures/surplomb-v01.webp?v=ae4463c3"
     ],
     "Brokers Hideout": [
-     "miniatures/planque-v01.webp"
+     "miniatures/planque-v01.webp?v=58047b5c"
     ],
     "Hobbit Hole": [
-     "miniatures/trou-v01.webp"
+     "miniatures/trou-v01.webp?v=5e38e3e4"
     ],
     "Elven Passage": [
-     "miniatures/passage-elfe-v01.webp"
+     "miniatures/passage-elfe-v01.webp?v=9be0e14b"
     ],
     "Myriad Landscape": [
-     "miniatures/paysage-v01.webp"
+     "miniatures/paysage-v01.webp?v=91cc9e05"
     ],
     "Urza's Cave": [
-     "miniatures/caverne-v02.webp"
+     "miniatures/caverne-v02.webp?v=f1b53f93"
     ],
     "Horizon of Progress": [
-     "miniatures/horizon-v01.webp"
+     "miniatures/horizon-v01.webp?v=cab9b05d"
     ],
     "Cryptic Caves": [
-     "miniatures/cavernes-v01.webp"
+     "miniatures/cavernes-v01.webp?v=8dfde40f"
     ],
     "The Hunter Maze": [
-     "miniatures/labyrinthe-v01.webp"
+     "miniatures/labyrinthe-v01.webp?v=3a4b5c50"
     ],
     "Omashu City": [
-     "miniatures/omashu-v01.webp"
+     "miniatures/omashu-v01.webp?v=cd8169e3"
     ],
     "Yavimaya, Cradle of Growth": [
-     "miniatures/yavimaya-v01.webp"
+     "miniatures/yavimaya-v01.webp?v=0dd8bb45"
     ],
     "Ba Sing Se": [
-     "miniatures/ba-sing-se-v01.webp"
+     "miniatures/ba-sing-se-v01.webp?v=e94a6e9c"
     ],
     "Taiga": [
-     "miniatures/taiga-v01.webp"
+     "miniatures/taiga-v01.webp?v=8f60167e"
     ],
     "Stomping Ground": [
-     "miniatures/predilection-v01.webp"
+     "miniatures/predilection-v01.webp?v=45cdda05"
     ],
     "Command Tower": [
-     "miniatures/tour-v01.webp"
+     "miniatures/tour-v01.webp?v=5bb9c4c5"
     ],
     "Boseiju, Who Endures": [
-     "miniatures/boseiju-v01.webp"
+     "miniatures/boseiju-v01.webp?v=aca21d23"
     ],
     "Zanarkand, Ancient Metropolis // Lasting Fayth": [
-     "miniatures/zanarkand-v01.webp"
+     "miniatures/zanarkand-v01.webp?v=0e9c110b"
     ],
     "Kazandu Mammoth // Kazandu Valley": [
-     "miniatures/mammouth-v01.webp",
-     "miniatures/vallee-v01.webp"
+     "miniatures/mammouth-v01.webp?v=441c74a2",
+     "miniatures/vallee-v01.webp?v=86999b1f"
     ],
     "Bala Ged Recovery // Bala Ged Sanctuary": [
-     "miniatures/recuperation-v01.webp",
-     "miniatures/sanctuaire-v01.webp"
+     "miniatures/recuperation-v01.webp?v=24b62380",
+     "miniatures/sanctuaire-v01.webp?v=1c6d4c2c"
     ],
     "Harrow": [
-     "miniatures/hersage-v01.webp"
+     "miniatures/hersage-v01.webp?v=a3bc13dc"
     ],
     "Sakura-Tribe Elder": [
-     "miniatures/ancetre-v01.webp"
+     "miniatures/ancetre-v01.webp?v=abf7204d"
     ],
     "Sakura-Tribe Scout": [
-     "miniatures/eclaireuse-v03.webp"
+     "miniatures/eclaireuse-v03.webp?v=ca4a1971"
     ],
     "Solemn Simulacrum": [
-     "miniatures/simulacre-v02.webp"
+     "miniatures/simulacre-v02.webp?v=af8fd63d"
     ],
     "Larval Scoutlander": [
-     "miniatures/module-v01.webp"
+     "miniatures/module-v01.webp?v=18edd6b2"
     ],
     "U.S.S. Voyager, Lone Wanderer": [
-     "miniatures/voyager-v04.webp"
+     "miniatures/voyager-v04.webp?v=36e38c9c"
     ],
     "Exploration Broodship": [
-     "miniatures/couvee-v01.webp"
+     "miniatures/couvee-v01.webp?v=f71b95dc"
     ],
     "Walking Atlas": [
-     "miniatures/atlas-v01.webp"
+     "miniatures/atlas-v01.webp?v=83584c93"
     ],
     "Badgermole Cub": [
-     "miniatures/bebe-v01.webp"
+     "miniatures/bebe-v01.webp?v=2e7a0381"
     ],
     "Tannuk, Memorial Ensign": [
-     "miniatures/tannuk-v02.webp"
+     "miniatures/tannuk-v02.webp?v=80f74fb4"
     ],
     "Rampaging Baloths": [
-     "miniatures/baloths-v02.webp"
+     "miniatures/baloths-v02.webp?v=b4d899d0"
     ],
     "Will Riker, First in the Field": [
-     "miniatures/will-riker-v05.webp"
+     "miniatures/will-riker-v05.webp?v=067bd4a8"
     ],
     "Crucible of Worlds": [
-     "miniatures/creuset-v01.webp"
+     "miniatures/creuset-v01.webp?v=a92456cb"
     ],
     "Splendid Reclamation": [
-     "miniatures/restauration-v01.webp"
+     "miniatures/restauration-v01.webp?v=20a53adf"
     ],
     "Amulet of Vigor": [
-     "miniatures/amulette-v03.webp"
+     "miniatures/amulette-v03.webp?v=3bb38812"
     ],
     "Heroic Intervention": [
-     "miniatures/intervention-v02.webp"
+     "miniatures/intervention-v02.webp?v=e424ad28"
     ],
     "Exploration": [
-     "miniatures/exploration-v02.webp"
+     "miniatures/exploration-v02.webp?v=0359df60"
     ],
     "Dryad of the Ilysian Grove": [
-     "miniatures/dryade-v02.webp"
+     "miniatures/dryade-v02.webp?v=cd220cb5"
     ],
     "Burgeoning": [
-     "miniatures/bourgeonnement-v01.webp"
+     "miniatures/bourgeonnement-v01.webp?v=a7b50081"
     ],
     "Spelunking": [
-     "miniatures/speleologie-v01.webp"
+     "miniatures/speleologie-v01.webp?v=c960eb23"
     ],
     "Simulacrum Shaper": [
-     "miniatures/forgeuse-v01.webp"
+     "miniatures/forgeuse-v01.webp?v=b3fdb0f5"
     ],
     "Studious First-Year": [
-     "miniatures/etudiante-v01.webp"
+     "miniatures/etudiante-v01.webp?v=e93f298b"
     ],
     "Budoka Gardener // Dokai, Weaver of Life": [
-     "miniatures/jardinier-v01.webp",
-     "miniatures/dokai-v01.webp"
+     "miniatures/jardinier-v01.webp?v=3ac490f4",
+     "miniatures/dokai-v01.webp?v=b9b19420"
     ],
     "Three Visits": [
-     "miniatures/visites-v01.webp"
+     "miniatures/visites-v01.webp?v=b91167be"
     ],
     "Nature's Lore": [
-     "miniatures/sapience-v02.webp"
+     "miniatures/sapience-v02.webp?v=31e26085"
     ],
     "Toph, Earthbending Master": [
-     "miniatures/toph-maitre-v01.webp"
+     "miniatures/toph-maitre-v01.webp?v=c8b5fe0b"
     ],
     "Toph, Hardheaded Teacher": [
-     "miniatures/toph-prof-v01.webp"
+     "miniatures/toph-prof-v01.webp?v=7a7bda8c"
     ],
     "Toph, the Blind Bandit": [
-     "miniatures/toph-bandit-v01.webp"
+     "miniatures/toph-bandit-v01.webp?v=3611d727"
     ],
     "Earthbender Ascension": [
-     "miniatures/ascension-v02.webp"
+     "miniatures/ascension-v02.webp?v=83747663"
     ],
     "The Earth King": [
-     "miniatures/roi-v02.webp"
+     "miniatures/roi-v02.webp?v=e62337ca"
     ],
     "The Boulder, Ready to Rumble": [
-     "miniatures/roc-v02.webp"
+     "miniatures/roc-v02.webp?v=7062c9c7"
     ],
     "Tireless Tracker": [
-     "miniatures/traqueuse-v01.webp"
+     "miniatures/traqueuse-v01.webp?v=58f4da89"
     ],
     "Valakut Exploration": [
-     "miniatures/valakut-v02.webp"
+     "miniatures/valakut-v02.webp?v=a377afb8"
     ],
     "Multani, Yavimaya's Avatar": [
-     "miniatures/multani-v02.webp"
+     "miniatures/multani-v02.webp?v=a198b183"
     ],
     "Verdant Kraken": [
-     "miniatures/kraken-v01.webp"
+     "miniatures/kraken-v01.webp?v=c0a095c6"
     ],
     "Awaken the Woods": [
-     "miniatures/eveil-v02.webp"
+     "miniatures/eveil-v02.webp?v=df4cdb41"
     ],
     "Icetill Explorer": [
-     "miniatures/explorateur-v03.webp"
+     "miniatures/explorateur-v03.webp?v=10f03e93"
     ],
     "Ancient Greenwarden": [
-     "miniatures/gardien-v02.webp"
+     "miniatures/gardien-v02.webp?v=11d1aaf1"
     ],
     "Avenger of Zendikar": [
-     "miniatures/vengeur-v01.webp"
+     "miniatures/vengeur-v01.webp?v=c8107384"
     ],
     "Garruk's Uprising": [
-     "miniatures/soulevement-v01.webp"
+     "miniatures/soulevement-v01.webp?v=2f00891c"
     ],
     "Life from the Loam": [
-     "miniatures/terreau-v01.webp"
+     "miniatures/terreau-v01.webp?v=76973994"
     ],
     "Zuran Orb": [
-     "miniatures/orbe-v01.webp"
+     "miniatures/orbe-v01.webp?v=13b37619"
     ],
     "Goblin Bombardment": [
-     "miniatures/bombardement-v02.webp"
+     "miniatures/bombardement-v02.webp?v=95745523"
     ],
     "Titania, Protector of Argoth": [
-     "miniatures/titania-v01.webp"
+     "miniatures/titania-v01.webp?v=ce336787"
     ],
     "Beast Within": [
-     "miniatures/bete-v01.webp"
+     "miniatures/bete-v01.webp?v=7f16d855"
     ],
     "Chaos Warp": [
-     "miniatures/distorsion-v01.webp"
+     "miniatures/distorsion-v01.webp?v=10ba7b6e"
     ],
     "Nature's Claim": [
-     "miniatures/revendication-v01.webp"
+     "miniatures/revendication-v01.webp?v=00a8e21a"
     ],
     "Blasphemous Act": [
-     "miniatures/acte-v01.webp"
+     "miniatures/acte-v01.webp?v=ae96cf6d"
     ],
     "Nissa, Who Shakes the World": [
-     "miniatures/nissa-v02.webp"
+     "miniatures/nissa-v02.webp?v=8752dc5a"
     ],
     "Marwyn, the Preserver": [
-     "miniatures/marwyn-v01.webp"
+     "miniatures/marwyn-v01.webp?v=0f9cf98e"
     ],
     "Scapeshift": [
-     "miniatures/changelieu-v01.webp"
+     "miniatures/changelieu-v01.webp?v=6032e10c"
     ]
    },
    "impression": {
@@ -4722,19 +4722,19 @@
    "actif": "v0.2",
    "proxies": {
     "Saheeli, Radiant Creator": [
-     "miniatures/saheeli-jaipur-v02.webp"
+     "miniatures/saheeli-jaipur-v02.webp?v=09ba0d83"
     ],
     "Rashmi and Ragavan": [
-     "miniatures/rashmi-jaipur-v02.webp"
+     "miniatures/rashmi-jaipur-v02.webp?v=893467d3"
     ],
     "Forest": [
-     "miniatures/foret-jaipur-v01.webp"
+     "miniatures/foret-jaipur-v01.webp?v=68d56e4e"
     ],
     "Island": [
-     "miniatures/ile-jaipur-v01.webp"
+     "miniatures/ile-jaipur-v01.webp?v=31a234ce"
     ],
     "Mountain": [
-     "miniatures/montagne-jaipur-v01.webp"
+     "miniatures/montagne-jaipur-v01.webp?v=97570bef"
     ]
    },
    "impression": {
@@ -5844,16 +5844,16 @@
    "actif": "v0.3",
    "proxies": {
     "T'Challa, the Black Panther": [
-     "miniatures/tchalla-v05.webp"
+     "miniatures/tchalla-v05.webp?v=edcd842e"
     ],
     "The Everforger": [
-     "miniatures/everforger-v03.webp"
+     "miniatures/everforger-v03.webp?v=5a47a25a"
     ],
     "Forest": [
-     "miniatures/foret-03-v01.webp"
+     "miniatures/foret-03-v01.webp?v=ff69aa3f"
     ],
     "Plains": [
-     "miniatures/plaine-03-v01.webp"
+     "miniatures/plaine-03-v01.webp?v=6c68842b"
     ]
    },
    "impression": {
@@ -6279,19 +6279,19 @@
    "actif": "v0.1",
    "proxies": {
     "Kambal, Profiteering Mayor": [
-     "miniatures/kambal-cire-v03.webp"
+     "miniatures/kambal-cire-v03.webp?v=784273a2"
     ],
     "Marching Duodrone": [
-     "miniatures/duodrone-v01.webp"
+     "miniatures/duodrone-v01.webp?v=00a56bd0"
     ],
     "Teysa, Opulent Oligarch": [
-     "miniatures/teysa-cire-v03.webp"
+     "miniatures/teysa-cire-v03.webp?v=07ec379a"
     ],
     "Plains": [
-     "miniatures/plaine-04-v03.webp"
+     "miniatures/plaine-04-v03.webp?v=b076a4b0"
     ],
     "Swamp": [
-     "miniatures/marais-04-v03.webp"
+     "miniatures/marais-04-v03.webp?v=60c92b0f"
     ]
    },
    "impression": {
@@ -7101,19 +7101,19 @@
    "actif": "v0.2",
    "proxies": {
     "Killian, Decisive Mentor": [
-     "miniatures/killian-v03.webp"
+     "miniatures/killian-v03.webp?v=d625209a"
     ],
     "Scriv, the Obligator": [
-     "miniatures/scriv-v02.webp"
+     "miniatures/scriv-v02.webp?v=9145a50d"
     ],
     "Eriette of the Charmed Apple": [
-     "miniatures/eriette-v03.webp"
+     "miniatures/eriette-v03.webp?v=825ad1d4"
     ],
     "Plains": [
-     "miniatures/plaine-05-v01.webp"
+     "miniatures/plaine-05-v01.webp?v=874cf832"
     ],
     "Swamp": [
-     "miniatures/marais-05-v01.webp"
+     "miniatures/marais-05-v01.webp?v=9b1ba07c"
     ]
    },
    "impression": {
@@ -7532,16 +7532,16 @@
    "actif": "v0.1",
    "proxies": {
     "Smaug the Impenetrable": [
-     "miniatures/smaug-v07.webp"
+     "miniatures/smaug-v07.webp?v=7499d230"
     ],
     "Prosper, Tome-Bound": [
-     "miniatures/prosper-v07.webp"
+     "miniatures/prosper-v07.webp?v=dcc0e6d5"
     ],
     "Swamp": [
-     "miniatures/marais-06-v01.webp"
+     "miniatures/marais-06-v01.webp?v=9844a558"
     ],
     "Mountain": [
-     "miniatures/montagne-06-v01.webp"
+     "miniatures/montagne-06-v01.webp?v=7a8932ff"
     ]
    },
    "impression": {
@@ -8335,16 +8335,16 @@
    "actif": "v0.2",
    "proxies": {
     "Azula, Cunning Usurper": [
-     "miniatures/azula-v06.webp"
+     "miniatures/azula-v06.webp?v=ba98278e"
     ],
     "Tasha, the Witch Queen": [
-     "miniatures/tasha-v06.webp"
+     "miniatures/tasha-v06.webp?v=42dd72a1"
     ],
     "Island": [
-     "miniatures/ile-07-v03.webp"
+     "miniatures/ile-07-v03.webp?v=18a6bc46"
     ],
     "Swamp": [
-     "miniatures/marais-07-v03.webp"
+     "miniatures/marais-07-v03.webp?v=8d2d4147"
     ]
    },
    "impression": {
@@ -9138,16 +9138,16 @@
    "actif": "v0.2",
    "proxies": {
     "Quintorius, History Chaser": [
-     "miniatures/quintorius-fresque-v04.webp"
+     "miniatures/quintorius-fresque-v04.webp?v=dc993e05"
     ],
     "Queen Kayla bin-Kroog": [
-     "miniatures/kayla-fresque-v01.webp"
+     "miniatures/kayla-fresque-v01.webp?v=72ca454b"
     ],
     "Plains": [
-     "miniatures/plaine-08-fresque-v04.webp"
+     "miniatures/plaine-08-fresque-v04.webp?v=520937f0"
     ],
     "Mountain": [
-     "miniatures/montagne-08-fresque-v04.webp"
+     "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0"
     ]
    },
    "impression": {
@@ -9949,10 +9949,10 @@
    "actif": "v0.2",
    "proxies": {
     "Abigale, Poet Laureate // Heroic Stanza": [
-     "miniatures/abrise-v05.webp"
+     "miniatures/abrise-v05.webp?v=716d5d50"
     ],
     "Breena, the Demagogue": [
-     "miniatures/breena-v05.webp"
+     "miniatures/breena-v05.webp?v=7653b270"
     ]
    },
    "impression": {
@@ -13350,16 +13350,16 @@
    "actif": "v0.5",
    "proxies": {
     "Whtz, the Bibliophile": [
-     "miniatures/whtz-v16.webp"
+     "miniatures/whtz-v16.webp?v=59f3d3e9"
     ],
     "Yorion, Sky Nomad": [
-     "miniatures/yorion-v16.webp"
+     "miniatures/yorion-v16.webp?v=e26ea7c3"
     ],
     "Plains": [
-     "miniatures/plaine-10-v04.webp"
+     "miniatures/plaine-10-v04.webp?v=665236a4"
     ],
     "Island": [
-     "miniatures/ile-10-v04.webp"
+     "miniatures/ile-10-v04.webp?v=23c01d05"
     ]
    },
    "impression": {
@@ -14075,16 +14075,16 @@
    "actif": "v0.2",
    "proxies": {
     "Zimone, Infinite Analyst": [
-     "miniatures/zimone-v05.webp"
+     "miniatures/zimone-v05.webp?v=546cbaed"
     ],
     "Tolabow, Loch Rascal": [
-     "miniatures/tolabow-v05.webp"
+     "miniatures/tolabow-v05.webp?v=21d194c4"
     ],
     "Island": [
-     "miniatures/ile-11-v01.webp"
+     "miniatures/ile-11-v01.webp?v=eb719f83"
     ],
     "Forest": [
-     "miniatures/foret-11-v04.webp"
+     "miniatures/foret-11-v04.webp?v=b633cdeb"
     ]
    },
    "impression": {
@@ -15804,13 +15804,13 @@
    "actif": "v0.5",
    "proxies": {
     "Worzel, the Protector": [
-     "miniatures/worzel-v03.webp"
+     "miniatures/worzel-v03.webp?v=f2c2f2c9"
     ],
     "Nils, Discipline Enforcer": [
-     "miniatures/nils-v02.webp"
+     "miniatures/nils-v02.webp?v=5ec2ea05"
     ],
     "Plains": [
-     "miniatures/plaine-12-v01.webp"
+     "miniatures/plaine-12-v01.webp?v=06d30ee7"
     ]
    },
    "impression": {
@@ -16512,15 +16512,15 @@
    "actif": "v0.2",
    "proxies": {
     "Olinda the Oblivious": [
-     "miniatures/olinda-v03.webp"
+     "miniatures/olinda-v03.webp?v=ac6a407e"
     ],
     "Lord Skitter, Sewer King": [
-     "miniatures/grouilleur-v02.webp"
+     "miniatures/grouilleur-v02.webp?v=738f0de3"
     ],
     "Swamp": [
-     "miniatures/marais-13-a-v01.webp",
-     "miniatures/marais-13-b-v01.webp",
-     "miniatures/marais-13-c-v01.webp"
+     "miniatures/marais-13-a-v01.webp?v=c01bd748",
+     "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
+     "miniatures/marais-13-c-v01.webp?v=055f4bae"
     ]
    },
    "impression": {

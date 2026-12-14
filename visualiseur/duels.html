@@ -42,13 +42,13 @@
 
   <section class="bloc-tiers" aria-labelledby="titre-tiers">
     <h2 id="titre-tiers">Tier list</h2>
-    <p class="discret explication">Classement calculé à partir de tous tes duels (modèle de Bradley-Terry, score sur une échelle façon Elo, 1500 = moyenne). Parmi les proxies qui ont au moins un duel : S = 10 % du haut, A = 20 % suivants, B = 40 % du milieu, C = 20 % suivants, D = 10 % du bas. Un proxy régénéré (nouvelle version ou image retouchée) repart de zéro : ses duels sont effacés.</p>
+    <p class="discret explication">Classement calculé à partir de tous tes duels (modèle de Bradley-Terry, score sur une échelle façon Elo, 1500 = moyenne). Parmi les proxies qui ont au moins un duel : S = 10 % du haut, A = 20 % suivants, B = 40 % du milieu, C = 20 % suivants, D = 10 % du bas. Un proxy régénéré (nouvelle version ou image retouchée) repart de zéro. Ses anciens duels ne sont pas effacés : l'ancienne version reste une référence pour classer ses adversaires.</p>
     <div id="tiers" class="tiers"></div>
   </section>
 
   <section class="bloc-tiers" aria-labelledby="titre-avis">
     <h2 id="titre-avis">Mon avis</h2>
-    <p class="discret explication">Catégories choisies à la main, sous chaque carte du duel ou dans la fiche d'un proxy (clic sur une miniature). Un proxy régénéré perd aussi sa catégorie, puisque son design a changé.</p>
+    <p class="discret explication">Catégories choisies à la main, sous chaque carte du duel ou dans la fiche d'un proxy (clic sur une miniature). Un proxy régénéré repart sans catégorie, puisque son design a changé.</p>
     <div id="avis" class="tiers"></div>
   </section>
 
@@ -82,6 +82,6 @@
   Proxies lus dans <code>visualiseur/proxies.json</code> et rassemblés par <code>visualiseur/generer.py</code> dans <code>duels.json</code> à chaque envoi.
   Les duels et les catégories restent dans ce navigateur.
 </footer>
-<script src="duels.js?v=2"></script>
+<script src="duels.js?v=3"></script>
 </body>
 </html>
