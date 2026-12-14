@@ -35,3 +35,7 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 Ligne de type au format français officiel « Créature légendaire : … » (deux-points au lieu du tiret cadratin). Cadre et illustration inchangés.
 
 - Worzel · [SVG](cartes/worzel-v03.svg) · [Aperçu](apercus/worzel-v03.png)
+
+## Étude webtoon v01 — Leçon de discipline
+
+[Worzel](essais/worzel-webtoon-v01.png) · [Nils](essais/nils-webtoon-v01.png) · [Panorama](essais/leonins-webtoon-v01.png). Worzel à gauche invoque un chat blanc que Nils arrête du bout du doigt. Les deux personnages restent des léonins. Cadres et règles inchangés. Variante hors visualiseur.
