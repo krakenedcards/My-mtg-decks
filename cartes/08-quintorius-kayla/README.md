@@ -76,3 +76,10 @@ Le rouleau libère deux esprits loxodontes. Ocre rouge, bleu égyptien et enduit
 [quintorius](apercus/quintorius-fresque-v04.png) · [kayla](apercus/kayla-fresque-v01.png)
 
 Les mentions antérieures « hors visualiseur » décrivent le stade des essais. Les deux terrains en fresque v04 restent actifs.
+
+## Études de portraits A et B
+
+- A, anatomie naturelle en trois quarts. [Quintorius](essais/quintorius-portrait-a-v01.png) · [Kayla](essais/kayla-portrait-a-v01.png)
+- B, profils stylisés aux contours dorés. [Quintorius](essais/quintorius-portrait-b-v01.png) · [Kayla](essais/kayla-portrait-b-v01.png)
+
+Tablettes et textes inchangés. Variantes hors visualiseur.
