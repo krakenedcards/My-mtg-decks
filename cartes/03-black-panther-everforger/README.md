@@ -49,3 +49,7 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 [T’Challa](essais/tchalla-acier-v01.png) · [Le Forgeur éternel](essais/everforger-acier-v01.png) · [Illustration de la forge](essais/forge-bleue-v01.png)
 
 [Planche de référence](https://share.google/ZM1pi3865Y043UKJ0). Palette bleu acier et magenta, découpage diagonal. Le masque vectoriel de T’Challa v05 est associé à un détail de la nouvelle forge. Cadres Magic Comic et textes conservés. Essais hors visualiseur.
+
+## T’Challa, Acier v02
+
+[Portrait royal](essais/trone-v01.svg) · [Carte](essais/tchalla-acier-v02.png). Étude vectorielle hors visualiseur.
