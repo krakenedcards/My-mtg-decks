@@ -54,3 +54,26 @@ Illustrations [I](illustrations/ajani-i-v01.png) et [II](illustrations/ajani-ii-
 - [Ajani, force de la bande](apercus/ajani-strength-v01.png) · [SVG](cartes/ajani-strength-v01.svg) · [FR](https://scryfall.com/card/m20/2/fr)
 - [Ajani résolu](apercus/ajani-resolute-v01.png) · [SVG](cartes/ajani-resolute-v01.svg) · [FR](https://scryfall.com/card/fra/195/fr)
 - [Ajani, chaperon de l’horizon](apercus/ajani-chaperone-v01.png) · [SVG](cartes/ajani-chaperone-v01.svg) · [FR](https://scryfall.com/card/ecl/4/fr)
+
+## Planeswalkers webtoon — douze nouveaux portraits et six Ajani v02
+
+Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandants en prolongement de la scène sous les règles. Les versions antérieures des Ajani sont conservées. Textes français imprimés, ultime de la Chevalière errante actualisé selon Oracle (emblème).
+
+- [Ajani Crinièredor](apercus/ajani-goldmane-v02.png) · [SVG](cartes/ajani-goldmane-v02.svg) · [FR](https://scryfall.com/card/m11/1/fr)
+- [Ajani l’inébranlable](apercus/ajani-steadfast-v02.png) · [SVG](cartes/ajani-steadfast-v02.svg) · [FR](https://scryfall.com/card/cmm/813/fr)
+- [Ajani, meneur de la bande](apercus/ajani-caller-v02.png) · [SVG](cartes/ajani-caller-v02.svg) · [FR](https://scryfall.com/card/fdn/134/fr)
+- [Ajani, force de la bande](apercus/ajani-strength-v02.png) · [SVG](cartes/ajani-strength-v02.svg) · [FR](https://scryfall.com/card/m20/2/fr)
+- [Ajani résolu](apercus/ajani-resolute-v02.png) · [SVG](cartes/ajani-resolute-v02.svg) · [FR](https://scryfall.com/card/fra/195/fr)
+- [Ajani, chaperon de l’horizon](apercus/ajani-chaperone-v02.png) · [SVG](cartes/ajani-chaperone-v02.svg) · [FR](https://scryfall.com/card/ecl/4/fr)
+- [Basri Ket](apercus/pw-basri-v01.png) · [SVG](cartes/pw-basri-v01.svg) · [FR](https://scryfall.com/card/m21/7/fr)
+- [Elspeth, chevalière errante](apercus/pw-elspeth-errante-v01.png) · [SVG](cartes/pw-elspeth-errante-v01.svg) · [FR](https://scryfall.com/card/ala/9/fr)
+- [Elspeth, championne du Soleil](apercus/pw-elspeth-soleil-v01.png) · [SVG](cartes/pw-elspeth-soleil-v01.svg) · [FR](https://scryfall.com/card/frc/24/fr)
+- [Elspeth, tueuse de tempêtes](apercus/pw-elspeth-tempetes-v01.png) · [SVG](cartes/pw-elspeth-tempetes-v01.svg) · [FR](https://scryfall.com/card/tdm/11/fr)
+- [Elspeth resplendissante](apercus/pw-elspeth-resplendissante-v01.png) · [SVG](cartes/pw-elspeth-resplendissante-v01.svg) · [FR](https://scryfall.com/card/snc/11/fr)
+- [Elspeth l’archange](apercus/pw-elspeth-archange-v01.png) · [SVG](cartes/pw-elspeth-archange-v01.svg) · [FR](https://scryfall.com/card/mom/6/fr)
+- [Gideon, allié de Zendikar](apercus/pw-gideon-allie-v01.png) · [SVG](cartes/pw-gideon-allie-v01.svg) · [FR](https://scryfall.com/card/bfz/29/fr)
+- [Gideon Jura](apercus/pw-gideon-jura-v01.png) · [SVG](cartes/pw-gideon-jura-v01.svg) · [FR](https://scryfall.com/card/cmm/822/fr)
+- [L’Impératrice Vagabonde](apercus/pw-imperatrice-v01.png) · [SVG](cartes/pw-imperatrice-v01.svg) · [FR](https://scryfall.com/card/neo/42/fr)
+- [L’éternelle Vagabonde](apercus/pw-vagabonde-v01.png) · [SVG](cartes/pw-vagabonde-v01.svg) · [FR](https://scryfall.com/card/one/11/fr)
+- [Serra la bienveillante](apercus/pw-serra-v01.png) · [SVG](cartes/pw-serra-v01.svg) · [FR](https://scryfall.com/card/mh1/26/fr)
+- [Teyo, tacticien géométrique](apercus/pw-teyo-v01.png) · [SVG](cartes/pw-teyo-v01.svg) · [FR](https://scryfall.com/card/cmm/725/fr)

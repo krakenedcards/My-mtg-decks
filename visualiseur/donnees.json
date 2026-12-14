@@ -15804,22 +15804,22 @@
    "actif": "v0.5",
    "proxies": {
     "Ajani Goldmane": [
-     "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3"
+     "miniatures/ajani-goldmane-v02.webp?v=f01b5b32"
     ],
     "Ajani Steadfast": [
-     "miniatures/ajani-steadfast-v01.webp?v=75dd432f"
+     "miniatures/ajani-steadfast-v02.webp?v=95907c70"
     ],
     "Ajani, Caller of the Pride": [
-     "miniatures/ajani-caller-v01.webp?v=f75e43bf"
+     "miniatures/ajani-caller-v02.webp?v=3a9d4ed0"
     ],
     "Ajani, Strength of the Pride": [
-     "miniatures/ajani-strength-v01.webp?v=fe1e7fe1"
+     "miniatures/ajani-strength-v02.webp?v=ed98508e"
     ],
     "Ajani Resolute": [
-     "miniatures/ajani-resolute-v01.webp?v=6dae9ed3"
+     "miniatures/ajani-resolute-v02.webp?v=47a7fdc7"
     ],
     "Ajani, Outland Chaperone": [
-     "miniatures/ajani-chaperone-v01.webp?v=36e36071"
+     "miniatures/ajani-chaperone-v02.webp?v=65fae64d"
     ],
     "Worzel, the Protector": [
      "miniatures/worzel-v03.webp?v=f2c2f2c9"
@@ -15829,43 +15829,79 @@
     ],
     "Plains": [
      "miniatures/plaine-12-v01.webp?v=06d30ee7"
+    ],
+    "Basri Ket": [
+     "miniatures/pw-basri-v01.webp?v=23481d92"
+    ],
+    "Elspeth, Knight-Errant": [
+     "miniatures/pw-elspeth-errante-v01.webp?v=da787f48"
+    ],
+    "Elspeth, Sun's Champion": [
+     "miniatures/pw-elspeth-soleil-v01.webp?v=1191e7a0"
+    ],
+    "Elspeth, Storm Slayer": [
+     "miniatures/pw-elspeth-tempetes-v01.webp?v=42cb14fd"
+    ],
+    "Elspeth Resplendent": [
+     "miniatures/pw-elspeth-resplendissante-v01.webp?v=e778b728"
+    ],
+    "Archangel Elspeth": [
+     "miniatures/pw-elspeth-archange-v01.webp?v=fa8ceb5c"
+    ],
+    "Gideon, Ally of Zendikar": [
+     "miniatures/pw-gideon-allie-v01.webp?v=95cc35e4"
+    ],
+    "Gideon Jura": [
+     "miniatures/pw-gideon-jura-v01.webp?v=da296e83"
+    ],
+    "The Wandering Emperor": [
+     "miniatures/pw-imperatrice-v01.webp?v=b6193855"
+    ],
+    "The Eternal Wanderer": [
+     "miniatures/pw-vagabonde-v01.webp?v=9359224b"
+    ],
+    "Serra the Benevolent": [
+     "miniatures/pw-serra-v01.webp?v=1a82e57a"
+    ],
+    "Teyo, Geometric Tactician": [
+     "miniatures/pw-teyo-v01.webp?v=89acd47a"
     ]
    },
    "impression": {
     "Ajani Goldmane": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-goldmane-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-goldmane-v02.svg"
      }
     ],
     "Ajani Steadfast": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-steadfast-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-steadfast-v02.svg"
      }
     ],
     "Ajani, Caller of the Pride": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v02.svg"
      }
     ],
     "Ajani, Strength of the Pride": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v02.svg"
      }
     ],
     "Ajani Resolute": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-resolute-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-resolute-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-resolute-v02.svg"
      }
     ],
     "Ajani, Outland Chaperone": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v02.svg"
      }
     ],
     "Worzel, the Protector": [
@@ -15884,6 +15920,78 @@
      {
       "png": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png",
       "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v01.svg"
+     }
+    ],
+    "Basri Ket": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-basri-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-basri-v01.svg"
+     }
+    ],
+    "Elspeth, Knight-Errant": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-elspeth-errante-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-errante-v01.svg"
+     }
+    ],
+    "Elspeth, Sun's Champion": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-elspeth-soleil-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-soleil-v01.svg"
+     }
+    ],
+    "Elspeth, Storm Slayer": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-elspeth-tempetes-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-tempetes-v01.svg"
+     }
+    ],
+    "Elspeth Resplendent": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-elspeth-resplendissante-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-resplendissante-v01.svg"
+     }
+    ],
+    "Archangel Elspeth": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-elspeth-archange-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-archange-v01.svg"
+     }
+    ],
+    "Gideon, Ally of Zendikar": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-gideon-allie-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-gideon-allie-v01.svg"
+     }
+    ],
+    "Gideon Jura": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-gideon-jura-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-gideon-jura-v01.svg"
+     }
+    ],
+    "The Wandering Emperor": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-imperatrice-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-imperatrice-v01.svg"
+     }
+    ],
+    "The Eternal Wanderer": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-vagabonde-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-vagabonde-v01.svg"
+     }
+    ],
+    "Serra the Benevolent": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-serra-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-serra-v01.svg"
+     }
+    ],
+    "Teyo, Geometric Tactician": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/pw-teyo-v01.svg"
      }
     ]
    }

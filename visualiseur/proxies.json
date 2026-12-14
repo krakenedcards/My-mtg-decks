@@ -177,15 +177,27 @@
   "12-worzel-nils": {
     "dossier": "cartes/12-worzel-nils/apercus",
     "cartes": {
-      "Ajani Goldmane": "ajani-goldmane-v01",
-      "Ajani Steadfast": "ajani-steadfast-v01",
-      "Ajani, Caller of the Pride": "ajani-caller-v01",
-      "Ajani, Strength of the Pride": "ajani-strength-v01",
-      "Ajani Resolute": "ajani-resolute-v01",
-      "Ajani, Outland Chaperone": "ajani-chaperone-v01",
+      "Ajani Goldmane": "ajani-goldmane-v02",
+      "Ajani Steadfast": "ajani-steadfast-v02",
+      "Ajani, Caller of the Pride": "ajani-caller-v02",
+      "Ajani, Strength of the Pride": "ajani-strength-v02",
+      "Ajani Resolute": "ajani-resolute-v02",
+      "Ajani, Outland Chaperone": "ajani-chaperone-v02",
       "Worzel, the Protector": "worzel-v03",
       "Nils, Discipline Enforcer": "nils-v02",
-      "Plains": "plaine-12-v01"
+      "Plains": "plaine-12-v01",
+      "Basri Ket": "pw-basri-v01",
+      "Elspeth, Knight-Errant": "pw-elspeth-errante-v01",
+      "Elspeth, Sun's Champion": "pw-elspeth-soleil-v01",
+      "Elspeth, Storm Slayer": "pw-elspeth-tempetes-v01",
+      "Elspeth Resplendent": "pw-elspeth-resplendissante-v01",
+      "Archangel Elspeth": "pw-elspeth-archange-v01",
+      "Gideon, Ally of Zendikar": "pw-gideon-allie-v01",
+      "Gideon Jura": "pw-gideon-jura-v01",
+      "The Wandering Emperor": "pw-imperatrice-v01",
+      "The Eternal Wanderer": "pw-vagabonde-v01",
+      "Serra the Benevolent": "pw-serra-v01",
+      "Teyo, Geometric Tactician": "pw-teyo-v01"
     }
   },
   "13-olinda-skitter": {
