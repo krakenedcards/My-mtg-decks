@@ -39,3 +39,7 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 ## Étude webtoon v01 — Leçon de discipline
 
 [Worzel](essais/worzel-webtoon-v01.png) · [Nils](essais/nils-webtoon-v01.png) · [Panorama](essais/leonins-webtoon-v01.png). Worzel à gauche invoque un chat blanc que Nils arrête du bout du doigt. Les deux personnages restent des léonins. Cadres et règles inchangés. Variante hors visualiseur.
+
+## Plaine webtoon v01
+
+[Illustration](essais/champs-webtoon-v01.png) · [SVG](essais/plaine-webtoon-v01.svg) · [Carte](essais/plaine-webtoon-v01.png). Le chaton de Worzel traverse les champs au pied de l’académie. Étude hors visualiseur.
