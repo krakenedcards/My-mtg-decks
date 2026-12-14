@@ -38,11 +38,11 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 
 ## Étude webtoon v01 — Leçon de discipline
 
-[Worzel](essais/worzel-webtoon-v01.png) · [Nils](essais/nils-webtoon-v01.png) · [Panorama](essais/leonins-webtoon-v01.png). Worzel à gauche invoque un chat blanc que Nils arrête du bout du doigt. Les deux personnages restent des léonins. Cadres et règles inchangés. Variante hors visualiseur.
+[Worzel](essais/worzel-webtoon-v01.png) · [Nils](essais/nils-webtoon-v01.png) · [Panorama](essais/leonins-webtoon-v01.png). Worzel à gauche invoque un chat blanc que Nils arrête du bout du doigt. Les deux personnages restent des léonins. Cadres et règles inchangés. Diptyque validé le 14 décembre 2026 et actif dans le visualiseur (Worzel v04 et Nils v03).
 
 ## Plaine webtoon v01
 
-[Illustration](essais/champs-webtoon-v01.png) · [SVG](essais/plaine-webtoon-v01.svg) · [Carte](essais/plaine-webtoon-v01.png). Le chaton de Worzel traverse les champs au pied de l’académie. Étude hors visualiseur.
+[Illustration](essais/champs-webtoon-v01.png) · [SVG](essais/plaine-webtoon-v01.svg) · [Carte](essais/plaine-webtoon-v01.png). Le chaton de Worzel traverse les champs au pied de l’académie. Plaine validée le 14 décembre 2026 et active en v02 pour les 29 exemplaires de chaque configuration.
 
 ## Les six Ajani — webtoon v01
 

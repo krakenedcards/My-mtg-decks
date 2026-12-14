@@ -15822,13 +15822,13 @@
      "miniatures/ajani-chaperone-v02.webp?v=65fae64d"
     ],
     "Worzel, the Protector": [
-     "miniatures/worzel-v03.webp?v=f2c2f2c9"
+     "miniatures/worzel-v04.webp?v=fa62acd4"
     ],
     "Nils, Discipline Enforcer": [
-     "miniatures/nils-v02.webp?v=5ec2ea05"
+     "miniatures/nils-v03.webp?v=e5ced438"
     ],
     "Plains": [
-     "miniatures/plaine-12-v01.webp?v=06d30ee7"
+     "miniatures/plaine-12-v02.webp?v=c5a0e53e"
     ],
     "Basri Ket": [
      "miniatures/pw-basri-v01.webp?v=23481d92"
@@ -15906,20 +15906,20 @@
     ],
     "Worzel, the Protector": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/worzel-v03.png",
-      "svg": "../cartes/12-worzel-nils/cartes/worzel-v03.svg"
+      "png": "../cartes/12-worzel-nils/apercus/worzel-v04.png",
+      "svg": "../cartes/12-worzel-nils/cartes/worzel-v04.svg"
      }
     ],
     "Nils, Discipline Enforcer": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/nils-v02.png",
-      "svg": "../cartes/12-worzel-nils/cartes/nils-v02.svg"
+      "png": "../cartes/12-worzel-nils/apercus/nils-v03.png",
+      "svg": "../cartes/12-worzel-nils/cartes/nils-v03.svg"
      }
     ],
     "Plains": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/plaine-12-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v02.svg"
      }
     ],
     "Basri Ket": [

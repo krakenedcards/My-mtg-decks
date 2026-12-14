@@ -2538,14 +2538,14 @@
     "Nils, Discipline Enforcer"
    ],
    "fichiers": [
-    "nils-v02"
+    "nils-v03"
    ],
-   "empreinte": "5ec2ea057740c235",
+   "empreinte": "e5ced4381c7b33ed",
    "images": [
-    "miniatures/nils-v02.webp?v=5ec2ea05"
+    "miniatures/nils-v03.webp?v=e5ced438"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/nils-v02.png"
+    "../cartes/12-worzel-nils/apercus/nils-v03.png"
    ]
   },
   {
@@ -2556,14 +2556,14 @@
     "Plains"
    ],
    "fichiers": [
-    "plaine-12-v01"
+    "plaine-12-v02"
    ],
-   "empreinte": "06d30ee75defdab2",
+   "empreinte": "c5a0e53e13b00733",
    "images": [
-    "miniatures/plaine-12-v01.webp?v=06d30ee7"
+    "miniatures/plaine-12-v02.webp?v=c5a0e53e"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/plaine-12-v01.png"
+    "../cartes/12-worzel-nils/apercus/plaine-12-v02.png"
    ]
   },
   {
@@ -2646,14 +2646,14 @@
     "Worzel, the Protector"
    ],
    "fichiers": [
-    "worzel-v03"
+    "worzel-v04"
    ],
-   "empreinte": "f2c2f2c917679bb0",
+   "empreinte": "fa62acd48f5f0484",
    "images": [
-    "miniatures/worzel-v03.webp?v=f2c2f2c9"
+    "miniatures/worzel-v04.webp?v=fa62acd4"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/worzel-v03.png"
+    "../cartes/12-worzel-nils/apercus/worzel-v04.png"
    ]
   },
   {
