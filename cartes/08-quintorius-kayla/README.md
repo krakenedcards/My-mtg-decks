@@ -83,3 +83,7 @@ Les mentions antérieures « hors visualiseur » décrivent le stade des essais.
 - B, profils stylisés aux contours dorés. [Quintorius](essais/quintorius-portrait-b-v01.png) · [Kayla](essais/kayla-portrait-b-v01.png)
 
 Tablettes et textes inchangés. Variantes hors visualiseur.
+
+## Étude C — Bas-relief polychrome
+
+[Quintorius](essais/quintorius-portrait-c-v01.png) · [Kayla](essais/kayla-portrait-c-v01.png) · [Source](essais/portraits-c-v01.png). Pierre sculptée et pigments antiques, deux défenses cerclées d’or pour Kayla. Variante hors visualiseur.
