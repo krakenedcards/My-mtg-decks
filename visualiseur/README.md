@@ -29,7 +29,7 @@ L'action GitHub [Visualiseur](../.github/workflows/visualiseur.yml) tourne à ch
 2. `visualiseur/generer.py` régénère `donnees.json` et les miniatures manquantes.
 3. Si quelque chose a changé, l'action l'enregistre dans `main` puis relance GitHub Pages.
 
-Une nouvelle liste de deck apparaît donc toute seule. Un nouveau proxy doit toujours être associé à sa carte dans `proxies.json` : l'avertissement signale l'oubli. Une miniature est recréée dès que son aperçu PNG change, même réexporté sous le même nom : `miniatures/sources.json` garde l'empreinte de chaque aperçu, et l'adresse de la miniature change pour vider le cache du navigateur.
+Une nouvelle liste de deck apparaît donc toute seule. Un nouveau proxy doit toujours être associé à sa carte dans `proxies.json` : l'avertissement signale l'oubli. Elle crée aussi `versions.json` (toutes les versions d'aperçu de chaque carte, pour la page Versions) et les miniatures de toutes ces versions. Une miniature est recréée dès que son aperçu PNG change, même réexporté sous le même nom : `miniatures/sources.json` garde l'empreinte de chaque aperçu, et l'adresse de la miniature change pour vider le cache du navigateur.
 
 ## Page Simulations
 
