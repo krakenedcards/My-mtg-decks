@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="duels.css?v=1">
+<link rel="stylesheet" href="duels.css?v=2">
 </head>
 <body>
 <header class="haut duel-haut">
@@ -29,9 +29,9 @@
   <section id="arene" class="arene" aria-label="Duel en cours" hidden>
     <p class="consigne">Quel proxy préfères-tu ? <span class="discret">Clic sur la carte, ou touches ← et →.</span></p>
     <div class="combattants">
-      <button type="button" class="combattant" data-cote="0"></button>
+      <div class="cote"><button type="button" class="combattant" data-cote="0"></button><div class="avis-choix" data-cote="0"></div></div>
       <span class="vs" aria-hidden="true">VS</span>
-      <button type="button" class="combattant" data-cote="1"></button>
+      <div class="cote"><button type="button" class="combattant" data-cote="1"></button><div class="avis-choix" data-cote="1"></div></div>
     </div>
     <div class="actions-duel">
       <button id="egalite" type="button">Égalité <kbd>↓</kbd></button>
@@ -46,9 +46,15 @@
     <div id="tiers" class="tiers"></div>
   </section>
 
+  <section class="bloc-tiers" aria-labelledby="titre-avis">
+    <h2 id="titre-avis">Mon avis</h2>
+    <p class="discret explication">Catégories choisies à la main, sous chaque carte du duel ou dans la fiche d'un proxy (clic sur une miniature). Un proxy régénéré perd aussi sa catégorie, puisque son design a changé.</p>
+    <div id="avis" class="tiers"></div>
+  </section>
+
   <section class="bloc-tiers">
     <h2>Sauvegarde</h2>
-    <p class="discret explication">Les duels sont gardés dans ce navigateur. Exporte-les pour les retrouver sur un autre appareil.</p>
+    <p class="discret explication">Les duels et les catégories sont gardés dans ce navigateur. Exporte-les pour les retrouver sur un autre appareil.</p>
     <div class="duel-outils">
       <button id="exporter" type="button">Exporter mes duels</button>
       <label class="bouton-fichier"><input id="importer" type="file" accept="application/json,.json">Importer des duels</label>
@@ -63,6 +69,7 @@
       <h2 id="fiche-nom"></h2>
       <p id="fiche-deck" class="discret"></p>
       <p id="fiche-stats"></p>
+      <div id="fiche-avis" class="avis-choix fiche-avis"></div>
       <div class="actions-duel">
         <button id="fiche-retourner" type="button" hidden>Retourner</button>
         <a id="fiche-lien" target="_blank" rel="noopener">Image en grand</a>
@@ -73,8 +80,8 @@
 </dialog>
 <footer class="bas">
   Proxies lus dans <code>visualiseur/proxies.json</code> et rassemblés par <code>visualiseur/generer.py</code> dans <code>duels.json</code> à chaque envoi.
-  Les duels restent dans ce navigateur.
+  Les duels et les catégories restent dans ce navigateur.
 </footer>
-<script src="duels.js?v=1"></script>
+<script src="duels.js?v=2"></script>
 </body>
 </html>
