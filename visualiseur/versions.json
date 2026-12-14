@@ -139,23 +139,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|sanctuaire",
-     "souche": "sanctuaire",
-     "cartes": [
-      "Bala Ged Recovery // Bala Ged Sanctuary"
-     ],
-     "versions": [
-      {
-       "fichier": "sanctuaire-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "1c6d4c2c30bba02e",
-       "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|recuperation",
      "souche": "recuperation",
      "cartes": [
@@ -169,6 +152,23 @@
        "empreinte": "24b623801e9a94ac",
        "image": "miniatures/recuperation-v01.webp?v=24b62380",
        "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|sanctuaire",
+     "souche": "sanctuaire",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "sanctuaire-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1c6d4c2c30bba02e",
+       "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png"
       }
      ]
     },
@@ -241,23 +241,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|dokai",
-     "souche": "dokai",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "dokai-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "b9b19420b2ca54c5",
-       "image": "miniatures/dokai-v01.webp?v=b9b19420",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|jardinier",
      "souche": "jardinier",
      "cartes": [
@@ -271,6 +254,23 @@
        "empreinte": "3ac490f4a04f800d",
        "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
        "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|dokai",
+     "souche": "dokai",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "dokai-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b9b19420b2ca54c5",
+       "image": "miniatures/dokai-v01.webp?v=b9b19420",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
       }
      ]
     },
