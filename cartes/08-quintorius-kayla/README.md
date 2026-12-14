@@ -95,3 +95,7 @@ Tablettes et textes inchangés. Variantes hors visualiseur.
 ## Étude E — Le palais
 
 [Quintorius](essais/quintorius-portrait-e-v01.png) · [Kayla](essais/kayla-portrait-e-v01.png) · [Diptyque](essais/portraits-e-v01.png). Les colonnes et les portes du palais reprennent la palette des terrains. Alignement sur le centre de la double porte. Variante hors visualiseur.
+
+## Étude F — Audience royale
+
+[Quintorius](essais/quintorius-portrait-f-v01.png) · [Kayla](essais/kayla-portrait-f-v01.png) · [Diptyque](essais/portraits-f-v01.png). Kayla est une reine noire. Conserver sa carnation brun profond dans sa représentation loxodonte. Elle siège sur le trône et guide l’oiseau d’un geste de la main. Variante hors visualiseur.
