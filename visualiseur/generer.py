@@ -90,23 +90,25 @@ def miniatures(proxies):
     connues = json.loads(registre.read_text()) if registre.exists() else {}
     chemins, vues = {}, {}
     for projet, info in proxies.items():
+        dossier = RACINE / info['dossier']
         for fichiers in info['cartes'].values():
             for base in ([fichiers] if isinstance(fichiers, str) else fichiers):
-                source = RACINE / info['dossier'] / f'{base}.png'
-                cible = MINI / f'{base}.webp'
-                if not source.exists():
-                    print('Aperçu manquant :', source.relative_to(RACINE))
-                    continue
-                empreinte = hashlib.sha1(source.read_bytes()).hexdigest()[:12]
-                if vues.get(base, empreinte) != empreinte:
-                    print('Deux aperçus différents portent le même nom :', base)
-                vues[base] = empreinte
-                if not cible.exists() or connues.get(base) != empreinte:
-                    im = Image.open(source).convert('RGB')
-                    im.thumbnail((488, 680))
-                    im.save(cible, 'WEBP', quality=82)
-                    connues[base] = empreinte
-                chemins[(projet, base)] = f'miniatures/{base}.webp?v={empreinte[:8]}'
+                if not (dossier / f'{base}.png').exists():
+                    print('Aperçu manquant :', (dossier / f'{base}.png').relative_to(RACINE))
+        # Toutes les versions du dossier, pas seulement celles en jeu : la page Versions les compare.
+        for source in sorted(dossier.glob('*.png')) if dossier.is_dir() else []:
+            base = source.stem
+            cible = MINI / f'{base}.webp'
+            empreinte = hashlib.sha1(source.read_bytes()).hexdigest()[:12]
+            if vues.get(base, empreinte) != empreinte:
+                print('Deux aperçus différents portent le même nom :', base)
+            vues[base] = empreinte
+            if not cible.exists() or connues.get(base) != empreinte:
+                im = Image.open(source).convert('RGB')
+                im.thumbnail((488, 680))
+                im.save(cible, 'WEBP', quality=82)
+                connues[base] = empreinte
+            chemins[(projet, base)] = f'miniatures/{base}.webp?v={empreinte[:8]}'
     registre.write_text(json.dumps(dict(sorted(connues.items())), indent=1) + '\n')
     return chemins
 
@@ -140,6 +142,46 @@ def catalogue_duels(proxies, mini, noms_projets):
     liste.sort(key=lambda x: (x['projet'], x['id']))
     return liste
 
+
+
+VERSION = re.compile(r'(.+)-v(\d+)$')
+
+
+def catalogue_versions(proxies, mini, noms_projets):
+    """Toutes les versions d'aperçu de chaque carte, pour la page Versions.
+
+    Une carte = un nom de fichier sans son suffixe -vNN (amulette-v01, -v02, -v03…).
+    Les fichiers qu'aucune carte n'utilise plus restent listés, avec leur nom de fichier.
+    `empreinte` (SHA-1 du PNG) change si l'image est retouchée : la note donnée avant est signalée.
+    """
+    sortie = []
+    for projet, info in proxies.items():
+        dossier = RACINE / info['dossier']
+        if not dossier.is_dir():
+            continue
+        actuels, noms = set(), {}
+        for nom, fichiers in info['cartes'].items():
+            for base in ([fichiers] if isinstance(fichiers, str) else fichiers):
+                actuels.add(base)
+                m = VERSION.match(base)
+                noms.setdefault(m[1] if m else base, []).append(nom)
+        groupes = {}
+        for source in dossier.glob('*.png'):
+            m = VERSION.match(source.stem)
+            souche, num = (m[1], int(m[2])) if m else (source.stem, 0)
+            groupes.setdefault(souche, []).append(dict(
+                fichier=source.stem, v=num, actuelle=source.stem in actuels,
+                empreinte=hashlib.sha1(source.read_bytes()).hexdigest()[:16],
+                image=mini.get((projet, source.stem), f"../{info['dossier']}/{source.name}"),
+                grande=f"../{info['dossier']}/{source.name}"))
+        cartes = []
+        for souche, versions in groupes.items():
+            versions.sort(key=lambda x: x['v'])
+            cartes.append(dict(cle=f'{projet}|{souche}', souche=souche,
+                               cartes=noms.get(souche, []), versions=versions))
+        cartes.sort(key=lambda c: ((c['cartes'] or [c['souche']])[0].lower()))
+        sortie.append(dict(projet=projet, deck=noms_projets.get(projet[:2], projet), cartes=cartes))
+    return sortie
 
 def lire_simulation(registre):
     """Résumé de la matrice heuristique (simulation/resultats.md et duel.csv), par commandant."""
@@ -233,6 +275,9 @@ def main():
     duels = catalogue_duels(proxies, mini, {num: p['nom'] for num, p in projets.items()})
     (ICI / 'duels.json').write_text(json.dumps(dict(proxies=duels), ensure_ascii=False, indent=1) + '\n')
     print(f'{len(duels)} proxies pour la page Duels')
+    versions = catalogue_versions(proxies, mini, {num: p['nom'] for num, p in projets.items()})
+    (ICI / 'versions.json').write_text(json.dumps(dict(projets=versions), ensure_ascii=False, indent=1) + '\n')
+    print(sum(len(p['cartes']) for p in versions), 'cartes pour la page Versions')
     for p in sortie['projets']:
         for v in p['versions']:
             total = sum(c['n'] for s in v['sections'] for c in s['cartes'])

@@ -1,0 +1,3851 @@
+{
+ "projets": [
+  {
+   "projet": "01-toph-coquefoyer",
+   "deck": "Toph / Coquefoyer",
+   "cartes": [
+    {
+     "cle": "01-toph-coquefoyer|amulette",
+     "souche": "amulette",
+     "cartes": [
+      "Amulet of Vigor"
+     ],
+     "versions": [
+      {
+       "fichier": "amulette-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "2cf1c81b1ec48ec3",
+       "image": "miniatures/amulette-v01.webp?v=2cf1c81b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v01.png"
+      },
+      {
+       "fichier": "amulette-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "05ac3f5e2ce80f42",
+       "image": "miniatures/amulette-v02.webp?v=05ac3f5e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v02.png"
+      },
+      {
+       "fichier": "amulette-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "3bb38812a6b26804",
+       "image": "miniatures/amulette-v03.webp?v=3bb38812",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|gardien",
+     "souche": "gardien",
+     "cartes": [
+      "Ancient Greenwarden"
+     ],
+     "versions": [
+      {
+       "fichier": "gardien-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "b966d756ea39a5a0",
+       "image": "miniatures/gardien-v01.webp?v=b966d756",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v01.png"
+      },
+      {
+       "fichier": "gardien-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "11d1aaf1b8efb7de",
+       "image": "miniatures/gardien-v02.webp?v=11d1aaf1",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vengeur",
+     "souche": "vengeur",
+     "cartes": [
+      "Avenger of Zendikar"
+     ],
+     "versions": [
+      {
+       "fichier": "vengeur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c810738400c73d31",
+       "image": "miniatures/vengeur-v01.webp?v=c8107384",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vengeur-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|eveil",
+     "souche": "eveil",
+     "cartes": [
+      "Awaken the Woods"
+     ],
+     "versions": [
+      {
+       "fichier": "eveil-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "4d3bcbd37953ae8b",
+       "image": "miniatures/eveil-v01.webp?v=4d3bcbd3",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v01.png"
+      },
+      {
+       "fichier": "eveil-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "df4cdb4126a8c937",
+       "image": "miniatures/eveil-v02.webp?v=df4cdb41",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|ba-sing-se",
+     "souche": "ba-sing-se",
+     "cartes": [
+      "Ba Sing Se"
+     ],
+     "versions": [
+      {
+       "fichier": "ba-sing-se-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e94a6e9c9787c16a",
+       "image": "miniatures/ba-sing-se-v01.webp?v=e94a6e9c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ba-sing-se-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|bebe",
+     "souche": "bebe",
+     "cartes": [
+      "Badgermole Cub"
+     ],
+     "versions": [
+      {
+       "fichier": "bebe-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2e7a0381610eace3",
+       "image": "miniatures/bebe-v01.webp?v=2e7a0381",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bebe-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|sanctuaire",
+     "souche": "sanctuaire",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "sanctuaire-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1c6d4c2c30bba02e",
+       "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|recuperation",
+     "souche": "recuperation",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "recuperation-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "24b623801e9a94ac",
+       "image": "miniatures/recuperation-v01.webp?v=24b62380",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|bete",
+     "souche": "bete",
+     "cartes": [
+      "Beast Within"
+     ],
+     "versions": [
+      {
+       "fichier": "bete-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7f16d855a3ca5984",
+       "image": "miniatures/bete-v01.webp?v=7f16d855",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bete-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|acte",
+     "souche": "acte",
+     "cartes": [
+      "Blasphemous Act"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ae96cf6dbaa86c18",
+       "image": "miniatures/acte-v01.webp?v=ae96cf6d",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/acte-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|boseiju",
+     "souche": "boseiju",
+     "cartes": [
+      "Boseiju, Who Endures"
+     ],
+     "versions": [
+      {
+       "fichier": "boseiju-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aca21d23a93636c9",
+       "image": "miniatures/boseiju-v01.webp?v=aca21d23",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/boseiju-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|planque",
+     "souche": "planque",
+     "cartes": [
+      "Brokers Hideout"
+     ],
+     "versions": [
+      {
+       "fichier": "planque-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "58047b5c28b29860",
+       "image": "miniatures/planque-v01.webp?v=58047b5c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/planque-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|dokai",
+     "souche": "dokai",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "dokai-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b9b19420b2ca54c5",
+       "image": "miniatures/dokai-v01.webp?v=b9b19420",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|jardinier",
+     "souche": "jardinier",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "jardinier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ac490f4a04f800d",
+       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|bourgeonnement",
+     "souche": "bourgeonnement",
+     "cartes": [
+      "Burgeoning"
+     ],
+     "versions": [
+      {
+       "fichier": "bourgeonnement-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a7b50081f8f7ba9d",
+       "image": "miniatures/bourgeonnement-v01.webp?v=a7b50081",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bourgeonnement-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|cour",
+     "souche": "cour",
+     "cartes": [
+      "Cabaretti Courtyard"
+     ],
+     "versions": [
+      {
+       "fichier": "cour-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c8db0903db5fc199",
+       "image": "miniatures/cour-v01.webp?v=c8db0903",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/cour-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|distorsion",
+     "souche": "distorsion",
+     "cartes": [
+      "Chaos Warp"
+     ],
+     "versions": [
+      {
+       "fichier": "distorsion-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "10ba7b6eb345d0bd",
+       "image": "miniatures/distorsion-v01.webp?v=10ba7b6e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/distorsion-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|tour",
+     "souche": "tour",
+     "cartes": [
+      "Command Tower"
+     ],
+     "versions": [
+      {
+       "fichier": "tour-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5bb9c4c5c4682fef",
+       "image": "miniatures/tour-v01.webp?v=5bb9c4c5",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tour-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|creuset",
+     "souche": "creuset",
+     "cartes": [
+      "Crucible of Worlds"
+     ],
+     "versions": [
+      {
+       "fichier": "creuset-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a92456cbb506076c",
+       "image": "miniatures/creuset-v01.webp?v=a92456cb",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/creuset-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|cavernes",
+     "souche": "cavernes",
+     "cartes": [
+      "Cryptic Caves"
+     ],
+     "versions": [
+      {
+       "fichier": "cavernes-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8dfde40f5b6e053e",
+       "image": "miniatures/cavernes-v01.webp?v=8dfde40f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/cavernes-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|dryade",
+     "souche": "dryade",
+     "cartes": [
+      "Dryad of the Ilysian Grove"
+     ],
+     "versions": [
+      {
+       "fichier": "dryade-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "a556983f694c9415",
+       "image": "miniatures/dryade-v01.webp?v=a556983f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v01.png"
+      },
+      {
+       "fichier": "dryade-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "cd220cb54b6ba027",
+       "image": "miniatures/dryade-v02.webp?v=cd220cb5",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|ascension",
+     "souche": "ascension",
+     "cartes": [
+      "Earthbender Ascension"
+     ],
+     "versions": [
+      {
+       "fichier": "ascension-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "b5929e8346346dd9",
+       "image": "miniatures/ascension-v01.webp?v=b5929e83",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v01.png"
+      },
+      {
+       "fichier": "ascension-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "83747663f791d13f",
+       "image": "miniatures/ascension-v02.webp?v=83747663",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|passage-elfe",
+     "souche": "passage-elfe",
+     "cartes": [
+      "Elven Passage"
+     ],
+     "versions": [
+      {
+       "fichier": "passage-elfe-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9be0e14b117d3fca",
+       "image": "miniatures/passage-elfe-v01.webp?v=9be0e14b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-elfe-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|tunnel",
+     "souche": "tunnel",
+     "cartes": [
+      "Escape Tunnel"
+     ],
+     "versions": [
+      {
+       "fichier": "tunnel-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fd371cc1c7a5bbe6",
+       "image": "miniatures/tunnel-v01.webp?v=fd371cc1",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tunnel-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|etendues",
+     "souche": "etendues",
+     "cartes": [
+      "Evolving Wilds"
+     ],
+     "versions": [
+      {
+       "fichier": "etendues-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "bb7026acdb03e85e",
+       "image": "miniatures/etendues-v04.webp?v=bb7026ac",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/etendues-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|exploration",
+     "souche": "exploration",
+     "cartes": [
+      "Exploration"
+     ],
+     "versions": [
+      {
+       "fichier": "exploration-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "c7a284f617648433",
+       "image": "miniatures/exploration-v01.webp?v=c7a284f6",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v01.png"
+      },
+      {
+       "fichier": "exploration-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "0359df606e005652",
+       "image": "miniatures/exploration-v02.webp?v=0359df60",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|couvee",
+     "souche": "couvee",
+     "cartes": [
+      "Exploration Broodship"
+     ],
+     "versions": [
+      {
+       "fichier": "couvee-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f71b95dc71b643d4",
+       "image": "miniatures/couvee-v01.webp?v=f71b95dc",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/couvee-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|passage-merveilleux",
+     "souche": "passage-merveilleux",
+     "cartes": [
+      "Fabled Passage"
+     ],
+     "versions": [
+      {
+       "fichier": "passage-merveilleux-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cd5b2a007eb58426",
+       "image": "miniatures/passage-merveilleux-v01.webp?v=cd5b2a00",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-merveilleux-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|foret",
+     "souche": "foret",
+     "cartes": [
+      "Forest"
+     ],
+     "versions": [
+      {
+       "fichier": "foret-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "6874b81b2e3c4ec0",
+       "image": "miniatures/foret-v01.webp?v=6874b81b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v01.png"
+      },
+      {
+       "fichier": "foret-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "ca8f5c0c16d0e51b",
+       "image": "miniatures/foret-v02.webp?v=ca8f5c0c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v02.png"
+      },
+      {
+       "fichier": "foret-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "4dd1e89932bf7a78",
+       "image": "miniatures/foret-v03.webp?v=4dd1e899",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|soulevement",
+     "souche": "soulevement",
+     "cartes": [
+      "Garruk's Uprising"
+     ],
+     "versions": [
+      {
+       "fichier": "soulevement-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2f00891c8916ed0d",
+       "image": "miniatures/soulevement-v01.webp?v=2f00891c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/soulevement-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|bombardement",
+     "souche": "bombardement",
+     "cartes": [
+      "Goblin Bombardment"
+     ],
+     "versions": [
+      {
+       "fichier": "bombardement-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "2632659706c02651",
+       "image": "miniatures/bombardement-v01.webp?v=26326597",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v01.png"
+      },
+      {
+       "fichier": "bombardement-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "957455239ed72827",
+       "image": "miniatures/bombardement-v02.webp?v=95745523",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|hersage",
+     "souche": "hersage",
+     "cartes": [
+      "Harrow"
+     ],
+     "versions": [
+      {
+       "fichier": "hersage-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a3bc13dc56fa716f",
+       "image": "miniatures/hersage-v01.webp?v=a3bc13dc",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/hersage-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|coquefoyer",
+     "souche": "coquefoyer",
+     "cartes": [
+      "Hearthhull, the Worldseed"
+     ],
+     "versions": [
+      {
+       "fichier": "coquefoyer-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "3c57339555b62ed7",
+       "image": "miniatures/coquefoyer-v03.webp?v=3c573395",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v03.png"
+      },
+      {
+       "fichier": "coquefoyer-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "ff782eb78436665b",
+       "image": "miniatures/coquefoyer-v04.webp?v=ff782eb7",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|intervention",
+     "souche": "intervention",
+     "cartes": [
+      "Heroic Intervention"
+     ],
+     "versions": [
+      {
+       "fichier": "intervention-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "e424ad289b0fca10",
+       "image": "miniatures/intervention-v02.webp?v=e424ad28",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/intervention-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|trou",
+     "souche": "trou",
+     "cartes": [
+      "Hobbit Hole"
+     ],
+     "versions": [
+      {
+       "fichier": "trou-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5e38e3e4954cd5ea",
+       "image": "miniatures/trou-v01.webp?v=5e38e3e4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/trou-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|horizon",
+     "souche": "horizon",
+     "cartes": [
+      "Horizon of Progress"
+     ],
+     "versions": [
+      {
+       "fichier": "horizon-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cab9b05d65d34649",
+       "image": "miniatures/horizon-v01.webp?v=cab9b05d",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/horizon-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|explorateur",
+     "souche": "explorateur",
+     "cartes": [
+      "Icetill Explorer"
+     ],
+     "versions": [
+      {
+       "fichier": "explorateur-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "3874a80784382e64",
+       "image": "miniatures/explorateur-v01.webp?v=3874a807",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v01.png"
+      },
+      {
+       "fichier": "explorateur-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "04d3e4365afc5d49",
+       "image": "miniatures/explorateur-v02.webp?v=04d3e436",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v02.png"
+      },
+      {
+       "fichier": "explorateur-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "10f03e93c84b717b",
+       "image": "miniatures/explorateur-v03.webp?v=10f03e93",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|mammouth",
+     "souche": "mammouth",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "mammouth-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "441c74a205dcfb6a",
+       "image": "miniatures/mammouth-v01.webp?v=441c74a2",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vallee",
+     "souche": "vallee",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "vallee-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "86999b1f3ffb3602",
+       "image": "miniatures/vallee-v01.webp?v=86999b1f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|module",
+     "souche": "module",
+     "cartes": [
+      "Larval Scoutlander"
+     ],
+     "versions": [
+      {
+       "fichier": "module-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "18edd6b2e76cde82",
+       "image": "miniatures/module-v01.webp?v=18edd6b2",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/module-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|terreau",
+     "souche": "terreau",
+     "cartes": [
+      "Life from the Loam"
+     ],
+     "versions": [
+      {
+       "fichier": "terreau-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7697399413d0536e",
+       "image": "miniatures/terreau-v01.webp?v=76973994",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/terreau-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|marais",
+     "souche": "marais",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "marais-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "8f0ad15e9f7d2183",
+       "image": "miniatures/marais-v01.webp?v=8f0ad15e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v01.png"
+      },
+      {
+       "fichier": "marais-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "a4cc6a3f8cd2eec8",
+       "image": "miniatures/marais-v02.webp?v=a4cc6a3f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|marwyn",
+     "souche": "marwyn",
+     "cartes": [
+      "Marwyn, the Preserver"
+     ],
+     "versions": [
+      {
+       "fichier": "marwyn-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0f9cf98e1b2937de",
+       "image": "miniatures/marwyn-v01.webp?v=0f9cf98e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marwyn-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|foret-pluviale",
+     "souche": "foret-pluviale",
+     "cartes": [
+      "Misty Rainforest"
+     ],
+     "versions": [
+      {
+       "fichier": "foret-pluviale-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ffd0feb67f8cbbc2",
+       "image": "miniatures/foret-pluviale-v01.webp?v=ffd0feb6",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-pluviale-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|montagne",
+     "souche": "montagne",
+     "cartes": [
+      "Mountain"
+     ],
+     "versions": [
+      {
+       "fichier": "montagne-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "af45dcff5c328ef4",
+       "image": "miniatures/montagne-v01.webp?v=af45dcff",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v01.png"
+      },
+      {
+       "fichier": "montagne-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "eca3c1866699c004",
+       "image": "miniatures/montagne-v02.webp?v=eca3c186",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v02.png"
+      },
+      {
+       "fichier": "montagne-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "0b34b27eee5ac13c",
+       "image": "miniatures/montagne-v03.webp?v=0b34b27e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|multani",
+     "souche": "multani",
+     "cartes": [
+      "Multani, Yavimaya's Avatar"
+     ],
+     "versions": [
+      {
+       "fichier": "multani-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "0531ac11a0e02108",
+       "image": "miniatures/multani-v01.webp?v=0531ac11",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v01.png"
+      },
+      {
+       "fichier": "multani-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "a198b1831153fd75",
+       "image": "miniatures/multani-v02.webp?v=a198b183",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|paysage",
+     "souche": "paysage",
+     "cartes": [
+      "Myriad Landscape"
+     ],
+     "versions": [
+      {
+       "fichier": "paysage-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "91cc9e05724308cd",
+       "image": "miniatures/paysage-v01.webp?v=91cc9e05",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/paysage-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|revendication",
+     "souche": "revendication",
+     "cartes": [
+      "Nature's Claim"
+     ],
+     "versions": [
+      {
+       "fichier": "revendication-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "00a8e21acf18d931",
+       "image": "miniatures/revendication-v01.webp?v=00a8e21a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/revendication-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|sapience",
+     "souche": "sapience",
+     "cartes": [
+      "Nature's Lore"
+     ],
+     "versions": [
+      {
+       "fichier": "sapience-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "3ec020d0ff2ec629",
+       "image": "miniatures/sapience-v01.webp?v=3ec020d0",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v01.png"
+      },
+      {
+       "fichier": "sapience-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "31e26085919db686",
+       "image": "miniatures/sapience-v02.webp?v=31e26085",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|nissa",
+     "souche": "nissa",
+     "cartes": [
+      "Nissa, Who Shakes the World"
+     ],
+     "versions": [
+      {
+       "fichier": "nissa-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "422f028a073b4c8d",
+       "image": "miniatures/nissa-v01.webp?v=422f028a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v01.png"
+      },
+      {
+       "fichier": "nissa-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "8752dc5a741070bd",
+       "image": "miniatures/nissa-v02.webp?v=8752dc5a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|omashu",
+     "souche": "omashu",
+     "cartes": [
+      "Omashu City"
+     ],
+     "versions": [
+      {
+       "fichier": "omashu-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cd8169e3ce979559",
+       "image": "miniatures/omashu-v01.webp?v=cd8169e3",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/omashu-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|plaine",
+     "souche": "plaine",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "plaine-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "ec6eb553d69cb73b",
+       "image": "miniatures/plaine-v01.webp?v=ec6eb553",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v01.png"
+      },
+      {
+       "fichier": "plaine-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "6badc04cf983d663",
+       "image": "miniatures/plaine-v02.webp?v=6badc04c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|plaine-marais",
+     "souche": "plaine-marais",
+     "cartes": [
+      "Plains",
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-marais-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "b7fe7c614857fba4",
+       "image": "miniatures/plaine-marais-v03.webp?v=b7fe7c61",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v03.png"
+      },
+      {
+       "fichier": "plaine-marais-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "53e02bfe9ad4b396",
+       "image": "miniatures/plaine-marais-v04.webp?v=53e02bfe",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png"
+      },
+      {
+       "fichier": "plaine-marais-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "1ecb3f98e30adae7",
+       "image": "miniatures/plaine-marais-v05.webp?v=1ecb3f98",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v05.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vue",
+     "souche": "vue",
+     "cartes": [
+      "Prismatic Vista"
+     ],
+     "versions": [
+      {
+       "fichier": "vue-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "79d067e27ec2cab1",
+       "image": "miniatures/vue-v01.webp?v=79d067e2",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vue-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|baloths",
+     "souche": "baloths",
+     "cartes": [
+      "Rampaging Baloths"
+     ],
+     "versions": [
+      {
+       "fichier": "baloths-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "b4d899d03524aeca",
+       "image": "miniatures/baloths-v02.webp?v=b4d899d0",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/baloths-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|surplomb",
+     "souche": "surplomb",
+     "cartes": [
+      "Riveteers Overlook"
+     ],
+     "versions": [
+      {
+       "fichier": "surplomb-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ae4463c39cc10e9a",
+       "image": "miniatures/surplomb-v01.webp?v=ae4463c3",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/surplomb-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|ancetre",
+     "souche": "ancetre",
+     "cartes": [
+      "Sakura-Tribe Elder"
+     ],
+     "versions": [
+      {
+       "fichier": "ancetre-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "abf7204df393d329",
+       "image": "miniatures/ancetre-v01.webp?v=abf7204d",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ancetre-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|eclaireuse",
+     "souche": "eclaireuse",
+     "cartes": [
+      "Sakura-Tribe Scout"
+     ],
+     "versions": [
+      {
+       "fichier": "eclaireuse-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "691594317b12e1dd",
+       "image": "miniatures/eclaireuse-v01.webp?v=69159431",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v01.png"
+      },
+      {
+       "fichier": "eclaireuse-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "98e972e13617981c",
+       "image": "miniatures/eclaireuse-v02.webp?v=98e972e1",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v02.png"
+      },
+      {
+       "fichier": "eclaireuse-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "ca4a19719256fcfa",
+       "image": "miniatures/eclaireuse-v03.webp?v=ca4a1971",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|changelieu",
+     "souche": "changelieu",
+     "cartes": [
+      "Scapeshift"
+     ],
+     "versions": [
+      {
+       "fichier": "changelieu-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6032e10c89729a08",
+       "image": "miniatures/changelieu-v01.webp?v=6032e10c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/changelieu-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|forgeuse",
+     "souche": "forgeuse",
+     "cartes": [
+      "Simulacrum Shaper"
+     ],
+     "versions": [
+      {
+       "fichier": "forgeuse-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b3fdb0f5903ded2b",
+       "image": "miniatures/forgeuse-v01.webp?v=b3fdb0f5",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/forgeuse-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|simulacre",
+     "souche": "simulacre",
+     "cartes": [
+      "Solemn Simulacrum"
+     ],
+     "versions": [
+      {
+       "fichier": "simulacre-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "10edc52707de3092",
+       "image": "miniatures/simulacre-v01.webp?v=10edc527",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v01.png"
+      },
+      {
+       "fichier": "simulacre-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "af8fd63d85cc43d5",
+       "image": "miniatures/simulacre-v02.webp?v=af8fd63d",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|speleologie",
+     "souche": "speleologie",
+     "cartes": [
+      "Spelunking"
+     ],
+     "versions": [
+      {
+       "fichier": "speleologie-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c960eb2346ba5ba5",
+       "image": "miniatures/speleologie-v01.webp?v=c960eb23",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/speleologie-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|restauration",
+     "souche": "restauration",
+     "cartes": [
+      "Splendid Reclamation"
+     ],
+     "versions": [
+      {
+       "fichier": "restauration-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "20a53adfe8380ba2",
+       "image": "miniatures/restauration-v01.webp?v=20a53adf",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/restauration-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|predilection",
+     "souche": "predilection",
+     "cartes": [
+      "Stomping Ground"
+     ],
+     "versions": [
+      {
+       "fichier": "predilection-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "45cdda053f14e911",
+       "image": "miniatures/predilection-v01.webp?v=45cdda05",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/predilection-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|etudiante",
+     "souche": "etudiante",
+     "cartes": [
+      "Studious First-Year"
+     ],
+     "versions": [
+      {
+       "fichier": "etudiante-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e93f298ba7378ed7",
+       "image": "miniatures/etudiante-v01.webp?v=e93f298b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/etudiante-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|taiga",
+     "souche": "taiga",
+     "cartes": [
+      "Taiga"
+     ],
+     "versions": [
+      {
+       "fichier": "taiga-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8f60167e87befb43",
+       "image": "miniatures/taiga-v01.webp?v=8f60167e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/taiga-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|tannuk",
+     "souche": "tannuk",
+     "cartes": [
+      "Tannuk, Memorial Ensign"
+     ],
+     "versions": [
+      {
+       "fichier": "tannuk-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "44c1c7125e7d8476",
+       "image": "miniatures/tannuk-v01.webp?v=44c1c712",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v01.png"
+      },
+      {
+       "fichier": "tannuk-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "80f74fb4af9a01d9",
+       "image": "miniatures/tannuk-v02.webp?v=80f74fb4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|immensite",
+     "souche": "immensite",
+     "cartes": [
+      "Terramorphic Expanse"
+     ],
+     "versions": [
+      {
+       "fichier": "immensite-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8b62a11be83ace25",
+       "image": "miniatures/immensite-v01.webp?v=8b62a11b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/immensite-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|roc",
+     "souche": "roc",
+     "cartes": [
+      "The Boulder, Ready to Rumble"
+     ],
+     "versions": [
+      {
+       "fichier": "roc-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "8adbb7289a219327",
+       "image": "miniatures/roc-v01.webp?v=8adbb728",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v01.png"
+      },
+      {
+       "fichier": "roc-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "7062c9c7ffee5e4b",
+       "image": "miniatures/roc-v02.webp?v=7062c9c7",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|roi",
+     "souche": "roi",
+     "cartes": [
+      "The Earth King"
+     ],
+     "versions": [
+      {
+       "fichier": "roi-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "3cb35acada2fcf59",
+       "image": "miniatures/roi-v01.webp?v=3cb35aca",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v01.png"
+      },
+      {
+       "fichier": "roi-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "e62337ca11f60566",
+       "image": "miniatures/roi-v02.webp?v=e62337ca",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|labyrinthe",
+     "souche": "labyrinthe",
+     "cartes": [
+      "The Hunter Maze"
+     ],
+     "versions": [
+      {
+       "fichier": "labyrinthe-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3a4b5c50a7fe8735",
+       "image": "miniatures/labyrinthe-v01.webp?v=3a4b5c50",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/labyrinthe-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|visites",
+     "souche": "visites",
+     "cartes": [
+      "Three Visits"
+     ],
+     "versions": [
+      {
+       "fichier": "visites-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b91167bee61d47cb",
+       "image": "miniatures/visites-v01.webp?v=b91167be",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/visites-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|traqueuse",
+     "souche": "traqueuse",
+     "cartes": [
+      "Tireless Tracker"
+     ],
+     "versions": [
+      {
+       "fichier": "traqueuse-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "58f4da89da669100",
+       "image": "miniatures/traqueuse-v01.webp?v=58f4da89",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/traqueuse-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|titania",
+     "souche": "titania",
+     "cartes": [
+      "Titania, Protector of Argoth"
+     ],
+     "versions": [
+      {
+       "fichier": "titania-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ce336787d6a920e3",
+       "image": "miniatures/titania-v01.webp?v=ce336787",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/titania-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|toph-maitre",
+     "souche": "toph-maitre",
+     "cartes": [
+      "Toph, Earthbending Master"
+     ],
+     "versions": [
+      {
+       "fichier": "toph-maitre-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c8b5fe0bf15ccaf1",
+       "image": "miniatures/toph-maitre-v01.webp?v=c8b5fe0b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-maitre-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|toph-prof",
+     "souche": "toph-prof",
+     "cartes": [
+      "Toph, Hardheaded Teacher"
+     ],
+     "versions": [
+      {
+       "fichier": "toph-prof-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7a7bda8c3443d807",
+       "image": "miniatures/toph-prof-v01.webp?v=7a7bda8c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-prof-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|toph-bandit",
+     "souche": "toph-bandit",
+     "cartes": [
+      "Toph, the Blind Bandit"
+     ],
+     "versions": [
+      {
+       "fichier": "toph-bandit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3611d72790920249",
+       "image": "miniatures/toph-bandit-v01.webp?v=3611d727",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-bandit-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|toph",
+     "souche": "toph",
+     "cartes": [
+      "Toph, the First Metalbender"
+     ],
+     "versions": [
+      {
+       "fichier": "toph-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "d792a34ad5b3ac33",
+       "image": "miniatures/toph-v03.webp?v=d792a34a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|voyager",
+     "souche": "voyager",
+     "cartes": [
+      "U.S.S. Voyager, Lone Wanderer"
+     ],
+     "versions": [
+      {
+       "fichier": "voyager-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "eb7c174a347b92c1",
+       "image": "miniatures/voyager-v01.webp?v=eb7c174a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v01.png"
+      },
+      {
+       "fichier": "voyager-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "79a3760be900fef4",
+       "image": "miniatures/voyager-v02.webp?v=79a3760b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v02.png"
+      },
+      {
+       "fichier": "voyager-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "c20e47a3cf5ca43d",
+       "image": "miniatures/voyager-v03.webp?v=c20e47a3",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v03.png"
+      },
+      {
+       "fichier": "voyager-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "36e38c9c675132df",
+       "image": "miniatures/voyager-v04.webp?v=36e38c9c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|caverne",
+     "souche": "caverne",
+     "cartes": [
+      "Urza's Cave"
+     ],
+     "versions": [
+      {
+       "fichier": "caverne-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "1da2736d58342c87",
+       "image": "miniatures/caverne-v01.webp?v=1da2736d",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v01.png"
+      },
+      {
+       "fichier": "caverne-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "f1b53f9349776041",
+       "image": "miniatures/caverne-v02.webp?v=f1b53f93",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|valakut",
+     "souche": "valakut",
+     "cartes": [
+      "Valakut Exploration"
+     ],
+     "versions": [
+      {
+       "fichier": "valakut-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "428ddc07d1738058",
+       "image": "miniatures/valakut-v01.webp?v=428ddc07",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v01.png"
+      },
+      {
+       "fichier": "valakut-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "a377afb808b843bc",
+       "image": "miniatures/valakut-v02.webp?v=a377afb8",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|catacombes",
+     "souche": "catacombes",
+     "cartes": [
+      "Verdant Catacombs"
+     ],
+     "versions": [
+      {
+       "fichier": "catacombes-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5d4536b80dfa3fa1",
+       "image": "miniatures/catacombes-v01.webp?v=5d4536b8",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/catacombes-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|kraken",
+     "souche": "kraken",
+     "cartes": [
+      "Verdant Kraken"
+     ],
+     "versions": [
+      {
+       "fichier": "kraken-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c0a095c64419eeb3",
+       "image": "miniatures/kraken-v01.webp?v=c0a095c6",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/kraken-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|atlas",
+     "souche": "atlas",
+     "cartes": [
+      "Walking Atlas"
+     ],
+     "versions": [
+      {
+       "fichier": "atlas-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "83584c93ff5646e9",
+       "image": "miniatures/atlas-v01.webp?v=83584c93",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/atlas-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|will-riker",
+     "souche": "will-riker",
+     "cartes": [
+      "Will Riker, First in the Field"
+     ],
+     "versions": [
+      {
+       "fichier": "will-riker-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "5fa4a69c0fa3fd9a",
+       "image": "miniatures/will-riker-v01.webp?v=5fa4a69c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v01.png"
+      },
+      {
+       "fichier": "will-riker-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "84c08e3ad8b7eace",
+       "image": "miniatures/will-riker-v02.webp?v=84c08e3a",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v02.png"
+      },
+      {
+       "fichier": "will-riker-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "9a6d057920b508f2",
+       "image": "miniatures/will-riker-v03.webp?v=9a6d0579",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v03.png"
+      },
+      {
+       "fichier": "will-riker-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "57427d5e98f2ce17",
+       "image": "miniatures/will-riker-v04.webp?v=57427d5e",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v04.png"
+      },
+      {
+       "fichier": "will-riker-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "067bd4a87775a15e",
+       "image": "miniatures/will-riker-v05.webp?v=067bd4a8",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v05.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|lande",
+     "souche": "lande",
+     "cartes": [
+      "Windswept Heath"
+     ],
+     "versions": [
+      {
+       "fichier": "lande-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1eb099d1bc99d7cb",
+       "image": "miniatures/lande-v01.webp?v=1eb099d1",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/lande-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|contreforts",
+     "souche": "contreforts",
+     "cartes": [
+      "Wooded Foothills"
+     ],
+     "versions": [
+      {
+       "fichier": "contreforts-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d4798953cac9161b",
+       "image": "miniatures/contreforts-v01.webp?v=d4798953",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/contreforts-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|yavimaya",
+     "souche": "yavimaya",
+     "cartes": [
+      "Yavimaya, Cradle of Growth"
+     ],
+     "versions": [
+      {
+       "fichier": "yavimaya-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0dd8bb459cb4fa1e",
+       "image": "miniatures/yavimaya-v01.webp?v=0dd8bb45",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/yavimaya-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|zanarkand",
+     "souche": "zanarkand",
+     "cartes": [
+      "Zanarkand, Ancient Metropolis // Lasting Fayth"
+     ],
+     "versions": [
+      {
+       "fichier": "zanarkand-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0e9c110b3628f348",
+       "image": "miniatures/zanarkand-v01.webp?v=0e9c110b",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/zanarkand-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|orbe",
+     "souche": "orbe",
+     "cartes": [
+      "Zuran Orb"
+     ],
+     "versions": [
+      {
+       "fichier": "orbe-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "13b376197b39ef11",
+       "image": "miniatures/orbe-v01.webp?v=13b37619",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/orbe-v01.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    {
+     "cle": "02-saheeli-rashmi|foret-jaipur",
+     "souche": "foret-jaipur",
+     "cartes": [
+      "Forest"
+     ],
+     "versions": [
+      {
+       "fichier": "foret-jaipur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "68d56e4e6431e128",
+       "image": "miniatures/foret-jaipur-v01.webp?v=68d56e4e",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|foret-02",
+     "souche": "foret-02",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "foret-02-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "80cc045ae1ff9a0b",
+       "image": "miniatures/foret-02-v01.webp?v=80cc045a",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-02-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|ile-02",
+     "souche": "ile-02",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "ile-02-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "b9abd51274f5e2e6",
+       "image": "miniatures/ile-02-v01.webp?v=b9abd512",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-02-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|ile-jaipur",
+     "souche": "ile-jaipur",
+     "cartes": [
+      "Island"
+     ],
+     "versions": [
+      {
+       "fichier": "ile-jaipur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "31a234cefb93d063",
+       "image": "miniatures/ile-jaipur-v01.webp?v=31a234ce",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|montagne-02",
+     "souche": "montagne-02",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "montagne-02-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "cb69994c6fabdc5b",
+       "image": "miniatures/montagne-02-v01.webp?v=cb69994c",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-02-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|montagne-jaipur",
+     "souche": "montagne-jaipur",
+     "cartes": [
+      "Mountain"
+     ],
+     "versions": [
+      {
+       "fichier": "montagne-jaipur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "97570bef13bffcc4",
+       "image": "miniatures/montagne-jaipur-v01.webp?v=97570bef",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|rashmi",
+     "souche": "rashmi",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "rashmi-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "cde8916b4ccedc84",
+       "image": "miniatures/rashmi-v01.webp?v=cde8916b",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v01.png"
+      },
+      {
+       "fichier": "rashmi-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "f910a2028d85f58c",
+       "image": "miniatures/rashmi-v02.webp?v=f910a202",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v02.png"
+      },
+      {
+       "fichier": "rashmi-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "6f183aa9f6a4cfe1",
+       "image": "miniatures/rashmi-v03.webp?v=6f183aa9",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v03.png"
+      },
+      {
+       "fichier": "rashmi-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "86a300fcd324c2b9",
+       "image": "miniatures/rashmi-v04.webp?v=86a300fc",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|rashmi-jaipur",
+     "souche": "rashmi-jaipur",
+     "cartes": [
+      "Rashmi and Ragavan"
+     ],
+     "versions": [
+      {
+       "fichier": "rashmi-jaipur-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "893467d3fd0dd42b",
+       "image": "miniatures/rashmi-jaipur-v02.webp?v=893467d3",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|saheeli",
+     "souche": "saheeli",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "saheeli-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "bfbf01f149efab14",
+       "image": "miniatures/saheeli-v01.webp?v=bfbf01f1",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v01.png"
+      },
+      {
+       "fichier": "saheeli-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "7a2f8cfd084fbaea",
+       "image": "miniatures/saheeli-v02.webp?v=7a2f8cfd",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v02.png"
+      },
+      {
+       "fichier": "saheeli-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "35dfe74932f104f4",
+       "image": "miniatures/saheeli-v03.webp?v=35dfe749",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v03.png"
+      },
+      {
+       "fichier": "saheeli-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "fc5d414dd7d52808",
+       "image": "miniatures/saheeli-v04.webp?v=fc5d414d",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|saheeli-jaipur",
+     "souche": "saheeli-jaipur",
+     "cartes": [
+      "Saheeli, Radiant Creator"
+     ],
+     "versions": [
+      {
+       "fichier": "saheeli-jaipur-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "09ba0d83426d7e2f",
+       "image": "miniatures/saheeli-jaipur-v02.webp?v=09ba0d83",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "03-black-panther-everforger",
+   "deck": "Black Panther / The Everforger",
+   "cartes": [
+    {
+     "cle": "03-black-panther-everforger|foret-03",
+     "souche": "foret-03",
+     "cartes": [
+      "Forest"
+     ],
+     "versions": [
+      {
+       "fichier": "foret-03-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ff69aa3fe99d0d76",
+       "image": "miniatures/foret-03-v01.webp?v=ff69aa3f",
+       "grande": "../cartes/03-black-panther-everforger/apercus/foret-03-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "03-black-panther-everforger|plaine-03",
+     "souche": "plaine-03",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-03-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6c68842b28ba0302",
+       "image": "miniatures/plaine-03-v01.webp?v=6c68842b",
+       "grande": "../cartes/03-black-panther-everforger/apercus/plaine-03-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "03-black-panther-everforger|tchalla",
+     "souche": "tchalla",
+     "cartes": [
+      "T'Challa, the Black Panther"
+     ],
+     "versions": [
+      {
+       "fichier": "tchalla-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "43076f7644b9e3a3",
+       "image": "miniatures/tchalla-v01.webp?v=43076f76",
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v01.png"
+      },
+      {
+       "fichier": "tchalla-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "00fd540fde191b95",
+       "image": "miniatures/tchalla-v02.webp?v=00fd540f",
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v02.png"
+      },
+      {
+       "fichier": "tchalla-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "ad7e17ebd2311801",
+       "image": "miniatures/tchalla-v03.webp?v=ad7e17eb",
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v03.png"
+      },
+      {
+       "fichier": "tchalla-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "d9e444cd906c978c",
+       "image": "miniatures/tchalla-v04.webp?v=d9e444cd",
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v04.png"
+      },
+      {
+       "fichier": "tchalla-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "edcd842e0a941c7a",
+       "image": "miniatures/tchalla-v05.webp?v=edcd842e",
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v05.png"
+      }
+     ]
+    },
+    {
+     "cle": "03-black-panther-everforger|everforger",
+     "souche": "everforger",
+     "cartes": [
+      "The Everforger"
+     ],
+     "versions": [
+      {
+       "fichier": "everforger-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "fd2e90c4e77103e2",
+       "image": "miniatures/everforger-v01.webp?v=fd2e90c4",
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v01.png"
+      },
+      {
+       "fichier": "everforger-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "3023617a5bbc5fb5",
+       "image": "miniatures/everforger-v02.webp?v=3023617a",
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v02.png"
+      },
+      {
+       "fichier": "everforger-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "5a47a25a52080265",
+       "image": "miniatures/everforger-v03.webp?v=5a47a25a",
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v03.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "04-kambal-teysa",
+   "deck": "Kambal / Teysa",
+   "cartes": [
+    {
+     "cle": "04-kambal-teysa|kambal",
+     "souche": "kambal",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "kambal-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "45ca68fece864b02",
+       "image": "miniatures/kambal-v01.webp?v=45ca68fe",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|kambal-cire",
+     "souche": "kambal-cire",
+     "cartes": [
+      "Kambal, Profiteering Mayor"
+     ],
+     "versions": [
+      {
+       "fichier": "kambal-cire-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "7f9e8b9bb78604a0",
+       "image": "miniatures/kambal-cire-v01.webp?v=7f9e8b9b",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v01.png"
+      },
+      {
+       "fichier": "kambal-cire-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "4a51d8beabe7d3f2",
+       "image": "miniatures/kambal-cire-v02.webp?v=4a51d8be",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v02.png"
+      },
+      {
+       "fichier": "kambal-cire-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "784273a216672504",
+       "image": "miniatures/kambal-cire-v03.webp?v=784273a2",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|kambal-accents",
+     "souche": "kambal-accents",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "kambal-accents-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "4aadddc70580a475",
+       "image": "miniatures/kambal-accents-v01.webp?v=4aadddc7",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-accents-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|kambal-nb",
+     "souche": "kambal-nb",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "kambal-nb-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "d11e1e10a3bab2bf",
+       "image": "miniatures/kambal-nb-v01.webp?v=d11e1e10",
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-nb-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|duodrone",
+     "souche": "duodrone",
+     "cartes": [
+      "Marching Duodrone"
+     ],
+     "versions": [
+      {
+       "fichier": "duodrone-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "00a56bd0fb30f71c",
+       "image": "miniatures/duodrone-v01.webp?v=00a56bd0",
+       "grande": "../cartes/04-kambal-teysa/apercus/duodrone-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|plaine-04",
+     "souche": "plaine-04",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-04-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "510efd7bfc3b54fd",
+       "image": "miniatures/plaine-04-v01.webp?v=510efd7b",
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v01.png"
+      },
+      {
+       "fichier": "plaine-04-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "b21ecda76248d58d",
+       "image": "miniatures/plaine-04-v02.webp?v=b21ecda7",
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v02.png"
+      },
+      {
+       "fichier": "plaine-04-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "b076a4b015f47fc6",
+       "image": "miniatures/plaine-04-v03.webp?v=b076a4b0",
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|marais-04",
+     "souche": "marais-04",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-04-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "6576e1197b5690a9",
+       "image": "miniatures/marais-04-v01.webp?v=6576e119",
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v01.png"
+      },
+      {
+       "fichier": "marais-04-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "3c4cf68811880398",
+       "image": "miniatures/marais-04-v02.webp?v=3c4cf688",
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v02.png"
+      },
+      {
+       "fichier": "marais-04-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "60c92b0ff6ce3761",
+       "image": "miniatures/marais-04-v03.webp?v=60c92b0f",
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|teysa",
+     "souche": "teysa",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "teysa-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "8b5c14a4fadf6e60",
+       "image": "miniatures/teysa-v01.webp?v=8b5c14a4",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|teysa-cire",
+     "souche": "teysa-cire",
+     "cartes": [
+      "Teysa, Opulent Oligarch"
+     ],
+     "versions": [
+      {
+       "fichier": "teysa-cire-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "ed773a2687bb9af7",
+       "image": "miniatures/teysa-cire-v01.webp?v=ed773a26",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v01.png"
+      },
+      {
+       "fichier": "teysa-cire-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "a71d998c1da744cf",
+       "image": "miniatures/teysa-cire-v02.webp?v=a71d998c",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v02.png"
+      },
+      {
+       "fichier": "teysa-cire-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "07ec379aabd2aa8d",
+       "image": "miniatures/teysa-cire-v03.webp?v=07ec379a",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|teysa-accents",
+     "souche": "teysa-accents",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "teysa-accents-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "3068a801839c33fa",
+       "image": "miniatures/teysa-accents-v01.webp?v=3068a801",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-accents-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|teysa-nb",
+     "souche": "teysa-nb",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "teysa-nb-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "1cd4c3bcad49df23",
+       "image": "miniatures/teysa-nb-v01.webp?v=1cd4c3bc",
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-nb-v01.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    {
+     "cle": "05-killian-eriette|eriette",
+     "souche": "eriette",
+     "cartes": [
+      "Eriette of the Charmed Apple"
+     ],
+     "versions": [
+      {
+       "fichier": "eriette-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "89c8b34687ccf9c3",
+       "image": "miniatures/eriette-v01.webp?v=89c8b346",
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v01.png"
+      },
+      {
+       "fichier": "eriette-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "6dda9b7d586bba82",
+       "image": "miniatures/eriette-v02.webp?v=6dda9b7d",
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v02.png"
+      },
+      {
+       "fichier": "eriette-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "825ad1d442a710c0",
+       "image": "miniatures/eriette-v03.webp?v=825ad1d4",
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "05-killian-eriette|killian",
+     "souche": "killian",
+     "cartes": [
+      "Killian, Decisive Mentor"
+     ],
+     "versions": [
+      {
+       "fichier": "killian-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "4f146eb18fe07a98",
+       "image": "miniatures/killian-v01.webp?v=4f146eb1",
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v01.png"
+      },
+      {
+       "fichier": "killian-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "e4830d9b4a21018b",
+       "image": "miniatures/killian-v02.webp?v=e4830d9b",
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v02.png"
+      },
+      {
+       "fichier": "killian-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "d625209a6709b4e1",
+       "image": "miniatures/killian-v03.webp?v=d625209a",
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "05-killian-eriette|plaine-05",
+     "souche": "plaine-05",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-05-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "874cf83292f601dd",
+       "image": "miniatures/plaine-05-v01.webp?v=874cf832",
+       "grande": "../cartes/05-killian-eriette/apercus/plaine-05-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "05-killian-eriette|scriv",
+     "souche": "scriv",
+     "cartes": [
+      "Scriv, the Obligator"
+     ],
+     "versions": [
+      {
+       "fichier": "scriv-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "5e51d2b2a681d351",
+       "image": "miniatures/scriv-v01.webp?v=5e51d2b2",
+       "grande": "../cartes/05-killian-eriette/apercus/scriv-v01.png"
+      },
+      {
+       "fichier": "scriv-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "9145a50dae9fd392",
+       "image": "miniatures/scriv-v02.webp?v=9145a50d",
+       "grande": "../cartes/05-killian-eriette/apercus/scriv-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "05-killian-eriette|marais-05",
+     "souche": "marais-05",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-05-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9b1ba07c2a34b55e",
+       "image": "miniatures/marais-05-v01.webp?v=9b1ba07c",
+       "grande": "../cartes/05-killian-eriette/apercus/marais-05-v01.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    {
+     "cle": "06-smaug-prosper|montagne-06",
+     "souche": "montagne-06",
+     "cartes": [
+      "Mountain"
+     ],
+     "versions": [
+      {
+       "fichier": "montagne-06-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7a8932ff4c9a9ced",
+       "image": "miniatures/montagne-06-v01.webp?v=7a8932ff",
+       "grande": "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "06-smaug-prosper|prosper",
+     "souche": "prosper",
+     "cartes": [
+      "Prosper, Tome-Bound"
+     ],
+     "versions": [
+      {
+       "fichier": "prosper-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "14c39ccdae6a519f",
+       "image": "miniatures/prosper-v01.webp?v=14c39ccd",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v01.png"
+      },
+      {
+       "fichier": "prosper-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "2c823860b7404491",
+       "image": "miniatures/prosper-v02.webp?v=2c823860",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v02.png"
+      },
+      {
+       "fichier": "prosper-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "901d9dd33eada8a5",
+       "image": "miniatures/prosper-v03.webp?v=901d9dd3",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v03.png"
+      },
+      {
+       "fichier": "prosper-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "1be04e0a4c3b0649",
+       "image": "miniatures/prosper-v04.webp?v=1be04e0a",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v04.png"
+      },
+      {
+       "fichier": "prosper-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "e7da1598d22b396e",
+       "image": "miniatures/prosper-v05.webp?v=e7da1598",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v05.png"
+      },
+      {
+       "fichier": "prosper-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "014df1f6abd02a88",
+       "image": "miniatures/prosper-v06.webp?v=014df1f6",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v06.png"
+      },
+      {
+       "fichier": "prosper-v07",
+       "v": 7,
+       "actuelle": true,
+       "empreinte": "dcc0e6d5c3243e6c",
+       "image": "miniatures/prosper-v07.webp?v=dcc0e6d5",
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v07.png"
+      }
+     ]
+    },
+    {
+     "cle": "06-smaug-prosper|smaug",
+     "souche": "smaug",
+     "cartes": [
+      "Smaug the Impenetrable"
+     ],
+     "versions": [
+      {
+       "fichier": "smaug-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "0cceb20e628285a3",
+       "image": "miniatures/smaug-v01.webp?v=0cceb20e",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v01.png"
+      },
+      {
+       "fichier": "smaug-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "e35d1c322c1a74d4",
+       "image": "miniatures/smaug-v02.webp?v=e35d1c32",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v02.png"
+      },
+      {
+       "fichier": "smaug-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "f08f1db50fb0aba9",
+       "image": "miniatures/smaug-v03.webp?v=f08f1db5",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v03.png"
+      },
+      {
+       "fichier": "smaug-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "f6d7975c6df989bf",
+       "image": "miniatures/smaug-v04.webp?v=f6d7975c",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v04.png"
+      },
+      {
+       "fichier": "smaug-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "b7f465f2859a176b",
+       "image": "miniatures/smaug-v05.webp?v=b7f465f2",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v05.png"
+      },
+      {
+       "fichier": "smaug-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "a771dd1646b906b3",
+       "image": "miniatures/smaug-v06.webp?v=a771dd16",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v06.png"
+      },
+      {
+       "fichier": "smaug-v07",
+       "v": 7,
+       "actuelle": true,
+       "empreinte": "7499d2300ba839f1",
+       "image": "miniatures/smaug-v07.webp?v=7499d230",
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v07.png"
+      }
+     ]
+    },
+    {
+     "cle": "06-smaug-prosper|marais-06",
+     "souche": "marais-06",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-06-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9844a5580a6ebc65",
+       "image": "miniatures/marais-06-v01.webp?v=9844a558",
+       "grande": "../cartes/06-smaug-prosper/apercus/marais-06-v01.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    {
+     "cle": "08-quintorius-kayla|kayla",
+     "souche": "kayla",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "kayla-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "1809e58dba98a459",
+       "image": "miniatures/kayla-v01.webp?v=1809e58d",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v01.png"
+      },
+      {
+       "fichier": "kayla-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "29ec08ee18685bf8",
+       "image": "miniatures/kayla-v02.webp?v=29ec08ee",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|montagne-08",
+     "souche": "montagne-08",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "montagne-08-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "9ee014e7f9b0f8b0",
+       "image": "miniatures/montagne-08-v01.webp?v=9ee014e7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|montagne-08-fresque",
+     "souche": "montagne-08-fresque",
+     "cartes": [
+      "Mountain"
+     ],
+     "versions": [
+      {
+       "fichier": "montagne-08-fresque-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "9871a9f0255fac40",
+       "image": "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|plaine-08",
+     "souche": "plaine-08",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "plaine-08-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "86e0c54f6bc19230",
+       "image": "miniatures/plaine-08-v01.webp?v=86e0c54f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|plaine-08-fresque",
+     "souche": "plaine-08-fresque",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-08-fresque-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "520937f014345c59",
+       "image": "miniatures/plaine-08-fresque-v04.webp?v=520937f0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|kayla-fresque",
+     "souche": "kayla-fresque",
+     "cartes": [
+      "Queen Kayla bin-Kroog"
+     ],
+     "versions": [
+      {
+       "fichier": "kayla-fresque-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "72ca454b09f69d9c",
+       "image": "miniatures/kayla-fresque-v01.webp?v=72ca454b",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|quintorius",
+     "souche": "quintorius",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "quintorius-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "7e7db319dac3eb51",
+       "image": "miniatures/quintorius-v01.webp?v=7e7db319",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v01.png"
+      },
+      {
+       "fichier": "quintorius-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "761557d987216666",
+       "image": "miniatures/quintorius-v02.webp?v=761557d9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v02.png"
+      },
+      {
+       "fichier": "quintorius-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "80fef7a7362d8b6a",
+       "image": "miniatures/quintorius-v03.webp?v=80fef7a7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|quintorius-fresque",
+     "souche": "quintorius-fresque",
+     "cartes": [
+      "Quintorius, History Chaser"
+     ],
+     "versions": [
+      {
+       "fichier": "quintorius-fresque-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "dc993e05e5e849c1",
+       "image": "miniatures/quintorius-fresque-v04.webp?v=dc993e05",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "10-whtz-yorion",
+   "deck": "Whtz / Yorion",
+   "cartes": [
+    {
+     "cle": "10-whtz-yorion|ile-10",
+     "souche": "ile-10",
+     "cartes": [
+      "Island"
+     ],
+     "versions": [
+      {
+       "fichier": "ile-10-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "a3833dbec3915288",
+       "image": "miniatures/ile-10-v01.webp?v=a3833dbe",
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v01.png"
+      },
+      {
+       "fichier": "ile-10-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "1b27b21872e9c386",
+       "image": "miniatures/ile-10-v02.webp?v=1b27b218",
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v02.png"
+      },
+      {
+       "fichier": "ile-10-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "a151a36e2c55e72d",
+       "image": "miniatures/ile-10-v03.webp?v=a151a36e",
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v03.png"
+      },
+      {
+       "fichier": "ile-10-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "23c01d0526082825",
+       "image": "miniatures/ile-10-v04.webp?v=23c01d05",
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "10-whtz-yorion|plaine-10",
+     "souche": "plaine-10",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-10-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "4e9568185f719bb7",
+       "image": "miniatures/plaine-10-v01.webp?v=4e956818",
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v01.png"
+      },
+      {
+       "fichier": "plaine-10-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "8595a0e19740942d",
+       "image": "miniatures/plaine-10-v02.webp?v=8595a0e1",
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v02.png"
+      },
+      {
+       "fichier": "plaine-10-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "c8318e47644c9b66",
+       "image": "miniatures/plaine-10-v03.webp?v=c8318e47",
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v03.png"
+      },
+      {
+       "fichier": "plaine-10-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "665236a438db996f",
+       "image": "miniatures/plaine-10-v04.webp?v=665236a4",
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "10-whtz-yorion|whtz",
+     "souche": "whtz",
+     "cartes": [
+      "Whtz, the Bibliophile"
+     ],
+     "versions": [
+      {
+       "fichier": "whtz-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "b82e0f6d61d77d87",
+       "image": "miniatures/whtz-v01.webp?v=b82e0f6d",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v01.png"
+      },
+      {
+       "fichier": "whtz-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "96d657730b7be117",
+       "image": "miniatures/whtz-v02.webp?v=96d65773",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v02.png"
+      },
+      {
+       "fichier": "whtz-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "154230fddd35d58a",
+       "image": "miniatures/whtz-v03.webp?v=154230fd",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v03.png"
+      },
+      {
+       "fichier": "whtz-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "88d7f941adc5fcac",
+       "image": "miniatures/whtz-v04.webp?v=88d7f941",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v04.png"
+      },
+      {
+       "fichier": "whtz-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "72958e473303c892",
+       "image": "miniatures/whtz-v05.webp?v=72958e47",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v05.png"
+      },
+      {
+       "fichier": "whtz-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "506e761f46ef22cf",
+       "image": "miniatures/whtz-v06.webp?v=506e761f",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v06.png"
+      },
+      {
+       "fichier": "whtz-v07",
+       "v": 7,
+       "actuelle": false,
+       "empreinte": "e45d3380bd4be912",
+       "image": "miniatures/whtz-v07.webp?v=e45d3380",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v07.png"
+      },
+      {
+       "fichier": "whtz-v08",
+       "v": 8,
+       "actuelle": false,
+       "empreinte": "01ab431b253e1bee",
+       "image": "miniatures/whtz-v08.webp?v=01ab431b",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v08.png"
+      },
+      {
+       "fichier": "whtz-v09",
+       "v": 9,
+       "actuelle": false,
+       "empreinte": "f9d8dd00b38284a3",
+       "image": "miniatures/whtz-v09.webp?v=f9d8dd00",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v09.png"
+      },
+      {
+       "fichier": "whtz-v10",
+       "v": 10,
+       "actuelle": false,
+       "empreinte": "722156c1b4f814e7",
+       "image": "miniatures/whtz-v10.webp?v=722156c1",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v10.png"
+      },
+      {
+       "fichier": "whtz-v11",
+       "v": 11,
+       "actuelle": false,
+       "empreinte": "cc5b9a569878e04b",
+       "image": "miniatures/whtz-v11.webp?v=cc5b9a56",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v11.png"
+      },
+      {
+       "fichier": "whtz-v12",
+       "v": 12,
+       "actuelle": false,
+       "empreinte": "0c35b07f78fc5a13",
+       "image": "miniatures/whtz-v12.webp?v=0c35b07f",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v12.png"
+      },
+      {
+       "fichier": "whtz-v13",
+       "v": 13,
+       "actuelle": false,
+       "empreinte": "9e045a892b152f83",
+       "image": "miniatures/whtz-v13.webp?v=9e045a89",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v13.png"
+      },
+      {
+       "fichier": "whtz-v14",
+       "v": 14,
+       "actuelle": false,
+       "empreinte": "1040176077fed415",
+       "image": "miniatures/whtz-v14.webp?v=10401760",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v14.png"
+      },
+      {
+       "fichier": "whtz-v15",
+       "v": 15,
+       "actuelle": false,
+       "empreinte": "50e3e4efabd289f2",
+       "image": "miniatures/whtz-v15.webp?v=50e3e4ef",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v15.png"
+      },
+      {
+       "fichier": "whtz-v16",
+       "v": 16,
+       "actuelle": true,
+       "empreinte": "59f3d3e935d5abaf",
+       "image": "miniatures/whtz-v16.webp?v=59f3d3e9",
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v16.png"
+      }
+     ]
+    },
+    {
+     "cle": "10-whtz-yorion|yorion",
+     "souche": "yorion",
+     "cartes": [
+      "Yorion, Sky Nomad"
+     ],
+     "versions": [
+      {
+       "fichier": "yorion-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "46b3b5a4c52129c4",
+       "image": "miniatures/yorion-v01.webp?v=46b3b5a4",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v01.png"
+      },
+      {
+       "fichier": "yorion-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "5cc29db64159b01f",
+       "image": "miniatures/yorion-v02.webp?v=5cc29db6",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v02.png"
+      },
+      {
+       "fichier": "yorion-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "344e896c808cc7dd",
+       "image": "miniatures/yorion-v03.webp?v=344e896c",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v03.png"
+      },
+      {
+       "fichier": "yorion-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "cd6f74397bf6acf9",
+       "image": "miniatures/yorion-v04.webp?v=cd6f7439",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v04.png"
+      },
+      {
+       "fichier": "yorion-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "02363406fdefe78e",
+       "image": "miniatures/yorion-v05.webp?v=02363406",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v05.png"
+      },
+      {
+       "fichier": "yorion-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "b8477e7c255ea5ba",
+       "image": "miniatures/yorion-v06.webp?v=b8477e7c",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v06.png"
+      },
+      {
+       "fichier": "yorion-v07",
+       "v": 7,
+       "actuelle": false,
+       "empreinte": "5a37c4a6deeff53f",
+       "image": "miniatures/yorion-v07.webp?v=5a37c4a6",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v07.png"
+      },
+      {
+       "fichier": "yorion-v08",
+       "v": 8,
+       "actuelle": false,
+       "empreinte": "0d3a49eb4992673d",
+       "image": "miniatures/yorion-v08.webp?v=0d3a49eb",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v08.png"
+      },
+      {
+       "fichier": "yorion-v09",
+       "v": 9,
+       "actuelle": false,
+       "empreinte": "2e929da8ac351626",
+       "image": "miniatures/yorion-v09.webp?v=2e929da8",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v09.png"
+      },
+      {
+       "fichier": "yorion-v10",
+       "v": 10,
+       "actuelle": false,
+       "empreinte": "e1503f7014d1e3dc",
+       "image": "miniatures/yorion-v10.webp?v=e1503f70",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v10.png"
+      },
+      {
+       "fichier": "yorion-v11",
+       "v": 11,
+       "actuelle": false,
+       "empreinte": "4631c3ac8dc01429",
+       "image": "miniatures/yorion-v11.webp?v=4631c3ac",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v11.png"
+      },
+      {
+       "fichier": "yorion-v12",
+       "v": 12,
+       "actuelle": false,
+       "empreinte": "5b16b3eb210f80b7",
+       "image": "miniatures/yorion-v12.webp?v=5b16b3eb",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v12.png"
+      },
+      {
+       "fichier": "yorion-v13",
+       "v": 13,
+       "actuelle": false,
+       "empreinte": "472d37bee9866548",
+       "image": "miniatures/yorion-v13.webp?v=472d37be",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v13.png"
+      },
+      {
+       "fichier": "yorion-v14",
+       "v": 14,
+       "actuelle": false,
+       "empreinte": "2cdf661e1ecf6de9",
+       "image": "miniatures/yorion-v14.webp?v=2cdf661e",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v14.png"
+      },
+      {
+       "fichier": "yorion-v15",
+       "v": 15,
+       "actuelle": false,
+       "empreinte": "32666e9bf83be615",
+       "image": "miniatures/yorion-v15.webp?v=32666e9b",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v15.png"
+      },
+      {
+       "fichier": "yorion-v16",
+       "v": 16,
+       "actuelle": true,
+       "empreinte": "e26ea7c3f83ee49e",
+       "image": "miniatures/yorion-v16.webp?v=e26ea7c3",
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v16.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "11-zimone-tolabow",
+   "deck": "Zimone / Tolabow",
+   "cartes": [
+    {
+     "cle": "11-zimone-tolabow|foret-11",
+     "souche": "foret-11",
+     "cartes": [
+      "Forest"
+     ],
+     "versions": [
+      {
+       "fichier": "foret-11-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "92815aa3e4b9f4cf",
+       "image": "miniatures/foret-11-v01.webp?v=92815aa3",
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v01.png"
+      },
+      {
+       "fichier": "foret-11-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "368f57adfc9ff139",
+       "image": "miniatures/foret-11-v02.webp?v=368f57ad",
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v02.png"
+      },
+      {
+       "fichier": "foret-11-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "b633cdeb1633a339",
+       "image": "miniatures/foret-11-v04.webp?v=b633cdeb",
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v04.png"
+      }
+     ]
+    },
+    {
+     "cle": "11-zimone-tolabow|ile-11",
+     "souche": "ile-11",
+     "cartes": [
+      "Island"
+     ],
+     "versions": [
+      {
+       "fichier": "ile-11-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "eb719f833e6f6af6",
+       "image": "miniatures/ile-11-v01.webp?v=eb719f83",
+       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v01.png"
+      },
+      {
+       "fichier": "ile-11-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "bffaf9e8b6fe864b",
+       "image": "miniatures/ile-11-v02.webp?v=bffaf9e8",
+       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "11-zimone-tolabow|tolabow",
+     "souche": "tolabow",
+     "cartes": [
+      "Tolabow, Loch Rascal"
+     ],
+     "versions": [
+      {
+       "fichier": "tolabow-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "b0a1d3efecf9080b",
+       "image": "miniatures/tolabow-v01.webp?v=b0a1d3ef",
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v01.png"
+      },
+      {
+       "fichier": "tolabow-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "f15a229f21a5fa9c",
+       "image": "miniatures/tolabow-v02.webp?v=f15a229f",
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v02.png"
+      },
+      {
+       "fichier": "tolabow-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "ccd6a0bacf287c23",
+       "image": "miniatures/tolabow-v03.webp?v=ccd6a0ba",
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v03.png"
+      },
+      {
+       "fichier": "tolabow-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "0d67b1485f84d18f",
+       "image": "miniatures/tolabow-v04.webp?v=0d67b148",
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v04.png"
+      },
+      {
+       "fichier": "tolabow-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "21d194c42ac00e85",
+       "image": "miniatures/tolabow-v05.webp?v=21d194c4",
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v05.png"
+      }
+     ]
+    },
+    {
+     "cle": "11-zimone-tolabow|zimone",
+     "souche": "zimone",
+     "cartes": [
+      "Zimone, Infinite Analyst"
+     ],
+     "versions": [
+      {
+       "fichier": "zimone-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "e4408029b05b4528",
+       "image": "miniatures/zimone-v01.webp?v=e4408029",
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v01.png"
+      },
+      {
+       "fichier": "zimone-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "6096e4e0d23d3439",
+       "image": "miniatures/zimone-v02.webp?v=6096e4e0",
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v02.png"
+      },
+      {
+       "fichier": "zimone-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "754834374a265787",
+       "image": "miniatures/zimone-v03.webp?v=75483437",
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v03.png"
+      },
+      {
+       "fichier": "zimone-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "6250f095de1387cb",
+       "image": "miniatures/zimone-v04.webp?v=6250f095",
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v04.png"
+      },
+      {
+       "fichier": "zimone-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "546cbaed333442d7",
+       "image": "miniatures/zimone-v05.webp?v=546cbaed",
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v05.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    {
+     "cle": "12-worzel-nils|nils",
+     "souche": "nils",
+     "cartes": [
+      "Nils, Discipline Enforcer"
+     ],
+     "versions": [
+      {
+       "fichier": "nils-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "4ec31969250b62b6",
+       "image": "miniatures/nils-v01.webp?v=4ec31969",
+       "grande": "../cartes/12-worzel-nils/apercus/nils-v01.png"
+      },
+      {
+       "fichier": "nils-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "5ec2ea057740c235",
+       "image": "miniatures/nils-v02.webp?v=5ec2ea05",
+       "grande": "../cartes/12-worzel-nils/apercus/nils-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|plaine-12",
+     "souche": "plaine-12",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "plaine-12-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "06d30ee75defdab2",
+       "image": "miniatures/plaine-12-v01.webp?v=06d30ee7",
+       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|worzel",
+     "souche": "worzel",
+     "cartes": [
+      "Worzel, the Protector"
+     ],
+     "versions": [
+      {
+       "fichier": "worzel-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "02f8635bb76532bf",
+       "image": "miniatures/worzel-v01.webp?v=02f8635b",
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v01.png"
+      },
+      {
+       "fichier": "worzel-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "9084862f08631b8d",
+       "image": "miniatures/worzel-v02.webp?v=9084862f",
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v02.png"
+      },
+      {
+       "fichier": "worzel-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "f2c2f2c917679bb0",
+       "image": "miniatures/worzel-v03.webp?v=f2c2f2c9",
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v03.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "13-olinda-skitter",
+   "deck": "Olinda / Seigneur Grouilleur",
+   "cartes": [
+    {
+     "cle": "13-olinda-skitter|grouilleur",
+     "souche": "grouilleur",
+     "cartes": [
+      "Lord Skitter, Sewer King"
+     ],
+     "versions": [
+      {
+       "fichier": "grouilleur-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "7d28402b42505c1e",
+       "image": "miniatures/grouilleur-v01.webp?v=7d28402b",
+       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v01.png"
+      },
+      {
+       "fichier": "grouilleur-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "738f0de3ac9af408",
+       "image": "miniatures/grouilleur-v02.webp?v=738f0de3",
+       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v02.png"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|olinda",
+     "souche": "olinda",
+     "cartes": [
+      "Olinda the Oblivious"
+     ],
+     "versions": [
+      {
+       "fichier": "olinda-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "11645ac8c9cb236a",
+       "image": "miniatures/olinda-v01.webp?v=11645ac8",
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v01.png"
+      },
+      {
+       "fichier": "olinda-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "1736438291a7986d",
+       "image": "miniatures/olinda-v02.webp?v=17364382",
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v02.png"
+      },
+      {
+       "fichier": "olinda-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "ac6a407e111714d2",
+       "image": "miniatures/olinda-v03.webp?v=ac6a407e",
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-c",
+     "souche": "marais-13-c",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-c-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "055f4bae2dcfc884",
+       "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-b",
+     "souche": "marais-13-b",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-b-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f9f8b7a96c6afc77",
+       "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-a",
+     "souche": "marais-13-a",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-a-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c01bd7480c2b0918",
+       "image": "miniatures/marais-13-a-v01.webp?v=c01bd748",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-a-v01.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "07-azula-tasha",
+   "deck": "Azula / Tasha",
+   "cartes": [
+    {
+     "cle": "07-azula-tasha|azula",
+     "souche": "azula",
+     "cartes": [
+      "Azula, Cunning Usurper"
+     ],
+     "versions": [
+      {
+       "fichier": "azula-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "e64fa5e5324dab22",
+       "image": "miniatures/azula-v01.webp?v=e64fa5e5",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v01.png"
+      },
+      {
+       "fichier": "azula-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "f2ed65c907516567",
+       "image": "miniatures/azula-v02.webp?v=f2ed65c9",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v02.png"
+      },
+      {
+       "fichier": "azula-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "8debb94cfb21de8c",
+       "image": "miniatures/azula-v03.webp?v=8debb94c",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v03.png"
+      },
+      {
+       "fichier": "azula-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "5ad85d19f46bb3b6",
+       "image": "miniatures/azula-v04.webp?v=5ad85d19",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v04.png"
+      },
+      {
+       "fichier": "azula-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "97ea7aa1fe893420",
+       "image": "miniatures/azula-v05.webp?v=97ea7aa1",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v05.png"
+      },
+      {
+       "fichier": "azula-v06",
+       "v": 6,
+       "actuelle": true,
+       "empreinte": "ba98278eafee96a4",
+       "image": "miniatures/azula-v06.webp?v=ba98278e",
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v06.png"
+      }
+     ]
+    },
+    {
+     "cle": "07-azula-tasha|ile-07",
+     "souche": "ile-07",
+     "cartes": [
+      "Island"
+     ],
+     "versions": [
+      {
+       "fichier": "ile-07-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "78e550f6b0b1a329",
+       "image": "miniatures/ile-07-v01.webp?v=78e550f6",
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v01.png"
+      },
+      {
+       "fichier": "ile-07-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "c268f1a2a16b1f26",
+       "image": "miniatures/ile-07-v02.webp?v=c268f1a2",
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v02.png"
+      },
+      {
+       "fichier": "ile-07-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "18a6bc46ad2643ff",
+       "image": "miniatures/ile-07-v03.webp?v=18a6bc46",
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "07-azula-tasha|marais-07",
+     "souche": "marais-07",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-07-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "566be56d3f9c37fe",
+       "image": "miniatures/marais-07-v01.webp?v=566be56d",
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v01.png"
+      },
+      {
+       "fichier": "marais-07-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "0874464e03f45a2a",
+       "image": "miniatures/marais-07-v02.webp?v=0874464e",
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v02.png"
+      },
+      {
+       "fichier": "marais-07-v03",
+       "v": 3,
+       "actuelle": true,
+       "empreinte": "8d2d4147849123c0",
+       "image": "miniatures/marais-07-v03.webp?v=8d2d4147",
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "07-azula-tasha|tasha",
+     "souche": "tasha",
+     "cartes": [
+      "Tasha, the Witch Queen"
+     ],
+     "versions": [
+      {
+       "fichier": "tasha-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "f8a62592baf39e5b",
+       "image": "miniatures/tasha-v01.webp?v=f8a62592",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v01.png"
+      },
+      {
+       "fichier": "tasha-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "ffce2d6e291b7318",
+       "image": "miniatures/tasha-v02.webp?v=ffce2d6e",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v02.png"
+      },
+      {
+       "fichier": "tasha-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "ba98b0febfe78d78",
+       "image": "miniatures/tasha-v03.webp?v=ba98b0fe",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v03.png"
+      },
+      {
+       "fichier": "tasha-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "79e88e7082b923a2",
+       "image": "miniatures/tasha-v04.webp?v=79e88e70",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v04.png"
+      },
+      {
+       "fichier": "tasha-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "e19ec88da658c6f9",
+       "image": "miniatures/tasha-v05.webp?v=e19ec88d",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v05.png"
+      },
+      {
+       "fichier": "tasha-v06",
+       "v": 6,
+       "actuelle": true,
+       "empreinte": "42dd72a14080cc47",
+       "image": "miniatures/tasha-v06.webp?v=42dd72a1",
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v06.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "09-abrise-breena",
+   "deck": "Abrise / Breena",
+   "cartes": [
+    {
+     "cle": "09-abrise-breena|abrise",
+     "souche": "abrise",
+     "cartes": [
+      "Abigale, Poet Laureate // Heroic Stanza"
+     ],
+     "versions": [
+      {
+       "fichier": "abrise-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "52044a06fc76417d",
+       "image": "miniatures/abrise-v03.webp?v=52044a06",
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v03.png"
+      },
+      {
+       "fichier": "abrise-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "62f07174f1919e9c",
+       "image": "miniatures/abrise-v04.webp?v=62f07174",
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v04.png"
+      },
+      {
+       "fichier": "abrise-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "716d5d5011fe880e",
+       "image": "miniatures/abrise-v05.webp?v=716d5d50",
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v05.png"
+      }
+     ]
+    },
+    {
+     "cle": "09-abrise-breena|breena",
+     "souche": "breena",
+     "cartes": [
+      "Breena, the Demagogue"
+     ],
+     "versions": [
+      {
+       "fichier": "breena-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "51d978cd7ebd024d",
+       "image": "miniatures/breena-v03.webp?v=51d978cd",
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v03.png"
+      },
+      {
+       "fichier": "breena-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "a6bf45ee00a11384",
+       "image": "miniatures/breena-v04.webp?v=a6bf45ee",
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v04.png"
+      },
+      {
+       "fichier": "breena-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "7653b270b7b91c2c",
+       "image": "miniatures/breena-v05.webp?v=7653b270",
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v05.png"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

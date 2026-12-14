@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Versions des proxies · Mes decks Commander</title>
+<meta name="description" content="Comparer les versions successives d'un même proxy et donner une appréciation à chacune.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="duels.css?v=3">
+<link rel="stylesheet" href="versions.css?v=1">
+</head>
+<body>
+<header class="haut duel-haut">
+  <a class="marque" href="versions.html">Versions des proxies</a>
+  <a class="retour" href="./">← Visualiseur de decks</a>
+  <a class="retour" href="duels.html">Duels de proxies</a>
+</header>
+<main>
+  <p class="discret explication">Toutes les versions de chaque proxy, de la plus ancienne à l'actuelle. Donne une appréciation à chaque version et ajoute un commentaire si tu veux. Clic sur une image pour l'agrandir ; dans l'agrandissement, ← et → passent d'une version à l'autre et les touches 1 à 4 donnent la note.</p>
+  <div class="duel-outils">
+    <label>Deck
+      <select id="portee"><option value="">Tous les decks</option></select></label>
+    <label>Afficher
+      <select id="montrer">
+        <option value="plusieurs">Cartes à plusieurs versions</option>
+        <option value="a-noter">Cartes avec une version à noter</option>
+        <option value="toutes">Toutes les cartes</option>
+      </select></label>
+    <span id="compteur" class="discret" aria-live="polite"></span>
+  </div>
+  <p id="alerte" class="alerte" hidden></p>
+  <div id="liste" class="liste-versions"></div>
+
+  <section class="bloc-tiers">
+    <h2>Sauvegarde</h2>
+    <p class="discret explication">Les notes et les commentaires sont gardés dans ce navigateur. Exporte-les pour les retrouver sur un autre appareil ou pour les garder en lieu sûr.</p>
+    <div class="duel-outils">
+      <button id="exporter" type="button">Exporter mes notes</button>
+      <label class="bouton-fichier"><input id="importer" type="file" accept="application/json,.json">Importer des notes</label>
+      <button id="effacer" type="button" class="danger">Tout effacer</button>
+    </div>
+  </section>
+</main>
+<dialog id="fiche" class="fiche-versions">
+  <div class="fiche-duel">
+    <img id="fiche-img" alt="">
+    <div>
+      <h2 id="fiche-nom"></h2>
+      <p id="fiche-info" class="discret"></p>
+      <div id="fiche-avis" class="avis-choix fiche-avis"></div>
+      <textarea id="fiche-txt" rows="4" placeholder="Commentaire (facultatif)"></textarea>
+      <div class="actions-duel">
+        <button id="fiche-prec" type="button">← Version précédente</button>
+        <button id="fiche-suiv" type="button">Version suivante →</button>
+      </div>
+      <div class="actions-duel">
+        <a id="fiche-lien" target="_blank" rel="noopener">Image en taille réelle</a>
+        <button id="fiche-fermer" type="button">Fermer</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<footer class="bas">
+  Versions lues dans les dossiers d'aperçus des proxies et rassemblées par <code>visualiseur/generer.py</code> dans <code>versions.json</code> à chaque envoi.
+  Les notes restent dans ce navigateur.
+</footer>
+<script src="versions.js?v=1"></script>
+</body>
+</html>
