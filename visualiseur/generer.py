@@ -4,6 +4,7 @@ Usage, depuis la racine du dépôt :  python3 visualiseur/generer.py
 Aucun accès réseau. Les listes ne sont jamais modifiées.
 Pillow est facultatif : sans lui, la page utilise directement les aperçus PNG.
 """
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -100,6 +101,36 @@ def miniatures(proxies):
     return chemins
 
 
+def catalogue_duels(proxies, mini, noms_projets):
+    """Liste des proxies pour la page Duels : un élément par image (recto + verso éventuel).
+
+    `id` reste le même quand un proxy est régénéré ; `empreinte` (SHA-1 des PNG) change
+    à chaque nouvelle version ou retouche, ce qui remet ses duels à zéro dans la page.
+    """
+    groupes = {}
+    for projet, info in proxies.items():
+        for nom, fichiers in info['cartes'].items():
+            bases = tuple([fichiers] if isinstance(fichiers, str) else fichiers)
+            groupes.setdefault((projet, bases), []).append(nom)
+    liste = []
+    for (projet, bases), noms in groupes.items():
+        info = proxies[projet]
+        h = hashlib.sha1()
+        sources = [RACINE / info['dossier'] / f'{b}.png' for b in bases]
+        if not all(s.exists() for s in sources):
+            continue
+        for s in sources:
+            h.update(s.read_bytes())
+        liste.append(dict(
+            id=f"{projet}|{' / '.join(noms)}", projet=projet,
+            deck=noms_projets.get(projet[:2], projet), cartes=noms,
+            fichiers=list(bases), empreinte=h.hexdigest()[:16],
+            images=[mini.get((projet, b), f"../{info['dossier']}/{b}.png") for b in bases],
+            grandes=[f"../{info['dossier']}/{b}.png" for b in bases]))
+    liste.sort(key=lambda x: (x['projet'], x['id']))
+    return liste
+
+
 def lire_simulation(registre):
     """Résumé de la matrice heuristique (simulation/resultats.md et duel.csv), par commandant."""
     resultats, duel = RACINE / 'simulation/resultats.md', RACINE / 'simulation/duel.csv'
@@ -189,6 +220,9 @@ def main():
 
     sortie = dict(projets=list(projets.values()), simulation=lire_simulation(registre))
     (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')
+    duels = catalogue_duels(proxies, mini, {num: p['nom'] for num, p in projets.items()})
+    (ICI / 'duels.json').write_text(json.dumps(dict(proxies=duels), ensure_ascii=False, indent=1) + '\n')
+    print(f'{len(duels)} proxies pour la page Duels')
     for p in sortie['projets']:
         for v in p['versions']:
             total = sum(c['n'] for s in v['sections'] for c in s['cartes'])

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duels de proxies · Mes decks Commander</title>
+<meta name="description" content="Classer les proxies par duels : deux proxies tirés au hasard, on choisit le meilleur, la tier list se construit au fil des duels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="duels.css?v=1">
+</head>
+<body>
+<header class="haut duel-haut">
+  <a class="marque" href="duels.html">Duels de proxies</a>
+  <a class="retour" href="./">← Visualiseur de decks</a>
+  <a class="retour" href="simulations.html">Simulations</a>
+</header>
+<main>
+  <div class="duel-outils">
+    <label>Proxies
+      <select id="portee"><option value="">Tous les decks</option></select></label>
+    <button id="tirer" type="button" class="principal">Nouveau duel aléatoire</button>
+    <span id="compteur" class="discret" aria-live="polite"></span>
+  </div>
+  <p id="alerte" class="alerte" hidden></p>
+
+  <section id="arene" class="arene" aria-label="Duel en cours" hidden>
+    <p class="consigne">Quel proxy préfères-tu ? <span class="discret">Clic sur la carte, ou touches ← et →.</span></p>
+    <div class="combattants">
+      <button type="button" class="combattant" data-cote="0"></button>
+      <span class="vs" aria-hidden="true">VS</span>
+      <button type="button" class="combattant" data-cote="1"></button>
+    </div>
+    <div class="actions-duel">
+      <button id="egalite" type="button">Égalité <kbd>↓</kbd></button>
+      <button id="passer" type="button">Passer <kbd>Espace</kbd></button>
+      <button id="annuler" type="button" disabled>Annuler le dernier duel</button>
+    </div>
+  </section>
+
+  <section class="bloc-tiers" aria-labelledby="titre-tiers">
+    <h2 id="titre-tiers">Tier list</h2>
+    <p class="discret explication">Classement calculé à partir de tous tes duels (modèle de Bradley-Terry, score sur une échelle façon Elo, 1500 = moyenne). Parmi les proxies qui ont au moins un duel : S = 10 % du haut, A = 20 % suivants, B = 40 % du milieu, C = 20 % suivants, D = 10 % du bas. Un proxy régénéré (nouvelle version ou image retouchée) repart de zéro : ses duels sont effacés.</p>
+    <div id="tiers" class="tiers"></div>
+  </section>
+
+  <section class="bloc-tiers">
+    <h2>Sauvegarde</h2>
+    <p class="discret explication">Les duels sont gardés dans ce navigateur. Exporte-les pour les retrouver sur un autre appareil.</p>
+    <div class="duel-outils">
+      <button id="exporter" type="button">Exporter mes duels</button>
+      <label class="bouton-fichier"><input id="importer" type="file" accept="application/json,.json">Importer des duels</label>
+      <button id="effacer" type="button" class="danger">Tout effacer</button>
+    </div>
+  </section>
+</main>
+<dialog id="fiche">
+  <div class="fiche-duel">
+    <img id="fiche-img" alt="">
+    <div>
+      <h2 id="fiche-nom"></h2>
+      <p id="fiche-deck" class="discret"></p>
+      <p id="fiche-stats"></p>
+      <div class="actions-duel">
+        <button id="fiche-retourner" type="button" hidden>Retourner</button>
+        <a id="fiche-lien" target="_blank" rel="noopener">Image en grand</a>
+        <button id="fiche-fermer" type="button">Fermer</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<footer class="bas">
+  Proxies lus dans <code>visualiseur/proxies.json</code> et rassemblés par <code>visualiseur/generer.py</code> dans <code>duels.json</code> à chaque envoi.
+  Les duels restent dans ce navigateur.
+</footer>
+<script src="duels.js?v=1"></script>
+</body>
+</html>
