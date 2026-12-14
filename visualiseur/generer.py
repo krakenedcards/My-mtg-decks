@@ -84,7 +84,11 @@ def miniatures(proxies):
     except ImportError:
         return {}
     MINI.mkdir(exist_ok=True)
-    chemins = {}
+    # Empreinte de l'aperçu ayant servi à chaque miniature : un PNG réexporté sous le même nom
+    # (nouveau cadrage, retouche) doit recréer sa miniature, et l'URL change pour vider le cache.
+    registre = MINI / 'sources.json'
+    connues = json.loads(registre.read_text()) if registre.exists() else {}
+    chemins, vues = {}, {}
     for projet, info in proxies.items():
         for fichiers in info['cartes'].values():
             for base in ([fichiers] if isinstance(fichiers, str) else fichiers):
@@ -93,11 +97,17 @@ def miniatures(proxies):
                 if not source.exists():
                     print('Aperçu manquant :', source.relative_to(RACINE))
                     continue
-                if not cible.exists():  # aperçus versionnés : un nom ne change jamais de contenu
+                empreinte = hashlib.sha1(source.read_bytes()).hexdigest()[:12]
+                if vues.get(base, empreinte) != empreinte:
+                    print('Deux aperçus différents portent le même nom :', base)
+                vues[base] = empreinte
+                if not cible.exists() or connues.get(base) != empreinte:
                     im = Image.open(source).convert('RGB')
                     im.thumbnail((488, 680))
                     im.save(cible, 'WEBP', quality=82)
-                chemins[(projet, base)] = f'miniatures/{base}.webp'
+                    connues[base] = empreinte
+                chemins[(projet, base)] = f'miniatures/{base}.webp?v={empreinte[:8]}'
+    registre.write_text(json.dumps(dict(sorted(connues.items())), indent=1) + '\n')
     return chemins
 
 

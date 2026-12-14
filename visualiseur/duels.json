@@ -12,7 +12,7 @@
    ],
    "empreinte": "3bb38812a6b26804",
    "images": [
-    "miniatures/amulette-v03.webp"
+    "miniatures/amulette-v03.webp?v=3bb38812"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/amulette-v03.png"
@@ -30,7 +30,7 @@
    ],
    "empreinte": "11d1aaf1b8efb7de",
    "images": [
-    "miniatures/gardien-v02.webp"
+    "miniatures/gardien-v02.webp?v=11d1aaf1"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/gardien-v02.png"
@@ -48,7 +48,7 @@
    ],
    "empreinte": "c810738400c73d31",
    "images": [
-    "miniatures/vengeur-v01.webp"
+    "miniatures/vengeur-v01.webp?v=c8107384"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/vengeur-v01.png"
@@ -66,7 +66,7 @@
    ],
    "empreinte": "df4cdb4126a8c937",
    "images": [
-    "miniatures/eveil-v02.webp"
+    "miniatures/eveil-v02.webp?v=df4cdb41"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/eveil-v02.png"
@@ -84,7 +84,7 @@
    ],
    "empreinte": "e94a6e9c9787c16a",
    "images": [
-    "miniatures/ba-sing-se-v01.webp"
+    "miniatures/ba-sing-se-v01.webp?v=e94a6e9c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/ba-sing-se-v01.png"
@@ -102,7 +102,7 @@
    ],
    "empreinte": "2e7a0381610eace3",
    "images": [
-    "miniatures/bebe-v01.webp"
+    "miniatures/bebe-v01.webp?v=2e7a0381"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/bebe-v01.png"
@@ -121,8 +121,8 @@
    ],
    "empreinte": "51b57d7c5825616b",
    "images": [
-    "miniatures/recuperation-v01.webp",
-    "miniatures/sanctuaire-v01.webp"
+    "miniatures/recuperation-v01.webp?v=24b62380",
+    "miniatures/sanctuaire-v01.webp?v=1c6d4c2c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
@@ -141,7 +141,7 @@
    ],
    "empreinte": "7f16d855a3ca5984",
    "images": [
-    "miniatures/bete-v01.webp"
+    "miniatures/bete-v01.webp?v=7f16d855"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/bete-v01.png"
@@ -159,7 +159,7 @@
    ],
    "empreinte": "ae96cf6dbaa86c18",
    "images": [
-    "miniatures/acte-v01.webp"
+    "miniatures/acte-v01.webp?v=ae96cf6d"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/acte-v01.png"
@@ -177,7 +177,7 @@
    ],
    "empreinte": "aca21d23a93636c9",
    "images": [
-    "miniatures/boseiju-v01.webp"
+    "miniatures/boseiju-v01.webp?v=aca21d23"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/boseiju-v01.png"
@@ -195,7 +195,7 @@
    ],
    "empreinte": "58047b5c28b29860",
    "images": [
-    "miniatures/planque-v01.webp"
+    "miniatures/planque-v01.webp?v=58047b5c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/planque-v01.png"
@@ -214,8 +214,8 @@
    ],
    "empreinte": "864016e62558f0be",
    "images": [
-    "miniatures/jardinier-v01.webp",
-    "miniatures/dokai-v01.webp"
+    "miniatures/jardinier-v01.webp?v=3ac490f4",
+    "miniatures/dokai-v01.webp?v=b9b19420"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
@@ -234,7 +234,7 @@
    ],
    "empreinte": "a7b50081f8f7ba9d",
    "images": [
-    "miniatures/bourgeonnement-v01.webp"
+    "miniatures/bourgeonnement-v01.webp?v=a7b50081"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/bourgeonnement-v01.png"
@@ -252,7 +252,7 @@
    ],
    "empreinte": "c8db0903db5fc199",
    "images": [
-    "miniatures/cour-v01.webp"
+    "miniatures/cour-v01.webp?v=c8db0903"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/cour-v01.png"
@@ -270,7 +270,7 @@
    ],
    "empreinte": "10ba7b6eb345d0bd",
    "images": [
-    "miniatures/distorsion-v01.webp"
+    "miniatures/distorsion-v01.webp?v=10ba7b6e"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/distorsion-v01.png"
@@ -288,7 +288,7 @@
    ],
    "empreinte": "5bb9c4c5c4682fef",
    "images": [
-    "miniatures/tour-v01.webp"
+    "miniatures/tour-v01.webp?v=5bb9c4c5"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/tour-v01.png"
@@ -306,7 +306,7 @@
    ],
    "empreinte": "a92456cbb506076c",
    "images": [
-    "miniatures/creuset-v01.webp"
+    "miniatures/creuset-v01.webp?v=a92456cb"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/creuset-v01.png"
@@ -324,7 +324,7 @@
    ],
    "empreinte": "8dfde40f5b6e053e",
    "images": [
-    "miniatures/cavernes-v01.webp"
+    "miniatures/cavernes-v01.webp?v=8dfde40f"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/cavernes-v01.png"
@@ -342,7 +342,7 @@
    ],
    "empreinte": "cd220cb54b6ba027",
    "images": [
-    "miniatures/dryade-v02.webp"
+    "miniatures/dryade-v02.webp?v=cd220cb5"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/dryade-v02.png"
@@ -360,7 +360,7 @@
    ],
    "empreinte": "83747663f791d13f",
    "images": [
-    "miniatures/ascension-v02.webp"
+    "miniatures/ascension-v02.webp?v=83747663"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/ascension-v02.png"
@@ -378,7 +378,7 @@
    ],
    "empreinte": "9be0e14b117d3fca",
    "images": [
-    "miniatures/passage-elfe-v01.webp"
+    "miniatures/passage-elfe-v01.webp?v=9be0e14b"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/passage-elfe-v01.png"
@@ -396,7 +396,7 @@
    ],
    "empreinte": "fd371cc1c7a5bbe6",
    "images": [
-    "miniatures/tunnel-v01.webp"
+    "miniatures/tunnel-v01.webp?v=fd371cc1"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/tunnel-v01.png"
@@ -414,7 +414,7 @@
    ],
    "empreinte": "bb7026acdb03e85e",
    "images": [
-    "miniatures/etendues-v04.webp"
+    "miniatures/etendues-v04.webp?v=bb7026ac"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/etendues-v04.png"
@@ -432,7 +432,7 @@
    ],
    "empreinte": "0359df606e005652",
    "images": [
-    "miniatures/exploration-v02.webp"
+    "miniatures/exploration-v02.webp?v=0359df60"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/exploration-v02.png"
@@ -450,7 +450,7 @@
    ],
    "empreinte": "f71b95dc71b643d4",
    "images": [
-    "miniatures/couvee-v01.webp"
+    "miniatures/couvee-v01.webp?v=f71b95dc"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/couvee-v01.png"
@@ -468,7 +468,7 @@
    ],
    "empreinte": "cd5b2a007eb58426",
    "images": [
-    "miniatures/passage-merveilleux-v01.webp"
+    "miniatures/passage-merveilleux-v01.webp?v=cd5b2a00"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/passage-merveilleux-v01.png"
@@ -486,7 +486,7 @@
    ],
    "empreinte": "ca8f5c0c16d0e51b",
    "images": [
-    "miniatures/foret-v02.webp"
+    "miniatures/foret-v02.webp?v=ca8f5c0c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/foret-v02.png"
@@ -504,7 +504,7 @@
    ],
    "empreinte": "2f00891c8916ed0d",
    "images": [
-    "miniatures/soulevement-v01.webp"
+    "miniatures/soulevement-v01.webp?v=2f00891c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/soulevement-v01.png"
@@ -522,7 +522,7 @@
    ],
    "empreinte": "957455239ed72827",
    "images": [
-    "miniatures/bombardement-v02.webp"
+    "miniatures/bombardement-v02.webp?v=95745523"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/bombardement-v02.png"
@@ -540,7 +540,7 @@
    ],
    "empreinte": "a3bc13dc56fa716f",
    "images": [
-    "miniatures/hersage-v01.webp"
+    "miniatures/hersage-v01.webp?v=a3bc13dc"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/hersage-v01.png"
@@ -558,7 +558,7 @@
    ],
    "empreinte": "ff782eb78436665b",
    "images": [
-    "miniatures/coquefoyer-v04.webp"
+    "miniatures/coquefoyer-v04.webp?v=ff782eb7"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v04.png"
@@ -576,7 +576,7 @@
    ],
    "empreinte": "e424ad289b0fca10",
    "images": [
-    "miniatures/intervention-v02.webp"
+    "miniatures/intervention-v02.webp?v=e424ad28"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/intervention-v02.png"
@@ -594,7 +594,7 @@
    ],
    "empreinte": "5e38e3e4954cd5ea",
    "images": [
-    "miniatures/trou-v01.webp"
+    "miniatures/trou-v01.webp?v=5e38e3e4"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/trou-v01.png"
@@ -612,7 +612,7 @@
    ],
    "empreinte": "cab9b05d65d34649",
    "images": [
-    "miniatures/horizon-v01.webp"
+    "miniatures/horizon-v01.webp?v=cab9b05d"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/horizon-v01.png"
@@ -630,7 +630,7 @@
    ],
    "empreinte": "10f03e93c84b717b",
    "images": [
-    "miniatures/explorateur-v03.webp"
+    "miniatures/explorateur-v03.webp?v=10f03e93"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/explorateur-v03.png"
@@ -649,8 +649,8 @@
    ],
    "empreinte": "790616c67fbc498a",
    "images": [
-    "miniatures/mammouth-v01.webp",
-    "miniatures/vallee-v01.webp"
+    "miniatures/mammouth-v01.webp?v=441c74a2",
+    "miniatures/vallee-v01.webp?v=86999b1f"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
@@ -669,7 +669,7 @@
    ],
    "empreinte": "18edd6b2e76cde82",
    "images": [
-    "miniatures/module-v01.webp"
+    "miniatures/module-v01.webp?v=18edd6b2"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/module-v01.png"
@@ -687,7 +687,7 @@
    ],
    "empreinte": "7697399413d0536e",
    "images": [
-    "miniatures/terreau-v01.webp"
+    "miniatures/terreau-v01.webp?v=76973994"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/terreau-v01.png"
@@ -705,7 +705,7 @@
    ],
    "empreinte": "0f9cf98e1b2937de",
    "images": [
-    "miniatures/marwyn-v01.webp"
+    "miniatures/marwyn-v01.webp?v=0f9cf98e"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/marwyn-v01.png"
@@ -723,7 +723,7 @@
    ],
    "empreinte": "ffd0feb67f8cbbc2",
    "images": [
-    "miniatures/foret-pluviale-v01.webp"
+    "miniatures/foret-pluviale-v01.webp?v=ffd0feb6"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/foret-pluviale-v01.png"
@@ -741,7 +741,7 @@
    ],
    "empreinte": "eca3c1866699c004",
    "images": [
-    "miniatures/montagne-v02.webp"
+    "miniatures/montagne-v02.webp?v=eca3c186"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/montagne-v02.png"
@@ -759,7 +759,7 @@
    ],
    "empreinte": "a198b1831153fd75",
    "images": [
-    "miniatures/multani-v02.webp"
+    "miniatures/multani-v02.webp?v=a198b183"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/multani-v02.png"
@@ -777,7 +777,7 @@
    ],
    "empreinte": "91cc9e05724308cd",
    "images": [
-    "miniatures/paysage-v01.webp"
+    "miniatures/paysage-v01.webp?v=91cc9e05"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/paysage-v01.png"
@@ -795,7 +795,7 @@
    ],
    "empreinte": "00a8e21acf18d931",
    "images": [
-    "miniatures/revendication-v01.webp"
+    "miniatures/revendication-v01.webp?v=00a8e21a"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/revendication-v01.png"
@@ -813,7 +813,7 @@
    ],
    "empreinte": "31e26085919db686",
    "images": [
-    "miniatures/sapience-v02.webp"
+    "miniatures/sapience-v02.webp?v=31e26085"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/sapience-v02.png"
@@ -831,7 +831,7 @@
    ],
    "empreinte": "8752dc5a741070bd",
    "images": [
-    "miniatures/nissa-v02.webp"
+    "miniatures/nissa-v02.webp?v=8752dc5a"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/nissa-v02.png"
@@ -849,7 +849,7 @@
    ],
    "empreinte": "cd8169e3ce979559",
    "images": [
-    "miniatures/omashu-v01.webp"
+    "miniatures/omashu-v01.webp?v=cd8169e3"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/omashu-v01.png"
@@ -868,7 +868,7 @@
    ],
    "empreinte": "53e02bfe9ad4b396",
    "images": [
-    "miniatures/plaine-marais-v04.webp"
+    "miniatures/plaine-marais-v04.webp?v=53e02bfe"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png"
@@ -886,7 +886,7 @@
    ],
    "empreinte": "79d067e27ec2cab1",
    "images": [
-    "miniatures/vue-v01.webp"
+    "miniatures/vue-v01.webp?v=79d067e2"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/vue-v01.png"
@@ -904,7 +904,7 @@
    ],
    "empreinte": "b4d899d03524aeca",
    "images": [
-    "miniatures/baloths-v02.webp"
+    "miniatures/baloths-v02.webp?v=b4d899d0"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/baloths-v02.png"
@@ -922,7 +922,7 @@
    ],
    "empreinte": "ae4463c39cc10e9a",
    "images": [
-    "miniatures/surplomb-v01.webp"
+    "miniatures/surplomb-v01.webp?v=ae4463c3"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/surplomb-v01.png"
@@ -940,7 +940,7 @@
    ],
    "empreinte": "abf7204df393d329",
    "images": [
-    "miniatures/ancetre-v01.webp"
+    "miniatures/ancetre-v01.webp?v=abf7204d"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/ancetre-v01.png"
@@ -958,7 +958,7 @@
    ],
    "empreinte": "ca4a19719256fcfa",
    "images": [
-    "miniatures/eclaireuse-v03.webp"
+    "miniatures/eclaireuse-v03.webp?v=ca4a1971"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v03.png"
@@ -976,7 +976,7 @@
    ],
    "empreinte": "6032e10c89729a08",
    "images": [
-    "miniatures/changelieu-v01.webp"
+    "miniatures/changelieu-v01.webp?v=6032e10c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/changelieu-v01.png"
@@ -994,7 +994,7 @@
    ],
    "empreinte": "b3fdb0f5903ded2b",
    "images": [
-    "miniatures/forgeuse-v01.webp"
+    "miniatures/forgeuse-v01.webp?v=b3fdb0f5"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/forgeuse-v01.png"
@@ -1012,7 +1012,7 @@
    ],
    "empreinte": "af8fd63d85cc43d5",
    "images": [
-    "miniatures/simulacre-v02.webp"
+    "miniatures/simulacre-v02.webp?v=af8fd63d"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/simulacre-v02.png"
@@ -1030,7 +1030,7 @@
    ],
    "empreinte": "c960eb2346ba5ba5",
    "images": [
-    "miniatures/speleologie-v01.webp"
+    "miniatures/speleologie-v01.webp?v=c960eb23"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/speleologie-v01.png"
@@ -1048,7 +1048,7 @@
    ],
    "empreinte": "20a53adfe8380ba2",
    "images": [
-    "miniatures/restauration-v01.webp"
+    "miniatures/restauration-v01.webp?v=20a53adf"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/restauration-v01.png"
@@ -1066,7 +1066,7 @@
    ],
    "empreinte": "45cdda053f14e911",
    "images": [
-    "miniatures/predilection-v01.webp"
+    "miniatures/predilection-v01.webp?v=45cdda05"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/predilection-v01.png"
@@ -1084,7 +1084,7 @@
    ],
    "empreinte": "e93f298ba7378ed7",
    "images": [
-    "miniatures/etudiante-v01.webp"
+    "miniatures/etudiante-v01.webp?v=e93f298b"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/etudiante-v01.png"
@@ -1102,7 +1102,7 @@
    ],
    "empreinte": "8f60167e87befb43",
    "images": [
-    "miniatures/taiga-v01.webp"
+    "miniatures/taiga-v01.webp?v=8f60167e"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/taiga-v01.png"
@@ -1120,7 +1120,7 @@
    ],
    "empreinte": "80f74fb4af9a01d9",
    "images": [
-    "miniatures/tannuk-v02.webp"
+    "miniatures/tannuk-v02.webp?v=80f74fb4"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/tannuk-v02.png"
@@ -1138,7 +1138,7 @@
    ],
    "empreinte": "8b62a11be83ace25",
    "images": [
-    "miniatures/immensite-v01.webp"
+    "miniatures/immensite-v01.webp?v=8b62a11b"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/immensite-v01.png"
@@ -1156,7 +1156,7 @@
    ],
    "empreinte": "7062c9c7ffee5e4b",
    "images": [
-    "miniatures/roc-v02.webp"
+    "miniatures/roc-v02.webp?v=7062c9c7"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/roc-v02.png"
@@ -1174,7 +1174,7 @@
    ],
    "empreinte": "e62337ca11f60566",
    "images": [
-    "miniatures/roi-v02.webp"
+    "miniatures/roi-v02.webp?v=e62337ca"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/roi-v02.png"
@@ -1192,7 +1192,7 @@
    ],
    "empreinte": "3a4b5c50a7fe8735",
    "images": [
-    "miniatures/labyrinthe-v01.webp"
+    "miniatures/labyrinthe-v01.webp?v=3a4b5c50"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/labyrinthe-v01.png"
@@ -1210,7 +1210,7 @@
    ],
    "empreinte": "b91167bee61d47cb",
    "images": [
-    "miniatures/visites-v01.webp"
+    "miniatures/visites-v01.webp?v=b91167be"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/visites-v01.png"
@@ -1228,7 +1228,7 @@
    ],
    "empreinte": "58f4da89da669100",
    "images": [
-    "miniatures/traqueuse-v01.webp"
+    "miniatures/traqueuse-v01.webp?v=58f4da89"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/traqueuse-v01.png"
@@ -1246,7 +1246,7 @@
    ],
    "empreinte": "ce336787d6a920e3",
    "images": [
-    "miniatures/titania-v01.webp"
+    "miniatures/titania-v01.webp?v=ce336787"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/titania-v01.png"
@@ -1264,7 +1264,7 @@
    ],
    "empreinte": "c8b5fe0bf15ccaf1",
    "images": [
-    "miniatures/toph-maitre-v01.webp"
+    "miniatures/toph-maitre-v01.webp?v=c8b5fe0b"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/toph-maitre-v01.png"
@@ -1282,7 +1282,7 @@
    ],
    "empreinte": "7a7bda8c3443d807",
    "images": [
-    "miniatures/toph-prof-v01.webp"
+    "miniatures/toph-prof-v01.webp?v=7a7bda8c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/toph-prof-v01.png"
@@ -1300,7 +1300,7 @@
    ],
    "empreinte": "3611d72790920249",
    "images": [
-    "miniatures/toph-bandit-v01.webp"
+    "miniatures/toph-bandit-v01.webp?v=3611d727"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/toph-bandit-v01.png"
@@ -1318,7 +1318,7 @@
    ],
    "empreinte": "d792a34ad5b3ac33",
    "images": [
-    "miniatures/toph-v03.webp"
+    "miniatures/toph-v03.webp?v=d792a34a"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/toph-v03.png"
@@ -1336,7 +1336,7 @@
    ],
    "empreinte": "36e38c9c675132df",
    "images": [
-    "miniatures/voyager-v04.webp"
+    "miniatures/voyager-v04.webp?v=36e38c9c"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/voyager-v04.png"
@@ -1354,7 +1354,7 @@
    ],
    "empreinte": "f1b53f9349776041",
    "images": [
-    "miniatures/caverne-v02.webp"
+    "miniatures/caverne-v02.webp?v=f1b53f93"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/caverne-v02.png"
@@ -1372,7 +1372,7 @@
    ],
    "empreinte": "a377afb808b843bc",
    "images": [
-    "miniatures/valakut-v02.webp"
+    "miniatures/valakut-v02.webp?v=a377afb8"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/valakut-v02.png"
@@ -1390,7 +1390,7 @@
    ],
    "empreinte": "5d4536b80dfa3fa1",
    "images": [
-    "miniatures/catacombes-v01.webp"
+    "miniatures/catacombes-v01.webp?v=5d4536b8"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/catacombes-v01.png"
@@ -1408,7 +1408,7 @@
    ],
    "empreinte": "c0a095c64419eeb3",
    "images": [
-    "miniatures/kraken-v01.webp"
+    "miniatures/kraken-v01.webp?v=c0a095c6"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/kraken-v01.png"
@@ -1426,7 +1426,7 @@
    ],
    "empreinte": "83584c93ff5646e9",
    "images": [
-    "miniatures/atlas-v01.webp"
+    "miniatures/atlas-v01.webp?v=83584c93"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/atlas-v01.png"
@@ -1444,7 +1444,7 @@
    ],
    "empreinte": "067bd4a87775a15e",
    "images": [
-    "miniatures/will-riker-v05.webp"
+    "miniatures/will-riker-v05.webp?v=067bd4a8"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/will-riker-v05.png"
@@ -1462,7 +1462,7 @@
    ],
    "empreinte": "1eb099d1bc99d7cb",
    "images": [
-    "miniatures/lande-v01.webp"
+    "miniatures/lande-v01.webp?v=1eb099d1"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/lande-v01.png"
@@ -1480,7 +1480,7 @@
    ],
    "empreinte": "d4798953cac9161b",
    "images": [
-    "miniatures/contreforts-v01.webp"
+    "miniatures/contreforts-v01.webp?v=d4798953"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/contreforts-v01.png"
@@ -1498,7 +1498,7 @@
    ],
    "empreinte": "0dd8bb459cb4fa1e",
    "images": [
-    "miniatures/yavimaya-v01.webp"
+    "miniatures/yavimaya-v01.webp?v=0dd8bb45"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/yavimaya-v01.png"
@@ -1516,7 +1516,7 @@
    ],
    "empreinte": "0e9c110b3628f348",
    "images": [
-    "miniatures/zanarkand-v01.webp"
+    "miniatures/zanarkand-v01.webp?v=0e9c110b"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/zanarkand-v01.png"
@@ -1534,7 +1534,7 @@
    ],
    "empreinte": "13b376197b39ef11",
    "images": [
-    "miniatures/orbe-v01.webp"
+    "miniatures/orbe-v01.webp?v=13b37619"
    ],
    "grandes": [
     "../cartes/01-toph-coquefoyer/apercus/orbe-v01.png"
@@ -1552,7 +1552,7 @@
    ],
    "empreinte": "68d56e4e6431e128",
    "images": [
-    "miniatures/foret-jaipur-v01.webp"
+    "miniatures/foret-jaipur-v01.webp?v=68d56e4e"
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png"
@@ -1570,7 +1570,7 @@
    ],
    "empreinte": "31a234cefb93d063",
    "images": [
-    "miniatures/ile-jaipur-v01.webp"
+    "miniatures/ile-jaipur-v01.webp?v=31a234ce"
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png"
@@ -1588,7 +1588,7 @@
    ],
    "empreinte": "97570bef13bffcc4",
    "images": [
-    "miniatures/montagne-jaipur-v01.webp"
+    "miniatures/montagne-jaipur-v01.webp?v=97570bef"
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png"
@@ -1606,7 +1606,7 @@
    ],
    "empreinte": "893467d3fd0dd42b",
    "images": [
-    "miniatures/rashmi-jaipur-v02.webp"
+    "miniatures/rashmi-jaipur-v02.webp?v=893467d3"
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png"
@@ -1624,7 +1624,7 @@
    ],
    "empreinte": "09ba0d83426d7e2f",
    "images": [
-    "miniatures/saheeli-jaipur-v02.webp"
+    "miniatures/saheeli-jaipur-v02.webp?v=09ba0d83"
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png"
@@ -1642,7 +1642,7 @@
    ],
    "empreinte": "ff69aa3fe99d0d76",
    "images": [
-    "miniatures/foret-03-v01.webp"
+    "miniatures/foret-03-v01.webp?v=ff69aa3f"
    ],
    "grandes": [
     "../cartes/03-black-panther-everforger/apercus/foret-03-v01.png"
@@ -1660,7 +1660,7 @@
    ],
    "empreinte": "6c68842b28ba0302",
    "images": [
-    "miniatures/plaine-03-v01.webp"
+    "miniatures/plaine-03-v01.webp?v=6c68842b"
    ],
    "grandes": [
     "../cartes/03-black-panther-everforger/apercus/plaine-03-v01.png"
@@ -1678,7 +1678,7 @@
    ],
    "empreinte": "edcd842e0a941c7a",
    "images": [
-    "miniatures/tchalla-v05.webp"
+    "miniatures/tchalla-v05.webp?v=edcd842e"
    ],
    "grandes": [
     "../cartes/03-black-panther-everforger/apercus/tchalla-v05.png"
@@ -1696,7 +1696,7 @@
    ],
    "empreinte": "5a47a25a52080265",
    "images": [
-    "miniatures/everforger-v03.webp"
+    "miniatures/everforger-v03.webp?v=5a47a25a"
    ],
    "grandes": [
     "../cartes/03-black-panther-everforger/apercus/everforger-v03.png"
@@ -1714,7 +1714,7 @@
    ],
    "empreinte": "784273a216672504",
    "images": [
-    "miniatures/kambal-cire-v03.webp"
+    "miniatures/kambal-cire-v03.webp?v=784273a2"
    ],
    "grandes": [
     "../cartes/04-kambal-teysa/apercus/kambal-cire-v03.png"
@@ -1732,7 +1732,7 @@
    ],
    "empreinte": "00a56bd0fb30f71c",
    "images": [
-    "miniatures/duodrone-v01.webp"
+    "miniatures/duodrone-v01.webp?v=00a56bd0"
    ],
    "grandes": [
     "../cartes/04-kambal-teysa/apercus/duodrone-v01.png"
@@ -1750,7 +1750,7 @@
    ],
    "empreinte": "b076a4b015f47fc6",
    "images": [
-    "miniatures/plaine-04-v03.webp"
+    "miniatures/plaine-04-v03.webp?v=b076a4b0"
    ],
    "grandes": [
     "../cartes/04-kambal-teysa/apercus/plaine-04-v03.png"
@@ -1768,7 +1768,7 @@
    ],
    "empreinte": "60c92b0ff6ce3761",
    "images": [
-    "miniatures/marais-04-v03.webp"
+    "miniatures/marais-04-v03.webp?v=60c92b0f"
    ],
    "grandes": [
     "../cartes/04-kambal-teysa/apercus/marais-04-v03.png"
@@ -1786,7 +1786,7 @@
    ],
    "empreinte": "07ec379aabd2aa8d",
    "images": [
-    "miniatures/teysa-cire-v03.webp"
+    "miniatures/teysa-cire-v03.webp?v=07ec379a"
    ],
    "grandes": [
     "../cartes/04-kambal-teysa/apercus/teysa-cire-v03.png"
@@ -1804,7 +1804,7 @@
    ],
    "empreinte": "825ad1d442a710c0",
    "images": [
-    "miniatures/eriette-v03.webp"
+    "miniatures/eriette-v03.webp?v=825ad1d4"
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/eriette-v03.png"
@@ -1822,7 +1822,7 @@
    ],
    "empreinte": "d625209a6709b4e1",
    "images": [
-    "miniatures/killian-v03.webp"
+    "miniatures/killian-v03.webp?v=d625209a"
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/killian-v03.png"
@@ -1840,7 +1840,7 @@
    ],
    "empreinte": "874cf83292f601dd",
    "images": [
-    "miniatures/plaine-05-v01.webp"
+    "miniatures/plaine-05-v01.webp?v=874cf832"
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/plaine-05-v01.png"
@@ -1858,7 +1858,7 @@
    ],
    "empreinte": "9145a50dae9fd392",
    "images": [
-    "miniatures/scriv-v02.webp"
+    "miniatures/scriv-v02.webp?v=9145a50d"
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/scriv-v02.png"
@@ -1876,7 +1876,7 @@
    ],
    "empreinte": "9b1ba07c2a34b55e",
    "images": [
-    "miniatures/marais-05-v01.webp"
+    "miniatures/marais-05-v01.webp?v=9b1ba07c"
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/marais-05-v01.png"
@@ -1894,7 +1894,7 @@
    ],
    "empreinte": "7a8932ff4c9a9ced",
    "images": [
-    "miniatures/montagne-06-v01.webp"
+    "miniatures/montagne-06-v01.webp?v=7a8932ff"
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png"
@@ -1912,7 +1912,7 @@
    ],
    "empreinte": "dcc0e6d5c3243e6c",
    "images": [
-    "miniatures/prosper-v07.webp"
+    "miniatures/prosper-v07.webp?v=dcc0e6d5"
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/prosper-v07.png"
@@ -1930,7 +1930,7 @@
    ],
    "empreinte": "7499d2300ba839f1",
    "images": [
-    "miniatures/smaug-v07.webp"
+    "miniatures/smaug-v07.webp?v=7499d230"
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/smaug-v07.png"
@@ -1948,7 +1948,7 @@
    ],
    "empreinte": "9844a5580a6ebc65",
    "images": [
-    "miniatures/marais-06-v01.webp"
+    "miniatures/marais-06-v01.webp?v=9844a558"
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/marais-06-v01.png"
@@ -1966,7 +1966,7 @@
    ],
    "empreinte": "ba98278eafee96a4",
    "images": [
-    "miniatures/azula-v06.webp"
+    "miniatures/azula-v06.webp?v=ba98278e"
    ],
    "grandes": [
     "../cartes/07-azula-tasha/apercus/azula-v06.png"
@@ -1984,7 +1984,7 @@
    ],
    "empreinte": "18a6bc46ad2643ff",
    "images": [
-    "miniatures/ile-07-v03.webp"
+    "miniatures/ile-07-v03.webp?v=18a6bc46"
    ],
    "grandes": [
     "../cartes/07-azula-tasha/apercus/ile-07-v03.png"
@@ -2002,7 +2002,7 @@
    ],
    "empreinte": "8d2d4147849123c0",
    "images": [
-    "miniatures/marais-07-v03.webp"
+    "miniatures/marais-07-v03.webp?v=8d2d4147"
    ],
    "grandes": [
     "../cartes/07-azula-tasha/apercus/marais-07-v03.png"
@@ -2020,7 +2020,7 @@
    ],
    "empreinte": "42dd72a14080cc47",
    "images": [
-    "miniatures/tasha-v06.webp"
+    "miniatures/tasha-v06.webp?v=42dd72a1"
    ],
    "grandes": [
     "../cartes/07-azula-tasha/apercus/tasha-v06.png"
@@ -2038,7 +2038,7 @@
    ],
    "empreinte": "9871a9f0255fac40",
    "images": [
-    "miniatures/montagne-08-fresque-v04.webp"
+    "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0"
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png"
@@ -2056,7 +2056,7 @@
    ],
    "empreinte": "520937f014345c59",
    "images": [
-    "miniatures/plaine-08-fresque-v04.webp"
+    "miniatures/plaine-08-fresque-v04.webp?v=520937f0"
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v04.png"
@@ -2074,7 +2074,7 @@
    ],
    "empreinte": "72ca454b09f69d9c",
    "images": [
-    "miniatures/kayla-fresque-v01.webp"
+    "miniatures/kayla-fresque-v01.webp?v=72ca454b"
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png"
@@ -2092,7 +2092,7 @@
    ],
    "empreinte": "dc993e05e5e849c1",
    "images": [
-    "miniatures/quintorius-fresque-v04.webp"
+    "miniatures/quintorius-fresque-v04.webp?v=dc993e05"
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png"
@@ -2110,7 +2110,7 @@
    ],
    "empreinte": "716d5d5011fe880e",
    "images": [
-    "miniatures/abrise-v05.webp"
+    "miniatures/abrise-v05.webp?v=716d5d50"
    ],
    "grandes": [
     "../cartes/09-abrise-breena/apercus/abrise-v05.png"
@@ -2128,7 +2128,7 @@
    ],
    "empreinte": "7653b270b7b91c2c",
    "images": [
-    "miniatures/breena-v05.webp"
+    "miniatures/breena-v05.webp?v=7653b270"
    ],
    "grandes": [
     "../cartes/09-abrise-breena/apercus/breena-v05.png"
@@ -2146,7 +2146,7 @@
    ],
    "empreinte": "23c01d0526082825",
    "images": [
-    "miniatures/ile-10-v04.webp"
+    "miniatures/ile-10-v04.webp?v=23c01d05"
    ],
    "grandes": [
     "../cartes/10-whtz-yorion/apercus/ile-10-v04.png"
@@ -2164,7 +2164,7 @@
    ],
    "empreinte": "665236a438db996f",
    "images": [
-    "miniatures/plaine-10-v04.webp"
+    "miniatures/plaine-10-v04.webp?v=665236a4"
    ],
    "grandes": [
     "../cartes/10-whtz-yorion/apercus/plaine-10-v04.png"
@@ -2182,7 +2182,7 @@
    ],
    "empreinte": "59f3d3e935d5abaf",
    "images": [
-    "miniatures/whtz-v16.webp"
+    "miniatures/whtz-v16.webp?v=59f3d3e9"
    ],
    "grandes": [
     "../cartes/10-whtz-yorion/apercus/whtz-v16.png"
@@ -2200,7 +2200,7 @@
    ],
    "empreinte": "e26ea7c3f83ee49e",
    "images": [
-    "miniatures/yorion-v16.webp"
+    "miniatures/yorion-v16.webp?v=e26ea7c3"
    ],
    "grandes": [
     "../cartes/10-whtz-yorion/apercus/yorion-v16.png"
@@ -2218,7 +2218,7 @@
    ],
    "empreinte": "b633cdeb1633a339",
    "images": [
-    "miniatures/foret-11-v04.webp"
+    "miniatures/foret-11-v04.webp?v=b633cdeb"
    ],
    "grandes": [
     "../cartes/11-zimone-tolabow/apercus/foret-11-v04.png"
@@ -2236,7 +2236,7 @@
    ],
    "empreinte": "eb719f833e6f6af6",
    "images": [
-    "miniatures/ile-11-v01.webp"
+    "miniatures/ile-11-v01.webp?v=eb719f83"
    ],
    "grandes": [
     "../cartes/11-zimone-tolabow/apercus/ile-11-v01.png"
@@ -2254,7 +2254,7 @@
    ],
    "empreinte": "21d194c42ac00e85",
    "images": [
-    "miniatures/tolabow-v05.webp"
+    "miniatures/tolabow-v05.webp?v=21d194c4"
    ],
    "grandes": [
     "../cartes/11-zimone-tolabow/apercus/tolabow-v05.png"
@@ -2272,7 +2272,7 @@
    ],
    "empreinte": "546cbaed333442d7",
    "images": [
-    "miniatures/zimone-v05.webp"
+    "miniatures/zimone-v05.webp?v=546cbaed"
    ],
    "grandes": [
     "../cartes/11-zimone-tolabow/apercus/zimone-v05.png"
@@ -2290,7 +2290,7 @@
    ],
    "empreinte": "5ec2ea057740c235",
    "images": [
-    "miniatures/nils-v02.webp"
+    "miniatures/nils-v02.webp?v=5ec2ea05"
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/nils-v02.png"
@@ -2308,7 +2308,7 @@
    ],
    "empreinte": "06d30ee75defdab2",
    "images": [
-    "miniatures/plaine-12-v01.webp"
+    "miniatures/plaine-12-v01.webp?v=06d30ee7"
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/plaine-12-v01.png"
@@ -2326,7 +2326,7 @@
    ],
    "empreinte": "f2c2f2c917679bb0",
    "images": [
-    "miniatures/worzel-v03.webp"
+    "miniatures/worzel-v03.webp?v=f2c2f2c9"
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/worzel-v03.png"
@@ -2344,7 +2344,7 @@
    ],
    "empreinte": "738f0de3ac9af408",
    "images": [
-    "miniatures/grouilleur-v02.webp"
+    "miniatures/grouilleur-v02.webp?v=738f0de3"
    ],
    "grandes": [
     "../cartes/13-olinda-skitter/apercus/grouilleur-v02.png"
@@ -2362,7 +2362,7 @@
    ],
    "empreinte": "ac6a407e111714d2",
    "images": [
-    "miniatures/olinda-v03.webp"
+    "miniatures/olinda-v03.webp?v=ac6a407e"
    ],
    "grandes": [
     "../cartes/13-olinda-skitter/apercus/olinda-v03.png"
@@ -2382,9 +2382,9 @@
    ],
    "empreinte": "ac14010e2f367718",
    "images": [
-    "miniatures/marais-13-a-v01.webp",
-    "miniatures/marais-13-b-v01.webp",
-    "miniatures/marais-13-c-v01.webp"
+    "miniatures/marais-13-a-v01.webp?v=c01bd748",
+    "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
+    "miniatures/marais-13-c-v01.webp?v=055f4bae"
    ],
    "grandes": [
     "../cartes/13-olinda-skitter/apercus/marais-13-a-v01.png",
