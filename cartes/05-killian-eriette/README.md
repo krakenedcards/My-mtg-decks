@@ -35,3 +35,7 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 ## Scriv, l’obligateur v01
 
 [Illustration](illustrations/scriv-v01.png) · [SVG](cartes/scriv-v01.svg) · [Aperçu](apercus/scriv-v01.png) · [Texte français SOC 9](https://scryfall.com/card/soc/9/fr). Scriv, the Obligator est déjà dans la v0.2. Ailes de contrats, queue en traits d’encre et roses sous la lune.
+
+## Scriv v02
+
+[Illustration](illustrations/scriv-v02.png) · [SVG](cartes/scriv-v02.svg) · [Aperçu](apercus/scriv-v02.png). Suppression du sceau et de son cordon. Cadre et texte inchangés.
