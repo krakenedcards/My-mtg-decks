@@ -49,7 +49,7 @@ jobs:
       - name: Enregistrer les fichiers générés
         id: commit
         run: |
-          git add visualiseur/donnees.json visualiseur/miniatures visualiseur/simulations.json
+          git add visualiseur/donnees.json visualiseur/duels.json visualiseur/miniatures visualiseur/simulations.json
           if git diff --cached --quiet; then
             echo "Rien à mettre à jour." >> "$GITHUB_STEP_SUMMARY"
             echo "change=false" >> "$GITHUB_OUTPUT"

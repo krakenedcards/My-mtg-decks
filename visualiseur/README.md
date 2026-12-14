@@ -41,6 +41,12 @@ python3 visualiseur/simulations.py
 
 Le script lit `simulation/profils.json`, `resultats.md`, les deux CSV et les résumés JSON de `simulation/forge/*/logs/`, puis écrit `visualiseur/simulations.json`. L'objet `resume` de ce fichier donne, par configuration (`01a`, `01b`…), les chiffres du modèle et les victoires Forge en duel et à quatre, pour les autres pages. L'action GitHub le relance à chaque envoi qui touche `simulation/`.
 
+## Duels de proxies
+
+`duels.html` (https://krakenedcards.github.io/My-mtg-decks/visualiseur/duels.html) classe les proxies par duels. Le bouton « Nouveau duel aléatoire » tire deux proxies (tous les decks ou un seul) ; on clique sur le préféré (ou ← / →, ↓ pour égalité, Espace pour passer). Les proxies sont rangés en tier list S à D selon un modèle de Bradley-Terry calculé sur tous les duels : S = 10 % du haut, A = 20 %, B = 40 %, C = 20 %, D = 10 % du bas, parmi ceux qui ont au moins un duel. Le tirage favorise les proxies qui ont peu de duels et les adversaires de niveau proche.
+
+`generer.py` écrit `duels.json` : un élément par image de proxy (recto et verso éventuel), avec une empreinte SHA-1 des PNG. Chaque duel enregistre les empreintes des deux proxies. Quand un proxy est régénéré (nouvelle version dans `proxies.json` ou PNG retouché), son empreinte change et la page efface ses duels : il repart de zéro. Les duels restent dans le navigateur (localStorage) ; « Exporter mes duels » et « Importer des duels » permettent de passer d'un appareil à l'autre.
+
 ## Export impression
 
 Dans l'onglet Cartes d'un deck qui a des proxies, le bouton « Export impression » produit un ZIP prêt pour les imprimeurs de cartes personnalisées :
