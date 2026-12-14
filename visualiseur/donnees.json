@@ -15803,6 +15803,24 @@
    "compagnon": null,
    "actif": "v0.5",
    "proxies": {
+    "Ajani Goldmane": [
+     "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3"
+    ],
+    "Ajani Steadfast": [
+     "miniatures/ajani-steadfast-v01.webp?v=75dd432f"
+    ],
+    "Ajani, Caller of the Pride": [
+     "miniatures/ajani-caller-v01.webp?v=f75e43bf"
+    ],
+    "Ajani, Strength of the Pride": [
+     "miniatures/ajani-strength-v01.webp?v=fe1e7fe1"
+    ],
+    "Ajani Resolute": [
+     "miniatures/ajani-resolute-v01.webp?v=6dae9ed3"
+    ],
+    "Ajani, Outland Chaperone": [
+     "miniatures/ajani-chaperone-v01.webp?v=36e36071"
+    ],
     "Worzel, the Protector": [
      "miniatures/worzel-v03.webp?v=f2c2f2c9"
     ],
@@ -15814,6 +15832,42 @@
     ]
    },
    "impression": {
+    "Ajani Goldmane": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-goldmane-v01.svg"
+     }
+    ],
+    "Ajani Steadfast": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-steadfast-v01.svg"
+     }
+    ],
+    "Ajani, Caller of the Pride": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v01.svg"
+     }
+    ],
+    "Ajani, Strength of the Pride": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v01.svg"
+     }
+    ],
+    "Ajani Resolute": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-resolute-v01.svg"
+     }
+    ],
+    "Ajani, Outland Chaperone": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v01.svg"
+     }
+    ],
     "Worzel, the Protector": [
      {
       "png": "../cartes/12-worzel-nils/apercus/worzel-v03.png",

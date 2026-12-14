@@ -43,3 +43,14 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 ## Plaine webtoon v01
 
 [Illustration](essais/champs-webtoon-v01.png) · [SVG](essais/plaine-webtoon-v01.svg) · [Carte](essais/plaine-webtoon-v01.png). Le chaton de Worzel traverse les champs au pied de l’académie. Étude hors visualiseur.
+
+## Les six Ajani — webtoon v01
+
+Illustrations [I](illustrations/ajani-i-v01.png) et [II](illustrations/ajani-ii-v01.png). Les six cartes sont communes aux deux commandants en v0.5. Textes français imprimés, coûts et loyautés contrôlés avec Scryfall.
+
+- [Ajani Crinièredor](apercus/ajani-goldmane-v01.png) · [SVG](cartes/ajani-goldmane-v01.svg) · [FR](https://scryfall.com/card/m11/1/fr)
+- [Ajani l’inébranlable](apercus/ajani-steadfast-v01.png) · [SVG](cartes/ajani-steadfast-v01.svg) · [FR](https://scryfall.com/card/cmm/813/fr)
+- [Ajani, meneur de la bande](apercus/ajani-caller-v01.png) · [SVG](cartes/ajani-caller-v01.svg) · [FR](https://scryfall.com/card/fdn/134/fr)
+- [Ajani, force de la bande](apercus/ajani-strength-v01.png) · [SVG](cartes/ajani-strength-v01.svg) · [FR](https://scryfall.com/card/m20/2/fr)
+- [Ajani résolu](apercus/ajani-resolute-v01.png) · [SVG](cartes/ajani-resolute-v01.svg) · [FR](https://scryfall.com/card/fra/195/fr)
+- [Ajani, chaperon de l’horizon](apercus/ajani-chaperone-v01.png) · [SVG](cartes/ajani-chaperone-v01.svg) · [FR](https://scryfall.com/card/ecl/4/fr)

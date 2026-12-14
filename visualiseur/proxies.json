@@ -177,6 +177,12 @@
   "12-worzel-nils": {
     "dossier": "cartes/12-worzel-nils/apercus",
     "cartes": {
+      "Ajani Goldmane": "ajani-goldmane-v01",
+      "Ajani Steadfast": "ajani-steadfast-v01",
+      "Ajani, Caller of the Pride": "ajani-caller-v01",
+      "Ajani, Strength of the Pride": "ajani-strength-v01",
+      "Ajani Resolute": "ajani-resolute-v01",
+      "Ajani, Outland Chaperone": "ajani-chaperone-v01",
       "Worzel, the Protector": "worzel-v03",
       "Nils, Discipline Enforcer": "nils-v02",
       "Plains": "plaine-12-v01"
