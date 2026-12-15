@@ -97,3 +97,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 ### Talent du pourvoyeur · v02
 
 [Aperçu](apercus/talent-pourvoyeur-v02.png) · [SVG](cartes/talent-pourvoyeur-v02.svg) · [Illustration](illustrations/boulanger-v01.jpg). Cadre de classe en retrait, plat et queue du chaton au premier plan.
+
+### Bennie Bracks · v03
+
+[Aperçu](apercus/bennie-bracks-v03.png) · [SVG](cartes/bennie-bracks-v03.svg). La v03 reprend le haut de la v02 et utilise [la nouvelle source](illustrations/bennie-table-v03.jpg) pour les avant-bras et la table.
