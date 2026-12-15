@@ -304,6 +304,82 @@ function correspond(carte, r) {
   return true;
 }
 
+// Capacités de loyauté : « +1: … », « −2: … », « 0: … » (Scryfall) ou « [+1]: … » (Forge).
+function capacitesLoyaute(carte) {
+  if (carte.jeton) return [];
+  const res = [];
+  for (const ligne of texteDe(carte).split('\n')) {
+    const m = ligne.match(/^\[?([+−\-]?)(\d+|X)\]?:\s*(.+)$/);
+    if (!m) continue;
+    const n = m[2] === 'X' ? null : +m[2];
+    res.push({ cout: m[1] === '+' ? n : m[1] ? (n === null ? null : -n) : 0, signe: m[1] === '+' ? '+' : m[1] ? '−' : '', brut: m[2], texte: m[3] });
+  }
+  return res;
+}
+const NOMBRES = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
+// Jetons qu'un texte crée, parmi ceux de la carte source : [{ id, n }]
+function jetonsDuTexte(carte, texte) {
+  const m = texte.match(/[Cc]reate (a|an|one|two|three|four|five|six|seven|eight|nine|ten|\d+|X) ([^.]*?)tokens?/);
+  if (!m) return [];
+  const n = NOMBRES[m[1]] ?? (parseInt(m[1], 10) || 1);
+  const js = jetonsDuDeck().filter(j => j.sources.some(s => cle(s) === cle(carte.nom)));
+  if (!js.length) return [];
+  const desc = m[2].toLowerCase();
+  const score = j => { const d = defJeton(j.id); let s = 0; for (const mot of (d.nom + ' ' + (d.type || '')).toLowerCase().split(/\s+/)) if (mot.length > 2 && desc.includes(mot)) s += 2; if (d.pt && desc.includes(d.pt)) s += 3; return s; };
+  const best = js.map(j => [j, score(j)]).sort((a, b) => b[1] - a[1])[0];
+  if (js.length > 1 && best[1] === 0) return [];
+  return [{ id: best[0].id, n }];
+}
+function activerLoyaute(uid, i, x = 0) {
+  const c = partie.cartes[uid];
+  const cap = capacitesLoyaute(c)[i];
+  if (!cap) return;
+  memoriser();
+  const delta = cap.cout === null ? (cap.signe === '−' ? -x : x) : cap.cout;
+  c.m = c.m || {};
+  c.m.loy = (c.m.loy || 0) + delta;
+  c.pwTour = partie.tour;
+  const nom = court(c.nom);
+  journal(`${nom} ${cap.signe}${cap.brut} (loyauté ${c.m.loy}) : ${cap.texte}`);
+  const js = jetonsDuTexte(c, cap.texte);
+  for (const j of js) creerJeton(j.id, j.n);
+  if (/[Yy]ou gain (\d+) life/.test(cap.texte)) partie.vie += +cap.texte.match(/[Yy]ou gain (\d+) life/)[1];
+  if (/[Dd]raw a card/.test(cap.texte) && !/[Dd]raw a card for each|then discard/.test(cap.texte)) piocher(1);
+  if (/[Dd]raw two cards/.test(cap.texte)) piocher(2);
+  if (/put a \+1\/\+1 counter on each creature you control/i.test(cap.texte)) for (const u of partie.zones.champ) { const x2 = partie.cartes[u]; if (estCreature(x2)) { x2.m = x2.m || {}; x2.m.p1 = (x2.m.p1 || 0) + 1; } }
+  const fait = js.length || /gain \d+ life|[Dd]raw (a card|two cards)|\+1\/\+1 counter on each creature you control/.test(cap.texte);
+  const regard = cap.texte.match(/[Ll]ook at the top (\w+) cards/);
+  const r = analyseRecherche(cap.texte);
+  if (!fait && !regard) toast(`${nom} ${cap.signe}${cap.brut} : ${cap.texte}`, [], 9000);
+  if (r) toast(`${nom} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, nom)]]);
+  if (c.m.loy <= 0) deplacer(uid, 'cim');
+  fin();
+  // « Regardez les N cartes du dessus… le reste au-dessous » : la feuille s'ouvre directement.
+  if (regard) {
+    const k = NOMBRES[regard[1]] || parseInt(regard[1], 10) || 1;
+    feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.texte);
+  }
+}
+function proliferer() {
+  memoriser();
+  let n = 0;
+  for (const u of partie.zones.champ) {
+    const c = partie.cartes[u];
+    for (const k of ['p1', 'loy', 'autre']) if (c.m?.[k] > 0) { c.m[k]++; n++; }
+  }
+  journal(`Prolifération : ${n} marqueur${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''}.`);
+  fin();
+}
+function loyauteChacun(uid) {
+  memoriser();
+  const src = partie.cartes[uid];
+  src.engage = true;
+  const pws = partie.zones.champ.map(u => partie.cartes[u]).filter(c => est(c, 'Planeswalker'));
+  for (const c of pws) { c.m = c.m || {}; c.m.loy = (c.m.loy || 0) + 1; }
+  journal(`${src.jeton ? defJeton(src.jeton).nom_fr : court(src.nom)} : +1 loyauté sur ${pws.length} planeswalker${pws.length > 1 ? 's' : ''}.`);
+  fin();
+}
+
 // ---------- État de la partie ----------
 let compteurUid = 0;
 function nouvelleCarte(nom, extra = {}) {
@@ -641,6 +717,7 @@ function carteHtml(c, face, extra = '') {
   if (c.m?.autre) b.push(`<span class="badge">●${c.m.autre}</span>`);
   if (partie && zoneDe(c.uid) === 'champ' && estCreature(c)) b.push(`<span class="badge pt">${force(c)}/${endurance(c)}</span>`);
   if (partie && zoneDe(c.uid) === 'champ' && c.malade && estCreature(c) && !aLeMot(c, 'Haste')) b.push('<span class="badge zz">zZ</span>');
+  if (partie && zoneDe(c.uid) === 'champ' && est(c, 'Planeswalker') && c.pwTour !== partie.tour && capacitesLoyaute(c).length) extra += ' vu';
   if (c.estCmd && partie && zoneDe(c.uid) === 'cmd' && partie.lancesCmd) b.push(`<span class="badge taxe">+${2 * partie.lancesCmd}</span>`);
   let contenu;
   if (src) contenu = `<img alt="${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}" src="${esc(src)}" loading="lazy" decoding="async">`;
@@ -806,7 +883,15 @@ function feuilleCarte(uid) {
     if (faces.length > 1 && ['modal_dfc', 'adventure', 'split'].includes(i.layout)) a.push(['jouer1', `${/Land/.test(faces[1].type) ? 'Jouer' : 'Lancer'} ${esc(faces[1].nom)} ${esc(faces[1].cout || '')}`]);
     a.push(['gratuit', 'Jouer sans payer'], ['cim', 'Défausser'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque'], ['champEngage', 'Mettre sur le champ engagé']);
   } else if (z === 'champ') {
-    a.push(['engager', c.engage ? 'Dégager' : 'Engager', 'principal']);
+    const caps = capacitesLoyaute(c);
+    if (est(c, 'Planeswalker') && caps.length) {
+      const deja = c.pwTour === partie.tour;
+      caps.forEach((cap, k) => a.push([`loyaute:${k}`, `<b>${cap.signe}${cap.brut}</b> · ${esc(cap.texte.length > 60 ? cap.texte.slice(0, 58) + '…' : cap.texte)}`, (k === 0 && !deja ? 'principal' : '') + (cap.cout !== null && (c.m?.loy || 0) + cap.cout < 0 ? '" disabled data-x="' : '')]));
+      if (deja) a.unshift(['info', 'Déjà activé ce tour (tu peux quand même)']);
+    }
+    if (/(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c)) a.push(['loyauteChacun', 'Engager : +1 loyauté à chaque planeswalker', caps.length ? '' : 'principal']);
+    if (/[Pp]roliferate/.test(texteDe(c))) a.push(['proliferer', 'Proliférer']);
+    a.push(['engager', c.engage ? 'Dégager' : 'Engager', a.length ? '' : 'principal']);
     const r = analyseRecherche(texteDe(c));
     if (r && r.terrain) a.push(['recherche', estTerrain(c) && /Sacrifice/.test(texteDe(c)) ? 'Sacrifier : chercher un terrain' : 'Chercher (capacité)']);
     if (estCreature(c) && force(c) > 0) a.push(['frapper', `Infliger ${force(c)} au poisson`]);
@@ -826,10 +911,11 @@ function feuilleCarte(uid) {
     if (z !== 'cim') a.push(['cim', 'Au cimetière']);
     if (z !== 'exil') a.push(['exil', 'Exiler']);
   }
+  const nTete = Math.max(1, a.filter(([k]) => k.startsWith('loyaute:') || k === 'info').length);
   ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2>
       <p class="sous">${esc(f.type || defJeton(c.jeton || '').type_fr || '')}</p>
-      <div class="colonne">${a.slice(0, 1).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div></div></div>
-    <div class="boutons">${a.slice(1).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div>
+      <div class="colonne">${a.slice(0, nTete).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div></div></div>
+    <div class="boutons">${a.slice(nTete).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div>
     <details><summary class="discret">Texte Oracle</summary><p class="oracle">${esc(faces.length > 1 && !c.jeton ? faces.map(x => x.nom + '\n' + x.texte).join('\n\n') : texteDe(c))}</p></details>`, act => actionCarte(uid, act));
 }
 function actionCarte(uid, act) {
@@ -838,6 +924,21 @@ function actionCarte(uid, act) {
   if (act === 'jouer') return jouer(uid);
   if (act === 'jouer1') return jouer(uid, { face: 1 });
   if (act === 'gratuit') return jouer(uid, { gratuit: true });
+  if (act === 'info') return;
+  if (act.startsWith('loyaute:')) {
+    const k = +act.slice(8), cap = capacitesLoyaute(c)[k];
+    if (cap.cout === null) {
+      let x = cap.signe === '−' ? Math.max(0, c.m?.loy || 0) : 1;
+      return ouvrir(`<h2>${esc(court(c.nom))} ${cap.signe}X</h2><p class="sous">${esc(cap.texte)}</p><div class="compteur"><button data-a="-">−</button><b id="valx">${x}</b><button data-a="+">+</button></div><div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`, b => {
+        if (b === '-') x = Math.max(0, x - 1); if (b === '+') x++;
+        if (b === 'ok') { fermer(); return activerLoyaute(uid, k, x); }
+        $('#valx').textContent = x;
+      });
+    }
+    return activerLoyaute(uid, k);
+  }
+  if (act === 'loyauteChacun') return loyauteChacun(uid);
+  if (act === 'proliferer') return proliferer();
   memoriser();
   const m = c.m || (c.m = {});
   switch (act) {
@@ -974,12 +1075,13 @@ function feuilleBibliotheque(titre = 'Chercher dans la bibliothèque', filtre = 
 }
 
 // Regard / Surveillance / Meule
-function feuilleDessus(n, mode) {
+function feuilleDessus(n, mode, defaut = 'bib', titre = null, consigne = null) {
   const dessus = partie.zones.bib.slice(0, n);
-  const dest = Object.fromEntries(dessus.map(u => [u, 'bib']));
+  const dest = Object.fromEntries(dessus.map(u => [u, defaut]));
+  if (defaut === 'bibDessous') melanger(dessus);
   const options = mode === 'surveil' ? [['bib', 'Dessus'], ['cim', 'Cimetière']] : mode === 'regard' ? [['bib', 'Dessus'], ['bibDessous', 'Dessous']] : [['bib', 'Dessus'], ['bibDessous', 'Dessous'], ['main', 'Main'], ['cim', 'Cimetière'], ['exil', 'Exil']];
   const titres = { regard: `Regard ${n}`, surveil: `Surveillance ${n}`, voir: `Regarder les ${n} du dessus` };
-  const corps = () => `<h2>${titres[mode]}</h2><p class="sous">Touche une carte pour changer sa destination. Ordre conservé de gauche à droite.</p>
+  const corps = () => `<h2>${esc(titre || titres[mode])}</h2>${consigne ? `<p class="oracle">${esc(consigne)}</p>` : ''}<p class="sous">Touche une carte pour changer sa destination (${options.map(o => o[1].toLowerCase()).join(', ')}). Ordre conservé de gauche à droite.</p>
     <div class="grille-cartes">${dessus.map(u => `<div class="choix-carte" data-a="t:${u}">${carteHtml(partie.cartes[u])}<span class="etiquette">${options.find(o => o[0] === dest[u])[1]}</span></div>`).join('')}</div>
     <div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`;
   ouvrir(corps(), a => {
@@ -992,7 +1094,7 @@ function feuilleDessus(n, mode) {
     for (const u of dessus) if (dest[u] === 'bibDessous') partie.zones.bib.push(u);
     for (const u of dessus) if (!['bib', 'bibDessous'].includes(dest[u])) partie.zones[dest[u]].push(u);
     const r = {}; for (const u of dessus) r[dest[u]] = (r[dest[u]] || 0) + 1;
-    journal(`${titres[mode]} : ${Object.entries(r).map(([k, v]) => `${v} ${options.find(o => o[0] === k)[1].toLowerCase()}`).join(', ')}.`);
+    journal(`${titre || titres[mode]} : ${Object.entries(r).map(([k, v]) => `${v} ${options.find(o => o[0] === k)[1].toLowerCase()}`).join(', ')}.`);
     fin();
   });
 }
@@ -1177,7 +1279,7 @@ function toast(texte, actions = [], duree = 5000) {
   const zone = $('#toasts');
   for (const t of zone.children) if (t.firstChild.textContent === texte) t.remove();
   zone.append(el);
-  while (zone.children.length > 3) zone.firstChild.remove();
+  while (zone.children.length > 2) zone.firstChild.remove();
   setTimeout(() => el.remove(), actions.length ? Math.max(duree, 9000) : duree);
 }
 
