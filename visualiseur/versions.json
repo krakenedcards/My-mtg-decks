@@ -241,23 +241,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|jardinier",
-     "souche": "jardinier",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "jardinier-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "3ac490f4a04f800d",
-       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|dokai",
      "souche": "dokai",
      "cartes": [
@@ -271,6 +254,23 @@
        "empreinte": "b9b19420b2ca54c5",
        "image": "miniatures/dokai-v01.webp?v=b9b19420",
        "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|jardinier",
+     "souche": "jardinier",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "jardinier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ac490f4a04f800d",
+       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
       }
      ]
     },
@@ -738,23 +738,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|vallee",
-     "souche": "vallee",
-     "cartes": [
-      "Kazandu Mammoth // Kazandu Valley"
-     ],
-     "versions": [
-      {
-       "fichier": "vallee-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "86999b1f3ffb3602",
-       "image": "miniatures/vallee-v01.webp?v=86999b1f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|mammouth",
      "souche": "mammouth",
      "cartes": [
@@ -768,6 +751,23 @@
        "empreinte": "441c74a205dcfb6a",
        "image": "miniatures/mammouth-v01.webp?v=441c74a2",
        "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vallee",
+     "souche": "vallee",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "vallee-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "86999b1f3ffb3602",
+       "image": "miniatures/vallee-v01.webp?v=86999b1f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png"
       }
      ]
     },
@@ -3733,6 +3733,23 @@
      ]
     },
     {
+     "cle": "12-worzel-nils|memorial-gideon",
+     "souche": "memorial-gideon",
+     "cartes": [
+      "Gideon's Memorial"
+     ],
+     "versions": [
+      {
+       "fichier": "memorial-gideon-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8c0b648fc832dc97",
+       "image": "miniatures/memorial-gideon-v01.webp?v=8c0b648f",
+       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
+      }
+     ]
+    },
+    {
      "cle": "12-worzel-nils|pw-gideon-allie",
      "souche": "pw-gideon-allie",
      "cartes": [
@@ -3746,21 +3763,6 @@
        "empreinte": "95cc35e49f1e5890",
        "image": "miniatures/pw-gideon-allie-v01.webp?v=95cc35e4",
        "grande": "../cartes/12-worzel-nils/apercus/pw-gideon-allie-v01.png"
-      }
-     ]
-    },
-    {
-     "cle": "12-worzel-nils|memorial-gideon",
-     "souche": "memorial-gideon",
-     "cartes": [],
-     "versions": [
-      {
-       "fichier": "memorial-gideon-v01",
-       "v": 1,
-       "actuelle": false,
-       "empreinte": "8c0b648fc832dc97",
-       "image": "miniatures/memorial-gideon-v01.webp?v=8c0b648f",
-       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
       }
      ]
     },

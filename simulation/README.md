@@ -53,3 +53,7 @@ Mischievous Mystic, Fatestitcher et Aphetto Alchemist reviennent à la place de 
 ### Cabbage Merchant et Peregrin · v0.1 · 13 décembre 2026
 
 Nouveau projet 14, mono-vert Nourriture. Profils : vitesse 3,5 (13 sources d'accélération, Nourritures transformées en mana), régularité 4 (une seule couleur), moteur 3,5 pour le Marchand (dépend des sorts non-créatures adverses) et 4 pour Peregrin (pioche en sacrifiant trois Nourritures), interaction 2,5 (gestion verte limitée, brouillards), résilience 3 (commandant 2/2 fragile), finition 3,5 (pompes de masse et créatures en largeur). Dépendance forte aux artefacts (Nourritures) et aux jetons. Bonus multijoueur 0,25 pour le Marchand (trois adversaires alimentent sa production), 0,1 pour Peregrin. Estimation heuristique : 12,9 % à quatre pour les deux (duel 32,0 et 35,4), dernières places du modèle. Le passage à 27 configurations change toutes les cases ; les classements relatifs des 25 autres sont inchangés à une ou deux places près. Série Forge dédiée : [nourriture](forge/nourriture/resultats.md).
+
+### Worzel et Nils · v0.6 · 15 décembre 2026
+
+Gideon's Memorial, Tomik, Orzhov Lawmage et Way of the Healer (Reality Fracture) remplacent Wayfarer's Bauble, Onakke Oathkeeper et Idol of Oblivion. Accélération réservée aux planeswalkers, limite d'un attaquant par planeswalker et jetons supplémentaires : gains possibles en vitesse et résilience non chiffrés avant essais, notes inchangées. La série Forge antérieure ne mesure pas cette révision.

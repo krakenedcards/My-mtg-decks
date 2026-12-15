@@ -1,6 +1,6 @@
 # Jetons à illustrer — 12-worzel-nils
 
-Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.5](../../decks/12-worzel-nils/v0.5.md). Ne pas modifier à la main : relancer le script après un changement de liste.
+Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.6](../../decks/12-worzel-nils/v0.6.md). Ne pas modifier à la main : relancer le script après un changement de liste.
 
 Un jeton est associé au deck dès qu’au moins une carte de la liste peut le créer. Suivre la direction artistique du [README de ce dossier](README.md), comme pour les cartes du deck.
 
@@ -11,10 +11,10 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 | Ange | 3/3 | blanc | Vol | 1 | à faire |
 | Ange | 4/4 | blanc | Vol · Vigilance | 1 | à faire |
 | Avatar | */* | blanc | La force et l'endurance de cette créature sont chacune ég… | 1 | à faire |
+| Cadet | 2/2 | incolore | — | 1 | à faire |
 | Chat | 2/2 | blanc | — | 1 | à faire |
 | Chat | 1/1 | blanc | {T} : Mettez un marqueur de loyauté sur chaque planeswalk… | 1 | à faire |
 | Chevalier et Allié | 2/2 | blanc | — | 1 | à faire |
-| Eldrazi | 10/10 | incolore | — | 1 | à faire |
 | Esprit | 1/1 | blanc | Vol | 1 | à faire |
 | Frère de bande d'Ajani | 2/2 | blanc | À chaque fois que vous gagnez des points de vie, mettez u… | 2 | à faire |
 | Humain | 1/1 | blanc | — | 2 | à faire |
@@ -61,6 +61,13 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Créé par : Ajani Crinièredor (Ajani Goldmane)
   - Ajani Crinièredor : « -6 : Mettez en jeu un jeton de créature blanche Avatar avec « La force et l'endurance de cette créature sont chacune égale à votre total de points de vie. »
 
+## Cadet — 2/2
+
+- Clé : `Jeton/cadet`
+- Ligne de type : Créature-jeton : sorcier et soldat (anglais : Token Creature Wizard Soldier)
+- Couleur : incolore
+- Créé par : Way of the Healer
+
 ## Chat — 2/2
 
 - Clé : `Jeton/w_2_2_cat`
@@ -85,14 +92,6 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc
 - Créé par : Gideon, allié de Zendikar (Gideon, Ally of Zendikar)
   - Gideon, allié de Zendikar : « 0 : Mettez sur le champ de bataille un jeton de créature 2/2 blanche Chevalier et Allié. »
-
-## Eldrazi — 10/10
-
-- Clé : `Jeton/c_10_10_eldrazi`
-- Ligne de type : Créature-jeton : eldrazi (anglais : Token Creature Eldrazi)
-- Couleur : incolore
-- Créé par : Idole de l'oubli (Idol of Oblivion)
-  - Idole de l'oubli : « {8}, {T}, sacrifiez l'Idole de l'oubli : Créez un jeton de créature 10/10 incolore Eldrazi. »
 
 ## Esprit — 1/1
 

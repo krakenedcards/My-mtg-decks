@@ -48,8 +48,8 @@
       "blob": "3e87505ed9063533eacd9a4391cbeb5567bb6771"
     },
     {
-      "path": "decks/12-worzel-nils/v0.5.md",
-      "blob": "852741475c97f59a3c7bd3c73a9432ad114fd757"
+      "path": "decks/12-worzel-nils/v0.6.md",
+      "blob": "9d7207363cf760fdcf6271e50b20ab3f5c122523"
     },
     {
       "path": "decks/13-olinda-skitter/v0.2.md",
@@ -700,7 +700,7 @@
         1
       ],
       "multiplayer": 0.05,
-      "note": "18 planeswalkers, prolifération, défense et jetons."
+      "note": "18 planeswalkers, prolifération, défense et jetons. v0.6 : Gideon's Memorial, Tomik et Way of the Healer (accélération des planeswalkers, protection, jetons) ; notes inchangées."
     },
     {
       "project": 12,
@@ -728,7 +728,7 @@
         1
       ],
       "multiplayer": 0.15,
-      "note": "Taxation et politique, moins de synergie directe avec la loyauté."
+      "note": "Taxation et politique, moins de synergie directe avec la loyauté. v0.6 : Tomik limite à un attaquant par planeswalker ; notes inchangées."
     },
     {
       "project": 13,

@@ -2549,6 +2549,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Gideon's Memorial",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Gideon's Memorial"
+   ],
+   "fichiers": [
+    "memorial-gideon-v01"
+   ],
+   "empreinte": "8c0b648fc832dc97",
+   "images": [
+    "miniatures/memorial-gideon-v01.webp?v=8c0b648f"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Gideon, Ally of Zendikar",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
