@@ -393,8 +393,10 @@ function activerLoyaute(uid, i, x = 0) {
   if (/[Yy]ou gain (\d+) life/.test(cap.texte)) gagnerVie(+cap.texte.match(/[Yy]ou gain (\d+) life/)[1], nom);
   if (/[Dd]raw a card/.test(cap.texte) && !/[Dd]raw a card for each|then discard/.test(cap.texte)) piocher(1);
   if (/[Dd]raw two cards/.test(cap.texte)) piocher(2);
+  const emb = cap.texte.match(/emblem with "([^"]*)"/);
+  if (emb) creerEmbleme(nom, emb[1], (cap.aff.match(/emblème avec [«"]\s*([^»"]*?)\s*[»"]/) || [])[1]);
   if (/put a \+1\/\+1 counter on each creature you control/i.test(cap.texte)) for (const u of partie.zones.champ) { const x2 = partie.cartes[u]; if (estCreature(x2)) { x2.m = x2.m || {}; x2.m.p1 = (x2.m.p1 || 0) + 1; } }
-  const fait = js.length || /gain \d+ life|[Dd]raw (a card|two cards)|\+1\/\+1 counter on each creature you control/.test(cap.texte);
+  const fait = js.length || emb || /gain \d+ life|[Dd]raw (a card|two cards)|\+1\/\+1 counter on each creature you control/.test(cap.texte);
   const regard = cap.texte.match(/[Ll]ook at the top (\w+) cards/);
   const r = analyseRecherche(cap.texte);
   if (!fait && !regard) toast(`${nom} ${cap.signe}${cap.brut} : ${cap.aff}`, [], 9000);
@@ -406,6 +408,35 @@ function activerLoyaute(uid, i, x = 0) {
     const k = NOMBRES[regard[1]] || parseInt(regard[1], 10) || 1;
     feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.aff);
   }
+}
+// ---------- Emblèmes ----------
+// Créés par les capacités de loyauté (« You get an emblem with "…" »). Affichés sous le mana ;
+// « Creatures you control get +N/+N » s'applique à la force et à l'endurance, « Whenever you cast
+// a spell, this emblem deals N damage » (Chandra) touche le poisson, les « At the beginning of… »
+// sont rappelés à chaque tour. Le reste est affiché pour mémoire.
+function emblemes() { return partie.emblemes || (partie.emblemes = []); }
+function creerEmbleme(source, texte, aff) {
+  emblemes().push({ source, texte, aff: aff || texte });
+  journal(`Emblème obtenu (${source}) : ${aff || texte}`);
+  toast(`Emblème obtenu (${source}) : ${aff || texte}`, [], 7000);
+}
+function bonusEmblemes(c) {
+  if (!estCreature(c)) return [0, 0];
+  let f = 0, e = 0;
+  for (const x of emblemes()) {
+    const m = x.texte.match(/Creatures you control get \+(\d+)\/\+(\d+)/);
+    if (m) { f += +m[1]; e += +m[2]; }
+  }
+  return [f, e];
+}
+function feuilleEmbleme(i) {
+  const e = emblemes()[i];
+  if (!e) return;
+  ouvrir(`<h2>Emblème : ${esc(e.source)}</h2><p>${esc(e.aff)}</p>
+    <div class="boutons"><button data-a="retirer">Retirer l'emblème</button><button class="principal" data-a="ok">Fermer</button></div>`, a => {
+    if (a === 'retirer') { memoriser(); emblemes().splice(i, 1); journal(`Emblème retiré (${e.source}).`); fermer(); return fin(); }
+    if (a === 'ok') fermer();
+  });
 }
 // Gain de points de vie et ses déclencheurs (« Whenever you gain life, … ») : Ajani résolu,
 // Frère de bande d'Ajani, Voie du mentor, Lyra archange de l'aube… Une fois par gain.
@@ -618,6 +649,10 @@ function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
     journal(`${court(c.nom)} lancé${x !== null ? ` (X = ${x})` : ''}${taxe ? ` avec ${taxe} de taxe` : ''} : ${noms.length ? 'engagé ' + noms.join(', ') : 'gratuit'}${r.sac.length ? ` (${r.sac.length} sacrifié${r.sac.length > 1 ? 's' : ''})` : ''}${r.vie ? `, ${r.vie} PV payés` : ''}.`);
   } else journal(`${court(c.nom)} lancé sans payer.`);
   if (de === 'cmd') { partie.lancesCmd++; if (partie.stats.cmdTour === null) partie.stats.cmdTour = partie.tour; }
+  for (const e of emblemes()) {
+    const d = e.texte.match(/Whenever you cast a spell, this emblem deals (\d+) damage/);
+    if (d) { partie.adv -= +d[1]; journal(`Emblème (${e.source}) : ${d[1]} dégâts au poisson.`); toast(`Emblème (${e.source}) : ${d[1]} dégâts au poisson.`); }
+  }
   c.face = face;
   // Déclencheurs « Whenever you cast »
   const surLancement = partie.zones.champ.map(u => partie.cartes[u]).filter(p => /Whenever you cast|Whenever a player casts|Whenever you (cast|copy)/.test(texteDe(p)));
@@ -669,6 +704,7 @@ function tourSuivant() {
   if (partie.tour > 1 || reglages.piocheT1) piocher(1, true);
   journal(`— Tour ${partie.tour} — dégagement${partie.tour > 1 || reglages.piocheT1 ? ', pioche' : ''}.`);
   if (entretien.length) rappel('Début de tour', entretien);
+  for (const e of emblemes()) if (/At the beginning of/.test(e.texte)) toast(`Emblème (${e.source}) : ${e.aff}`, [], 9000);
   partie.stats.manaTour[partie.tour] = resumeMana().total;
   fin();
 }
@@ -678,13 +714,13 @@ function force(c) {
   let f = 0;
   if (c.jeton) f = parseInt((defJeton(c.jeton).pt || '0').split('/')[0], 10) || 0;
   else f = parseInt(faceDe(c).f, 10) || 0;
-  return f + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.mod || 0);
+  return f + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.mod || 0) + bonusEmblemes(c)[0];
 }
 function endurance(c) {
   let e = 0;
   if (c.jeton) e = parseInt((defJeton(c.jeton).pt || '0/0').split('/')[1], 10) || 0;
   else e = parseInt(faceDe(c).e, 10) || 0;
-  return e + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.modE || 0);
+  return e + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.modE || 0) + bonusEmblemes(c)[1];
 }
 function attaquants() {
   return partie.zones.champ.map(u => partie.cartes[u]).filter(c => estCreature(c) && !c.engage && peutAgir(c) && !aLeMot(c, 'Defender') && !/can't attack/.test(texteDe(c)));
@@ -865,6 +901,7 @@ function rendre() {
       </div>
       <div class="mana"><span>Mana dispo</span><b>${m.total}</b>${m.couleurs.map(c => `<span class="pip ${c}">${c}</span>`).join('')}
         <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
+      ${emblemes().length ? `<div class="emblemes">${emblemes().map((e, i) => `<button class="embleme" data-a="emb:${i}"><b>✦</b> <i>${esc(e.source)}</i> <span>${esc(e.aff)}</span></button>`).join('')}</div>` : ''}
       ${rang('Créatures', creatures)}${rang('Autres permanents', autres)}${rang('Terrains', terrains)}
       ${champ.length ? '' : '<p class="discret" style="text-align:center;margin-top:24px">Touche une carte de ta main pour la jouer.<br>Le mana est payé automatiquement.</p>'}
     </div>
@@ -1382,6 +1419,7 @@ document.addEventListener('click', e => {
   if (a === 'menu') return feuilleMenu();
   if (a === 'annuler') return annuler();
   if (a === 'vies') return feuilleVies();
+  if (a.startsWith('emb:')) return feuilleEmbleme(+a.slice(4));
   if (a === 'bib' || a === 'biblio') return feuilleBiblio();
   if (a === 'cim' || a === 'exil') return feuilleZone(a);
   if (a === 'jetons') return feuilleJetons();
