@@ -440,6 +440,18 @@
    "texte_fr": "",
    "creature": true
   },
+  "cadet": {
+   "id": "cadet",
+   "nom": "Cadet",
+   "nom_fr": "Cadet",
+   "type": "Creature Wizard Soldier",
+   "type_fr": "Créature-jeton : sorcier et soldat",
+   "couleurs": [],
+   "pt": "2/2",
+   "texte": "",
+   "texte_fr": "",
+   "creature": true
+  },
   "contract": {
    "id": "contract",
    "nom": "Contract",
@@ -2949,20 +2961,6 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
-      "sources": [
-       "Triplicate Titan"
-      ],
-      "extraits": {
-       "Triplicate Titan": [
-        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
-       ]
-      },
-      "sources_fr": {
-       "Triplicate Titan": "Titan triplet"
-      }
-     },
-     {
       "id": "c_3_3_a_golem_flying",
       "sources": [
        "Triplicate Titan"
@@ -2978,6 +2976,20 @@
      },
      {
       "id": "c_3_3_a_golem_vigilance",
+      "sources": [
+       "Triplicate Titan"
+      ],
+      "extraits": {
+       "Triplicate Titan": [
+        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
+       ]
+      },
+      "sources_fr": {
+       "Triplicate Titan": "Titan triplet"
+      }
+     },
+     {
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3126,20 +3138,6 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
-      "sources": [
-       "Triplicate Titan"
-      ],
-      "extraits": {
-       "Triplicate Titan": [
-        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
-       ]
-      },
-      "sources_fr": {
-       "Triplicate Titan": "Titan triplet"
-      }
-     },
-     {
       "id": "c_3_3_a_golem_flying",
       "sources": [
        "Triplicate Titan"
@@ -3155,6 +3153,20 @@
      },
      {
       "id": "c_3_3_a_golem_vigilance",
+      "sources": [
+       "Triplicate Titan"
+      ],
+      "extraits": {
+       "Triplicate Titan": [
+        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
+       ]
+      },
+      "sources_fr": {
+       "Triplicate Titan": "Titan triplet"
+      }
+     },
+     {
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -7298,7 +7310,7 @@
    },
    "v0.5": {
     "chemin": "decks/12-worzel-nils/v0.5.md",
-    "actif": true,
+    "actif": false,
     "copies": [
      "Caretaker's Talent",
      "Worzel, the Protector"
@@ -7395,6 +7407,321 @@
       },
       "sources_fr": {
        "Idol of Oblivion": "Idole de l'oubli"
+      }
+     },
+     {
+      "id": "w_1_1_spirit_flying",
+      "sources": [
+       "Staff of the Storyteller"
+      ],
+      "extraits": {
+       "Staff of the Storyteller": [
+        "Quand le Bâton du conteur arrive sur le champ de bataille, créez un jeton de créature 1/1 blanche Esprit avec le vol."
+       ]
+      },
+      "sources_fr": {
+       "Staff of the Storyteller": "Bâton du conteur"
+      }
+     },
+     {
+      "id": "ajanis_pridemate",
+      "sources": [
+       "Ajani Resolute",
+       "Ajani, Strength of the Pride"
+      ],
+      "extraits": {
+       "Ajani, Strength of the Pride": [
+        "-2 : Créez un jeton de créature 2/2 blanche Chat et Soldat appelé Frère de bande d'Ajani avec « À chaque fois que vous gagnez des points de vie, mettez un marqueur +1/+1 sur le Frère de bande d'Ajani."
+       ]
+      },
+      "sources_fr": {
+       "Ajani, Strength of the Pride": "Ajani, force de la bande"
+      }
+     },
+     {
+      "id": "w_1_1_human",
+      "sources": [
+       "Castle Ardenvale",
+       "Stroke of Midnight"
+      ],
+      "extraits": {
+       "Castle Ardenvale": [
+        "{2}{W}{W}, {T} : Créez un jeton de créature 1/1 blanche Humain."
+       ],
+       "Stroke of Midnight": [
+        "Son contrôleur crée un jeton de créature 1/1 blanche humain."
+       ]
+      },
+      "sources_fr": {
+       "Castle Ardenvale": "Château Ardenval",
+       "Stroke of Midnight": "Coup de minuit"
+      }
+     },
+     {
+      "id": "w_1_1_kor_ally",
+      "sources": [
+       "Oath of Gideon"
+      ],
+      "extraits": {
+       "Oath of Gideon": [
+        "Quand le Serment de Gideon arrive sur le champ de bataille, mettez sur le champ de bataille deux jetons de créature 1/1 blanche Kor et Allié."
+       ]
+      },
+      "sources_fr": {
+       "Oath of Gideon": "Serment de Gideon"
+      }
+     },
+     {
+      "id": "w_0_4_wall_defender_flying",
+      "sources": [
+       "Teyo, Geometric Tactician"
+      ],
+      "extraits": {
+       "Teyo, Geometric Tactician": [
+        "Quand Teyo, tacticien géométrique arrive sur le champ de bataille, créez un jeton de créature 0/4 blanche Mur avec le défenseur et le vol."
+       ]
+      },
+      "sources_fr": {
+       "Teyo, Geometric Tactician": "Teyo, tacticien géométrique"
+      }
+     },
+     {
+      "id": "u_1_1_fish",
+      "sources": [
+       "Fountainport"
+      ],
+      "extraits": {
+       "Fountainport": [
+        "{3}, {T}, payez 1 point de vie : Créez un jeton de créature 1/1 bleue Poisson."
+       ]
+      },
+      "sources_fr": {
+       "Fountainport": "Port-Fontaine"
+      }
+     },
+     {
+      "id": "w_2_2_samurai_double_strike",
+      "sources": [
+       "The Eternal Wanderer"
+      ],
+      "extraits": {
+       "The Eternal Wanderer": [
+        "0: Créez un jeton de créature 2/2 blanche Samouraï avec la double initiative."
+       ]
+      },
+      "sources_fr": {
+       "The Eternal Wanderer": "L'éternelle Vagabonde"
+      }
+     },
+     {
+      "id": "w_2_2_samurai_vigilance",
+      "sources": [
+       "The Wandering Emperor"
+      ],
+      "extraits": {
+       "The Wandering Emperor": [
+        "-1 : Créez un jeton de créature 2/2 blanche Samouraï avec la vigilance."
+       ]
+      },
+      "sources_fr": {
+       "The Wandering Emperor": "L'Impératrice Vagabonde"
+      }
+     },
+     {
+      "id": "gw_1_1_kithkin",
+      "sources": [
+       "Ajani, Outland Chaperone"
+      ],
+      "extraits": {
+       "Ajani, Outland Chaperone": [
+        "+1: Créez un jeton de créature 1/1 verte et blanche Sangami."
+       ]
+      },
+      "sources_fr": {
+       "Ajani, Outland Chaperone": "Ajani, chaperon de l'horizon"
+      }
+     },
+     {
+      "id": "w_1_1_soldier_lifelink",
+      "sources": [
+       "Archangel Elspeth"
+      ],
+      "extraits": {
+       "Archangel Elspeth": [
+        "+1: Créez un jeton de créature 1/1 blanche Soldat avec le lien de vie."
+       ]
+      },
+      "sources_fr": {
+       "Archangel Elspeth": "Elspeth l'archange"
+      }
+     },
+     {
+      "id": "w_1_1_soldier",
+      "sources": [
+       "Basri Ket",
+       "Elspeth, Knight-Errant",
+       "Elspeth, Storm Slayer",
+       "Elspeth, Sun's Champion"
+      ],
+      "extraits": {
+       "Basri Ket": [
+        "-2 : À chaque fois qu'au moins une créature non-jeton attaque ce tour-ci, créez autant de jetons de créature 1/1 blanche Soldat, engagés et attaquants.",
+        "-6 : Vous gagnez un emblème avec « Au début du combat pendant votre tour, créez un jeton de créature 1/1 blanche Soldat, puis mettez un marqueur +1/+1 sur chaque créature que vous contrôlez."
+       ],
+       "Elspeth, Knight-Errant": [
+        "+1 : Mettez en jeu un jeton de créature 1/1 blanche Soldat."
+       ],
+       "Elspeth, Storm Slayer": [
+        "+1: Créez un jeton de créature 1/1 blanche Soldat."
+       ],
+       "Elspeth, Sun's Champion": [
+        "+1 : Mettez sur le champ de bataille trois jetons de créature 1/1 blanche Soldat."
+       ]
+      },
+      "sources_fr": {
+       "Basri Ket": "Basri Ket",
+       "Elspeth, Knight-Errant": "Elspeth, chevalière errante",
+       "Elspeth, Storm Slayer": "Elspeth, tueuse de tempêtes",
+       "Elspeth, Sun's Champion": "Elspeth, championne du Soleil"
+      }
+     },
+     {
+      "id": "g_3_3_elephant",
+      "sources": [
+       "Generous Gift"
+      ],
+      "extraits": {
+       "Generous Gift": [
+        "Son contrôleur crée un jeton de créature 3/3 verte Éléphant."
+       ]
+      },
+      "sources_fr": {
+       "Generous Gift": "Cadeau généreux"
+      }
+     },
+     {
+      "id": "c_a_map_sac_explore",
+      "sources": [
+       "Get Lost"
+      ],
+      "extraits": {
+       "Get Lost": [
+        "Son contrôleur crée deux jetons Carte."
+       ]
+      },
+      "sources_fr": {
+       "Get Lost": "Sortie explosive"
+      }
+     },
+     {
+      "id": "c_a_treasure_sac",
+      "sources": [
+       "Fountainport"
+      ],
+      "extraits": {
+       "Fountainport": [
+        "{4}, {T} : Créez un jeton Trésor."
+       ]
+      },
+      "sources_fr": {
+       "Fountainport": "Port-Fontaine"
+      }
+     }
+    ]
+   },
+   "v0.6": {
+    "chemin": "decks/12-worzel-nils/v0.6.md",
+    "actif": true,
+    "copies": [
+     "Caretaker's Talent",
+     "Worzel, the Protector"
+    ],
+    "inconnus": [],
+    "jetons": [
+     {
+      "id": "w_3_3_angel_flying",
+      "sources": [
+       "Elspeth Resplendent"
+      ],
+      "extraits": {
+       "Elspeth Resplendent": [
+        "-7 : Créez cinq jetons de créature 3/3 blanche Ange avec le vol."
+       ]
+      },
+      "sources_fr": {
+       "Elspeth Resplendent": "Elspeth resplendissante"
+      }
+     },
+     {
+      "id": "w_4_4_angel_flying_vigilance",
+      "sources": [
+       "Serra the Benevolent"
+      ],
+      "extraits": {
+       "Serra the Benevolent": [
+        "-3 : Créez un jeton de créature 4/4 blanche Ange avec le vol et la vigilance."
+       ]
+      },
+      "sources_fr": {
+       "Serra the Benevolent": "Serra la bienveillante"
+      }
+     },
+     {
+      "id": "w_x_x_avatar_life_total",
+      "sources": [
+       "Ajani Goldmane"
+      ],
+      "extraits": {
+       "Ajani Goldmane": [
+        "-6 : Mettez en jeu un jeton de créature blanche Avatar avec « La force et l'endurance de cette créature sont chacune égale à votre total de points de vie."
+       ]
+      },
+      "sources_fr": {
+       "Ajani Goldmane": "Ajani Crinièredor"
+      }
+     },
+     {
+      "id": "cadet",
+      "sources": [
+       "Way of the Healer"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "w_2_2_cat",
+      "sources": [
+       "Ajani, Caller of the Pride"
+      ],
+      "extraits": {
+       "Ajani, Caller of the Pride": [
+        "Mettez un marqueur +1/+1 sur elle.-3 : La créature ciblée acquiert le vol et la double initiative jusqu'à la fin du tour.-8 : Mettez sur le champ de bataille X jetons de créature 2/2 blanche Chat, X étant votre total de points de vie."
+       ]
+      },
+      "sources_fr": {
+       "Ajani, Caller of the Pride": "Ajani, meneur de la bande"
+      }
+     },
+     {
+      "id": "w_1_1_cat_loyalty",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "w_2_2_knight_ally",
+      "sources": [
+       "Gideon, Ally of Zendikar"
+      ],
+      "extraits": {
+       "Gideon, Ally of Zendikar": [
+        "0 : Mettez sur le champ de bataille un jeton de créature 2/2 blanche Chevalier et Allié."
+       ]
+      },
+      "sources_fr": {
+       "Gideon, Ally of Zendikar": "Gideon, allié de Zendikar"
       }
      },
      {

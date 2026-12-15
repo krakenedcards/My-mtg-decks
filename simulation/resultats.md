@@ -23,13 +23,13 @@ Chaque trio de projets adverses est équiprobable ; pour chaque projet, ses conf
 | 10 | Eriette | v0.2 | 3.55 | 23.4 | 46.9 |
 | 14 | Tasha | v0.2 | 3.52 | 22.6 | 47.9 |
 | 08 | Teysa | v0.1 | 3.65 | 22.4 | 46.9 |
-| 22 | Worzel | v0.5 | 3.48 | 21.5 | 47.0 |
+| 22 | Worzel | v0.6 | 3.48 | 21.5 | 47.0 |
 | 09 | Killian | v0.2 | 3.48 | 21.5 | 42.4 |
 | 18 | Breena | v0.2 | 3.55 | 21.2 | 41.1 |
 | 01 | Toph | v0.9 | 3.67 | 20.1 | 46.6 |
 | 15 | Quintorius | v0.2 | 3.55 | 19.5 | 44.8 |
 | 06 | Everforger | v0.3 | 3.68 | 19.1 | 45.5 |
-| 23 | Nils | v0.5 | 3.30 | 18.8 | 40.6 |
+| 23 | Nils | v0.6 | 3.30 | 18.8 | 40.6 |
 | 16 | Kayla | v0.2 | 3.55 | 18.1 | 44.9 |
 | 17 | Abrise | v0.2 | 3.55 | 14.7 | 41.1 |
 | 05 | T’Challa | v0.3 | 3.60 | 13.4 | 40.8 |
@@ -127,8 +127,8 @@ Les deux autres projets sont tirés uniformément parmi les projets restants, le
 - 19 **Whtz + Yorion** : 200 cartes, 74 terrains, dégagement/blink, anges, conditions alternatives; dilution. v0.4 : thème Avatar (maîtrise de l'air et de l'eau), 16 échanges à rôles équivalents ; notes inchangées. v0.5 : 73 terrains, deux pierres de mana en moins, trois dégageurs/pioche en plus. ([liste](../decks/10-whtz-yorion/v0.5.md)).
 - 20 **Zimone** : v0.2 : 99 cartes communes avec Tolabow, 38 terrains, 28 sorts X, protection instantanée renforcée et Pest Infestation ; vitesse -0,5 (Sol Ring et accélérateurs colorés retirés), régularité +0,5, interaction +0,5, résilience +1 ; finition inchangée. ([liste](../decks/11-zimone-tolabow/v0.2.md)).
 - 21 **Tolabow** : v0.2 : noyau unique de 99 cartes, 38 terrains et 28 sorts X, fixation par terrains de base et fetchs, protection et Biomass Mutation ; vitesse -0,5 (sans Sol Ring), régularité +0,5, interaction +0,5, résilience +1, finition +0,5. Toujours dépendant de Rulebreaker pour le vert. ([liste](../decks/11-zimone-tolabow/v0.2.md)).
-- 22 **Worzel** : 18 planeswalkers, prolifération, défense et jetons. ([liste](../decks/12-worzel-nils/v0.5.md)).
-- 23 **Nils** : Taxation et politique, moins de synergie directe avec la loyauté. ([liste](../decks/12-worzel-nils/v0.5.md)).
+- 22 **Worzel** : 18 planeswalkers, prolifération, défense et jetons. v0.6 : Gideon's Memorial, Tomik et Way of the Healer (accélération des planeswalkers, protection, jetons) ; notes inchangées. ([liste](../decks/12-worzel-nils/v0.6.md)).
+- 23 **Nils** : Taxation et politique, moins de synergie directe avec la loyauté. v0.6 : Tomik limite à un attaquant par planeswalker ; notes inchangées. ([liste](../decks/12-worzel-nils/v0.6.md)).
 - 24 **Olinda** : 37 terrains + MDFC, crimes, odeurs et rats; drain multi. ([liste](../decks/13-olinda-skitter/v0.2.md)).
 - 25 **Seigneur Grouilleur** : Rats récurrents, Roaming Throne et deux Rat King; crimes et exils répétables. ([liste](../decks/13-olinda-skitter/v0.2.md)).
 - 26 **Cabbage Merchant** : Nourritures créées par les sorts non-créatures adverses et transformées en mana ; brouillards pour protéger les choux, finition en largeur. Commandant 2/2 fragile. ([liste](../decks/14-cabbage-peregrin/v0.1.md)).

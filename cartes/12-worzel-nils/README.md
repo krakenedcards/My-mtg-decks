@@ -24,7 +24,7 @@ Le cadre mono-blanc associe cartouches nacrés, lettres brun foncé et motifs de
 
 ## Terrains de base v01 — La plaine des gardiens
 
-[Illustration](illustrations/terrains-v01.png) · [Liste v0.5](../../decks/12-worzel-nils/v0.5.md)
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.6](../../decks/12-worzel-nils/v0.6.md)
 
 Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
 
@@ -85,7 +85,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 | Carte | Version de référence | Utilisation |
 |---|---|---|
 | Serment de Gideon | [v01](apercus/serment-gideon-v01.png) | Deck v0.5 |
-| Mémorial de Gideon | [v01](apercus/memorial-gideon-v01.png) | Visuel validé hors liste, à activer lors de son intégration au deck |
+| Mémorial de Gideon | [v01](apercus/memorial-gideon-v01.png) | Deck v0.6 (activé le 15 décembre 2026) |
 | Talent du pourvoyeur | [v03](apercus/talent-pourvoyeur-v03.png) | Deck v0.5 · cartouches symétriques |
 | Bâton du conteur | [v01](apercus/baton-conteur-v01.png) | Deck v0.5 |
 | Bennie Bracks, zoologiste | [v03](apercus/bennie-bracks-v03.png) | Deck v0.5 · chaton ailé et table en bois |
@@ -95,7 +95,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 [Diptyque de Gideon](illustrations/gideon-duo-v01.jpg) · [Triptyque des compagnons](illustrations/compagnons-v01.jpg)
 
 - [Serment de Gideon](apercus/serment-gideon-v01.png) · [SVG](cartes/serment-gideon-v01.svg) · [FR](https://scryfall.com/card/cmm/830/fr)
-- [Mémorial de Gideon](apercus/memorial-gideon-v01.png) · [SVG](cartes/memorial-gideon-v01.svg) · [FR](https://scryfall.com/card/fra/198/fr) · hors liste v0.5
+- [Mémorial de Gideon](apercus/memorial-gideon-v01.png) · [SVG](cartes/memorial-gideon-v01.svg) · [FR](https://scryfall.com/card/fra/198/fr) · deck v0.6
 - [Talent du pourvoyeur](apercus/talent-pourvoyeur-v01.png) · [SVG](cartes/talent-pourvoyeur-v01.svg) · [FR](https://scryfall.com/card/blb/6/fr)
 - [Bâton du conteur](apercus/baton-conteur-v01.png) · [SVG](cartes/baton-conteur-v01.svg) · [FR](https://scryfall.com/card/frc/34/fr)
 - [Bennie Bracks, zoologiste](apercus/bennie-bracks-v01.png) · [SVG](cartes/bennie-bracks-v01.svg) · [FR](https://scryfall.com/card/mkc/57/fr)
