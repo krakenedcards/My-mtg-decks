@@ -2,6 +2,35 @@
 
 [Listes du deck](../../decks/12-worzel-nils/).
 
+## Chaton webtoon — 20 illustrations validées le 15 décembre 2026
+
+Les quatre planches approuvées font référence pour les prochaines éditions. Le chaton a des joues en épis, des oreilles pointues, des yeux dorés très expressifs et des coussinets roses. Adapter la pose et les appuis au décor. Conserver les couleurs des deux chatons du Talent.
+
+Les originaux restent à récupérer. Les liens ci-dessous identifient les anciens gabarits encore affichés, distincts des nouvelles illustrations validées. À réception, conserver les sources, créer les nouvelles versions SVG et PNG, vérifier le cadrage et actualiser le visualiseur. Conserver les cartouches symétriques du Talent et les débordements du plat et de la queue.
+
+| Planche et case en ordre de lecture | Carte | Scène validée | Gabarit existant |
+|---|---|---|---|
+| Terrains 1 | Karn's Bastion | Assis de dos sur le pont, il regarde la forteresse. | [wn-bastion-v01](cartes/wn-bastion-v01.svg) |
+| Terrains 2 | War Room | Il fait basculer un pion de la table d’un coup de patte. | [wn-salle-v01](cartes/wn-salle-v01.svg) |
+| Terrains 3 | Nesting Grounds | Il dort en boule entre les œufs. | [wn-nidification-v01](cartes/wn-nidification-v01.svg) |
+| Terrains 4 | Myriad Landscape | Il se penche au bord du vide, les pattes sur la falaise. | [wn-myriade-v01](cartes/wn-myriade-v01.svg) |
+| Terrains 5 | Eiganjo, Seat of the Empire | Debout sur le pont rouge, il attrape un pétale. | [wn-eiganjo-v01](cartes/wn-eiganjo-v01.svg) |
+| Terrains 6 | Castle Ardenvale | Caché dans les blés, il louche sur le papillon posé sur son nez. | [wn-ardenval-v01](cartes/wn-ardenval-v01.svg) |
+| Terrains 7 | Nykthos, Shrine to Nyx | Sur le dos, il joue avec des étoiles. | [wn-nykthos-v01](cartes/wn-nykthos-v01.svg) |
+| Terrains 8 | Interplanar Beacon | Il s’étire sur la balustrade, queue dressée. | [wn-flambeau-v01](cartes/wn-flambeau-v01.svg) |
+| Terrains 9 | Fountainport | Il boit au bord du quai et fait onduler l’eau. | [wn-port-v01](cartes/wn-port-v01.svg) |
+| Planeswalkers 1 | Worzel, the Protector | Worzel projette le chaton déterminé dans une traînée dorée. | [worzel-v04](cartes/worzel-v04.svg) |
+| Planeswalkers 2 | Ajani, Caller of the Pride | La troupe de chatons ailés accompagne le rugissement d’Ajani. | [ajani-caller-v02](cartes/ajani-caller-v02.svg) |
+| Planeswalkers 3 | Serra the Benevolent | Les chatons ailés entourent Serra, le premier sourit les yeux fermés. | [pw-serra-v01](cartes/pw-serra-v01.svg) |
+| Planeswalkers 4 | Teyo, Geometric Tactician | Les coussinets du chaton se pressent contre le bouclier triangulaire. | [pw-teyo-v01](cartes/pw-teyo-v01.svg) |
+| Plaine et objets 1 | Plains | Il bondit dans les blés devant l’aqueduc. | [plaine-12-v02](cartes/plaine-12-v02.svg) |
+| Plaine et objets 2 | Gideon's Memorial | Le chaton à l’écharpe rouge salue la statue. | [memorial-gideon-v01](cartes/memorial-gideon-v01.svg) |
+| Plaine et objets 3 | Staff of the Storyteller | L’esprit ailé suit les étincelles du bâton sous la lune. | [baton-conteur-v01](cartes/baton-conteur-v01.svg) |
+| Plaine et objets 4 | Bennie Bracks, Zoologist | Le chaton aux ailes de papillon touche le nez de Bennie, accoudé à sa table. | [bennie-bracks-v03](cartes/bennie-bracks-v03.svg) |
+| Compagnons 1 | Ajani, Strength of the Pride | Le jeune compagnon en armure dorée lève le poing. | [ajani-strength-v02](cartes/ajani-strength-v02.svg) |
+| Compagnons 2 | Ajani, Outland Chaperone | Le compagnon en capuche bordeaux montre le château. | [ajani-chaperone-v02](cartes/ajani-chaperone-v02.svg) |
+| Compagnons 3 | Caretaker's Talent | Les deux chatons tigrés, roux et gris, se dressent sur le banc devant le boulanger. | [talent-pourvoyeur-v03](cartes/talent-pourvoyeur-v03.svg) |
+
 ## Direction artistique
 
 Décision de David (13/12/2026) : tous les personnages du deck sont représentés en chats anthropomorphes, façon Ajani. Cela vaut pour les commandants Worzel et Nils, les planeswalkers, les créatures et les personnages des sorts. Garder la posture, les armes, les vêtements et les couleurs distinctifs de chaque personnage d’origine, transposés en félin humanoïde.
