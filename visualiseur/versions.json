@@ -4185,23 +4185,6 @@
      ]
     },
     {
-     "cle": "13-olinda-skitter|marais-13-c",
-     "souche": "marais-13-c",
-     "cartes": [
-      "Swamp"
-     ],
-     "versions": [
-      {
-       "fichier": "marais-13-c-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "055f4bae2dcfc884",
-       "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png"
-      }
-     ]
-    },
-    {
      "cle": "13-olinda-skitter|marais-13-b",
      "souche": "marais-13-b",
      "cartes": [
@@ -4215,6 +4198,23 @@
        "empreinte": "f9f8b7a96c6afc77",
        "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
        "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-c",
+     "souche": "marais-13-c",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-c-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "055f4bae2dcfc884",
+       "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png"
       }
      ]
     },
