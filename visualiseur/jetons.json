@@ -2989,20 +2989,6 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_flying",
-      "sources": [
-       "Triplicate Titan"
-      ],
-      "extraits": {
-       "Triplicate Titan": [
-        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
-       ]
-      },
-      "sources_fr": {
-       "Triplicate Titan": "Titan triplet"
-      }
-     },
-     {
       "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
@@ -3018,6 +3004,20 @@
      },
      {
       "id": "c_3_3_a_golem_vigilance",
+      "sources": [
+       "Triplicate Titan"
+      ],
+      "extraits": {
+       "Triplicate Titan": [
+        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
+       ]
+      },
+      "sources_fr": {
+       "Triplicate Titan": "Titan triplet"
+      }
+     },
+     {
+      "id": "c_3_3_a_golem_flying",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3061,7 +3061,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3071,7 +3071,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3166,20 +3166,6 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_flying",
-      "sources": [
-       "Triplicate Titan"
-      ],
-      "extraits": {
-       "Triplicate Titan": [
-        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
-       ]
-      },
-      "sources_fr": {
-       "Triplicate Titan": "Titan triplet"
-      }
-     },
-     {
       "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
@@ -3195,6 +3181,20 @@
      },
      {
       "id": "c_3_3_a_golem_vigilance",
+      "sources": [
+       "Triplicate Titan"
+      ],
+      "extraits": {
+       "Triplicate Titan": [
+        "Quand le Titan triplet meurt, créez un jeton de créature-artefact 3/3 incolore Golem avec le vol, un jeton de créature-artefact 3/3 incolore Golem avec la vigilance et un jeton de créature-artefact 3/3 incolore Golem avec le piétinement."
+       ]
+      },
+      "sources_fr": {
+       "Triplicate Titan": "Titan triplet"
+      }
+     },
+     {
+      "id": "c_3_3_a_golem_flying",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3238,7 +3238,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3248,7 +3248,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3401,7 +3401,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3411,7 +3411,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],

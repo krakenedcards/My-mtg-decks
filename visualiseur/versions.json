@@ -149,24 +149,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|sanctuaire",
-     "souche": "sanctuaire",
-     "cartes": [
-      "Bala Ged Recovery // Bala Ged Sanctuary"
-     ],
-     "versions": [
-      {
-       "fichier": "sanctuaire-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "1c6d4c2c30bba02e",
-       "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/sanctuaire-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|recuperation",
      "souche": "recuperation",
      "cartes": [
@@ -181,6 +163,24 @@
        "image": "miniatures/recuperation-v01.webp?v=24b62380",
        "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/recuperation-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|sanctuaire",
+     "souche": "sanctuaire",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "sanctuaire-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1c6d4c2c30bba02e",
+       "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/sanctuaire-v01.svg"
       }
      ]
     },
@@ -257,24 +257,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|dokai",
-     "souche": "dokai",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "dokai-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "b9b19420b2ca54c5",
-       "image": "miniatures/dokai-v01.webp?v=b9b19420",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|jardinier",
      "souche": "jardinier",
      "cartes": [
@@ -289,6 +271,24 @@
        "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
        "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|dokai",
+     "souche": "dokai",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "dokai-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b9b19420b2ca54c5",
+       "image": "miniatures/dokai-v01.webp?v=b9b19420",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
       }
      ]
     },
@@ -5219,24 +5219,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
-     "souche": "jeton-wn-w-2-2-samurai-vigilance",
-     "cartes": [
-      "Jeton Samouraï 2/2"
-     ],
-     "versions": [
-      {
-       "fichier": "jeton-wn-w-2-2-samurai-vigilance-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "c72bc1b14dedcd2b",
-       "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
-       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-double-strike",
      "souche": "jeton-wn-w-2-2-samurai-double-strike",
      "cartes": [
@@ -5251,6 +5233,24 @@
        "image": "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3",
        "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
+     "souche": "jeton-wn-w-2-2-samurai-vigilance",
+     "cartes": [
+      "Jeton Samouraï 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-samurai-vigilance-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c72bc1b14dedcd2b",
+       "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
       }
      ]
     },
@@ -5597,24 +5597,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|wn-temple",
-     "souche": "wn-temple",
-     "cartes": [
-      "Ojer Taq, Deepest Foundation"
-     ],
-     "versions": [
-      {
-       "fichier": "wn-temple-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "c90315b9342849a4",
-       "image": "miniatures/wn-temple-v01.webp?v=c90315b9",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-temple-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/wn-temple-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|wn-ojer",
      "souche": "wn-ojer",
      "cartes": [
@@ -5629,6 +5611,24 @@
        "image": "miniatures/wn-ojer-v01.webp?v=738faac6",
        "grande": "../cartes/12-worzel-nils/apercus/wn-ojer-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-ojer-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|wn-temple",
+     "souche": "wn-temple",
+     "cartes": [
+      "Ojer Taq, Deepest Foundation"
+     ],
+     "versions": [
+      {
+       "fichier": "wn-temple-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c90315b9342849a4",
+       "image": "miniatures/wn-temple-v01.webp?v=c90315b9",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-temple-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-temple-v01.svg"
       }
      ]
     },
