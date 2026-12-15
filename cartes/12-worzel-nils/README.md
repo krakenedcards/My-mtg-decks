@@ -80,6 +80,16 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 - [Serra la bienveillante](apercus/pw-serra-v01.png) · [SVG](cartes/pw-serra-v01.svg) · [FR](https://scryfall.com/card/mh1/26/fr)
 - [Teyo, tacticien géométrique](apercus/pw-teyo-v01.png) · [SVG](cartes/pw-teyo-v01.svg) · [FR](https://scryfall.com/card/cmm/725/fr)
 
+## Cinq visuels validés le 15 décembre 2026
+
+| Carte | Version de référence | Utilisation |
+|---|---|---|
+| Serment de Gideon | [v01](apercus/serment-gideon-v01.png) | Deck v0.5 |
+| Mémorial de Gideon | [v01](apercus/memorial-gideon-v01.png) | Visuel validé hors liste, à activer lors de son intégration au deck |
+| Talent du pourvoyeur | [v03](apercus/talent-pourvoyeur-v03.png) | Deck v0.5 · cartouches symétriques |
+| Bâton du conteur | [v01](apercus/baton-conteur-v01.png) | Deck v0.5 |
+| Bennie Bracks, zoologiste | [v03](apercus/bennie-bracks-v03.png) | Deck v0.5 · chaton ailé et table en bois |
+
 ## Gideon et les compagnons · webtoon v01
 
 [Diptyque de Gideon](illustrations/gideon-duo-v01.jpg) · [Triptyque des compagnons](illustrations/compagnons-v01.jpg)

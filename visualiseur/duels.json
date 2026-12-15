@@ -2448,14 +2448,14 @@
     "Caretaker's Talent"
    ],
    "fichiers": [
-    "talent-pourvoyeur-v02"
+    "talent-pourvoyeur-v03"
    ],
-   "empreinte": "c82e2ee15ee03244",
+   "empreinte": "7ced8892214d308d",
    "images": [
-    "miniatures/talent-pourvoyeur-v02.webp?v=c82e2ee1"
+    "miniatures/talent-pourvoyeur-v03.webp?v=7ced8892"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v02.png"
+    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v03.png"
    ]
   },
   {
