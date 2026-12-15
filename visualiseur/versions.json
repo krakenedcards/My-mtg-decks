@@ -3591,10 +3591,18 @@
       {
        "fichier": "bennie-bracks-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "2249ade2496b8f39",
        "image": "miniatures/bennie-bracks-v01.webp?v=2249ade2",
        "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png"
+      },
+      {
+       "fichier": "bennie-bracks-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "e704433f8b9a4ef2",
+       "image": "miniatures/bennie-bracks-v02.webp?v=e704433f",
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v02.png"
       }
      ]
     },

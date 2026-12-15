@@ -5740,7 +5740,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -5752,7 +5752,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -5771,13 +5771,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6172,7 +6172,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6184,7 +6184,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6203,13 +6203,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6636,13 +6636,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -18481,7 +18481,7 @@
      "miniatures/baton-conteur-v01.webp?v=4a14cd2e"
     ],
     "Bennie Bracks, Zoologist": [
-     "miniatures/bennie-bracks-v01.webp?v=2249ade2"
+     "miniatures/bennie-bracks-v02.webp?v=e704433f"
     ]
    },
    "impression": {
@@ -18631,8 +18631,8 @@
     ],
     "Bennie Bracks, Zoologist": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/bennie-bracks-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v02.svg"
      }
     ]
    }
