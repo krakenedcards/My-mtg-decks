@@ -101,3 +101,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 ### Bennie Bracks · v03
 
 [Aperçu](apercus/bennie-bracks-v03.png) · [SVG](cartes/bennie-bracks-v03.svg). La v03 reprend le haut de la v02 et utilise [la nouvelle source](illustrations/bennie-table-v03.jpg) pour les avant-bras et la table.
+
+### Talent du pourvoyeur · v03
+
+[Aperçu](apercus/talent-pourvoyeur-v03.png) · [SVG](cartes/talent-pourvoyeur-v03.svg). Les deux cartouches de niveau dépassent de 1,9 mm de chaque côté du cadre.
