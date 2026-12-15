@@ -175,7 +175,7 @@ Les quatre planches ci-dessous sont des variantes reconstituées après la perte
 Les quatre planches sont découpées case par case dans [illustrations/chaton-r01](illustrations/chaton-r01/). Chaque carte reçoit une nouvelle version, avec le cadre et le texte de la version précédente. Les versions actives dans le visualiseur restent inchangées jusqu’au choix de David (page Versions ou proxies.json).
 
 - Les cases des planeswalkers et des compagnons sont en paysage : la scène occupe le haut de la carte et se prolonge en miroir sous le texte.
-- Mémorial : la scène est agrandie et remontée pour garder le chaton au-dessus du cadre de texte. La tête de la statue sort du cadre.
+- Mémorial v02 : la scène est agrandie et remontée, la tête de la statue sort du cadre. Mémorial v03 : case entière (statue et chaton visibles), texte en colonne à gauche, chaton à droite sur son socle.
 - Talent : le débordement du plat et de la queue (v03) est retiré, car il suivait l’ancienne illustration.
 - Bennie : base v02, sans les avant-bras et la table rapportés de la v03.
 
@@ -195,7 +195,7 @@ Les quatre planches sont découpées case par case dans [illustrations/chaton-r0
 | Serra the Benevolent | [pw-serra-v02](apercus/pw-serra-v02.png) · [SVG](cartes/pw-serra-v02.svg) |
 | Teyo, Geometric Tactician | [pw-teyo-v02](apercus/pw-teyo-v02.png) · [SVG](cartes/pw-teyo-v02.svg) |
 | Plains | [plaine-12-v03](apercus/plaine-12-v03.png) · [SVG](cartes/plaine-12-v03.svg) |
-| Gideon's Memorial | [memorial-gideon-v02](apercus/memorial-gideon-v02.png) · [SVG](cartes/memorial-gideon-v02.svg) |
+| Gideon's Memorial | [memorial-gideon-v02](apercus/memorial-gideon-v02.png) · [SVG](cartes/memorial-gideon-v02.svg) · v03 recommandée : [memorial-gideon-v03](apercus/memorial-gideon-v03.png) · [SVG](cartes/memorial-gideon-v03.svg) |
 | Staff of the Storyteller | [baton-conteur-v02](apercus/baton-conteur-v02.png) · [SVG](cartes/baton-conteur-v02.svg) |
 | Bennie Bracks, Zoologist | [bennie-bracks-v04](apercus/bennie-bracks-v04.png) · [SVG](cartes/bennie-bracks-v04.svg) |
 | Ajani, Strength of the Pride | [ajani-strength-v03](apercus/ajani-strength-v03.png) · [SVG](cartes/ajani-strength-v03.svg) |
