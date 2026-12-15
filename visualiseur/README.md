@@ -74,3 +74,7 @@ Dans l'onglet Cartes d'un deck qui a des proxies, le bouton « Export impression
 - la quantité à commander en tête de chaque nom de fichier, `quantites.csv`, `sans-proxy.txt` et `LISEZMOI.txt`.
 
 Les deux commandants et, pour Toph et Coquefoyer, une seule carte Plaine / Marais sont inclus. Les dos de cartes ne le sont pas. Tout se fait dans le navigateur ; JSZip est chargé depuis cdnjs au premier export.
+
+## Page Versions : choisir le proxy
+
+`versions.html` montre toutes les versions d'aperçu de chaque carte. Le bouton « Choisir comme proxy » modifie `visualiseur/proxies.json` sur `main` par l'API GitHub (un commit par choix), ce qui relance la régénération. Il faut un jeton fine-grained limité à ce dépôt avec la permission « Contents » en lecture et écriture ; la page le demande au premier choix et le garde dans le navigateur (localStorage).
