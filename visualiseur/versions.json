@@ -3160,6 +3160,33 @@
      ],
      "versions": [
       {
+       "fichier": "montagne-08-fresque-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "9ef3e68afa10fa3b",
+       "image": "miniatures/montagne-08-fresque-v01.webp?v=9ef3e68a",
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-fresque-v01.svg"
+      },
+      {
+       "fichier": "montagne-08-fresque-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "0a72fa6806120ead",
+       "image": "miniatures/montagne-08-fresque-v02.webp?v=0a72fa68",
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-fresque-v02.svg"
+      },
+      {
+       "fichier": "montagne-08-fresque-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "a4d1c2bf5896f506",
+       "image": "miniatures/montagne-08-fresque-v03.webp?v=a4d1c2bf",
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v03.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-fresque-v03.svg"
+      },
+      {
        "fichier": "montagne-08-fresque-v04",
        "v": 4,
        "actuelle": true,
@@ -3194,6 +3221,33 @@
      ],
      "versions": [
       {
+       "fichier": "plaine-08-fresque-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "718ea9b004aef409",
+       "image": "miniatures/plaine-08-fresque-v01.webp?v=718ea9b0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-fresque-v01.svg"
+      },
+      {
+       "fichier": "plaine-08-fresque-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "2553e3c059b7de9b",
+       "image": "miniatures/plaine-08-fresque-v02.webp?v=2553e3c0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-fresque-v02.svg"
+      },
+      {
+       "fichier": "plaine-08-fresque-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "e01df80c7afa0357",
+       "image": "miniatures/plaine-08-fresque-v03.webp?v=e01df80c",
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v03.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-fresque-v03.svg"
+      },
+      {
        "fichier": "plaine-08-fresque-v04",
        "v": 4,
        "actuelle": true,
@@ -3219,6 +3273,69 @@
        "image": "miniatures/kayla-fresque-v01.webp?v=72ca454b",
        "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png",
        "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v01.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "ad0a49daedee7523",
+       "image": "miniatures/kayla-fresque-v02.webp?v=ad0a49da",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v02.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "871fcc2b2f3cd5c4",
+       "image": "miniatures/kayla-fresque-v03.webp?v=871fcc2b",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v03.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v03.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "30b288178536bae2",
+       "image": "miniatures/kayla-fresque-v04.webp?v=30b28817",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v04.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v04.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "752dd8f890994d98",
+       "image": "miniatures/kayla-fresque-v05.webp?v=752dd8f8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v05.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v05.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "520b131eed72c141",
+       "image": "miniatures/kayla-fresque-v06.webp?v=520b131e",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v06.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v06.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v07",
+       "v": 7,
+       "actuelle": false,
+       "empreinte": "9d986cec2d390a42",
+       "image": "miniatures/kayla-fresque-v07.webp?v=9d986cec",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v07.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v07.svg"
+      },
+      {
+       "fichier": "kayla-fresque-v08",
+       "v": 8,
+       "actuelle": false,
+       "empreinte": "1c95ec8e480ae683",
+       "image": "miniatures/kayla-fresque-v08.webp?v=1c95ec8e",
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v08.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v08.svg"
       }
      ]
     },
@@ -3264,6 +3381,33 @@
      ],
      "versions": [
       {
+       "fichier": "quintorius-fresque-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "7209610e01627770",
+       "image": "miniatures/quintorius-fresque-v01.webp?v=7209610e",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v01.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "14fe4b95141bd7d5",
+       "image": "miniatures/quintorius-fresque-v02.webp?v=14fe4b95",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v02.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "729c161886ca450f",
+       "image": "miniatures/quintorius-fresque-v03.webp?v=729c1618",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v03.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v03.svg"
+      },
+      {
        "fichier": "quintorius-fresque-v04",
        "v": 4,
        "actuelle": true,
@@ -3271,6 +3415,69 @@
        "image": "miniatures/quintorius-fresque-v04.webp?v=dc993e05",
        "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png",
        "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v04.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "ed575f5188fd0ec8",
+       "image": "miniatures/quintorius-fresque-v05.webp?v=ed575f51",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v05.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v05.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v06",
+       "v": 6,
+       "actuelle": false,
+       "empreinte": "cc2bd680d0427d03",
+       "image": "miniatures/quintorius-fresque-v06.webp?v=cc2bd680",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v06.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v06.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v07",
+       "v": 7,
+       "actuelle": false,
+       "empreinte": "fd8f3a9647311893",
+       "image": "miniatures/quintorius-fresque-v07.webp?v=fd8f3a96",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v07.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v07.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v08",
+       "v": 8,
+       "actuelle": false,
+       "empreinte": "85e38b1bd0787216",
+       "image": "miniatures/quintorius-fresque-v08.webp?v=85e38b1b",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v08.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v08.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v09",
+       "v": 9,
+       "actuelle": false,
+       "empreinte": "f09759dda96b9be4",
+       "image": "miniatures/quintorius-fresque-v09.webp?v=f09759dd",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v09.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v09.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v10",
+       "v": 10,
+       "actuelle": false,
+       "empreinte": "66aecb7d90fc6f71",
+       "image": "miniatures/quintorius-fresque-v10.webp?v=66aecb7d",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v10.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v10.svg"
+      },
+      {
+       "fichier": "quintorius-fresque-v11",
+       "v": 11,
+       "actuelle": false,
+       "empreinte": "d4c3e868865060a5",
+       "image": "miniatures/quintorius-fresque-v11.webp?v=d4c3e868",
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v11.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v11.svg"
       }
      ]
     }
