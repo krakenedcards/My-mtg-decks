@@ -1,0 +1,1243 @@
+// Goldfish : tester un deck seul, sur téléphone, avec ses proxies.
+// Automatisé : mélange, main de départ et mulligan de Londres (premier gratuit en Commander),
+// dégagement / pioche à chaque tour, terrains qui arrivent engagés, fetchlands, paiement du mana,
+// taxe de commandant, retour du commandant en zone de commandement, rappels de déclencheurs
+// (entretien, fin de tour, atterrissage, lancement), jetons du deck, attaques et dégâts au poisson,
+// annulation illimitée, partie sauvegardée et statistiques par deck.
+'use strict';
+
+const API = 'https://api.scryfall.com';
+const CLE_CARTES = 'goldfish-cartes-v1';
+const CLE_PARTIE = 'goldfish-partie-v1';
+const CLE_HISTO = 'goldfish-historique-v1';
+const CLE_REGLAGES = 'goldfish-reglages-v1';
+const DUREE = 30 * 24 * 3600 * 1000;
+const COULEURS = ['W', 'U', 'B', 'R', 'G'];
+const TYPES_BASE = ['Plains', 'Island', 'Swamp', 'Mountain', 'Forest'];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const cle = n => n.toLowerCase().split(' // ')[0].trim();
+const pause = ms => new Promise(r => setTimeout(r, ms));
+const melanger = t => { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
+
+let donnees = null, cache = {};
+let partie = null;           // état de la partie en cours (sérialisable)
+let pile = [];               // états précédents, pour Annuler
+let choix = { projet: null, cmd: 0 };
+let reglages = { piocheT1: true, auto: true, mullGratuit: true };
+
+try { Object.assign(reglages, JSON.parse(localStorage.getItem(CLE_REGLAGES) || '{}')); } catch { /* défaut */ }
+try {
+  const brut = JSON.parse(localStorage.getItem(CLE_CARTES) || '{}');
+  if (brut.t && Date.now() - brut.t < DUREE) cache = brut.cartes || {};
+} catch { /* stockage indisponible */ }
+const sauverCache = () => { try { localStorage.setItem(CLE_CARTES, JSON.stringify({ t: Date.now(), cartes: cache })); } catch { /* plein */ } };
+const sauverReglages = () => { try { localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); } catch { /* */ } };
+
+// ---------- Scryfall ----------
+let derniere = 0;
+async function appel(url, options) {
+  const attente = derniere + 110 - Date.now();
+  if (attente > 0) await pause(attente);
+  derniere = Date.now();
+  const r = await fetch(url, { ...options, headers: { Accept: 'application/json', ...(options?.headers || {}) } });
+  if (r.status === 404) return null;
+  if (r.status === 429) { await pause(1000); return appel(url, options); }
+  if (!r.ok) throw new Error(`Scryfall ${r.status}`);
+  return r.json();
+}
+const imgsDe = c => c.image_uris ? [c.image_uris.normal] : (c.card_faces || []).map(f => f.image_uris?.normal).filter(Boolean);
+function resumer(c) {
+  const fl = c.card_faces || [c];
+  return {
+    en: c.name, oracle: c.oracle_id, layout: c.layout, cmc: c.cmc ?? 0, ci: c.color_identity || [],
+    produit: c.produced_mana || [], mots: c.keywords || [],
+    faces: fl.map(f => ({
+      nom: f.name, type: f.type_line || c.type_line || '', cout: f.mana_cost ?? c.mana_cost ?? '',
+      texte: f.oracle_text ?? c.oracle_text ?? '', f: f.power ?? c.power ?? null, e: f.toughness ?? c.toughness ?? null,
+      loy: f.loyalty ?? c.loyalty ?? null,
+    })),
+    img: imgsDe(c), fr: null, imgFr: null, frCherche: false,
+  };
+}
+const info = nom => cache[cle(nom)];
+async function charger(noms, progression) {
+  const manquants = [...new Set(noms.filter(n => !info(n)))];
+  for (let i = 0; i < manquants.length; i += 75) {
+    progression?.(`Cartes Scryfall… ${i}/${manquants.length}`);
+    const lot = manquants.slice(i, i + 75);
+    const rep = await appel(`${API}/cards/collection`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ identifiers: lot.map(name => ({ name })) }),
+    });
+    for (const c of rep?.data || []) {
+      const r = resumer(c);
+      cache[cle(c.name)] = r;
+      for (const f of c.card_faces || []) cache[cle(f.name)] ??= r;
+    }
+    for (const n of rep?.not_found || []) cache[cle(n.name)] = { en: n.name, absente: true, faces: [{ nom: n.name, type: '', cout: '', texte: '' }], img: [], ci: [], cmc: 0, produit: [], mots: [], frCherche: true };
+  }
+  const sansFr = [...new Set(noms.map(info).filter(c => c && !c.frCherche))];
+  for (let i = 0; i < sansFr.length; i += 18) {
+    progression?.(`Images françaises… ${i}/${sansFr.length}`);
+    const lot = sansFr.slice(i, i + 18);
+    const q = 'lang:fr (' + lot.map(c => `!"${cle(c.en).replace(/"/g, '')}"`).join(' or ') + ')';
+    let url = `${API}/cards/search?unique=cards&order=released&dir=desc&q=${encodeURIComponent(q)}`;
+    while (url) {
+      let rep = null;
+      try { rep = await appel(url); } catch { /* images anglaises */ }
+      for (const fr of rep?.data || []) {
+        const c = lot.find(x => x.oracle === fr.oracle_id);
+        if (!c || c.imgFr) continue;
+        const faces = fr.card_faces || [fr];
+        c.fr = fr.printed_name || faces.map(f => f.printed_name).filter(Boolean).join(' // ') || null;
+        c.imgFr = imgsDe(fr);
+      }
+      url = rep?.has_more ? rep.next_page : null;
+    }
+    lot.forEach(c => { c.frCherche = true; });
+  }
+  sauverCache();
+}
+
+// ---------- Données du deck ----------
+const projet = id => donnees.projets.find(p => p.id === id);
+const versionActive = p => p.versions.find(v => v.version === p.actif) || p.versions.at(-1);
+const nomFr = n => info(n)?.fr?.split(' // ')[0] || n.split(' // ')[0];
+const court = n => nomFr(n).split(',')[0];
+const defJeton = id => donnees.jetons?.[id] || { nom: id, nom_fr: id, type_fr: '', couleurs: [], pt: null, texte: '' };
+
+function listeDeck(p, iCmd) {
+  const v = versionActive(p), cfg = v.configurations[iCmd] || v.configurations[0];
+  const cartes = [];
+  for (const s of v.sections) for (const c of s.cartes) for (let k = 0; k < c.n; k++) cartes.push(c.nom);
+  for (const a of cfg.ajouts || []) cartes.push(a);
+  return { v, cfg, cartes };
+}
+
+// ---------- Analyse des textes Oracle ----------
+const sansRappel = t => t.replace(/\(([^)]*)\)/g, (m, x) => /^\{T\}: Add/.test(x) ? x : '');
+function faceDe(carte) { const i = info(carte.nom); return i?.faces?.[carte.face || 0] || i?.faces?.[0] || { type: '', cout: '', texte: '' }; }
+function typeDe(carte) {
+  if (carte.jeton) { const d = defJeton(carte.jeton); return (d.type || d.type_fr || '') + ' Token' + (/Créature/.test(d.type_fr) ? ' Creature' : '') + (/[Aa]rtefact/.test(d.type_fr) ? ' Artifact' : ''); }
+  return faceDe(carte).type;
+}
+function texteDe(carte) {
+  if (carte.jeton) return defJeton(carte.jeton).texte || '';
+  return faceDe(carte).texte || '';
+}
+const est = (carte, t) => typeDe(carte).includes(t);
+const estTerrain = carte => est(carte, 'Land');
+const estCreature = carte => est(carte, 'Creature');
+const estPermanentType = type => /Creature|Artifact|Enchantment|Planeswalker|Land|Battle/.test(type) && !/Instant|Sorcery/.test(type);
+
+// Capacités de mana « {T}: Add … ». Renvoie [{ n, c: 'WUBRGC', sac }]
+function capacitesMana(carte, identite) {
+  const texte = sansRappel(texteDe(carte));
+  const res = [];
+  for (const ligne of texte.split('\n')) {
+    const m = ligne.match(/^\{T\}(, Pay \d+ life|, Sacrifice [^:]+)?: Add ([^.]+)\./);
+    if (!m) continue;
+    const sac = /Sacrifice/.test(m[1] || '');
+    const quoi = m[2];
+    if (/land you control could produce/.test(quoi)) {
+      res.push({ n: 1, c: 'L', sac });
+    } else if (/any color|any type/.test(quoi)) {
+      const id = /commander's color identity/.test(quoi) ? (identite.length ? identite.join('') : 'C') : 'WUBRG';
+      const n = /^two mana/.test(quoi) ? 2 : /^three mana/.test(quoi) ? 3 : 1;
+      res.push({ n, c: id, sac });
+    } else if (/ or /.test(quoi)) {
+      const c = [...quoi.matchAll(/\{([WUBRGC])\}/g)].map(x => x[1]).join('');
+      if (c) res.push({ n: 1, c, sac });
+    } else if (/^(\{[WUBRGC]\})+$/.test(quoi.trim())) {
+      const sy = [...quoi.matchAll(/\{([WUBRGC])\}/g)].map(x => x[1]);
+      // {B}{R} : deux couleurs différentes → simplifié en deux manas au choix parmi elles.
+      res.push({ n: sy.length, c: [...new Set(sy)].join(''), sac });
+    }
+  }
+  if (!res.length && estTerrain(carte) && !carte.jeton) {
+    const prod = info(carte.nom)?.produit || [];
+    if (prod.length && !/Search your library/.test(texte)) res.push({ n: 1, c: prod.join(''), sac: false });
+  }
+  return res;
+}
+// Une source = la meilleure de ses capacités (union des couleurs, quantité max).
+function source(carte, identite) {
+  const caps = capacitesMana(carte, identite);
+  if (!caps.length) return null;
+  return { uid: carte.uid, n: Math.max(...caps.map(c => c.n)), c: [...new Set(caps.flatMap(c => [...c.c]))].join(''), sac: caps.every(c => c.sac) };
+}
+function peutAgir(carte) {
+  if (!estCreature(carte) || !carte.malade) return true;
+  return aLeMot(carte, 'Haste');
+}
+function aLeMot(carte, mot) {
+  if (carte.jeton) return new RegExp(`\\b${mot}\\b`, 'i').test(defJeton(carte.jeton).texte || '');
+  return (info(carte.nom)?.mots || []).includes(mot);
+}
+function sourcesDispo() {
+  const id = partie.identite;
+  const l = partie.zones.champ.map(u => partie.cartes[u]).filter(c => !c.engage && peutAgir(c)).map(c => source(c, id)).filter(Boolean);
+  // « Un mana d'un type qu'un terrain que vous contrôlez pourrait produire » : couleurs des autres terrains.
+  const terres = [...new Set(partie.zones.champ.map(u => partie.cartes[u]).filter(estTerrain).map(c => source(c, id)).filter(s => s && !s.c.includes('L')).flatMap(s => [...s.c]))].join('');
+  for (const s of l) if (s.c.includes('L')) s.c = s.c.replace('L', '') + terres || 'C';
+  return l;
+}
+function resumeMana() {
+  const s = sourcesDispo();
+  const total = s.reduce((a, x) => a + x.n, 0);
+  const couleurs = new Set(s.flatMap(x => [...x.c]));
+  return { total, couleurs: ['W', 'U', 'B', 'R', 'G', 'C'].filter(c => couleurs.has(c)) };
+}
+
+// Coût → { generique, symboles:[ensembles de couleurs], x, vie }
+function lireCout(cout) {
+  const r = { generique: 0, pips: [], x: 0 };
+  for (const [, s] of (cout || '').matchAll(/\{([^}]+)\}/g)) {
+    if (/^\d+$/.test(s)) r.generique += +s;
+    else if (s === 'X') r.x++;
+    else if (COULEURS.includes(s) || s === 'C') r.pips.push({ c: s });
+    else if (/^2\/[WUBRG]$/.test(s)) r.pips.push({ c: s[2], ou2: true });
+    else if (/^[WUBRG]\/P$/.test(s)) r.pips.push({ c: s[0], phy: true });
+    else if (/^[WUBRG]\/[WUBRG]$/.test(s)) r.pips.push({ c: s[0] + s[2] });
+    else if (/^[WUBRG]\/[WUBRG]\/P$/.test(s)) r.pips.push({ c: s[0] + s[2], phy: true });
+    else if (s === 'S') r.generique += 1;
+  }
+  return r;
+}
+const valeurCout = c => { const l = lireCout(c); return l.generique + l.pips.length; };
+
+// Paiement automatique : affecte les sources aux symboles colorés (recherche en profondeur),
+// puis le générique avec les sources restantes. Préfère les sources mono-couleur, garde les
+// Trésors (sacrifiés) pour la fin et utilise d'abord le reste d'une source déjà engagée.
+function payer(cout, sup = 0) {
+  const l = lireCout(cout);
+  l.generique += sup;
+  const sources = sourcesDispo();
+  const unites = [];
+  for (const s of sources) for (let k = 0; k < s.n; k++) unites.push({ uid: s.uid, c: s.c, sac: s.sac, k });
+  const poids = u => (u.sac ? 100 : 0) + u.c.length * 2 + (u.c === 'C' ? -1 : 0);
+  unites.sort((a, b) => poids(a) - poids(b));
+  let vie = 0;
+  const pips = [];
+  for (const p of l.pips) {
+    const possible = unites.some(u => [...p.c].some(c => u.c.includes(c)));
+    if (p.phy && !possible) { vie += 2; continue; }
+    if (p.ou2 && !possible) { l.generique += 2; continue; }
+    pips.push(p);
+  }
+  pips.sort((a, b) => unites.filter(u => [...a.c].some(c => u.c.includes(c))).length - unites.filter(u => [...b.c].some(c => u.c.includes(c))).length);
+  const pris = new Set();
+  const dfs = i => {
+    if (i === pips.length) return true;
+    for (let j = 0; j < unites.length; j++) {
+      if (pris.has(j) || ![...pips[i].c].some(c => unites[j].c.includes(c))) continue;
+      pris.add(j);
+      if (dfs(i + 1)) return true;
+      pris.delete(j);
+    }
+    return false;
+  };
+  if (!dfs(0)) {
+    const manque = pips.filter(p => !unites.some(u => [...p.c].some(c => u.c.includes(c)))).map(p => p.c[0]);
+    return { ok: false, raison: manque.length ? `il manque ${[...new Set(manque)].map(c => '{' + c + '}').join(' ')}` : 'couleurs insuffisantes' };
+  }
+  const engages = () => new Set([...pris].map(j => unites[j].uid));
+  let reste = l.generique;
+  while (reste > 0) {
+    const deja = engages();
+    let best = -1, bestScore = Infinity;
+    unites.forEach((u, j) => {
+      if (pris.has(j)) return;
+      const score = (deja.has(u.uid) ? -1000 : 0) + poids(u);
+      if (score < bestScore) { bestScore = score; best = j; }
+    });
+    if (best < 0) return { ok: false, raison: `il manque ${reste} mana` };
+    pris.add(best); reste--;
+  }
+  const uids = [...engages()];
+  return { ok: true, uids, vie, sac: uids.filter(u => sources.find(s => s.uid === u)?.sac) };
+}
+function maxX(cout, sup = 0) {
+  let x = 0;
+  while (x < 40 && payer(cout, sup + x + 1).ok) x++;
+  return x;
+}
+
+// Terrain qui arrive engagé ? Gère les « unless » courants (fastlands, slowlands, checklands, shocklands, bondlands).
+function arriveEngage(carte) {
+  const t = sansRappel(texteDe(carte));
+  const m = t.match(/(?:This land|This artifact|This creature|[^.\n]*?) enters (?:the battlefield )?tapped([^.\n]*)\./);
+  if (!m) return { engage: false };
+  const suite = m[1] || '';
+  if (!/unless/.test(suite)) return { engage: true };
+  const autres = partie.zones.champ.map(u => partie.cartes[u]).filter(c => c.uid !== carte.uid && estTerrain(c));
+  if (/two or fewer other lands/.test(suite)) return { engage: autres.length > 2 };
+  if (/two or more other lands/.test(suite)) return { engage: autres.length < 2 };
+  if (/pay 2 life/.test(suite)) return { engage: false, vie: 2 };
+  if (/two or more opponents/.test(suite)) return { engage: false };
+  const types = [...suite.matchAll(/\b(Plains|Island|Swamp|Mountain|Forest)\b/g)].map(x => x[1]);
+  if (types.length) return { engage: !autres.some(c => types.some(ty => typeDe(c).includes(ty))) };
+  if (/legendary creature|legendary/.test(suite)) return { engage: !partie.zones.champ.some(u => /Legendary Creature/.test(typeDe(partie.cartes[u]))) };
+  return { engage: false, doute: true };
+}
+
+// « Search your library for a basic Forest or Plains card » → filtre de recherche.
+function analyseRecherche(texte) {
+  const m = sansRappel(texte).match(/[Ss]earch your library for (an?|up to \w+|two|three) ([^.]*?) cards?(,| and| with|\.)([^\n]*)/);
+  if (!m) return null;
+  const desc = m[2];
+  const types = [...desc.matchAll(/\b(Plains|Island|Swamp|Mountain|Forest)\b/g)].map(x => x[1]);
+  const terrain = /land/.test(desc) || types.length > 0;
+  return {
+    basique: /basic/.test(desc), types, terrain, desc,
+    champ: /onto the battlefield/.test(m[4]), engage: /onto the battlefield tapped/.test(m[4]),
+    nombre: /up to two|two/.test(m[1]) ? 2 : /three/.test(m[1]) ? 3 : 1,
+  };
+}
+function correspond(carte, r) {
+  const t = typeDe(carte);
+  if (r.terrain && !t.includes('Land')) return false;
+  if (r.basique && !t.includes('Basic')) return false;
+  if (r.types.length && !r.types.some(x => t.includes(x))) return false;
+  return true;
+}
+
+// ---------- État de la partie ----------
+let compteurUid = 0;
+function nouvelleCarte(nom, extra = {}) {
+  const uid = 'c' + (++compteurUid) + Math.random().toString(36).slice(2, 5);
+  partie.cartes[uid] = { uid, nom, face: 0, engage: false, malade: false, m: {}, mod: 0, ...extra };
+  return uid;
+}
+function sauver() { try { localStorage.setItem(CLE_PARTIE, JSON.stringify(partie)); } catch { /* */ } }
+function memoriser() { pile.push(JSON.stringify(partie)); if (pile.length > 80) pile.shift(); }
+function annuler() {
+  if (!pile.length) return toast('Rien à annuler.');
+  partie = JSON.parse(pile.pop());
+  sauver(); rendre(); toast('Action annulée.');
+}
+function journal(texte) { partie.journal.unshift({ t: partie.tour, texte }); if (partie.journal.length > 300) partie.journal.pop(); }
+function zoneDe(uid) { return Object.keys(partie.zones).find(z => partie.zones[z].includes(uid)); }
+function retirer(uid) { const z = zoneDe(uid); if (z) partie.zones[z] = partie.zones[z].filter(x => x !== uid); return z; }
+
+function demarrer(p, iCmd) {
+  const { v, cfg, cartes } = listeDeck(p, iCmd);
+  const id = info(cfg.nom)?.ci || [];
+  partie = {
+    projet: p.id, version: v.version, cmd: cfg.nom, iCmd, tour: 0, vie: 40, adv: 40, degatsCmd: 0, terrains: 0,
+    lancesCmd: 0, identite: id, mulligans: 0, garde: false, fini: false, journal: [], cartes: {},
+    zones: { bib: [], main: [], champ: [], cim: [], exil: [], cmd: [], compagnon: [] },
+    stats: { manaTour: [], terrainsTour: [], cmdTour: null, victoire: null, pioches: 0, debut: Date.now() },
+  };
+  partie.zones.cmd.push(nouvelleCarte(cfg.nom, { estCmd: true }));
+  if (p.compagnon) partie.zones.compagnon.push(nouvelleCarte(p.compagnon, { compagnon: true }));
+  partie.zones.bib = melanger(cartes.map(n => nouvelleCarte(n)));
+  pile = [];
+  piocherMain(7);
+  journal(`Partie lancée avec ${court(cfg.nom)} (${v.version}, ${cartes.length + 1} cartes).`);
+  sauver(); rendre();
+}
+function piocherMain(n) {
+  partie.zones.bib.push(...partie.zones.main.splice(0));
+  melanger(partie.zones.bib);
+  partie.zones.main = partie.zones.bib.splice(0, n);
+}
+function piocher(n = 1, silencieux = false) {
+  let k = 0;
+  for (; k < n; k++) {
+    const u = partie.zones.bib.shift();
+    if (!u) { toast('Bibliothèque vide !'); break; }
+    partie.zones.main.push(u);
+  }
+  partie.stats.pioches += k;
+  if (!silencieux && k) journal(`Pioche ${k} carte${k > 1 ? 's' : ''}.`);
+  return k;
+}
+
+// Arrivée sur le champ de bataille, avec les automatismes.
+function entrer(uid, opts = {}) {
+  const c = partie.cartes[uid];
+  retirer(uid);
+  partie.zones.champ.push(uid);
+  c.malade = true;
+  c.engage = !!opts.engage;
+  c.m = c.m || {};
+  const f = faceDe(c);
+  if (!c.jeton && f.loy != null && !c.m.loy) c.m.loy = +f.loy || 0;
+  if (estTerrain(c) && !opts.engage) {
+    const a = arriveEngage(c);
+    if (a.engage) c.engage = true;
+    if (a.vie) { if (reglages.auto) { partie.vie -= a.vie; journal(`${court(c.nom)} : 2 points de vie payés pour l'avoir dégagé.`); } }
+    if (a.doute) toast(`${court(c.nom)} arrive dégagé (condition à vérifier).`);
+  }
+  // Déclencheurs d'arrivée des autres permanents.
+  if (estTerrain(c)) {
+    const atterr = partie.zones.champ.map(u => partie.cartes[u]).filter(x => x.uid !== uid && /Landfall|Whenever a land (you control )?enters|Whenever one or more lands (you control )?enter/.test(texteDe(x)));
+    if (atterr.length) rappel('Atterrissage', atterr);
+  }
+  if (!c.jeton && /When (this|[^,]*?) enters|enters, /.test(texteDe(c)) && !estTerrain(c)) rappel('Arrivée', [c]);
+  if (estTerrain(c) && /When this land enters/.test(texteDe(c))) {
+    const r = analyseRecherche(texteDe(c));
+    if (r) { toast(`${court(c.nom)} : sacrifier et chercher un terrain ?`, [['Chercher', () => activerRecherche(uid, true)]]); }
+    else rappel('Arrivée', [c]);
+  }
+  proposerJetons(c);
+}
+function quitterChamp(uid, vers, opts = {}) {
+  const c = partie.cartes[uid];
+  retirer(uid);
+  c.engage = false; c.m = {}; c.mod = 0; c.face = 0;
+  if (c.jeton || c.copie) { delete partie.cartes[uid]; return 'disparu'; }
+  if (c.estCmd && ['cim', 'exil', 'main', 'bib', 'bibDessous'].includes(vers) && reglages.auto && !opts.forcer) {
+    partie.zones.cmd.push(uid);
+    return 'cmd';
+  }
+  if (vers === 'bib') partie.zones.bib.unshift(uid);
+  else if (vers === 'bibDessous') partie.zones.bib.push(uid);
+  else partie.zones[vers].push(uid);
+  return vers;
+}
+const NOMS_ZONES = { main: 'main', champ: 'champ de bataille', cim: 'cimetière', exil: 'exil', bib: 'dessus de la bibliothèque', bibDessous: 'dessous de la bibliothèque', cmd: 'zone de commandement', compagnon: 'zone du compagnon' };
+function deplacer(uid, vers, opts = {}) {
+  const c = partie.cartes[uid];
+  const de = zoneDe(uid);
+  if (vers === 'champ') { entrer(uid, opts); journal(`${court(c.nom)} → champ de bataille${partie.cartes[uid]?.engage ? ' (engagé)' : ''}.`); return; }
+  let arrivee;
+  if (de === 'champ') arrivee = quitterChamp(uid, vers, opts);
+  else {
+    retirer(uid);
+    if (c.estCmd && ['cim', 'exil'].includes(vers) && reglages.auto && !opts.forcer) arrivee = 'cmd';
+    else arrivee = vers;
+    if (arrivee === 'bib') partie.zones.bib.unshift(uid);
+    else if (arrivee === 'bibDessous') partie.zones.bib.push(uid);
+    else partie.zones[arrivee].push(uid);
+  }
+  journal(`${court(c.nom)} → ${arrivee === 'disparu' ? 'disparaît (jeton)' : NOMS_ZONES[arrivee]}${arrivee === 'cmd' && vers !== 'cmd' ? ' (commandant renvoyé automatiquement)' : ''}.`);
+}
+
+// Jouer une carte depuis la main, la zone de commandement ou une autre zone.
+function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
+  const c = partie.cartes[uid];
+  const de = zoneDe(uid);
+  const f = info(c.nom)?.faces?.[face] || faceDe(c);
+  const terrain = /Land/.test(f.type) && !/\/\//.test(f.type);
+  memoriser();
+  if (terrain) {
+    if (partie.terrains >= 1 && !gratuit) toast(`C'est ton ${partie.terrains + 1}e terrain ce tour-ci.`);
+    c.face = face;
+    partie.terrains++;
+    entrer(uid);
+    journal(`Terrain : ${court(c.nom)}${partie.cartes[uid].engage ? ' (engagé)' : ''}.`);
+    return fin();
+  }
+  if (info(c.nom)?.absente && !gratuit) {
+    pile.pop();
+    toast(`${court(c.nom)} : carte introuvable sur Scryfall, coût inconnu.`, [['Jouer sans payer', () => jouer(uid, { gratuit: true, face })]]);
+    return;
+  }
+  const taxe = de === 'cmd' ? 2 * partie.lancesCmd : 0;
+  const cout = f.cout || '';
+  const aX = lireCout(cout).x > 0;
+  if (aX && x === null && !gratuit) {
+    pile.pop();
+    return choisirX(uid, face, cout, taxe);
+  }
+  if (!gratuit) {
+    const r = payer(cout, taxe + (x || 0) * lireCout(cout).x);
+    if (!r.ok) {
+      pile.pop();
+      toast(`Impossible de payer ${court(c.nom)} : ${r.raison}.`, [['Jouer quand même', () => jouer(uid, { gratuit: true, face, x })]]);
+      return;
+    }
+    for (const u of r.uids) partie.cartes[u].engage = true;
+    for (const u of r.sac) quitterChamp(u, 'cim');
+    if (r.vie) partie.vie -= r.vie;
+    const noms = r.uids.map(u => court(partie.cartes[u]?.nom || 'Trésor'));
+    journal(`${court(c.nom)} lancé${x !== null ? ` (X = ${x})` : ''}${taxe ? ` avec ${taxe} de taxe` : ''} : ${noms.length ? 'engagé ' + noms.join(', ') : 'gratuit'}${r.sac.length ? ` (${r.sac.length} sacrifié${r.sac.length > 1 ? 's' : ''})` : ''}${r.vie ? `, ${r.vie} PV payés` : ''}.`);
+  } else journal(`${court(c.nom)} lancé sans payer.`);
+  if (de === 'cmd') { partie.lancesCmd++; if (partie.stats.cmdTour === null) partie.stats.cmdTour = partie.tour; }
+  c.face = face;
+  // Déclencheurs « Whenever you cast »
+  const surLancement = partie.zones.champ.map(u => partie.cartes[u]).filter(p => /Whenever you cast|Whenever a player casts|Whenever you (cast|copy)/.test(texteDe(p)));
+  if (surLancement.length) rappel('Lancement', surLancement);
+  if (c.aventure && de === 'exil') delete c.aventure;
+  if (info(c.nom)?.layout === 'adventure' && face === 1) {
+    retirer(uid); partie.zones.exil.push(uid); c.aventure = true; c.face = 0;
+    journal(`${court(c.nom)} : aventure résolue, carte en exil (lançable plus tard).`);
+    rappel('Sort', [c], 1);
+  } else if (estPermanentType(f.type)) {
+    entrer(uid);
+  } else {
+    retirer(uid);
+    partie.zones.cim.push(uid);
+    rappel('Sort', [c], face);
+    proposerJetons(c);
+    const r = analyseRecherche(f.texte);
+    if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
+  }
+  fin();
+}
+function choisirX(uid, face, cout, taxe) {
+  const c = partie.cartes[uid];
+  const max = maxX(cout, taxe);
+  let x = max;
+  ouvrir(`<h2>${esc(court(c.nom))}</h2><p class="sous">Valeur de X (au plus ${max} avec le mana disponible)</p>
+    <div class="compteur"><button data-a="-">−</button><b id="valx">${x}</b><button data-a="+">+</button></div>
+    <div class="boutons"><button class="principal" data-a="ok">Lancer avec X = <span id="valx2">${x}</span></button></div>`, (a) => {
+    if (a === '-') x = Math.max(0, x - 1);
+    if (a === '+') x++;
+    if (a === 'ok') { fermer(); jouer(uid, { face, x }); return; }
+    $('#valx').textContent = x; $('#valx2').textContent = x;
+  });
+}
+
+// ---------- Tours ----------
+function tourSuivant() {
+  memoriser();
+  if (partie.tour > 0) {
+    // Fin du tour précédent : rappels de fin de tour.
+    const fins = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /At the beginning of (your|each) end step|at the beginning of the next end step/i.test(texteDe(c)));
+    if (fins.length) rappel('Fin de tour (précédent)', fins);
+    partie.stats.terrainsTour[partie.tour] = partie.zones.champ.filter(u => estTerrain(partie.cartes[u])).length;
+  }
+  partie.tour++;
+  partie.terrains = 0;
+  for (const u of partie.zones.champ) { const c = partie.cartes[u]; if (!/doesn't untap/.test(texteDe(c)) || !c.engage) c.engage = false; c.malade = false; }
+  const entretien = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /At the beginning of (your|each) upkeep|At the beginning of your draw step|At the beginning of (combat on )?your (precombat main phase|combat)/i.test(texteDe(c)));
+  if (partie.tour > 1 || reglages.piocheT1) piocher(1, true);
+  journal(`— Tour ${partie.tour} — dégagement${partie.tour > 1 || reglages.piocheT1 ? ', pioche' : ''}.`);
+  if (entretien.length) rappel('Début de tour', entretien);
+  partie.stats.manaTour[partie.tour] = resumeMana().total;
+  fin();
+}
+
+// ---------- Combat ----------
+function force(c) {
+  let f = 0;
+  if (c.jeton) f = parseInt((defJeton(c.jeton).pt || '0').split('/')[0], 10) || 0;
+  else f = parseInt(faceDe(c).f, 10) || 0;
+  return f + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.mod || 0);
+}
+function endurance(c) {
+  let e = 0;
+  if (c.jeton) e = parseInt((defJeton(c.jeton).pt || '0/0').split('/')[1], 10) || 0;
+  else e = parseInt(faceDe(c).e, 10) || 0;
+  return e + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.modE || 0);
+}
+function attaquants() {
+  return partie.zones.champ.map(u => partie.cartes[u]).filter(c => estCreature(c) && !c.engage && peutAgir(c) && !aLeMot(c, 'Defender') && !/can't attack/.test(texteDe(c)));
+}
+function feuilleAttaque() {
+  const liste = attaquants();
+  if (!liste.length) return toast('Aucune créature ne peut attaquer.');
+  const exclus = new Set(liste.filter(c => force(c) <= 0).map(c => c.uid));
+  const total = () => liste.filter(c => !exclus.has(c.uid)).reduce((a, c) => a + Math.max(0, force(c)), 0);
+  const corps = () => `<h2>Attaquer le poisson</h2><p class="sous">Touche une créature pour l'ajouter ou la retirer. Adversaire à ${partie.adv} PV.</p>
+    <div class="grille-cartes">${liste.map(c => `<div class="attaquant ${exclus.has(c.uid) ? 'non' : ''}" data-a="t:${c.uid}">${carteHtml(c)}</div>`).join('')}</div>
+    <div class="boutons"><button class="principal" data-a="ok">Attaquer : ${total()} dégât${total() > 1 ? 's' : ''}</button></div>`;
+  ouvrir(corps(), a => {
+    if (a.startsWith('t:')) { const u = a.slice(2); exclus.has(u) ? exclus.delete(u) : exclus.add(u); $('#feuille-corps').innerHTML = corps(); return; }
+    if (a === 'ok') {
+      fermer(); memoriser();
+      const att = liste.filter(c => !exclus.has(c.uid));
+      let deg = 0, degCmd = 0;
+      for (const c of att) {
+        if (!aLeMot(c, 'Vigilance')) c.engage = true;
+        deg += Math.max(0, force(c));
+        if (c.estCmd) degCmd += Math.max(0, force(c));
+        if (aLeMot(c, 'Double strike')) { deg += Math.max(0, force(c)); if (c.estCmd) degCmd += Math.max(0, force(c)); }
+      }
+      partie.adv -= deg; partie.degatsCmd += degCmd;
+      journal(`Attaque avec ${att.map(c => court(c.nom || defJeton(c.jeton).nom_fr)).join(', ')} : ${deg} dégâts (adversaire à ${partie.adv}).`);
+      const declenche = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /Whenever (a creature you control|one or more creatures you control|this creature|[^,]{0,40}) attacks/.test(texteDe(c)));
+      if (declenche.length) rappel('Attaque', declenche);
+      fin();
+    }
+  });
+}
+function verifierVictoire() {
+  if (partie.fini || !partie.garde) return;
+  if (partie.adv <= 0 || partie.degatsCmd >= 21) {
+    partie.fini = true;
+    partie.stats.victoire = partie.tour;
+    enregistrerHistorique();
+    const raison = partie.degatsCmd >= 21 && partie.adv > 0 ? ' (21 blessures de commandant)' : '';
+    ouvrir(`<div class="victoire"><h2>Poisson éliminé au tour ${partie.tour}${raison}</h2>
+      <p>${esc(court(partie.cmd))} sur le champ au tour ${partie.stats.cmdTour ?? '—'} · ${partie.mulligans} mulligan${partie.mulligans > 1 ? 's' : ''}.</p>
+      <div class="boutons"><button class="principal" data-a="rejouer">Rejouer</button><button data-a="continuer">Continuer la partie</button><button data-a="stats">Statistiques</button></div></div>`, a => {
+      fermer();
+      if (a === 'rejouer') demarrer(projet(partie.projet), partie.iCmd);
+      if (a === 'stats') feuilleStats();
+    });
+  }
+}
+function enregistrerHistorique(abandon = false) {
+  try {
+    const h = JSON.parse(localStorage.getItem(CLE_HISTO) || '[]');
+    h.push({ projet: partie.projet, version: partie.version, cmd: partie.cmd, date: Date.now(), victoire: abandon ? null : partie.stats.victoire, tours: partie.tour, cmdTour: partie.stats.cmdTour, mulligans: partie.mulligans, terrainsT4: partie.stats.terrainsTour[4] ?? null, manaT4: partie.stats.manaTour[4] ?? null });
+    localStorage.setItem(CLE_HISTO, JSON.stringify(h.slice(-500)));
+  } catch { /* */ }
+}
+
+// ---------- Jetons ----------
+function jetonsDuDeck() { const p = projet(partie.projet); return (versionActive(p).jetons || []); }
+function proposerJetons(c) {
+  if (c.jeton) return;
+  const js = jetonsDuDeck().filter(j => j.sources.some(s => cle(s) === cle(c.nom)));
+  if (!js.length) return;
+  toast(`${court(c.nom)} crée des jetons :`, js.slice(0, 4).map(j => [`+ ${defJeton(j.id).nom_fr}${defJeton(j.id).pt ? ' ' + defJeton(j.id).pt : ''}`, () => { memoriser(); creerJeton(j.id, 1); fin(); }, true]));
+}
+function creerJeton(id, n = 1) {
+  const d = defJeton(id);
+  for (let k = 0; k < n; k++) {
+    const uid = nouvelleCarte(d.nom, { jeton: id });
+    entrer(uid);
+  }
+  journal(`${n} jeton${n > 1 ? 's' : ''} ${d.nom_fr}${d.pt ? ' ' + d.pt : ''} créé${n > 1 ? 's' : ''}.`);
+}
+function feuilleJetons() {
+  const js = jetonsDuDeck();
+  let n = 1;
+  const corps = () => `<h2>Créer des jetons</h2>
+    <div class="ligne"><span>Nombre</span><div class="compteur"><button data-a="-">−</button><b>${n}</b><button data-a="+">+</button></div></div>
+    <div class="grille-cartes">${js.map(j => `<div data-a="j:${esc(j.id)}">${carteHtml({ uid: 'x', nom: defJeton(j.id).nom, jeton: j.id, m: {} })}<small class="discret">${esc(j.sources.map(court).slice(0, 2).join(', '))}</small></div>`).join('')}</div>
+    ${js.length ? '' : '<p class="discret">Aucun jeton recensé pour ce deck.</p>'}
+    <p class="sous">Copie d'une carte : bouton « Copier » sur la carte du champ de bataille.</p>`;
+  ouvrir(corps(), a => {
+    if (a === '-') n = Math.max(1, n - 1);
+    else if (a === '+') n++;
+    else if (a.startsWith('j:')) { fermer(); memoriser(); creerJeton(a.slice(2), n); return fin(); }
+    $('#feuille-corps').innerHTML = corps();
+  });
+}
+
+// ---------- Rappels ----------
+function rappel(titre, cartes, face) {
+  const noms = cartes.map(c => c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom));
+  toast(`${titre} : ${noms.join(', ')}`, [['Voir', () => {
+    ouvrir(`<h2>${esc(titre)}</h2>${cartes.map(c => `<div class="apercu" style="margin-bottom:10px">${carteHtml(c, face)}<div><b>${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}</b><p class="oracle">${esc(face != null && !c.jeton ? (info(c.nom)?.faces?.[face]?.texte || texteDe(c)) : texteDe(c))}</p></div></div>`).join('')}`, () => {});
+  }]], 9000);
+}
+
+// ---------- Rendu ----------
+function imageDe(c, face = c.face || 0) {
+  const p = projet(partie?.projet || choix.projet);
+  if (c.jeton) return p?.proxies?.[`Jeton/${c.jeton}`]?.[0] || '';
+  const prox = p?.proxies?.[c.nom];
+  if (prox) return prox[face] || prox[0];
+  const i = info(c.nom);
+  const l = (i?.imgFr?.length ? i.imgFr : i?.img) || [];
+  return l[face] || l[0] || '';
+}
+function carteHtml(c, face, extra = '') {
+  face = face ?? c.face ?? 0;
+  const src = imageDe(c, face);
+  const b = [];
+  if (c.m?.p1) b.push(`<span class="badge fp">+${c.m.p1}</span>`);
+  if (c.m?.m1) b.push(`<span class="badge">−${c.m.m1}</span>`);
+  if (c.m?.loy != null && (c.m.loy || est(c, 'Planeswalker'))) b.push(`<span class="badge loy">${c.m.loy}</span>`);
+  if (c.m?.autre) b.push(`<span class="badge">●${c.m.autre}</span>`);
+  if (partie && zoneDe(c.uid) === 'champ' && estCreature(c)) b.push(`<span class="badge pt">${force(c)}/${endurance(c)}</span>`);
+  if (partie && zoneDe(c.uid) === 'champ' && c.malade && estCreature(c) && !aLeMot(c, 'Haste')) b.push('<span class="badge zz">zZ</span>');
+  if (c.estCmd && partie && zoneDe(c.uid) === 'cmd' && partie.lancesCmd) b.push(`<span class="badge taxe">+${2 * partie.lancesCmd}</span>`);
+  let contenu;
+  if (src) contenu = `<img alt="${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}" src="${esc(src)}" loading="lazy" decoding="async">`;
+  else if (c.jeton) {
+    const d = defJeton(c.jeton);
+    contenu = `<span class="texte"><b>${esc(d.nom_fr)}</b><small>${esc(d.type_fr)}</small><span>${esc(d.texte_fr ?? d.texte ?? '')}</span>${d.pt && !(partie && zoneDe(c.uid) === 'champ') ? `<i>${esc(d.pt)}</i>` : ''}</span>`;
+  } else {
+    const f = info(c.nom)?.faces?.[face] || {};
+    contenu = `<span class="texte"><b>${esc(nomFr(c.nom))}</b><small>${esc(f.cout || '')}</small><small>${esc(f.type || '')}</small>${f.f != null && !(partie && zoneDe(c.uid) === 'champ') ? `<i>${esc(f.f)}/${esc(f.e)}</i>` : ''}</span>`;
+  }
+  return `<span class="c${c.engage && partie && zoneDe(c.uid) === 'champ' ? ' engagee' : ''}${c.jeton ? ' jeton' : ''} ${extra}">${contenu}${b.length ? `<span class="badges">${b.join('')}</span>` : ''}</span>`;
+}
+const bouton = (c, extra = '') => `<button class="c-bouton" style="all:unset;cursor:pointer;display:block" data-carte="${c.uid}" aria-label="${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}">${carteHtml(c, undefined, extra)}</button>`;
+
+function trierMain() {
+  partie.zones.main.sort((a, b) => {
+    const A = partie.cartes[a], B = partie.cartes[b];
+    const ta = estTerrain(A) ? 0 : 1, tb = estTerrain(B) ? 0 : 1;
+    if (ta !== tb) return ta - tb;
+    return (info(A.nom)?.cmc ?? 0) - (info(B.nom)?.cmc ?? 0);
+  });
+}
+function jouable(c) {
+  if (estTerrain(c)) return partie.terrains < 1;
+  const f = faceDe(c);
+  return payer(f.cout || '', lireCout(f.cout || '').x ? 0 : 0).ok;
+}
+
+function rendre() {
+  if (!partie) return accueil();
+  if (!partie.garde) return ecranMulligan();
+  const p = projet(partie.projet);
+  const champ = partie.zones.champ.map(u => partie.cartes[u]);
+  const creatures = champ.filter(c => estCreature(c));
+  const terrains = champ.filter(c => estTerrain(c) && !estCreature(c));
+  const autres = champ.filter(c => !estCreature(c) && !estTerrain(c));
+  const m = resumeMana();
+  trierMain();
+  const rang = (titre, l) => l.length ? `<div class="rang"><h3>${titre} <span>${l.length}</span></h3><div class="rang-cartes">${l.map(c => bouton(c)).join('')}</div></div>` : '';
+  const forceTotale = attaquants().reduce((a, c) => a + Math.max(0, force(c)), 0);
+  $('#app').innerHTML = `<div class="table">
+    <div class="bandeau">
+      <button data-a="menu" aria-label="Menu">☰</button>
+      <span class="tour">Tour ${partie.tour}</span>
+      <button data-a="annuler" aria-label="Annuler la dernière action" ${pile.length ? '' : 'disabled'}>↶</button>
+      <div class="vies">
+        <button class="vie" data-a="vies"><b>${partie.vie}</b><small>Moi</small></button>
+        <button class="vie adv" data-a="vies"><b>${partie.adv}</b><small>Poisson</small></button>
+      </div>
+    </div>
+    <div class="plateau">
+      <div class="zones">
+        <div class="commandement">${[...partie.zones.cmd, ...partie.zones.compagnon].map(u => bouton(partie.cartes[u])).join('') || '<span class="discret" style="font-size:12px">Commandant en jeu</span>'}</div>
+        <div class="piles">
+          <button class="pile" data-a="bib"><b>${partie.zones.bib.length}</b>Biblio.</button>
+          <button class="pile" data-a="cim"><b>${partie.zones.cim.length}</b>Cimetière</button>
+          <button class="pile" data-a="exil"><b>${partie.zones.exil.length}</b>Exil</button>
+        </div>
+      </div>
+      <div class="mana"><span>Mana dispo</span><b>${m.total}</b>${m.couleurs.map(c => `<span class="pip ${c}">${c}</span>`).join('')}
+        <span class="discret" style="margin-left:auto">Terrain ${partie.terrains ? 'joué' : 'à jouer'}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
+      ${rang('Créatures', creatures)}${rang('Autres permanents', autres)}${rang('Terrains', terrains)}
+      ${champ.length ? '' : '<p class="discret" style="text-align:center;margin-top:24px">Touche une carte de ta main pour la jouer.<br>Le mana est payé automatiquement.</p>'}
+    </div>
+    <div class="main"><h3>Main <span>${partie.zones.main.length}</span><span style="margin-left:auto">${esc(court(partie.cmd))} · ${esc(p.nom)}</span></h3>
+      <div class="main-cartes">${partie.zones.main.map(u => { const c = partie.cartes[u]; return bouton(c, jouable(c) ? 'jouable' : ''); }).join('') || '<span class="discret">Main vide</span>'}</div></div>
+    <div class="actions">
+      <button data-a="piocher">Piocher</button>
+      <button data-a="jetons">Jetons</button>
+      <button data-a="attaquer" ${forceTotale ? '' : 'disabled'}>Attaquer${forceTotale ? `<br><small>${forceTotale}</small>` : ''}</button>
+      <button data-a="biblio">Biblio.</button>
+      <button class="principal" data-a="tour">Tour ${partie.tour + 1} ›</button>
+    </div>
+  </div>`;
+}
+function fin() { sauver(); rendre(); verifierVictoire(); }
+
+// ---------- Mulligan ----------
+function verdictMain(uids) {
+  const cs = uids.map(u => partie.cartes[u]);
+  const t = cs.filter(estTerrain).length;
+  const sorts = cs.filter(c => !estTerrain(c));
+  const moy = sorts.length ? sorts.reduce((a, c) => a + (info(c.nom)?.cmc ?? 0), 0) / sorts.length : 0;
+  const rampe = sorts.filter(c => capacitesMana(c, partie.identite).length || /Search your library for [^.]*land/.test(texteDe(c))).length;
+  const classe = t >= 3 && t <= 5 ? 'bon' : (t === 2 && rampe) || t === 6 ? 'moyen' : 'mauvais';
+  const mot = { bon: 'Main jouable', moyen: 'À risque', mauvais: 'À mulliganer' }[classe];
+  return { t, moy, rampe, classe, mot };
+}
+function ecranMulligan() {
+  const v = verdictMain(partie.zones.main);
+  const gratuit = reglages.mullGratuit ? 1 : 0;
+  const aMettre = Math.max(0, partie.mulligans - gratuit);
+  $('#app').innerHTML = `<div class="mulligan">
+    <header><h1>Main de départ${partie.mulligans ? ` · mulligan ${partie.mulligans}` : ''}</h1>
+      <p style="margin:0"><span class="verdict ${v.classe}">${v.mot}</span> ${v.t} terrain${v.t > 1 ? 's' : ''} · ${7 - v.t} sort${7 - v.t > 1 ? 's' : ''} · coût moyen ${v.moy.toFixed(1)}${v.rampe ? ` · ${v.rampe} accélération${v.rampe > 1 ? 's' : ''}` : ''}</p>
+      <p class="discret" style="margin:2px 0 0;font-size:13px">${aMettre ? `En gardant, tu choisiras ${aMettre} carte${aMettre > 1 ? 's' : ''} à mettre en dessous.` : partie.mulligans === 0 && gratuit ? 'Premier mulligan gratuit (Commander).' : ''}</p></header>
+    <div class="grille-cartes">${partie.zones.main.map(u => bouton(partie.cartes[u])).join('')}</div>
+    <footer><button data-a="mull">Mulligan</button><button class="principal" data-a="garder">Garder</button></footer></div>`;
+}
+function garder() {
+  const gratuit = reglages.mullGratuit ? 1 : 0;
+  const aMettre = Math.max(0, partie.mulligans - gratuit);
+  if (!aMettre) return commencer();
+  // Suggestion : garder 3-4 terrains, mettre dessous les sorts les plus chers.
+  const cs = partie.zones.main.map(u => partie.cartes[u]);
+  const terr = cs.filter(estTerrain), sorts = cs.filter(c => !estTerrain(c)).sort((a, b) => (info(b.nom)?.cmc ?? 0) - (info(a.nom)?.cmc ?? 0));
+  const sel = new Set();
+  const cible = 7 - aMettre;
+  const terrGarde = Math.min(terr.length, Math.max(3, Math.round(cible * 0.45)));
+  terr.slice(terrGarde).forEach(c => sel.size < aMettre && sel.add(c.uid));
+  sorts.forEach(c => sel.size < aMettre && sel.add(c.uid));
+  terr.slice(0, terrGarde).reverse().forEach(c => sel.size < aMettre && sel.add(c.uid));
+  const corps = () => `<h2>Mettre ${aMettre} carte${aMettre > 1 ? 's' : ''} en dessous</h2><p class="sous">Suggestion présélectionnée : touche pour changer.</p>
+    <div class="grille-cartes">${cs.map(c => `<div class="choix-carte ${sel.has(c.uid) ? 'choisie' : ''}" data-a="t:${c.uid}">${carteHtml(c)}${sel.has(c.uid) ? '<span class="etiquette">Dessous</span>' : ''}</div>`).join('')}</div>
+    <div class="boutons"><button class="principal" data-a="ok" ${sel.size === aMettre ? '' : 'disabled'}>Valider (${sel.size}/${aMettre})</button></div>`;
+  ouvrir(corps(), a => {
+    if (a.startsWith('t:')) { const u = a.slice(2); sel.has(u) ? sel.delete(u) : sel.size < aMettre && sel.add(u); $('#feuille-corps').innerHTML = corps(); return; }
+    if (a === 'ok') {
+      fermer();
+      for (const u of sel) { retirer(u); partie.zones.bib.push(u); }
+      commencer();
+    }
+  });
+}
+function commencer() {
+  partie.garde = true;
+  journal(`Main gardée (${partie.zones.main.length} cartes, ${partie.mulligans} mulligan${partie.mulligans > 1 ? 's' : ''}).`);
+  pile = [];
+  tourSuivant();
+  pile = [];
+  fin();
+}
+
+// ---------- Feuilles ----------
+let surAction = null;
+function ouvrir(html, gestion) {
+  $('#feuille-corps').innerHTML = html;
+  surAction = gestion;
+  const d = $('#feuille');
+  if (!d.open) d.showModal();
+}
+function fermer() { const d = $('#feuille'); if (d.open) d.close(); surAction = null; }
+$('#feuille').addEventListener('click', e => {
+  if (e.target === $('#feuille')) return fermer();
+  const el = e.target.closest('[data-a]');
+  if (el && surAction && !el.disabled) surAction(el.dataset.a, el);
+});
+
+function feuilleCarte(uid) {
+  const c = partie.cartes[uid];
+  const z = zoneDe(uid);
+  const i = info(c.nom);
+  const f = faceDe(c);
+  const nom = c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom);
+  const faces = i?.faces || [];
+  const a = [];
+  if (!partie.garde) { ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2><p class="oracle">${esc(texteDe(c))}</p></div></div>`, () => {}); return; }
+  if (z === 'main') {
+    const terrain = estTerrain(c);
+    const cout = f.cout || '';
+    const r = terrain ? null : payer(cout);
+    a.push(['jouer', terrain ? 'Jouer le terrain' : `Lancer ${cout ? esc(cout) : ''}${r && !r.ok ? ' (mana insuffisant)' : ''}`, 'principal']);
+    if (faces.length > 1 && ['modal_dfc', 'adventure', 'split'].includes(i.layout)) a.push(['jouer1', `${/Land/.test(faces[1].type) ? 'Jouer' : 'Lancer'} ${esc(faces[1].nom)} ${esc(faces[1].cout || '')}`]);
+    a.push(['gratuit', 'Jouer sans payer'], ['cim', 'Défausser'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque'], ['champEngage', 'Mettre sur le champ engagé']);
+  } else if (z === 'champ') {
+    a.push(['engager', c.engage ? 'Dégager' : 'Engager', 'principal']);
+    const r = analyseRecherche(texteDe(c));
+    if (r && r.terrain) a.push(['recherche', estTerrain(c) && /Sacrifice/.test(texteDe(c)) ? 'Sacrifier : chercher un terrain' : 'Chercher (capacité)']);
+    if (estCreature(c) && force(c) > 0) a.push(['frapper', `Infliger ${force(c)} au poisson`]);
+    a.push(['p1+', '+1/+1'], ['p1-', '−(+1/+1)'], ['loy+', 'Loyauté +1'], ['loy-', 'Loyauté −1'], ['autre+', 'Marqueur +'], ['autre-', 'Marqueur −'], ['mod+', 'Force +1 (ce tour)'], ['mod-', 'Force −1']);
+    if (faces.length > 1 && ['transform', 'modal_dfc', 'flip', 'meld'].includes(i.layout)) a.push(['retourner', 'Transformer / retourner']);
+    a.push(['copier', 'Copier (jeton)']);
+    const js = jetonsDuDeck().filter(j => j.sources.some(s => cle(s) === cle(c.nom)));
+    for (const j of js.slice(0, 3)) a.push([`jeton:${j.id}`, `Créer : ${esc(defJeton(j.id).nom_fr)}${defJeton(j.id).pt ? ' ' + defJeton(j.id).pt : ''}`]);
+    a.push(['main', 'Renvoyer en main'], ['cim', c.jeton ? 'Détruire' : 'Au cimetière (détruire / sacrifier)'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque']);
+    if (c.estCmd) a.push(['cmdZone', 'Zone de commandement']);
+  } else if (z === 'cmd' || z === 'compagnon') {
+    if (c.compagnon) a.push(['compagnonMain', 'Mettre en main (payer {3})', 'principal']);
+    else a.push(['jouer', `Lancer ${esc(f.cout || '')}${partie.lancesCmd ? ` + taxe ${2 * partie.lancesCmd}` : ''}`, 'principal'], ['gratuit', 'Lancer sans payer']);
+  } else {
+    if (c.aventure && z === 'exil') a.push(['jouer', `Lancer ${esc(f.cout)} (depuis l'aventure)`, 'principal']);
+    a.push(['main', 'En main'], ['champ', 'Sur le champ de bataille'], ['jouer', 'Lancer (payer)'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque']);
+    if (z !== 'cim') a.push(['cim', 'Au cimetière']);
+    if (z !== 'exil') a.push(['exil', 'Exiler']);
+  }
+  ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2>
+      <p class="sous">${esc(f.type || defJeton(c.jeton || '').type_fr || '')}</p>
+      <div class="colonne">${a.slice(0, 1).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div></div></div>
+    <div class="boutons">${a.slice(1).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div>
+    <details><summary class="discret">Texte Oracle</summary><p class="oracle">${esc(faces.length > 1 && !c.jeton ? faces.map(x => x.nom + '\n' + x.texte).join('\n\n') : texteDe(c))}</p></details>`, act => actionCarte(uid, act));
+}
+function actionCarte(uid, act) {
+  const c = partie.cartes[uid];
+  fermer();
+  if (act === 'jouer') return jouer(uid);
+  if (act === 'jouer1') return jouer(uid, { face: 1 });
+  if (act === 'gratuit') return jouer(uid, { gratuit: true });
+  memoriser();
+  const m = c.m || (c.m = {});
+  switch (act) {
+    case 'engager': c.engage = !c.engage; break;
+    case 'p1+': m.p1 = (m.p1 || 0) + 1; break;
+    case 'p1-': m.p1 = Math.max(0, (m.p1 || 0) - 1); break;
+    case 'loy+': m.loy = (m.loy || 0) + 1; break;
+    case 'loy-': m.loy = (m.loy || 0) - 1; if (m.loy <= 0 && est(c, 'Planeswalker')) { deplacer(uid, 'cim'); } break;
+    case 'autre+': m.autre = (m.autre || 0) + 1; break;
+    case 'autre-': m.autre = Math.max(0, (m.autre || 0) - 1); break;
+    case 'mod+': c.mod = (c.mod || 0) + 1; break;
+    case 'mod-': c.mod = (c.mod || 0) - 1; break;
+    case 'retourner': c.face = c.face ? 0 : 1; journal(`${court(c.nom)} retourné.`); break;
+    case 'frapper': partie.adv -= force(c); if (c.estCmd) partie.degatsCmd += force(c); journal(`${court(c.nom)} inflige ${force(c)} au poisson.`); break;
+    case 'copier': {
+      const u = nouvelleCarte(c.nom, { copie: true, jeton: c.jeton, face: c.face });
+      entrer(u); journal(`Copie de ${court(c.nom)} créée.`); break;
+    }
+    case 'recherche': pile.pop(); return activerRecherche(uid);
+    case 'champEngage': deplacer(uid, 'champ', { engage: true }); break;
+    case 'cmdZone': deplacer(uid, 'cmd', { forcer: true }); break;
+    case 'compagnonMain': {
+      const r = payer('{3}');
+      if (!r.ok) { pile.pop(); toast(`Impossible de payer {3} : ${r.raison}.`, [['Quand même', () => { memoriser(); retirer(uid); partie.zones.main.push(uid); journal(`${court(c.nom)} mis en main.`); fin(); }]]); return; }
+      r.uids.forEach(u => { partie.cartes[u].engage = true; });
+      r.sac.forEach(u => quitterChamp(u, 'cim'));
+      retirer(uid); partie.zones.main.push(uid); journal(`${court(c.nom)} mis en main pour {3}.`); break;
+    }
+    default:
+      if (act.startsWith('jeton:')) creerJeton(act.slice(6), 1);
+      else if (NOMS_ZONES[act]) deplacer(uid, act);
+  }
+  fin();
+}
+
+// Fetchland / effet de recherche : choix automatique du meilleur terrain.
+function activerRecherche(uid, sacrifierAvant = false) {
+  const c = partie.cartes[uid];
+  const r = analyseRecherche(texteDe(c));
+  if (!r) return;
+  memoriser();
+  if (/Pay 1 life/.test(texteDe(c))) partie.vie -= 1;
+  if (estTerrain(c) && (/Sacrifice/.test(texteDe(c)) || sacrifierAvant)) deplacer(uid, 'cim');
+  else c.engage = true;
+  const candidats = partie.zones.bib.map(u => partie.cartes[u]).filter(x => correspond(x, r));
+  if (!candidats.length) { journal(`${court(c.nom)} : aucun terrain correspondant.`); toast('Aucune carte correspondante dans la bibliothèque.'); melanger(partie.zones.bib); return fin(); }
+  const meilleur = meilleurTerrain(candidats);
+  if (reglages.auto && r.nombre === 1) {
+    poserRecherche(meilleur.uid, r, court(c.nom));
+    toast(`${court(c.nom)} → ${court(meilleur.nom)}`, [['Changer', () => { annuler(); feuilleRechercheTerrain(uid, r); }]]);
+    return fin();
+  }
+  pile.pop();
+  annulerSansRendu();
+  feuilleRechercheTerrain(uid, r);
+}
+function annulerSansRendu() { if (pile.length) partie = JSON.parse(pile.pop()); }
+function feuilleRechercheTerrain(uid, r) {
+  const c = partie.cartes[uid];
+  const candidats = partie.zones.bib.map(u => partie.cartes[u]).filter(x => correspond(x, r));
+  const vus = new Map();
+  for (const x of candidats) if (!vus.has(x.nom)) vus.set(x.nom, x);
+  ouvrir(`<h2>${esc(court(c.nom))}</h2><p class="sous">Choisis la carte (${esc(r.desc)})</p>
+    <div class="grille-cartes">${[...vus.values()].map(x => `<div data-a="p:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`, a => {
+    if (!a.startsWith('p:')) return;
+    fermer(); memoriser();
+    if (/Pay 1 life/.test(texteDe(c))) partie.vie -= 1;
+    if (zoneDe(uid) === 'champ' && estTerrain(c)) deplacer(uid, 'cim');
+    poserRecherche(a.slice(2), r, court(c.nom));
+    fin();
+  });
+}
+function poserRecherche(cible, r, source) {
+  const x = partie.cartes[cible];
+  if (r.champ || r.terrain && !/hand/.test(r.desc)) entrer(cible, { engage: r.engage });
+  else { retirer(cible); partie.zones.main.push(cible); }
+  melanger(partie.zones.bib);
+  journal(`${source} : ${court(x.nom)} cherché${zoneDe(cible) === 'champ' ? (x.engage ? ' (engagé)' : '') : ' (en main)'}, bibliothèque mélangée.`);
+}
+// Terrain qui apporte la couleur la plus demandée par la main et absente du champ.
+function meilleurTerrain(candidats) {
+  const besoin = {};
+  for (const u of partie.zones.main) for (const p of lireCout(faceDe(partie.cartes[u]).cout).pips) for (const c of p.c) besoin[c] = (besoin[c] || 0) + 1;
+  for (const u of partie.zones.cmd) for (const p of lireCout(faceDe(partie.cartes[u]).cout).pips) for (const c of p.c) besoin[c] = (besoin[c] || 0) + 2;
+  const dispo = new Set(partie.zones.champ.map(u => source(partie.cartes[u], partie.identite)).filter(Boolean).flatMap(s => [...s.c]));
+  const score = x => {
+    const s = source(x, partie.identite);
+    const cs = s ? [...s.c] : [];
+    return cs.reduce((a, c) => a + (besoin[c] || 0) * (dispo.has(c) ? 1 : 3) + 0.5, 0) - (arriveEngage(x).engage ? 0.3 : 0);
+  };
+  return candidats.slice().sort((a, b) => score(b) - score(a))[0];
+}
+function feuilleRecherche(r, titre) {
+  const filtre = r ? (x => correspond(x, r)) : () => true;
+  feuilleBibliotheque(titre, filtre);
+}
+
+function feuilleBibliotheque(titre = 'Chercher dans la bibliothèque', filtre = () => true) {
+  let q = '';
+  const corps = () => {
+    const vus = new Map();
+    for (const u of partie.zones.bib) {
+      const x = partie.cartes[u];
+      if (!filtre(x)) continue;
+      const n = (nomFr(x.nom) + ' ' + x.nom + ' ' + typeDe(x)).toLowerCase();
+      if (q && !n.includes(q.toLowerCase())) continue;
+      if (!vus.has(x.nom)) vus.set(x.nom, x);
+    }
+    return `<h2>${esc(titre)}</h2><input class="recherche" id="q" placeholder="Nom ou type (Forest, Creature…)" value="${esc(q)}">
+      <p class="sous" style="margin-top:6px">${vus.size} carte${vus.size > 1 ? 's' : ''} · touche une carte pour la prendre (la bibliothèque est mélangée ensuite)</p>
+      <div class="grille-cartes">${[...vus.values()].sort((a, b) => nomFr(a.nom).localeCompare(nomFr(b.nom))).map(x => `<div data-a="p:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`;
+  };
+  ouvrir(corps(), a => {
+    if (!a.startsWith('p:')) return;
+    const u = a.slice(2), x = partie.cartes[u];
+    ouvrir(`<div class="apercu">${carteHtml(x)}<div><h2>${esc(nomFr(x.nom))}</h2><div class="colonne">
+      <button class="principal" data-a="main">En main</button><button data-a="champ">Sur le champ</button><button data-a="champEngage">Sur le champ engagé</button>
+      <button data-a="bib">Dessus de la bibliothèque</button><button data-a="cim">Au cimetière</button><button data-a="exil">En exil</button></div></div></div>`, dest => {
+      fermer(); memoriser();
+      if (dest === 'bib') { retirer(u); melanger(partie.zones.bib); partie.zones.bib.unshift(u); journal(`${court(x.nom)} cherché et placé au-dessus.`); }
+      else { deplacer(u, dest === 'champEngage' ? 'champ' : dest, { engage: dest === 'champEngage' }); melanger(partie.zones.bib); journal('Bibliothèque mélangée.'); }
+      fin();
+    });
+  });
+  const brancher = () => {
+    const champ = $('#q');
+    champ?.addEventListener('input', () => {
+      q = champ.value; const pos = champ.selectionStart;
+      $('#feuille-corps').innerHTML = corps();
+      const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); brancher();
+    });
+  };
+  brancher();
+}
+
+// Regard / Surveillance / Meule
+function feuilleDessus(n, mode) {
+  const dessus = partie.zones.bib.slice(0, n);
+  const dest = Object.fromEntries(dessus.map(u => [u, 'bib']));
+  const options = mode === 'surveil' ? [['bib', 'Dessus'], ['cim', 'Cimetière']] : mode === 'regard' ? [['bib', 'Dessus'], ['bibDessous', 'Dessous']] : [['bib', 'Dessus'], ['bibDessous', 'Dessous'], ['main', 'Main'], ['cim', 'Cimetière'], ['exil', 'Exil']];
+  const titres = { regard: `Regard ${n}`, surveil: `Surveillance ${n}`, voir: `Regarder les ${n} du dessus` };
+  const corps = () => `<h2>${titres[mode]}</h2><p class="sous">Touche une carte pour changer sa destination. Ordre conservé de gauche à droite.</p>
+    <div class="grille-cartes">${dessus.map(u => `<div class="choix-carte" data-a="t:${u}">${carteHtml(partie.cartes[u])}<span class="etiquette">${options.find(o => o[0] === dest[u])[1]}</span></div>`).join('')}</div>
+    <div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`;
+  ouvrir(corps(), a => {
+    if (a.startsWith('t:')) { const u = a.slice(2); const i = options.findIndex(o => o[0] === dest[u]); dest[u] = options[(i + 1) % options.length][0]; $('#feuille-corps').innerHTML = corps(); return; }
+    if (a !== 'ok') return;
+    fermer(); memoriser();
+    partie.zones.bib = partie.zones.bib.slice(n);
+    const haut = dessus.filter(u => dest[u] === 'bib');
+    partie.zones.bib.unshift(...haut);
+    for (const u of dessus) if (dest[u] === 'bibDessous') partie.zones.bib.push(u);
+    for (const u of dessus) if (!['bib', 'bibDessous'].includes(dest[u])) partie.zones[dest[u]].push(u);
+    const r = {}; for (const u of dessus) r[dest[u]] = (r[dest[u]] || 0) + 1;
+    journal(`${titres[mode]} : ${Object.entries(r).map(([k, v]) => `${v} ${options.find(o => o[0] === k)[1].toLowerCase()}`).join(', ')}.`);
+    fin();
+  });
+}
+function feuilleBiblio() {
+  let n = 1;
+  const corps = () => `<h2>Bibliothèque <small class="discret">${partie.zones.bib.length} cartes</small></h2>
+    <div class="ligne"><span>Nombre</span><div class="compteur"><button data-a="-">−</button><b>${n}</b><button data-a="+">+</button></div></div>
+    <div class="boutons"><button data-a="piocher">Piocher ${n}</button><button data-a="regard">Regard ${n}</button><button data-a="surveil">Surveillance ${n}</button>
+    <button data-a="voir">Regarder ${n}</button><button data-a="meule">Meuler ${n}</button><button data-a="exil">Exiler ${n} du dessus</button><button data-a="reveler">Révéler jusqu'à un terrain</button></div>
+    <div class="boutons"><button class="principal" data-a="chercher">Chercher une carte</button><button data-a="chercherTerrain">Chercher un terrain de base</button><button data-a="melanger">Mélanger</button></div>`;
+  ouvrir(corps(), a => {
+    if (a === '-') { n = Math.max(1, n - 1); $('#feuille-corps').innerHTML = corps(); return; }
+    if (a === '+') { n++; $('#feuille-corps').innerHTML = corps(); return; }
+    if (['regard', 'surveil', 'voir'].includes(a)) return feuilleDessus(Math.min(n, partie.zones.bib.length), a);
+    if (a === 'chercher') return feuilleBibliotheque();
+    if (a === 'chercherTerrain') return feuilleBibliotheque('Chercher un terrain de base', x => typeDe(x).includes('Basic'));
+    fermer(); memoriser();
+    if (a === 'piocher') piocher(n);
+    if (a === 'meule') { const l = partie.zones.bib.splice(0, n); partie.zones.cim.push(...l); journal(`Meule ${l.length} : ${l.map(u => court(partie.cartes[u].nom)).join(', ')}.`); }
+    if (a === 'exil') { const l = partie.zones.bib.splice(0, n); partie.zones.exil.push(...l); journal(`Exil du dessus : ${l.map(u => court(partie.cartes[u].nom)).join(', ')}.`); }
+    if (a === 'melanger') { melanger(partie.zones.bib); journal('Bibliothèque mélangée.'); }
+    if (a === 'reveler') {
+      const i = partie.zones.bib.findIndex(u => estTerrain(partie.cartes[u]));
+      if (i < 0) toast('Aucun terrain dans la bibliothèque.');
+      else { const rev = partie.zones.bib.splice(0, i + 1); const t = rev.pop(); partie.zones.main.push(t); partie.zones.bib.push(...rev); journal(`Révélé ${rev.length + 1} carte(s) : ${court(partie.cartes[t].nom)} en main, le reste dessous.`); }
+    }
+    fin();
+  });
+}
+function feuilleZone(z) {
+  const titres = { cim: 'Cimetière', exil: 'Exil' };
+  const l = partie.zones[z].slice().reverse();
+  ouvrir(`<h2>${titres[z]} <small class="discret">${l.length}</small></h2>
+    <div class="grille-cartes">${l.map(u => `<div data-a="c:${u}">${carteHtml(partie.cartes[u])}</div>`).join('') || '<p class="discret">Vide</p>'}</div>`, a => {
+    if (a.startsWith('c:')) feuilleCarte(a.slice(2));
+  });
+}
+function feuilleVies() {
+  const corps = () => `<h2>Points de vie</h2>
+    <div class="ligne"><span style="width:6em">Moi</span><div class="compteur"><button data-a="v-5">−5</button><button data-a="v-1">−1</button><b>${partie.vie}</b><button data-a="v+1">+1</button><button data-a="v+5">+5</button></div></div>
+    <div class="ligne"><span style="width:6em">Poisson</span><div class="compteur"><button data-a="a-5">−5</button><button data-a="a-1">−1</button><b>${partie.adv}</b><button data-a="a+1">+1</button><button data-a="a+5">+5</button></div></div>
+    <div class="ligne"><span style="width:6em">Blessures cmd</span><div class="compteur"><button data-a="c-1">−1</button><b>${partie.degatsCmd}</b><button data-a="c+1">+1</button></div></div>
+    <p class="sous">Les pertes de vie du poisson (drain, brûlure…) se notent ici ; l'attaque les compte toute seule.</p>`;
+  let modifie = false;
+  ouvrir(corps(), a => {
+    const m = a.match(/^([vac])([+-]\d+)$/);
+    if (!m) return;
+    if (!modifie) { memoriser(); modifie = true; }
+    const d = +m[2];
+    if (m[1] === 'v') partie.vie += d;
+    if (m[1] === 'a') partie.adv += d;
+    if (m[1] === 'c') partie.degatsCmd = Math.max(0, partie.degatsCmd + d);
+    sauver(); $('#feuille-corps').innerHTML = corps();
+    $('#feuille').addEventListener('close', () => { rendre(); verifierVictoire(); }, { once: true });
+  });
+}
+function feuilleMenu() {
+  ouvrir(`<h2>Partie</h2><div class="colonne">
+    <button data-a="journal">Journal de la partie</button>
+    <button data-a="stats">Statistiques du deck</button>
+    <button data-a="rejouer">Nouvelle partie (même deck)</button>
+    <button data-a="accueil">Changer de deck</button>
+    <label class="coche"><input type="checkbox" data-r="auto" ${reglages.auto ? 'checked' : ''}> Choix automatiques (fetchlands, commandant renvoyé, vies)</label>
+    <label class="coche"><input type="checkbox" data-r="piocheT1" ${reglages.piocheT1 ? 'checked' : ''}> Piocher au tour 1 (règle multijoueur)</label>
+    <a href="./" style="padding:8px 0">← Visualiseur de decks</a></div>`, a => {
+    if (a === 'journal') return feuilleJournal();
+    if (a === 'stats') return feuilleStats();
+    fermer();
+    if (a === 'rejouer') { if (!partie.fini && partie.garde && partie.tour > 1) enregistrerHistorique(true); demarrer(projet(partie.projet), partie.iCmd); }
+    if (a === 'accueil') { if (!partie.fini && partie.garde && partie.tour > 1) enregistrerHistorique(true); choix = { projet: partie.projet, cmd: partie.iCmd }; partie = null; localStorage.removeItem(CLE_PARTIE); accueil(); }
+  });
+  $('#feuille-corps').querySelectorAll('[data-r]').forEach(el => el.addEventListener('change', () => { reglages[el.dataset.r] = el.checked; sauverReglages(); }));
+}
+function feuilleJournal() {
+  ouvrir(`<h2>Journal</h2><ul class="journal">${partie.journal.map(j => `<li><b>T${j.t}</b>${esc(j.texte)}</li>`).join('')}</ul>`, () => {});
+}
+
+// ---------- Statistiques ----------
+function historique(pid, cmd) {
+  try { return JSON.parse(localStorage.getItem(CLE_HISTO) || '[]').filter(h => h.projet === pid && (!cmd || h.cmd === cmd)); } catch { return []; }
+}
+const moyenne = l => l.length ? (l.reduce((a, b) => a + b, 0) / l.length) : null;
+function statsHtml(pid, cmd) {
+  const h = historique(pid, cmd);
+  if (!h.length) return '<p class="discret">Aucune partie terminée avec ce commandant pour l\'instant.</p>';
+  const vict = h.filter(x => x.victoire);
+  const tours = {};
+  vict.forEach(x => { tours[x.victoire] = (tours[x.victoire] || 0) + 1; });
+  const maxT = Math.max(1, ...Object.values(tours));
+  const f = (x, d = 1) => x == null ? '—' : x.toFixed(d).replace('.', ',');
+  return `<div class="chiffres">
+    <div><b>${h.length}</b><span>parties</span></div>
+    <div><b>${f(moyenne(vict.map(x => x.victoire)))}</b><span>tour moyen de victoire</span></div>
+    <div><b>${f(moyenne(h.filter(x => x.cmdTour != null).map(x => x.cmdTour)))}</b><span>tour moyen du commandant</span></div>
+    <div><b>${f(moyenne(h.filter(x => x.manaT4 != null).map(x => x.manaT4)))}</b><span>mana au tour 4</span></div>
+    <div><b>${f(moyenne(h.map(x => x.mulligans)), 2)}</b><span>mulligans par partie</span></div></div>
+    ${vict.length ? `<h3 style="font-size:15px;margin:14px 0 6px">Tour de victoire</h3><div class="barres">${Object.keys(tours).sort((a, b) => a - b).map(t => `<div><span>Tour ${t}</span><i style="width:${(tours[t] / maxT) * 100}%"></i><b>${tours[t]}</b></div>`).join('')}</div>` : ''}`;
+}
+function feuilleStats() {
+  ouvrir(`<h2>Statistiques · ${esc(court(partie.cmd))}</h2>${statsHtml(partie.projet, partie.cmd)}
+    <h3 style="font-size:15px;margin:14px 0 6px">Cette partie</h3>
+    <div class="barres">${partie.stats.manaTour.map((m, t) => m == null ? '' : `<div><span>Tour ${t}</span><i style="width:${Math.min(100, m * 8)}%"></i><b>${m}</b></div>`).join('')}</div>
+    <p class="sous">Mana disponible au début de chaque tour.</p>`, () => {});
+}
+
+// Simulation de mains de départ : 10 000 tirages, terrains en main.
+function analyseMains(p, iCmd) {
+  const { cartes } = listeDeck(p, iCmd);
+  const terr = cartes.map(n => /Land/.test(info(n)?.faces?.[0]?.type || '') ? 1 : 0);
+  const N = 10000, dist = Array(8).fill(0);
+  for (let k = 0; k < N; k++) {
+    const t = terr.slice(); let s = 0;
+    for (let i = 0; i < 7; i++) { const j = i + Math.floor(Math.random() * (t.length - i)); [t[i], t[j]] = [t[j], t[i]]; s += t[i]; }
+    dist[s]++;
+  }
+  const ok = (dist[3] + dist[4] + dist[5]) / N;
+  const max = Math.max(...dist);
+  return `<p>${terr.reduce((a, b) => a + b, 0)} terrains sur ${cartes.length} cartes · <b>${Math.round(ok * 100)} %</b> de mains à 3-5 terrains (10 000 tirages).</p>
+    <div class="barres">${dist.map((d, i) => `<div><span>${i} terrain${i > 1 ? 's' : ''}</span><i style="width:${(d / max) * 100}%"></i><b>${Math.round(d / N * 100)} %</b></div>`).join('')}</div>`;
+}
+
+// ---------- Accueil ----------
+async function accueil() {
+  if (!choix.projet) choix.projet = donnees.projets[0].id;
+  const p = projet(choix.projet);
+  const v = versionActive(p);
+  const cfg = v.configurations[choix.cmd] || v.configurations[0];
+  const img = (pr, nom) => { const x = pr.proxies?.[nom]?.[0] || (info(nom)?.imgFr || info(nom)?.img || [])[0]; return x ? `<img alt="" src="${esc(x)}" loading="lazy">` : '<span class="sans-img"></span>'; };
+  $('#app').innerHTML = `<div class="accueil">
+    <header><h1>Goldfish</h1><a href="./">← Visualiseur</a><a href="simulations.html">Simulations</a></header>
+    <p class="discret" style="margin-top:0">Teste un deck seul avec tes proxies. Mulligan, pioche, terrains engagés, fetchlands, paiement du mana, taxe et attaques sont gérés pour toi.</p>
+    <div class="decks">${donnees.projets.map(x => { const cs = versionActive(x).configurations; return `<button class="deck-choix ${cs.length < 2 ? 'seul' : ''}" data-p="${x.id}" aria-pressed="${x.id === p.id}">${cs.slice(0, 2).map(c => img(x, c.nom)).join('')}<span>${esc(x.nom)}</span></button>`; }).join('')}</div>
+    <div class="reglages" id="reglages">
+      <h2>${esc(p.nom)} <small class="discret">${esc(v.version)}</small></h2>
+      <div class="cmds">${v.configurations.map((c, i) => `<button data-cmd="${i}" aria-pressed="${c === cfg}">${esc(court(c.nom))}</button>`).join('')}</div>
+      <label class="coche"><input type="checkbox" data-r="mullGratuit" ${reglages.mullGratuit ? 'checked' : ''}> Premier mulligan gratuit</label>
+      <label class="coche"><input type="checkbox" data-r="piocheT1" ${reglages.piocheT1 ? 'checked' : ''}> Piocher au tour 1 (règle multijoueur)</label>
+      <label class="coche"><input type="checkbox" data-r="auto" ${reglages.auto ? 'checked' : ''}> Choix automatiques</label>
+      <p id="etat" class="discret" style="margin:0"></p>
+      <button class="principal lancer" id="lancer" disabled>Préparation…</button>
+      <details><summary>Statistiques de ce deck</summary><div style="margin-top:8px">${statsHtml(p.id, cfg.nom)}</div><div id="mains" style="margin-top:12px"></div></details>
+    </div></div>`;
+  $('#app').querySelectorAll('[data-p]').forEach(b => b.addEventListener('click', () => { choix = { projet: b.dataset.p, cmd: 0 }; history.replaceState(null, '', '#' + b.dataset.p); accueil(); $('#reglages').scrollIntoView({ behavior: 'smooth' }); }));
+  $('#app').querySelectorAll('[data-cmd]').forEach(b => b.addEventListener('click', () => { choix.cmd = +b.dataset.cmd; history.replaceState(null, '', `#${choix.projet}/${choix.cmd}`); accueil(); }));
+  $('#app').querySelectorAll('[data-r]').forEach(el => el.addEventListener('change', () => { reglages[el.dataset.r] = el.checked; sauverReglages(); }));
+  const { cartes } = listeDeck(p, choix.cmd);
+  const noms = [...cartes, ...v.configurations.map(c => c.nom), p.compagnon].filter(Boolean);
+  const pid = p.id;
+  try {
+    await charger(noms, m => { if (choix.projet === pid) $('#etat').textContent = m; });
+  } catch (e) {
+    if (choix.projet === pid) $('#etat').textContent = `Scryfall injoignable (${e.message}). Il faut une connexion pour lire les cartes la première fois.`;
+    return;
+  }
+  if (choix.projet !== pid || !$('#lancer')) return;
+  const absentes = [...new Set(noms.filter(n => info(n)?.absente))];
+  $('#etat').textContent = `${cartes.length + 1} cartes prêtes${absentes.length ? ` · introuvables : ${absentes.join(', ')}` : ''}.`;
+  const b = $('#lancer');
+  b.disabled = false; b.textContent = 'Lancer une partie';
+  b.addEventListener('click', () => demarrer(p, choix.cmd));
+  $('#mains').innerHTML = '<h3 style="font-size:15px;margin:0 0 6px">Mains de départ</h3>' + analyseMains(p, choix.cmd);
+  // Commandants des autres decks pour les vignettes.
+  const vign = donnees.projets.flatMap(x => versionActive(x).configurations.slice(0, 2).map(c => c.nom)).filter(n => !info(n));
+  if (vign.length) charger(vign).then(() => { if (!partie) $('#app').querySelectorAll('.deck-choix').forEach((el, i) => { const x = donnees.projets[i]; el.innerHTML = versionActive(x).configurations.slice(0, 2).map(c => img(x, c.nom)).join('') + `<span>${esc(x.nom)}</span>`; }); }).catch(() => {});
+}
+
+// ---------- Notifications ----------
+function toast(texte, actions = [], duree = 5000) {
+  const el = document.createElement('div');
+  el.className = 'toast';
+  el.innerHTML = `<span>${esc(texte)}</span>`;
+  for (const [t, f, garder] of actions) {
+    const b = document.createElement('button');
+    b.textContent = t;
+    b.addEventListener('click', () => { if (!garder) el.remove(); f(); });
+    el.append(b);
+  }
+  const x = document.createElement('button');
+  x.className = 'fermer'; x.textContent = '✕'; x.setAttribute('aria-label', 'Fermer');
+  x.addEventListener('click', () => el.remove());
+  el.append(x);
+  const zone = $('#toasts');
+  for (const t of zone.children) if (t.firstChild.textContent === texte) t.remove();
+  zone.append(el);
+  while (zone.children.length > 3) zone.firstChild.remove();
+  setTimeout(() => el.remove(), actions.length ? Math.max(duree, 9000) : duree);
+}
+
+// ---------- Événements ----------
+document.addEventListener('click', e => {
+  if (e.target.closest('dialog') || e.target.closest('.toast')) return;
+  const carte = e.target.closest('[data-carte]');
+  if (carte && partie) return feuilleCarte(carte.dataset.carte);
+  const el = e.target.closest('[data-a]');
+  if (!el || !partie || el.disabled) return;
+  const a = el.dataset.a;
+  if (a === 'mull') { partie.mulligans++; piocherMain(7); sauver(); return rendre(); }
+  if (a === 'garder') return garder();
+  if (a === 'menu') return feuilleMenu();
+  if (a === 'annuler') return annuler();
+  if (a === 'vies') return feuilleVies();
+  if (a === 'bib' || a === 'biblio') return feuilleBiblio();
+  if (a === 'cim' || a === 'exil') return feuilleZone(a);
+  if (a === 'jetons') return feuilleJetons();
+  if (a === 'attaquer') return feuilleAttaque();
+  if (a === 'piocher') { memoriser(); piocher(1); return fin(); }
+  if (a === 'tour') return tourSuivant();
+});
+// Double-toucher une carte du champ l'engage ou la dégage directement.
+let dernierTap = { uid: null, t: 0 };
+document.addEventListener('dblclick', e => {
+  const carte = e.target.closest('[data-carte]');
+  if (!carte || !partie || zoneDe(carte.dataset.carte) !== 'champ') return;
+  e.preventDefault();
+  fermer();
+  memoriser();
+  const c = partie.cartes[carte.dataset.carte];
+  c.engage = !c.engage;
+  fin();
+});
+
+// ---------- Démarrage ----------
+(async () => {
+  try {
+    donnees = await (await fetch('donnees.json?v=gf1', { cache: 'no-cache' })).json();
+    const [direct, fv] = await Promise.all([Direct.proxies(), Direct.fichiers().catch(() => null)]);
+    if (direct && fv) Direct.appliquerDonnees(donnees, direct, fv.m);
+  } catch {
+    $('#app').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages.</p>';
+    return;
+  }
+  const [h, c] = location.hash.slice(1).split('/');
+  if (h && projet(h)) choix = { projet: h, cmd: +c || 0 };
+  try {
+    const sauvee = JSON.parse(localStorage.getItem(CLE_PARTIE) || 'null');
+    if (sauvee && projet(sauvee.projet) && !h) {
+      partie = sauvee;
+      choix = { projet: partie.projet, cmd: partie.iCmd };
+      const p = projet(partie.projet);
+      const noms = Object.values(partie.cartes).filter(x => !x.jeton).map(x => x.nom);
+      if (noms.some(n => !info(n))) { $('#app').innerHTML = '<p class="attente">Reprise de la partie…</p>'; await charger(noms); }
+      rendre();
+      toast(`Partie reprise : ${p.nom}, tour ${partie.tour}.`, [['Nouvelle partie', () => { partie = null; localStorage.removeItem(CLE_PARTIE); accueil(); }]]);
+      return;
+    }
+  } catch { partie = null; }
+  accueil();
+})();
