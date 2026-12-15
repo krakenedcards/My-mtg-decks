@@ -14,8 +14,8 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 | Esprit | 2/2 | incolore | — | 1 | à faire |
 | Myr | 1/1 | incolore | — | 1 | à faire |
 | Phyrexian et Germe | 0/0 | noir | — | 2 | à faire |
-| Phyrexian et Guivre | 3/3 | incolore | Contact mortel | 1 | à faire |
 | Phyrexian et Guivre | 3/3 | incolore | Lien de vie | 1 | à faire |
+| Phyrexian et Guivre | 3/3 | incolore | Contact mortel | 1 | à faire |
 | Lithoforce | — | incolore | {T} : Ajoutez {C}. Ce mana ne peut pas être dépensé pour… | 1 | à faire |
 | Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 1 | à faire |
 | Vibranium | — | incolore | Indestructible · {T} : Ajoutez {C}. Ce mana ne peut pas ê… | 2 | à faire |
@@ -74,20 +74,20 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 ## Phyrexian et Guivre — 3/3
 
-- Clé : `Jeton/c_3_3_a_phyrexian_wurm_deathtouch`
-- Ligne de type : Créature-artefact-jeton : phyrexian et guivre (anglais : Token Artifact Creature Phyrexian Wurm)
-- Couleur : incolore
-- Texte :
-  > Contact mortel
-- Créé par : Machine guivrétreinte (Wurmcoil Engine)
-
-## Phyrexian et Guivre — 3/3
-
 - Clé : `Jeton/c_3_3_a_phyrexian_wurm_lifelink`
 - Ligne de type : Créature-artefact-jeton : phyrexian et guivre (anglais : Token Artifact Creature Phyrexian Wurm)
 - Couleur : incolore
 - Texte :
   > Lien de vie
+- Créé par : Machine guivrétreinte (Wurmcoil Engine)
+
+## Phyrexian et Guivre — 3/3
+
+- Clé : `Jeton/c_3_3_a_phyrexian_wurm_deathtouch`
+- Ligne de type : Créature-artefact-jeton : phyrexian et guivre (anglais : Token Artifact Creature Phyrexian Wurm)
+- Couleur : incolore
+- Texte :
+  > Contact mortel
 - Créé par : Machine guivrétreinte (Wurmcoil Engine)
 
 ## Lithoforce
