@@ -40,6 +40,10 @@ jobs:
       - name: Contrôler les proxies
         run: python3 visualiseur/verifier.py
 
+      # Jetons créés par les cartes de chaque deck : scripts et traductions de Forge (clone Git partiel).
+      - name: Recenser les jetons des decks
+        run: python3 visualiseur/jetons.py || echo "::warning::Recensement des jetons impossible (Forge injoignable) ; on garde jetons.json."
+
       - name: Régénérer les données et les miniatures
         run: python3 visualiseur/generer.py
 
@@ -49,7 +53,7 @@ jobs:
       - name: Enregistrer les fichiers générés
         id: commit
         run: |
-          git add visualiseur/donnees.json visualiseur/duels.json visualiseur/versions.json visualiseur/miniatures visualiseur/simulations.json
+          git add visualiseur/jetons.json cartes/*/JETONS.md visualiseur/donnees.json visualiseur/duels.json visualiseur/versions.json visualiseur/miniatures visualiseur/simulations.json
           if git diff --cached --quiet; then
             echo "Rien à mettre à jour." >> "$GITHUB_STEP_SUMMARY"
             echo "change=false" >> "$GITHUB_OUTPUT"

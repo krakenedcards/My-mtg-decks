@@ -144,3 +144,10 @@ dialog::backdrop { background: #000b; }
 .planche { border: 0; border-radius: 0; padding: 0; background: none; min-height: 0; width: 100%; cursor: zoom-in; }
 .apercu-export figure.agrandi { grid-column: 1 / -1; max-width: 560px; justify-self: center; width: 100%; }
 .apercu-export figure.agrandi .planche { cursor: zoom-out; }
+
+/* Jetons sans proxy ni image officielle : fiche texte au format carte. */
+.carte.jeton .jeton-texte { display: flex; flex-direction: column; gap: 6px; width: 100%; aspect-ratio: 488/680; box-sizing: border-box; padding: 12% 9%; border-radius: 4.5% / 3.3%; border: 1px dashed var(--doux); background: var(--trait); color: inherit; text-align: center; font-size: 12px; line-height: 1.3; position: relative; }
+.carte.jeton .jeton-texte b { font-size: 15px; }
+.carte.jeton .jeton-texte small { color: var(--doux); }
+.carte.jeton .jeton-texte i { position: absolute; right: 9%; bottom: 6%; font-style: normal; font-weight: 700; font-size: 15px; }
+.carte.jeton .jeton-texte ~ .nom { display: none; }

@@ -17,6 +17,23 @@ Le script lit `decks/*/v*.md` et `foilwick/registry.json` (version active, comma
 
 `proxies.json` associe le nom Oracle anglais de chaque carte à son aperçu PNG dans `cartes/<projet>/apercus/`. Une carte modale peut avoir deux fichiers (recto, verso). Ajouter une ligne à chaque nouveau proxy, puis relancer le script.
 
+## Jetons
+
+Un jeton est associé à un deck dès qu'au moins une carte de la liste peut le créer, y compris pour un adversaire (Beast Within, Generous Gift…).
+
+```sh
+python3 visualiseur/jetons.py
+```
+
+Le script lit toutes les versions de `decks/`, cherche chaque carte dans les scripts du projet [Forge](https://github.com/Card-Forge/forge) (jetons créés, investigation, amasser, arme vivante, fabrication…) et reprend les textes français officiels de ses traductions. Il télécharge Forge au premier lancement (clone Git partiel dans `.cache/`, ignoré par Git), puis écrit :
+
+- `jetons.json` : la description de chaque jeton (nom et ligne de type en français, couleurs, force/endurance, texte) et, pour chaque version de deck, les jetons et leurs cartes sources ;
+- `cartes/<projet>/JETONS.md` : la fiche des jetons à illustrer pour la liste active, avec la clé à utiliser dans `proxies.json` et les phrases françaises des cartes sources.
+
+Les copies-jetons (Myriad, Mirrorworks, Pack Rat…) sont listées à part : elles utilisent le proxy de la carte copiée.
+
+Un proxy de jeton s'enregistre comme une carte, avec la clé `Jeton/<identifiant>` : `"Jeton/c_a_treasure_sac": "jeton-tresor-v01"` dans la rubrique du projet de `proxies.json`. Dans l'onglet Cartes, la rubrique « Jetons » montre le proxy s'il existe, sinon l'image officielle d'un jeton équivalent sur Scryfall, sinon une fiche texte. L'onglet Statistiques compte les jetons avec proxy, et l'export impression ajoute un exemplaire de chaque jeton qui a un proxy (case à cocher). L'action GitHub relance le recensement à chaque envoi, avant `generer.py`.
+
 ## Images et données
 
 Les images, coûts et types viennent de [Scryfall](https://scryfall.com), chargés par le navigateur puis gardés en cache 30 jours. L'impression française la plus récente est utilisée quand elle existe, sinon l'image anglaise. Le proxy personnel passe avant les deux ; la fiche d'une carte permet de voir l'image officielle.

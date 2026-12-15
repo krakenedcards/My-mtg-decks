@@ -259,6 +259,48 @@ function carteHtml(p, nom, n, nouveau, libelle = nomFr(nom)) {
     ${nouveau ? '<span class="marque-n">Nouveau</span>' : ''}</button>`;
 }
 
+// ---------- Jetons ----------
+// Un jeton est associé au deck dès qu'une carte de la liste peut le créer (visualiseur/jetons.py).
+const CLE_JETON = id => `Jeton/${id}`;
+const COUL_FR = { W: 'blanc', U: 'bleu', B: 'noir', R: 'rouge', G: 'vert' };
+const defJeton = id => donnees.jetons?.[id] || { nom: id, nom_fr: id, type_fr: '', couleurs: [], pt: null, texte: '' };
+function imageJeton(p, id) {
+  const prox = p.proxies?.[CLE_JETON(id)];
+  return prox ? prox[0] : cache[`jeton:${id}`]?.img || '';
+}
+function jetonHtml(p, j) {
+  const d = defJeton(j.id), src = imageJeton(p, j.id), prox = p.proxies?.[CLE_JETON(j.id)];
+  const libelle = d.nom_fr + (d.pt ? ` ${d.pt}` : '');
+  const texte = (d.texte_fr ?? d.texte ?? '').split('\n').filter(Boolean).slice(0, 3).map(esc).join('<br>');
+  return `<button class="carte jeton" type="button" data-jeton="${esc(j.id)}" data-nom="${esc(d.nom_fr + ' ' + d.nom + ' ' + j.sources.join(' '))}" title="${esc(libelle)}">
+    ${src ? `<img loading="lazy" alt="${esc(libelle)}" src="${esc(src)}" onload="this.dataset.ok=1">`
+      : `<span class="jeton-texte"><b>${esc(d.nom_fr)}</b><small>${esc(d.type_fr)}</small><span>${texte}</span>${d.pt ? `<i>${esc(d.pt)}</i>` : ''}</span>`}
+    <span class="nom">${esc(libelle)}</span>
+    ${prox ? '<span class="marque-p">Proxy</span>' : ''}</button>`;
+}
+// Image officielle du jeton sur Scryfall (même type, couleur et force/endurance), en attendant le proxy.
+async function chargerJetons(p, jetons) {
+  const manquants = jetons.filter(j => !p.proxies?.[CLE_JETON(j.id)] && !(`jeton:${j.id}` in cache));
+  for (const j of manquants) {
+    const d = defJeton(j.id);
+    const mots = (d.type || '').split(/\s+/).filter(Boolean).map(t => `t:${t.toLowerCase()}`);
+    const q = ['t:token', ...mots, `c=${d.couleurs.length ? d.couleurs.join('').toLowerCase() : 'c'}`];
+    const m = /^(\d+)\/(\d+)$/.exec(d.pt || '');
+    if (m) q.push(`pow=${m[1]}`, `tou=${m[2]}`);
+    let rep = null;
+    try { rep = await appel(`${API}/cards/search?order=released&dir=desc&q=${encodeURIComponent(q.join(' '))}`); } catch (e) { /* sans image */ }
+    const c = rep?.data?.[0];
+    cache[`jeton:${j.id}`] = c ? { img: imgs(c)[0] || '', uri: c.scryfall_uri } : { img: '', uri: '' };
+    const img = c && imgs(c)[0];
+    const el = document.querySelector(`.carte[data-jeton="${CSS.escape(j.id)}"]`);
+    if (el && img && !el.querySelector('img')) {
+      el.querySelector('.jeton-texte')?.remove();
+      el.insertAdjacentHTML('afterbegin', `<img loading="lazy" alt="" src="${esc(img)}" onload="this.dataset.ok=1">`);
+    }
+  }
+  sauver();
+}
+
 function deck() {
   const p = projet();
   const v = version(p, etat.version) || version(p, p.actif);
@@ -268,6 +310,8 @@ function deck() {
   const s = stats([...cartes, { nom: cfg.nom, n: 1 }]);
   const total = cartes.reduce((a, c) => a + c.n, 0);
   const avecProxy = p.proxies ? [...cartes, { nom: cfg.nom, n: 1 }].filter(c => p.proxies[c.nom]).reduce((a, c) => a + c.n, 0) : 0;
+  const jetons = v.jetons || [];
+  const jetonsProxy = jetons.filter(j => p.proxies?.[CLE_JETON(j.id)]).length;
 
   let diff = '<p class="discret">Cette version est la seule de ce deck.</p>';
   const autre = etat.comparer && version(p, etat.comparer);
@@ -330,6 +374,7 @@ function deck() {
       <div><b>${s.terrains}</b><span>terrains</span></div>
       <div><b>${s.moyenne.toFixed(2).replace('.', ',')}</b><span>coût moyen hors terrains</span></div>
       ${p.proxies ? `<div><b>${avecProxy}</b><span>cartes avec proxy français</span></div>` : ''}
+      ${jetons.length ? `<div><b>${jetonsProxy}<small>/${jetons.length}</small></b><span>jetons avec proxy</span></div>` : ''}
     </div>
   <div class="stats">
     <div><h3>Courbe de mana</h3><div class="courbe">${s.courbe.map((n, i) => {
@@ -351,8 +396,14 @@ function deck() {
     <div class="grille">${v.configurations.map(c => carteHtml(p, c.nom, 1, false)).join('')}${p.compagnon ? carteHtml(p, p.compagnon, 1, false) : ''}</div></section>
   ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
     <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, false, c.libelle)).join('')}</div></section>`).join('')}
+  ${jetons.length ? `<section class="jetons"><h2>Jetons <small>${jetons.length}</small></h2>
+    <p class="discret">Jetons créés par au moins une carte de la liste. ${jetonsProxy ? `${jetonsProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
+    <a href="${DEPOT}/blob/main/cartes/${esc(p.dossier)}/JETONS.md" target="_blank" rel="noopener">Fiche des jetons à illustrer</a></p>
+    <div class="grille">${jetons.map(j => jetonHtml(p, j)).join('')}</div>
+    ${v.copies?.length ? `<p class="discret">Copies-jetons de cartes (proxy de la carte copiée) : ${esc(v.copies.map(nomFr).join(', '))}.</p>` : ''}</section>` : ''}
   </div>`;
   filtrer();
+  if (jetons.length) chargerJetons(p, jetons).catch(() => {});
 }
 
 function filtrer() {
@@ -387,6 +438,24 @@ function majFiche() {
   $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
   $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
 }
+function ouvrirJeton(id) {
+  const p = projet(), v = version(p, etat.version), d = defJeton(id);
+  const j = (v.jetons || []).find(x => x.id === id) || { sources: [] };
+  Object.assign(fiche, { nom: '', face: 0, officielle: false, nombreFaces: 1 });
+  const src = imageJeton(p, id);
+  $('#fiche-img').src = src;
+  $('#fiche-img').alt = d.nom_fr;
+  $('#fiche-img').hidden = !src;
+  $('#fiche-nom').textContent = d.nom_fr + (d.pt ? ` ${d.pt}` : '');
+  $('#fiche-en').textContent = `${d.type_fr} · ${d.couleurs.map(c => COUL_FR[c]).join(', ') || 'incolore'}${d.texte_fr ?? d.texte ? ' — ' + (d.texte_fr ?? d.texte).replace(/\n/g, ' · ') : ''}`;
+  $('#fiche-type').textContent = `Créé par : ${j.sources.map(nomFr).join(', ')}`;
+  $('#fiche-retourner').hidden = true;
+  $('#fiche-source').hidden = true;
+  const uri = cache[`jeton:${id}`]?.uri;
+  $('#fiche-lien').href = uri || `https://scryfall.com/search?q=${encodeURIComponent('t:token t:' + (d.type || '').split(' ').at(-1))}`;
+  $('#fiche').showModal();
+}
+$('#fiche').addEventListener('close', () => { $('#fiche-img').hidden = false; });
 $('#fiche-retourner').addEventListener('click', () => { fiche.face = (fiche.face + 1) % fiche.nombreFaces; majFiche(); });
 $('#fiche-source').addEventListener('click', () => { fiche.officielle = !fiche.officielle; fiche.face = 0; majFiche(); });
 $('#fiche-fermer').addEventListener('click', () => $('#fiche').close());
@@ -406,6 +475,7 @@ $('#export').addEventListener('close', () => { exportEtat.jeton++; });
 $('#export-format').addEventListener('change', lancerApercu);
 $('#export-type').addEventListener('change', lancerApercu);
 $('#export-securite').addEventListener('change', lancerApercu);
+$('#export-jetons').addEventListener('change', lancerApercu);
 let urlsApercu = [];
 function viderApercu() {
   urlsApercu.forEach(u => URL.revokeObjectURL(u));
@@ -451,6 +521,13 @@ async function lancerApercu() {
     ...(p.compagnon ? [{ nom: p.compagnon, n: 1 }] : []),
     ...sections.flatMap(s => s.cartes),
   ].map(c => ({ ...c, libelle: c.libelle || nomFr(c.nom) }));
+  // Jetons : un exemplaire de chaque jeton qui a un proxy (les autres ne sont pas listés comme manquants).
+  if ($('#export-jetons').checked) {
+    for (const j of v.jetons || []) {
+      const d = defJeton(j.id);
+      if (p.impression[CLE_JETON(j.id)]) cartes.push({ nom: CLE_JETON(j.id), n: 1, libelle: `Jeton ${d.nom_fr}${d.pt ? ' ' + d.pt : ''}` });
+    }
+  }
   const etatEl = $('#export-etat'), bouton = $('#export-lancer');
   bouton.disabled = true;
   viderApercu();
@@ -496,9 +573,10 @@ $('#export-lancer').addEventListener('click', async () => {
 
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-nom],[data-onglet],[data-copier],[data-export]');
+  const t = e.target.closest('[data-jeton],[data-nom],[data-onglet],[data-copier],[data-export]');
   if (!t) return;
-  if (t.dataset.export) ouvrirExport();
+  if (t.dataset.jeton) ouvrirJeton(t.dataset.jeton);
+  else if (t.dataset.export) ouvrirExport();
   else if (t.dataset.copier) {
     const p = projet(), v = version(p, etat.version), cfg = v.configurations[+t.dataset.copier] || v.configurations[0];
     const libelle = t.textContent;
