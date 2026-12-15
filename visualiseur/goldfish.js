@@ -558,13 +558,16 @@ function entrer(uid, opts = {}) {
     if (a.doute) toast(`${court(c.nom)} arrive dégagé (condition à vérifier).`);
   }
   // Déclencheurs d'arrivée des autres permanents.
+  observateursArrivee(c);
   if (estTerrain(c)) {
     const atterr = partie.zones.champ.map(u => partie.cartes[u]).filter(x => x.uid !== uid && /Landfall|Whenever a land (you control )?enters|Whenever one or more lands (you control )?enter/.test(texteDe(x)));
-    if (atterr.length) rappel('Atterrissage', atterr);
+    const restants = atterr.filter(x => !atterrissageAuto(x));
+    if (restants.length) rappel('Atterrissage', restants);
   }
   if (!c.jeton && /When (this|[^,]*?) enters|enters, /.test(texteDe(c)) && !estTerrain(c)) {
-    rappel('Arrivée', [c]);
-    const etb = (texteDe(c).split('\n').find(l => /When (this|[^,]*?) enters|enters, /.test(l)) || '');
+    const lignesEtb = texteDe(c).split('\n');
+    const etb = lignesEtb.find(l => /\bWhen\b[^,]*? enters|^[A-Z][a-z]+ \d+ \(When /.test(l)) || lignesEtb.find(l => /When (this|[^,]*?) enters|enters, /.test(l)) || '';
+    if (!revelerJusqua(c, etb) && !arriveeAuto(c, etb, opts)) rappel('Arrivée', [c]);
     const r = analyseRecherche(etb);
     if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
   }
@@ -574,7 +577,169 @@ function entrer(uid, opts = {}) {
     else rappel('Arrivée', [c]);
   }
   // Jetons proposés seulement si la carte les crée en arrivant (sinon : boutons « Créer » de sa fiche, capacités de loyauté).
-  if (!est(c, 'Planeswalker') && (texteDe(c).split('\n').some(l => /enters/.test(l) && /[Cc]reate/.test(l)))) proposerJetons(c);
+  if (!c.jetonsAuto && !est(c, 'Planeswalker') && (texteDe(c).split('\n').some(l => /enters/.test(l) && /[Cc]reate/.test(l)))) proposerJetons(c);
+}
+// ---------- Effets d'arrivée automatisés ----------
+// Lignes « When … enters, … » de la carte elle-même. Les effets reconnus s'appliquent seuls ;
+// s'il reste un choix (cible, « you may », mode), un rappel s'affiche aussi.
+function meuler(n, nom) {
+  const us = partie.zones.bib.splice(0, n);
+  partie.zones.cim.push(...us);
+  if (us.length) journal(`${nom} : ${us.length} carte${us.length > 1 ? 's' : ''} meulée${us.length > 1 ? 's' : ''} (${us.map(u => court(partie.cartes[u].nom)).join(', ')}).`);
+  return us;
+}
+function prolifererSans() {
+  let n = 0;
+  for (const u of partie.zones.champ) { const c = partie.cartes[u]; for (const k of ['p1', 'loy', 'autre']) if (c.m?.[k] > 0) { c.m[k]++; n++; } }
+  journal(`Prolifération : ${n} marqueur${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''}.`);
+}
+function devotion(col) {
+  return partie.zones.champ.map(u => partie.cartes[u]).filter(c => !c.jeton).reduce((a, c) => a + (faceDe(c).cout.match(new RegExp(`\\{(${col}|[A-Z]/${col}|${col}/[A-Z])\\}`, 'g')) || []).length, 0);
+}
+function exilerDessus(nom) {
+  const u = partie.zones.bib.shift();
+  if (!u) return;
+  partie.zones.exil.push(u);
+  const n = court(partie.cartes[u].nom);
+  journal(`${nom} : ${n} exilée, jouable ce tour-ci.`);
+  toast(`${nom} : ${n} exilée, tu peux la jouer (Exil).`, [['Voir', () => feuilleZone('exil')]], 8000);
+}
+function arriveeAuto(c, ligne, opts = {}) {
+  if (/^(?:[^—]*— )?Whenever (another|a|an|one or more) /.test(ligne)) return false; // déclencheur d'une autre arrivée
+  const l = sansRappel(ligne);
+  const nom = court(c.nom);
+  const fx = [];
+  const nb = s => NOMBRES[s] ?? (parseInt(s, 10) || 1);
+  let m;
+  if ((m = l.match(/you gain (\d+) life/)) && !/you may|for each/.test(l)) { gagnerVie(+m[1], nom); fx.push(`+${m[1]} PV`); }
+  if ((m = l.match(/draw (a|two|three) cards?/)) && !/you may discard|if you do|for each|[Ss]cry \d+, then draw/.test(l) && !/\bif\b/.test(l.split('draw')[0])) { piocher(nb(m[1])); fx.push(`pioche ${nb(m[1])}`); }
+  if ((m = l.match(/[Ee]ach player loses (\d+) life/))) { partie.vie -= +m[1]; partie.adv -= +m[1]; fx.push(`chacun perd ${m[1]} PV`); }
+  if (/each opponent loses X life, where X is your devotion to black/.test(l)) { const d = devotion('B'); partie.adv -= d; gagnerVie(d, nom); fx.push(`dévotion ${d} : poisson −${d}, toi +${d}`); }
+  if ((m = l.match(/(?:^|[,.] |, then |enters, )mill (\w+) cards?/))) { meuler(nb(m[1]), nom); fx.push(`meule ${nb(m[1])}`); }
+  if (/return all land cards from your graveyard to the battlefield tapped/.test(l)) {
+    const ts = partie.zones.cim.filter(u => estTerrain(partie.cartes[u]));
+    for (const u of ts) entrer(u, { engage: true });
+    fx.push(`${ts.length} terrain${ts.length > 1 ? 's' : ''} du cimetière en jeu`);
+  }
+  if (/proliferate/.test(l)) { prolifererSans(); fx.push('prolifération'); }
+  if (/untap all creatures you control/.test(l)) { partie.zones.champ.forEach(u => { if (estCreature(partie.cartes[u])) partie.cartes[u].engage = false; }); fx.push('créatures dégagées'); }
+  if (/you become the monarch/.test(l)) { partie.monarque = true; fx.push('tu deviens le monarque (pioche en fin de tour)'); }
+  if ((m = l.match(/you get ((?:\{E\})+)/))) { const e = m[1].length / 3; partie.energie = (partie.energie || 0) + e; fx.push(`+${e} énergie`); }
+  if (/exile the top card of your library\. Until end of turn, you may play that card/.test(l)) { exilerDessus(nom); fx.push('carte du dessus exilée'); }
+  if ((m = l.match(/[Ff]abricate (\d+)/) || ligne.match(/^[Ff]abricate (\d+)/))) {
+    const k = +m[1];
+    toast(`${nom} — Fabrication ${k} :`, [[`${k} marqueur${k > 1 ? 's' : ''} +1/+1`, () => { memoriser(); c.m.p1 = (c.m.p1 || 0) + k; fin(); }, true], [`${k} Servo${k > 1 ? 's' : ''}`, () => { const j = jetonsDuDeck().find(j => /servo/.test(j.id)); if (!j) return toast('Jeton Servo introuvable.'); memoriser(); creerJeton(j.id, k); fin(); }, true]], 12000);
+    c.jetonsAuto = true; fx.push('fabrication');
+  }
+  // Jetons créés sans condition : créés directement (« for each land you control » compté).
+  if (!c.jetonsAuto && /[Cc]reate/.test(l) && !/you may|opponent creates|if you cast|for each (?!land you control)|[Ff]or each|equal to the number of opponents|attached to target/.test(l.replace('for each land you control', ''))) {
+    const js = jetonsDuTexte(c, l);
+    if (js.length) {
+      let n = js[0].n;
+      if (/for each land you control/.test(l)) n = partie.zones.champ.filter(u => estTerrain(partie.cartes[u])).length;
+      creerJeton(js[0].id, n); c.jetonsAuto = true; fx.push(`${n} jeton${n > 1 ? 's' : ''} ${defJeton(js[0].id).nom_fr}`);
+    }
+  }
+  // « Look at the top N » / « scry N » : la feuille s'ouvre après le rendu.
+  if ((m = l.match(/[Ll]ook at the top (\w+) cards of your library/))) { const k = nb(m[1]); setTimeout(() => feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /on the bottom/.test(l) ? 'bibDessous' : 'bib', nom, texteAffiche(c)), 0); fx.push(`regarde ${k}`); }
+  else if ((m = l.match(/[Ss]cry (\d+)/))) { const k = +m[1]; setTimeout(() => feuilleDessus(Math.min(k, partie.zones.bib.length), 'regard'), 0); fx.push(`regard ${k}`); }
+  if (!fx.length) return false;
+  journal(`${nom} arrive : ${fx.join(', ')}.`);
+  const reste = /target|you may|choose|then draw|[Ii]f an opponent|distribute|discard|airbend|earthbend|search/.test(l.replace(/you may play that card/, ''));
+  if (!reste) toast(`${nom} : ${fx.join(', ')}.`, [], 6000);
+  return !reste;
+}
+// Permanents qui réagissent à l'arrivée d'un autre (« Whenever another creature you control enters… »).
+let profondeurArrivee = 0;
+function observateursArrivee(c) {
+  if (profondeurArrivee > 3) return;
+  profondeurArrivee++;
+  try { observer(c); } finally { profondeurArrivee--; }
+}
+function observer(c) {
+  const rappels = [];
+  for (const u of [...partie.zones.champ]) {
+    const x = partie.cartes[u];
+    if (!x || x.uid === c.uid) continue;
+    for (const ligne of texteDe(x).split('\n')) {
+      const l = sansRappel(ligne);
+      const m = l.match(/^(?:[^—]*— )?Whenever (another |a |an )?(nontoken )?([A-Za-z ]+?) (?:you control )?enters(?: or [^,]*)?, (.*)$/);
+      if (!m || /an opponent controls|^land$|Swamp/.test(m[3])) continue;
+      if (/land/.test(m[3])) continue; // atterrissage : géré à part
+      if (m[2] && c.jeton) continue;
+      const type = m[3].replace(/ you control.*$/, '').trim();
+      const types = type.split(/ or | and\/or /).map(t => t.trim());
+      const tc = (typeDe(c) + ' ' + (c.jeton ? (defJeton(c.jeton).type || '') + ' ' + defJeton(c.jeton).nom : '')).toLowerCase();
+      const ok = types.some(t => t.toLowerCase().split(' ').every(mot => tc.includes(mot)));
+      if (!ok) continue;
+      if (/creature you control with power 4 or greater/.test(l) && !(force(c) >= 4)) continue;
+      const e = m[4], nx = x.jeton ? defJeton(x.jeton).nom_fr : court(x.nom);
+      let k;
+      if ((k = e.match(/^each opponent loses (\d+) life/))) { partie.adv -= +k[1]; journal(`${nx} : poisson −${k[1]} PV.`); }
+      else if ((k = e.match(/deals (\d+) damage to (?:each|target) opponent/))) { partie.adv -= +k[1]; journal(`${nx} : ${k[1]} dégât${+k[1] > 1 ? 's' : ''} au poisson.`); }
+      else if ((k = e.match(/^(?:you may )?gain (\d+) life|^you (?:may )?gain (\d+) life/))) {
+        gagnerVie(+(k[1] || k[2]), nx);
+        if (/first time this ability has resolved this turn, put a \+1\/\+1 counter on/.test(e) && x.premierTour !== partie.tour) { x.premierTour = partie.tour; x.m.p1 = (x.m.p1 || 0) + 1; }
+      }
+      else if (/^you gain life equal to that creature's toughness/.test(e)) gagnerVie(endurance(c), nx);
+      else if (/^put a \+1\/\+1 counter on/.test(e)) { x.m.p1 = (x.m.p1 || 0) + 1; journal(`${nx} : +1/+1.`); }
+      else if (/^put a \w+ counter on (this|it)/.test(e)) { x.m.autre = (x.m.autre || 0) + 1; journal(`${nx} : +1 marqueur (${x.m.autre}).`); }
+      else if (/^draw a card/.test(e) && !/\bif\b/.test(e)) { piocher(1); journal(`${nx} : pioche 1.`); }
+      else if (/^proliferate/.test(e)) prolifererSans();
+      else if ((k = e.match(/^you get ((?:\{E\})+)/))) partie.energie = (partie.energie || 0) + k[1].length / 3;
+      else if (/^create /.test(e) && !/you may/.test(e)) { const js = jetonsDuTexte(x, e); if (js.length) creerJeton(js[0].id, js[0].n); else rappels.push(x); }
+      else rappels.push(x);
+    }
+  }
+  if (rappels.length) rappel(`Arrivée de ${c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom)}`, rappels);
+}
+// Atterrissage : effets simples appliqués seuls ; renvoie false s'il faut un rappel.
+function atterrissageAuto(x) {
+  const ligne = sansRappel(texteDe(x).split('\n').find(l => /Landfall|Whenever a land (you control )?enters/.test(l)) || '');
+  const e = (ligne.split(/enters, /)[1] || '').trim();
+  const nx = x.jeton ? defJeton(x.jeton).nom_fr : court(x.nom);
+  let k;
+  if ((k = e.match(/^\S+ deals (\d+) damage to each opponent\. If this is the second time this ability has resolved this turn, draw a card/))) {
+    partie.adv -= +k[1];
+    x.atterTour = x.atterTour === partie.tour ? x.atterTour : partie.tour;
+    x.atterN = x.atterTour === partie.tour ? (x.atterN || 0) + 1 : 1;
+    if (x.atterN === 2) piocher(1);
+    journal(`${nx} : ${k[1]} dégât au poisson${x.atterN === 2 ? ', pioche 1' : ''}.`);
+    return true;
+  }
+  if (/^mill a card\.?$/.test(e)) { meuler(1, nx); return true; }
+  if (/^you get an experience counter/.test(e)) { partie.experience = (partie.experience || 0) + 1; journal(`${nx} : +1 expérience (${partie.experience}).`); return true; }
+  if ((k = e.match(/^you may put a \+1\/\+1 counter on each (\w+) creature you control/))) {
+    const t = k[1]; let n = 0;
+    for (const u of partie.zones.champ) { const c = partie.cartes[u]; if (estCreature(c) && (typeDe(c).includes(t) || (c.jeton && (defJeton(c.jeton).type || defJeton(c.jeton).nom || '').includes(t)))) { c.m.p1 = (c.m.p1 || 0) + 1; n++; } }
+    journal(`${nx} : +1/+1 sur ${n} ${t}.`);
+    return true;
+  }
+  if (/^investigate/.test(e)) { const j = jetonsDuDeck().find(j => /clue/.test(j.id)); if (j) { creerJeton(j.id, 1); return true; } return false; }
+  if (/^create a [^.]*token\.?$/.test(e)) { const js = jetonsDuTexte(x, e); if (js.length) { creerJeton(js[0].id, js[0].n); return true; } }
+  if (/^exile the top card of your library\. You may play that card/.test(e)) { exilerDessus(nx); return true; }
+  return false;
+}
+// « Reveal cards from the top of your library until you reveal N land cards. Put those land cards
+// onto the battlefield tapped and the rest on the bottom in a random order » (U.S.S. Voyager…).
+function revelerJusqua(c, texte) {
+  const m = texte.match(/reveal cards from the top of your library until you reveal (\w+) (land|creature|nonland|artifact)? ?cards?\. Put (?:those|that) [^.]*?onto the battlefield( tapped)?/i);
+  if (!m) return false;
+  const n = NOMBRES[m[1].toLowerCase()] || parseInt(m[1], 10) || 1;
+  const ok = x => m[2] === 'land' ? estTerrain(x) : m[2] === 'creature' ? estCreature(x) : m[2] === 'nonland' ? !estTerrain(x) : m[2] === 'artifact' ? est(x, 'Artifact') : true;
+  const trouves = [], reste = [];
+  while (trouves.length < n && partie.zones.bib.length) {
+    const u = partie.zones.bib[0], x = partie.cartes[u];
+    (ok(x) ? trouves : reste).push(u);
+    retirer(u);
+  }
+  for (const u of trouves) entrer(u, { engage: !!m[3] });
+  melanger(reste);
+  partie.zones.bib.push(...reste);
+  const noms = trouves.map(u => court(partie.cartes[u].nom)).join(', ') || 'rien';
+  const msg = `${court(c.nom)} : ${reste.length + trouves.length} carte${reste.length + trouves.length > 1 ? 's' : ''} révélée${reste.length + trouves.length > 1 ? 's' : ''}, en jeu${m[3] ? ' engagé' : ''} : ${noms} ; ${reste.length} dessous.`;
+  journal(msg); toast(msg, [], 7000);
+  return true;
 }
 function quitterChamp(uid, vers, opts = {}) {
   const c = partie.cartes[uid];
@@ -695,6 +860,7 @@ function tourSuivant() {
     // Fin du tour précédent : rappels de fin de tour.
     const fins = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /At the beginning of (your|each) end step|at the beginning of the next end step/i.test(texteDe(c)));
     if (fins.length) rappel('Fin de tour (précédent)', fins);
+    if (partie.monarque) { piocher(1, true); journal('Monarque : pioche 1 carte en fin de tour.'); }
     partie.stats.terrainsTour[partie.tour] = partie.zones.champ.filter(u => estTerrain(partie.cartes[u])).length;
   }
   partie.tour++;
@@ -900,7 +1066,7 @@ function rendre() {
         </div>
       </div>
       <div class="mana"><span>Mana dispo</span><b>${m.total}</b>${m.couleurs.map(c => `<span class="pip ${c}">${c}</span>`).join('')}
-        <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
+        <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}${partie.energie ? ` · ⚡${partie.energie}` : ''}${partie.monarque ? ' · 👑' : ''}${partie.experience ? ` · ${partie.experience} exp.` : ''}</span></div>
       ${emblemes().length ? `<div class="emblemes">${emblemes().map((e, i) => `<button class="embleme" data-a="emb:${i}"><b>✦</b> <i>${esc(e.source)}</i> <span>${esc(e.aff)}</span></button>`).join('')}</div>` : ''}
       ${rang('Créatures', creatures)}${rang('Autres permanents', autres)}${rang('Terrains', terrains)}
       ${champ.length ? '' : '<p class="discret" style="text-align:center;margin-top:24px">Touche une carte de ta main pour la jouer.<br>Le mana est payé automatiquement.</p>'}
