@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:28px;background:#2a2233;display:flex;gap:28px}
+.wrap{display:flex;flex-direction:column;gap:10px;align-items:center}
+.lab{color:#f3e9ff;font:700 italic 20px 'Comic Neue';text-align:center;width:630px}
+.card{position:relative;width:630px;height:880px;border-radius:30px;background:#0d0b10;overflow:hidden}
+.frame{position:absolute;left:22px;top:22px;right:22px;bottom:48px;border-radius:10px;border:4px solid #111;
+ background-image:radial-gradient(circle,rgba(0,0,0,.22) 1.6px,transparent 2px);background-size:9px 9px}
+.gold{background-color:#e0b64c}.art{background-color:#aab4c0}
+.bar{position:absolute;left:36px;right:36px;height:54px;border:4px solid #111;border-radius:27px/22px;
+ display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 18px;box-shadow:4px 4px 0 #111}
+.bar.name{top:34px;background:#ffe36a}
+.bar.type{top:500px;background:#fff3c8;height:48px}
+.gold .bar.name,.gold .bar.type{}
+.nm{font:38px 'Bangers';letter-spacing:1px;color:#111;padding-top:4px;white-space:nowrap}
+.tp{font:700 italic 21px 'Comic Neue';color:#111}
+.cost{display:flex;gap:4px}
+.m{width:34px;height:34px;border-radius:50%;border:2px solid #111;display:flex;align-items:center;justify-content:center;font:700 22px 'Comic Neue';box-shadow:1px 2px 0 #111}
+.m svg{width:24px;height:24px}
+.setsym{width:34px;height:30px}
+.artbox{position:absolute;left:46px;right:46px;top:96px;height:398px;border:5px solid #111;background:#fff8e6;overflow:hidden}
+.p{position:absolute;overflow:hidden;border:5px solid #111;background:#333}
+.p img{position:absolute}
+.dots::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,rgba(0,0,0,.18) 1.3px,transparent 1.7px);background-size:7px 7px;mix-blend-mode:multiply}
+.text{position:absolute;left:46px;right:46px;top:554px;bottom:66px;border:4px solid #111;background:#fffdf3;padding:14px 18px;
+ font:700 21px/1.22 'Comic Neue';color:#111}
+.text p{margin:0 0 9px}.text i{font-style:italic;font-size:18px}
+.ptbox{position:absolute;right:30px;bottom:36px;width:108px;height:52px;border:4px solid #111;border-radius:10px;background:#ffe36a;
+ font:40px 'Bangers';display:flex;align-items:center;justify-content:center;padding-top:5px;box-shadow:4px 4px 0 #111}
+.info{position:absolute;left:34px;bottom:12px;font:700 13px 'Comic Neue';color:#eee;letter-spacing:.5px}
+.sfx{position:absolute;font:56px 'Bangers';color:#ffd83a;-webkit-text-stroke:3px #111;transform:rotate(-12deg);letter-spacing:2px;text-shadow:4px 4px 0 #111}
+.full{position:absolute;left:22px;top:22px;right:22px;bottom:48px;border-radius:10px;border:5px solid #111;overflow:hidden}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="tree" viewBox="0 0 24 24"><path d="M12 2C8 2 6 5 6 8c-2 1-3 3-2 5 1 2 3 3 5 2v6h6v-6c2 1 4 0 5-2 1-2 0-4-2-5 0-3-2-6-6-6z" fill="#111"/></symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="#111"/><g stroke="#111" stroke-width="2.4" stroke-linecap="round"><path d="M12 1v4M12 19v4M1 12h4M19 12h4M4 4l3 3M17 17l3 3M20 4l-3 3M7 17l-3 3"/></g></symbol>
+ <symbol id="panther" viewBox="0 0 40 30"><path d="M3 27 9 4l7 8h8l7-8 6 23-9-5h-14z" fill="#3b1f5c" stroke="#111" stroke-width="2" stroke-linejoin="round"/><path d="M13 17l4 2M27 17l-4 2" stroke="#d6a8ff" stroke-width="2.4"/></symbol>
+</defs></svg>
+
+<!-- T'Challa -->
+<div class="wrap"><div class="card">
+ <div class="frame gold"></div>
+ <div class="artbox">
+  <div class="p dots" style="left:-5px;top:-5px;width:548px;height:250px;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)">
+   <img src="../illustrations/tchalla-v01.png" style="width:700px;left:-120px;top:-60px"></div>
+  <div class="p dots" style="left:-5px;top:228px;width:270px;height:170px;clip-path:polygon(0 12%,100% 0,94% 100%,0 100%)">
+   <img src="../illustrations/everforger-v01.png" style="width:560px;left:-10px;top:-170px"></div>
+  <div class="p dots" style="left:250px;top:216px;width:293px;height:182px;clip-path:polygon(7% 6%,100% 0,100% 100%,0 100%)">
+   <img src="../illustrations/everforger-v01.png" style="width:800px;left:-500px;top:-215px"></div>
+  <div class="sfx" style="left:300px;top:150px">SHHRAK!</div>
+ </div>
+ <div class="bar name"><span class="nm">T'Challa, la Panthère noire</span>
+  <span class="cost"><span class="m" style="background:#cfcac4">1</span><span class="m" style="background:#9fd3a4"><svg><use href="#tree"/></svg></span><span class="m" style="background:#fff6cf"><svg><use href="#sun"/></svg></span></span></div>
+ <div class="bar type"><span class="tp">Créature légendaire : Humain et Noble et Héros</span><svg class="setsym"><use href="#panther"/></svg></div>
+ <div class="text">
+  <p>À chaque fois que T'Challa arrive ou attaque, créez un jeton Vibranium engagé.</p>
+  <p>À chaque fois que vous lancez un sort d'artefact avec une valeur de mana supérieure ou égale à 4, mettez deux marqueurs +1/+1 sur T'Challa.</p></div>
+ <div class="ptbox">2/2</div>
+ <div class="info">003 · M · FR — ILL. PROXY MAISON</div>
+</div><div class="lab">Commandant : cadre or (vert-blanc), art en 3 cases</div></div>
+
+<!-- Mystic Forge -->
+<div class="wrap"><div class="card">
+ <div class="frame art"></div>
+ <div class="artbox">
+  <div class="p dots" style="left:-5px;top:-5px;width:548px;height:408px">
+   <img src="../illustrations/everforger-v01.png" style="width:900px;left:-210px;top:-110px"></div>
+  <div class="p dots" style="left:340px;top:14px;width:180px;height:130px;transform:rotate(3deg);box-shadow:5px 5px 0 #111">
+   <img src="../illustrations/everforger-v01.png" style="width:800px;left:-620px;top:-230px"></div>
+  <div class="sfx" style="left:24px;top:300px">KLANG!</div>
+ </div>
+ <div class="bar name"><span class="nm">Forge mystique</span>
+  <span class="cost"><span class="m" style="background:#cfcac4">4</span></span></div>
+ <div class="bar type"><span class="tp">Artefact</span><svg class="setsym"><use href="#panther"/></svg></div>
+ <div class="text">
+  <p>Vous pouvez regarder la carte du dessus de votre bibliothèque à tout moment.</p>
+  <p>Vous pouvez lancer des sorts d'artefact et des sorts incolores depuis le dessus de votre bibliothèque.</p>
+  <p><span class="m" style="display:inline-flex;width:24px;height:24px;font-size:15px;background:#cfcac4;vertical-align:-4px">↷</span>, payez 1 point de vie : exilez la carte du dessus de votre bibliothèque.</p></div>
+ <div class="info">061 · R · FR — ILL. PROXY MAISON</div>
+</div><div class="lab">Artefact : cadre acier, grande case + médaillon</div></div>
+
+<!-- Forest -->
+<div class="wrap"><div class="card">
+ <div class="full dots"><img src="../illustrations/terrains-v01.png" style="position:absolute;height:820px;left:-40px;top:0"></div>
+ <div class="bar type" style="top:auto;bottom:70px;background:#ffe36a"><span class="nm" style="font-size:34px">Forêt</span>
+  <span class="m" style="background:#9fd3a4"><svg><use href="#tree"/></svg></span></div>
+ <div class="info">TERRAIN DE BASE · FR — ILL. PROXY MAISON</div>
+</div><div class="lab">Terrain de base : pleine illustration, barre en bas</div></div>
+</body></html>

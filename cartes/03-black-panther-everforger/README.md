@@ -56,4 +56,4 @@ Ligne de type au format français officiel « Créature légendaire : … » (de
 
 ## Concept comic « Le Roi-Panthère » (15/12/2026)
 
-[Concept carte par carte](comic/CONCEPT.md) · [Maquette du cadre v01](essais/maquette-cadre-comic-v01.jpg) · [Consignes ChatGPT v01](comic/consignes-chatgpt-v01.md). Cadre façon cartes « Panel » Marvel, héros original pour éviter les refus du générateur. En attente de l'avis de David, hors visualiseur.
+[Concept carte par carte](comic/CONCEPT.md) · [Maquette du cadre v02](essais/maquette-cadre-comic-v02.jpg) (cadre Magic habillé en comic ; [v01](essais/maquette-cadre-comic-v01.jpg) abandonnée) · [Consignes ChatGPT v01](comic/consignes-chatgpt-v01.md). Cadre façon cartes « Panel » Marvel, héros original pour éviter les refus du générateur. En attente de l'avis de David, hors visualiseur.
