@@ -96,7 +96,18 @@
       "Blasphemous Act": "acte-v01",
       "Nissa, Who Shakes the World": "nissa-v02",
       "Marwyn, the Preserver": "marwyn-v01",
-      "Scapeshift": "changelieu-v01"
+      "Scapeshift": "changelieu-v01",
+      "Lumra, Bellow of the Woods": "lumra-v01",
+      "Jeton/g_3_3_beast": "jeton-toph-g-3-3-beast-v01",
+      "Jeton/g_4_4_beast": "jeton-toph-g-4-4-beast-v01",
+      "Jeton/g_1_1_forest_dryad": "jeton-toph-g-1-1-forest-dryad-v01",
+      "Jeton/g_3_3_forest_tentacle": "jeton-toph-g-3-3-forest-tentacle-v01",
+      "Jeton/c_1_1_hero": "jeton-toph-c-1-1-hero-v01",
+      "Jeton/g_4_4_bear": "jeton-toph-g-4-4-bear-v01",
+      "Jeton/g_0_1_plant": "jeton-toph-g-0-1-plant-v01",
+      "Jeton/g_x_x_elemental": "jeton-toph-g-x-x-elemental-v01",
+      "Jeton/g_5_3_elemental": "jeton-toph-g-5-3-elemental-v01",
+      "Jeton/c_a_clue_draw": "jeton-toph-c-a-clue-draw-v01"
     }
   },
   "02-saheeli-rashmi": {

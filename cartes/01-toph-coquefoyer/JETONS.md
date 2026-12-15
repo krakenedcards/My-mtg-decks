@@ -8,22 +8,23 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
-| Bête | 3/3 | vert | — | 1 | à faire |
-| Bête | 4/4 | vert | — | 1 | à faire |
-| Forêt et Dryade | 1/1 | vert | ({T} : Ajoutez {G}.) | 1 | à faire |
-| Forêt et Tentacule | 3/3 | vert | (Ce jeton a « {T} : Ajoutez {G}. » Il est affecté par le… | 1 | à faire |
-| Héros | 1/1 | incolore | — | 1 | à faire |
-| Ours | 4/4 | vert | — | 1 | à faire |
-| Plante | 0/1 | vert | — | 1 | à faire |
-| Élémental | */* | vert | — | 1 | à faire |
-| Élémental | 5/3 | vert | — | 1 | à faire |
-| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 1 | à faire |
+| Bête | 3/3 | vert | — | 1 | oui |
+| Bête | 4/4 | vert | — | 1 | oui |
+| Forêt et Dryade | 1/1 | vert | ({T} : Ajoutez {G}.) | 1 | oui |
+| Forêt et Tentacule | 3/3 | vert | (Ce jeton a « {T} : Ajoutez {G}. » Il est affecté par le… | 1 | oui |
+| Héros | 1/1 | incolore | — | 1 | oui |
+| Ours | 4/4 | vert | — | 1 | oui |
+| Plante | 0/1 | vert | — | 1 | oui |
+| Élémental | */* | vert | — | 1 | oui |
+| Élémental | 5/3 | vert | — | 1 | oui |
+| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 1 | oui |
 
 ## Bête — 3/3
 
 - Clé : `Jeton/g_3_3_beast`
 - Ligne de type : Créature-jeton : bête (anglais : Token Creature Beast)
 - Couleur : vert
+- Proxy : `jeton-toph-g-3-3-beast-v01`
 - Créé par : Réveiller la bête (Beast Within)
   - Réveiller la bête : « Son contrôleur crée un jeton de créature 3/3 verte Bête. »
 
@@ -32,6 +33,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_4_4_beast`
 - Ligne de type : Créature-jeton : bête (anglais : Token Creature Beast)
 - Couleur : vert
+- Proxy : `jeton-toph-g-4-4-beast-v01`
 - Créé par : Baloths déchaînés (Rampaging Baloths)
   - Baloths déchaînés : « PiétinementToucheterre — À chaque fois qu'un terrain arrive sur le champ de bataille sous votre contrôle, vous pouvez mettre sur le champ de bataille un jeton de créature 4/4 verte Bête. »
 
@@ -42,6 +44,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : vert
 - Texte :
   > ({T} : Ajoutez {G}.)
+- Proxy : `jeton-toph-g-1-1-forest-dryad-v01`
 - Créé par : Éveil des bois (Awaken the Woods)
   - Éveil des bois : « Créez X jetons de créature-terrain 1/1 verte Forêt et Dryade. »
 
@@ -52,6 +55,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : vert
 - Texte :
   > (Ce jeton a « {T} : Ajoutez {G}. » Il est affecté par le mal d'invocation jusqu'à votre prochain tour.)
+- Proxy : `jeton-toph-g-3-3-forest-tentacle-v01`
 - Créé par : Verdant Kraken
 
 ## Héros — 1/1
@@ -59,6 +63,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_hero`
 - Ligne de type : Créature-jeton : héros (anglais : Token Creature Hero)
 - Couleur : incolore
+- Proxy : `jeton-toph-c-1-1-hero-v01`
 - Créé par : Zanarkand, Ancient Metropolis // Lasting Fayth
 
 ## Ours — 4/4
@@ -66,6 +71,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_4_4_bear`
 - Ligne de type : Créature-jeton : ours (anglais : Token Creature Bear)
 - Couleur : vert
+- Proxy : `jeton-toph-g-4-4-bear-v01`
 - Créé par : Le Roi de la Terre (The Earth King)
   - Le Roi de la Terre : « Quand Le Roi de la Terre arrive, créez un jeton de créature 4/4 verte Ours. »
 
@@ -74,6 +80,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_0_1_plant`
 - Ligne de type : Créature-jeton : plante (anglais : Token Creature Plant)
 - Couleur : vert
+- Proxy : `jeton-toph-g-0-1-plant-v01`
 - Créé par : Vengeur de Zendikar (Avenger of Zendikar)
   - Vengeur de Zendikar : « Quand le Vengeur de Zendikar arrive sur le champ de bataille, créez un jeton de créature 0/1 verte Plante pour chaque terrain que vous contrôlez. »
 
@@ -82,6 +89,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_x_x_elemental`
 - Ligne de type : Créature-jeton : élémental (anglais : Token Creature Elemental)
 - Couleur : vert
+- Proxy : `jeton-toph-g-x-x-elemental-v01`
 - Créé par : Budoka Gardener // Dokai, Weaver of Life
 
 ## Élémental — 5/3
@@ -89,6 +97,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_5_3_elemental`
 - Ligne de type : Créature-jeton : élémental (anglais : Token Creature Elemental)
 - Couleur : vert
+- Proxy : `jeton-toph-g-5-3-elemental-v01`
 - Créé par : Titania, protectrice d'Argoth (Titania, Protector of Argoth)
   - Titania, protectrice d'Argoth : « À chaque fois qu'un terrain que vous contrôlez est mis dans un cimetière depuis le champ de bataille, créez un jeton de créature 5/3 verte Élémental. »
 
@@ -99,5 +108,6 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, sacrifiez cet artefact : Piochez une carte.
+- Proxy : `jeton-toph-c-a-clue-draw-v01`
 - Créé par : Traqueuse infatigable (Tireless Tracker)
   - Traqueuse infatigable : « (Mettez sur le champ de bataille un jeton d'artefact incolore Indice avec « {2}, sacrifiez cet artefact : Piochez une carte. À chaque fois que vous sacrifiez un indice, mettez un marqueur +1/+1 sur la Traqueuse infatigable. »

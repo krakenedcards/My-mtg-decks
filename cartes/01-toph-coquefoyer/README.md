@@ -255,3 +255,21 @@ Conservées sans être imprimées : Tour de commandement ([v01](cartes/tour-v01.
 ![Atlas ambulant](apercus/atlas-v01.png)
 ![Bombardement des gobelins](apercus/bombardement-v02.png)
 ![U.S.S. Voyager v03](apercus/voyager-v03.png)
+
+## Lumra et jetons · v0.9
+
+Propositions à valider. Le point vert indique la couleur du jeton. L’Élémental de Dokai conserve la valeur de X déterminée à la résolution. Le Héros reçoit ses marqueurs en plus de sa force et de son endurance de base.
+
+| Aperçu | Assemblage | Source |
+|---|---|---|
+| [Lumra, mugissement des bois](apercus/lumra-v01.png) | [v01](cartes/lumra-v01.svg) | [Illustration](illustrations/lumra-v01.png) |
+| [Bête 3/3](apercus/jeton-toph-g-3-3-beast-v01.png) | [v01](cartes/jeton-toph-g-3-3-beast-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Bête 4/4](apercus/jeton-toph-g-4-4-beast-v01.png) | [v01](cartes/jeton-toph-g-4-4-beast-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Forêt et Dryade 1/1](apercus/jeton-toph-g-1-1-forest-dryad-v01.png) | [v01](cartes/jeton-toph-g-1-1-forest-dryad-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Forêt et Tentacule 3/3](apercus/jeton-toph-g-3-3-forest-tentacle-v01.png) | [v01](cartes/jeton-toph-g-3-3-forest-tentacle-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Héros 1/1](apercus/jeton-toph-c-1-1-hero-v01.png) | [v01](cartes/jeton-toph-c-1-1-hero-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Ours 4/4](apercus/jeton-toph-g-4-4-bear-v01.png) | [v01](cartes/jeton-toph-g-4-4-bear-v01.svg) | [Illustration](illustrations/toph-jetons-1-v01.png) |
+| [Plante 0/1](apercus/jeton-toph-g-0-1-plant-v01.png) | [v01](cartes/jeton-toph-g-0-1-plant-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
+| [Élémental X/X](apercus/jeton-toph-g-x-x-elemental-v01.png) | [v01](cartes/jeton-toph-g-x-x-elemental-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
+| [Élémental 5/3](apercus/jeton-toph-g-5-3-elemental-v01.png) | [v01](cartes/jeton-toph-g-5-3-elemental-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
+| [Indice](apercus/jeton-toph-c-a-clue-draw-v01.png) | [v01](cartes/jeton-toph-c-a-clue-draw-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
