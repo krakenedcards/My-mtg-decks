@@ -93,3 +93,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 ### Bennie Bracks · v02
 
 [Version au chaton ailé](apercus/bennie-bracks-v02.png) · [SVG](cartes/bennie-bracks-v02.svg) · [Illustration initiale, volet droit](illustrations/compagnons-initial-v01.jpg). La v01 au bureau reste archivée.
+
+### Talent du pourvoyeur · v02
+
+[Aperçu](apercus/talent-pourvoyeur-v02.png) · [SVG](cartes/talent-pourvoyeur-v02.svg) · [Illustration](illustrations/boulanger-v01.jpg). Cadre de classe en retrait, plat et queue du chaton au premier plan.
