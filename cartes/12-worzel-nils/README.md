@@ -238,9 +238,9 @@ Les quatre enchantements v01 et les vingt illustrations reconstituées R01 sont 
 - [Interplanar Beacon](apercus/wn-flambeau-v02.png) · [SVG](cartes/wn-flambeau-v02.svg)
 - [Fountainport](apercus/wn-port-v02.png) · [SVG](cartes/wn-port-v02.svg)
 
-## Autres cartes · propositions v01
+## Autres cartes · visuels v01 validés
 
-34 cartes et 35 faces, dont le Temple de la civilisation au verso d’Ojer Taq. Chaque scène contient un félin. Quand le sujet ne comporte pas déjà de félin, intégrer le chaton directement à la scène en interaction avec le décor. Ne pas le remplacer par un emblème. Textes français adaptés des impressions Scryfall, rappels entre parenthèses omis. Les deux dernières planches remplacent douze scènes des six premières.
+Validation artistique des 34 cartes et des 35 faces de la série v01 pour Worzel et Nils v0.7, dont le Temple de la civilisation au verso d’Ojer Taq. Chaque scène contient un félin. Quand le sujet ne comporte pas déjà de félin, intégrer le chaton directement à la scène en interaction avec le décor. Ne pas le remplacer par un emblème. Textes français adaptés des impressions Scryfall, rappels entre parenthèses omis. Les deux dernières planches remplacent douze scènes des six premières.
 
 [Planche 1](illustrations/wn-serie-1-v01.png) · [Planche 2](illustrations/wn-serie-2-v01.png) · [Planche 3](illustrations/wn-serie-3-v01.png) · [Planche 4](illustrations/wn-serie-4-v01.png) · [Planche 5](illustrations/wn-serie-5-v01.png) · [Planche 6](illustrations/wn-serie-6-v01.png) · [Planche 7](illustrations/wn-serie-7-v01.png) · [Planche 8](illustrations/wn-serie-8-v01.png)
 
