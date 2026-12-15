@@ -78,3 +78,5 @@ Les deux commandants et, pour Toph et Coquefoyer, une seule carte Plaine / Marai
 ## Page Versions : choisir le proxy
 
 `versions.html` montre toutes les versions d'aperçu de chaque carte. Le bouton « Choisir comme proxy » modifie `visualiseur/proxies.json` sur `main` par l'API GitHub (un commit par choix), ce qui relance la régénération. Il faut un jeton fine-grained limité à ce dépôt avec la permission « Contents » en lecture et écriture ; la page le demande au premier choix et le garde dans le navigateur (localStorage).
+
+Les pages lisent aussi `visualiseur/proxies.json` en direct sur GitHub (`direct.js`, API GitHub, branche `main`) à chaque ouverture : un changement de version choisi depuis la page Versions s'affiche tout de suite, sans attendre la régénération ni GitHub Pages. Les images viennent de `versions.json`, qui contient toutes les versions publiées. Si GitHub ne répond pas, ou si un fichier n'est pas encore publié, les pages gardent les données générées.

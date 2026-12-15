@@ -266,6 +266,9 @@ async function importer(fichier) {
 async function demarrer() {
   const rep = await fetch('duels.json', { cache: 'no-cache' });
   proxies = (await rep.json()).proxies;
+  // Choix des proxies lu en direct sur GitHub : pris en compte sans attendre la republication.
+  const [direct, fv] = await Promise.all([Direct.proxies(), Direct.fichiers().catch(() => null)]);
+  if (direct && fv) proxies = Direct.catalogueDuels(direct, fv.m, new Map(fv.data.projets.map(p => [p.projet, p.deck]))) || proxies;
   parId = new Map(proxies.map(p => [p.id, p]));
   const stock = lire();
   duels = (stock.duels || []).filter(duelValide);

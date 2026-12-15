@@ -17,7 +17,8 @@
        "actuelle": false,
        "empreinte": "2cf1c81b1ec48ec3",
        "image": "miniatures/amulette-v01.webp?v=2cf1c81b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/amulette-v01.svg"
       },
       {
        "fichier": "amulette-v02",
@@ -25,7 +26,8 @@
        "actuelle": false,
        "empreinte": "05ac3f5e2ce80f42",
        "image": "miniatures/amulette-v02.webp?v=05ac3f5e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/amulette-v02.svg"
       },
       {
        "fichier": "amulette-v03",
@@ -33,7 +35,8 @@
        "actuelle": true,
        "empreinte": "3bb38812a6b26804",
        "image": "miniatures/amulette-v03.webp?v=3bb38812",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/amulette-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/amulette-v03.svg"
       }
      ]
     },
@@ -50,7 +53,8 @@
        "actuelle": false,
        "empreinte": "b966d756ea39a5a0",
        "image": "miniatures/gardien-v01.webp?v=b966d756",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/gardien-v01.svg"
       },
       {
        "fichier": "gardien-v02",
@@ -58,7 +62,8 @@
        "actuelle": true,
        "empreinte": "11d1aaf1b8efb7de",
        "image": "miniatures/gardien-v02.webp?v=11d1aaf1",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/gardien-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/gardien-v02.svg"
       }
      ]
     },
@@ -75,7 +80,8 @@
        "actuelle": true,
        "empreinte": "c810738400c73d31",
        "image": "miniatures/vengeur-v01.webp?v=c8107384",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/vengeur-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vengeur-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/vengeur-v01.svg"
       }
      ]
     },
@@ -92,7 +98,8 @@
        "actuelle": false,
        "empreinte": "4d3bcbd37953ae8b",
        "image": "miniatures/eveil-v01.webp?v=4d3bcbd3",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/eveil-v01.svg"
       },
       {
        "fichier": "eveil-v02",
@@ -100,7 +107,8 @@
        "actuelle": true,
        "empreinte": "df4cdb4126a8c937",
        "image": "miniatures/eveil-v02.webp?v=df4cdb41",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eveil-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/eveil-v02.svg"
       }
      ]
     },
@@ -117,7 +125,8 @@
        "actuelle": true,
        "empreinte": "e94a6e9c9787c16a",
        "image": "miniatures/ba-sing-se-v01.webp?v=e94a6e9c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/ba-sing-se-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ba-sing-se-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/ba-sing-se-v01.svg"
       }
      ]
     },
@@ -134,7 +143,8 @@
        "actuelle": true,
        "empreinte": "2e7a0381610eace3",
        "image": "miniatures/bebe-v01.webp?v=2e7a0381",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/bebe-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bebe-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/bebe-v01.svg"
       }
      ]
     },
@@ -151,7 +161,8 @@
        "actuelle": true,
        "empreinte": "1c6d4c2c30bba02e",
        "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/sanctuaire-v01.svg"
       }
      ]
     },
@@ -168,7 +179,8 @@
        "actuelle": true,
        "empreinte": "24b623801e9a94ac",
        "image": "miniatures/recuperation-v01.webp?v=24b62380",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/recuperation-v01.svg"
       }
      ]
     },
@@ -185,7 +197,8 @@
        "actuelle": true,
        "empreinte": "7f16d855a3ca5984",
        "image": "miniatures/bete-v01.webp?v=7f16d855",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/bete-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bete-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/bete-v01.svg"
       }
      ]
     },
@@ -202,7 +215,8 @@
        "actuelle": true,
        "empreinte": "ae96cf6dbaa86c18",
        "image": "miniatures/acte-v01.webp?v=ae96cf6d",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/acte-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/acte-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/acte-v01.svg"
       }
      ]
     },
@@ -219,7 +233,8 @@
        "actuelle": true,
        "empreinte": "aca21d23a93636c9",
        "image": "miniatures/boseiju-v01.webp?v=aca21d23",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/boseiju-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/boseiju-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/boseiju-v01.svg"
       }
      ]
     },
@@ -236,24 +251,8 @@
        "actuelle": true,
        "empreinte": "58047b5c28b29860",
        "image": "miniatures/planque-v01.webp?v=58047b5c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/planque-v01.png"
-      }
-     ]
-    },
-    {
-     "cle": "01-toph-coquefoyer|jardinier",
-     "souche": "jardinier",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "jardinier-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "3ac490f4a04f800d",
-       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/planque-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/planque-v01.svg"
       }
      ]
     },
@@ -270,7 +269,26 @@
        "actuelle": true,
        "empreinte": "b9b19420b2ca54c5",
        "image": "miniatures/dokai-v01.webp?v=b9b19420",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|jardinier",
+     "souche": "jardinier",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "jardinier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ac490f4a04f800d",
+       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
       }
      ]
     },
@@ -287,7 +305,8 @@
        "actuelle": true,
        "empreinte": "a7b50081f8f7ba9d",
        "image": "miniatures/bourgeonnement-v01.webp?v=a7b50081",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/bourgeonnement-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bourgeonnement-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/bourgeonnement-v01.svg"
       }
      ]
     },
@@ -304,7 +323,8 @@
        "actuelle": true,
        "empreinte": "c8db0903db5fc199",
        "image": "miniatures/cour-v01.webp?v=c8db0903",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/cour-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/cour-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/cour-v01.svg"
       }
      ]
     },
@@ -321,7 +341,8 @@
        "actuelle": true,
        "empreinte": "10ba7b6eb345d0bd",
        "image": "miniatures/distorsion-v01.webp?v=10ba7b6e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/distorsion-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/distorsion-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/distorsion-v01.svg"
       }
      ]
     },
@@ -338,7 +359,8 @@
        "actuelle": true,
        "empreinte": "5bb9c4c5c4682fef",
        "image": "miniatures/tour-v01.webp?v=5bb9c4c5",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/tour-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tour-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/tour-v01.svg"
       }
      ]
     },
@@ -355,7 +377,8 @@
        "actuelle": true,
        "empreinte": "a92456cbb506076c",
        "image": "miniatures/creuset-v01.webp?v=a92456cb",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/creuset-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/creuset-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/creuset-v01.svg"
       }
      ]
     },
@@ -372,7 +395,8 @@
        "actuelle": true,
        "empreinte": "8dfde40f5b6e053e",
        "image": "miniatures/cavernes-v01.webp?v=8dfde40f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/cavernes-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/cavernes-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/cavernes-v01.svg"
       }
      ]
     },
@@ -389,7 +413,8 @@
        "actuelle": false,
        "empreinte": "a556983f694c9415",
        "image": "miniatures/dryade-v01.webp?v=a556983f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/dryade-v01.svg"
       },
       {
        "fichier": "dryade-v02",
@@ -397,7 +422,8 @@
        "actuelle": true,
        "empreinte": "cd220cb54b6ba027",
        "image": "miniatures/dryade-v02.webp?v=cd220cb5",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dryade-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/dryade-v02.svg"
       }
      ]
     },
@@ -414,7 +440,8 @@
        "actuelle": false,
        "empreinte": "b5929e8346346dd9",
        "image": "miniatures/ascension-v01.webp?v=b5929e83",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/ascension-v01.svg"
       },
       {
        "fichier": "ascension-v02",
@@ -422,7 +449,8 @@
        "actuelle": true,
        "empreinte": "83747663f791d13f",
        "image": "miniatures/ascension-v02.webp?v=83747663",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ascension-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/ascension-v02.svg"
       }
      ]
     },
@@ -439,7 +467,8 @@
        "actuelle": true,
        "empreinte": "9be0e14b117d3fca",
        "image": "miniatures/passage-elfe-v01.webp?v=9be0e14b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-elfe-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-elfe-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/passage-elfe-v01.svg"
       }
      ]
     },
@@ -456,7 +485,8 @@
        "actuelle": true,
        "empreinte": "fd371cc1c7a5bbe6",
        "image": "miniatures/tunnel-v01.webp?v=fd371cc1",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/tunnel-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tunnel-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/tunnel-v01.svg"
       }
      ]
     },
@@ -473,7 +503,8 @@
        "actuelle": true,
        "empreinte": "bb7026acdb03e85e",
        "image": "miniatures/etendues-v04.webp?v=bb7026ac",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/etendues-v04.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/etendues-v04.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/etendues-v04.svg"
       }
      ]
     },
@@ -490,7 +521,8 @@
        "actuelle": false,
        "empreinte": "c7a284f617648433",
        "image": "miniatures/exploration-v01.webp?v=c7a284f6",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/exploration-v01.svg"
       },
       {
        "fichier": "exploration-v02",
@@ -498,7 +530,8 @@
        "actuelle": true,
        "empreinte": "0359df606e005652",
        "image": "miniatures/exploration-v02.webp?v=0359df60",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/exploration-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/exploration-v02.svg"
       }
      ]
     },
@@ -515,7 +548,8 @@
        "actuelle": true,
        "empreinte": "f71b95dc71b643d4",
        "image": "miniatures/couvee-v01.webp?v=f71b95dc",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/couvee-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/couvee-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/couvee-v01.svg"
       }
      ]
     },
@@ -532,7 +566,8 @@
        "actuelle": true,
        "empreinte": "cd5b2a007eb58426",
        "image": "miniatures/passage-merveilleux-v01.webp?v=cd5b2a00",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-merveilleux-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/passage-merveilleux-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/passage-merveilleux-v01.svg"
       }
      ]
     },
@@ -549,7 +584,8 @@
        "actuelle": false,
        "empreinte": "6874b81b2e3c4ec0",
        "image": "miniatures/foret-v01.webp?v=6874b81b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/foret-v01.svg"
       },
       {
        "fichier": "foret-v02",
@@ -557,7 +593,8 @@
        "actuelle": true,
        "empreinte": "ca8f5c0c16d0e51b",
        "image": "miniatures/foret-v02.webp?v=ca8f5c0c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/foret-v02.svg"
       },
       {
        "fichier": "foret-v03",
@@ -565,7 +602,8 @@
        "actuelle": false,
        "empreinte": "4dd1e89932bf7a78",
        "image": "miniatures/foret-v03.webp?v=4dd1e899",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/foret-v03.svg"
       }
      ]
     },
@@ -582,7 +620,8 @@
        "actuelle": true,
        "empreinte": "2f00891c8916ed0d",
        "image": "miniatures/soulevement-v01.webp?v=2f00891c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/soulevement-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/soulevement-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/soulevement-v01.svg"
       }
      ]
     },
@@ -599,7 +638,8 @@
        "actuelle": false,
        "empreinte": "2632659706c02651",
        "image": "miniatures/bombardement-v01.webp?v=26326597",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/bombardement-v01.svg"
       },
       {
        "fichier": "bombardement-v02",
@@ -607,7 +647,8 @@
        "actuelle": true,
        "empreinte": "957455239ed72827",
        "image": "miniatures/bombardement-v02.webp?v=95745523",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/bombardement-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/bombardement-v02.svg"
       }
      ]
     },
@@ -624,7 +665,8 @@
        "actuelle": true,
        "empreinte": "a3bc13dc56fa716f",
        "image": "miniatures/hersage-v01.webp?v=a3bc13dc",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/hersage-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/hersage-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/hersage-v01.svg"
       }
      ]
     },
@@ -641,7 +683,8 @@
        "actuelle": false,
        "empreinte": "3c57339555b62ed7",
        "image": "miniatures/coquefoyer-v03.webp?v=3c573395",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/coquefoyer-v03.svg"
       },
       {
        "fichier": "coquefoyer-v04",
@@ -649,7 +692,8 @@
        "actuelle": true,
        "empreinte": "ff782eb78436665b",
        "image": "miniatures/coquefoyer-v04.webp?v=ff782eb7",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v04.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/coquefoyer-v04.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/coquefoyer-v04.svg"
       }
      ]
     },
@@ -666,7 +710,8 @@
        "actuelle": true,
        "empreinte": "e424ad289b0fca10",
        "image": "miniatures/intervention-v02.webp?v=e424ad28",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/intervention-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/intervention-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/intervention-v02.svg"
       }
      ]
     },
@@ -683,7 +728,8 @@
        "actuelle": true,
        "empreinte": "5e38e3e4954cd5ea",
        "image": "miniatures/trou-v01.webp?v=5e38e3e4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/trou-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/trou-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/trou-v01.svg"
       }
      ]
     },
@@ -700,7 +746,8 @@
        "actuelle": true,
        "empreinte": "cab9b05d65d34649",
        "image": "miniatures/horizon-v01.webp?v=cab9b05d",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/horizon-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/horizon-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/horizon-v01.svg"
       }
      ]
     },
@@ -717,7 +764,8 @@
        "actuelle": false,
        "empreinte": "3874a80784382e64",
        "image": "miniatures/explorateur-v01.webp?v=3874a807",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/explorateur-v01.svg"
       },
       {
        "fichier": "explorateur-v02",
@@ -725,7 +773,8 @@
        "actuelle": false,
        "empreinte": "04d3e4365afc5d49",
        "image": "miniatures/explorateur-v02.webp?v=04d3e436",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/explorateur-v02.svg"
       },
       {
        "fichier": "explorateur-v03",
@@ -733,24 +782,8 @@
        "actuelle": true,
        "empreinte": "10f03e93c84b717b",
        "image": "miniatures/explorateur-v03.webp?v=10f03e93",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v03.png"
-      }
-     ]
-    },
-    {
-     "cle": "01-toph-coquefoyer|vallee",
-     "souche": "vallee",
-     "cartes": [
-      "Kazandu Mammoth // Kazandu Valley"
-     ],
-     "versions": [
-      {
-       "fichier": "vallee-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "86999b1f3ffb3602",
-       "image": "miniatures/vallee-v01.webp?v=86999b1f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/explorateur-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/explorateur-v03.svg"
       }
      ]
     },
@@ -767,7 +800,26 @@
        "actuelle": true,
        "empreinte": "441c74a205dcfb6a",
        "image": "miniatures/mammouth-v01.webp?v=441c74a2",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vallee",
+     "souche": "vallee",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "vallee-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "86999b1f3ffb3602",
+       "image": "miniatures/vallee-v01.webp?v=86999b1f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
       }
      ]
     },
@@ -784,7 +836,8 @@
        "actuelle": true,
        "empreinte": "18edd6b2e76cde82",
        "image": "miniatures/module-v01.webp?v=18edd6b2",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/module-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/module-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/module-v01.svg"
       }
      ]
     },
@@ -801,7 +854,8 @@
        "actuelle": true,
        "empreinte": "7697399413d0536e",
        "image": "miniatures/terreau-v01.webp?v=76973994",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/terreau-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/terreau-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/terreau-v01.svg"
       }
      ]
     },
@@ -816,7 +870,8 @@
        "actuelle": false,
        "empreinte": "8f0ad15e9f7d2183",
        "image": "miniatures/marais-v01.webp?v=8f0ad15e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/marais-v01.svg"
       },
       {
        "fichier": "marais-v02",
@@ -824,7 +879,8 @@
        "actuelle": false,
        "empreinte": "a4cc6a3f8cd2eec8",
        "image": "miniatures/marais-v02.webp?v=a4cc6a3f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marais-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/marais-v02.svg"
       }
      ]
     },
@@ -841,7 +897,8 @@
        "actuelle": true,
        "empreinte": "0f9cf98e1b2937de",
        "image": "miniatures/marwyn-v01.webp?v=0f9cf98e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/marwyn-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/marwyn-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/marwyn-v01.svg"
       }
      ]
     },
@@ -858,7 +915,8 @@
        "actuelle": true,
        "empreinte": "ffd0feb67f8cbbc2",
        "image": "miniatures/foret-pluviale-v01.webp?v=ffd0feb6",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-pluviale-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/foret-pluviale-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/foret-pluviale-v01.svg"
       }
      ]
     },
@@ -875,7 +933,8 @@
        "actuelle": false,
        "empreinte": "af45dcff5c328ef4",
        "image": "miniatures/montagne-v01.webp?v=af45dcff",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/montagne-v01.svg"
       },
       {
        "fichier": "montagne-v02",
@@ -883,7 +942,8 @@
        "actuelle": true,
        "empreinte": "eca3c1866699c004",
        "image": "miniatures/montagne-v02.webp?v=eca3c186",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/montagne-v02.svg"
       },
       {
        "fichier": "montagne-v03",
@@ -891,7 +951,8 @@
        "actuelle": false,
        "empreinte": "0b34b27eee5ac13c",
        "image": "miniatures/montagne-v03.webp?v=0b34b27e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/montagne-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/montagne-v03.svg"
       }
      ]
     },
@@ -908,7 +969,8 @@
        "actuelle": false,
        "empreinte": "0531ac11a0e02108",
        "image": "miniatures/multani-v01.webp?v=0531ac11",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/multani-v01.svg"
       },
       {
        "fichier": "multani-v02",
@@ -916,7 +978,8 @@
        "actuelle": true,
        "empreinte": "a198b1831153fd75",
        "image": "miniatures/multani-v02.webp?v=a198b183",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/multani-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/multani-v02.svg"
       }
      ]
     },
@@ -933,7 +996,8 @@
        "actuelle": true,
        "empreinte": "91cc9e05724308cd",
        "image": "miniatures/paysage-v01.webp?v=91cc9e05",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/paysage-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/paysage-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/paysage-v01.svg"
       }
      ]
     },
@@ -950,7 +1014,8 @@
        "actuelle": true,
        "empreinte": "00a8e21acf18d931",
        "image": "miniatures/revendication-v01.webp?v=00a8e21a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/revendication-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/revendication-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/revendication-v01.svg"
       }
      ]
     },
@@ -967,7 +1032,8 @@
        "actuelle": false,
        "empreinte": "3ec020d0ff2ec629",
        "image": "miniatures/sapience-v01.webp?v=3ec020d0",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/sapience-v01.svg"
       },
       {
        "fichier": "sapience-v02",
@@ -975,7 +1041,8 @@
        "actuelle": true,
        "empreinte": "31e26085919db686",
        "image": "miniatures/sapience-v02.webp?v=31e26085",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/sapience-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/sapience-v02.svg"
       }
      ]
     },
@@ -992,7 +1059,8 @@
        "actuelle": false,
        "empreinte": "422f028a073b4c8d",
        "image": "miniatures/nissa-v01.webp?v=422f028a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/nissa-v01.svg"
       },
       {
        "fichier": "nissa-v02",
@@ -1000,7 +1068,8 @@
        "actuelle": true,
        "empreinte": "8752dc5a741070bd",
        "image": "miniatures/nissa-v02.webp?v=8752dc5a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/nissa-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/nissa-v02.svg"
       }
      ]
     },
@@ -1017,7 +1086,8 @@
        "actuelle": true,
        "empreinte": "cd8169e3ce979559",
        "image": "miniatures/omashu-v01.webp?v=cd8169e3",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/omashu-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/omashu-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/omashu-v01.svg"
       }
      ]
     },
@@ -1032,7 +1102,8 @@
        "actuelle": false,
        "empreinte": "ec6eb553d69cb73b",
        "image": "miniatures/plaine-v01.webp?v=ec6eb553",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-v01.svg"
       },
       {
        "fichier": "plaine-v02",
@@ -1040,7 +1111,8 @@
        "actuelle": false,
        "empreinte": "6badc04cf983d663",
        "image": "miniatures/plaine-v02.webp?v=6badc04c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-v02.svg"
       }
      ]
     },
@@ -1058,7 +1130,8 @@
        "actuelle": false,
        "empreinte": "b7fe7c614857fba4",
        "image": "miniatures/plaine-marais-v03.webp?v=b7fe7c61",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-marais-v03.svg"
       },
       {
        "fichier": "plaine-marais-v04",
@@ -1066,7 +1139,8 @@
        "actuelle": true,
        "empreinte": "53e02bfe9ad4b396",
        "image": "miniatures/plaine-marais-v04.webp?v=53e02bfe",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v04.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-marais-v04.svg"
       },
       {
        "fichier": "plaine-marais-v05",
@@ -1074,7 +1148,8 @@
        "actuelle": false,
        "empreinte": "1ecb3f98e30adae7",
        "image": "miniatures/plaine-marais-v05.webp?v=1ecb3f98",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v05.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/plaine-marais-v05.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/plaine-marais-v05.svg"
       }
      ]
     },
@@ -1091,7 +1166,8 @@
        "actuelle": true,
        "empreinte": "79d067e27ec2cab1",
        "image": "miniatures/vue-v01.webp?v=79d067e2",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/vue-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vue-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/vue-v01.svg"
       }
      ]
     },
@@ -1108,7 +1184,8 @@
        "actuelle": true,
        "empreinte": "b4d899d03524aeca",
        "image": "miniatures/baloths-v02.webp?v=b4d899d0",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/baloths-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/baloths-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/baloths-v02.svg"
       }
      ]
     },
@@ -1125,7 +1202,8 @@
        "actuelle": true,
        "empreinte": "ae4463c39cc10e9a",
        "image": "miniatures/surplomb-v01.webp?v=ae4463c3",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/surplomb-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/surplomb-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/surplomb-v01.svg"
       }
      ]
     },
@@ -1142,7 +1220,8 @@
        "actuelle": true,
        "empreinte": "abf7204df393d329",
        "image": "miniatures/ancetre-v01.webp?v=abf7204d",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/ancetre-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/ancetre-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/ancetre-v01.svg"
       }
      ]
     },
@@ -1159,7 +1238,8 @@
        "actuelle": false,
        "empreinte": "691594317b12e1dd",
        "image": "miniatures/eclaireuse-v01.webp?v=69159431",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/eclaireuse-v01.svg"
       },
       {
        "fichier": "eclaireuse-v02",
@@ -1167,7 +1247,8 @@
        "actuelle": false,
        "empreinte": "98e972e13617981c",
        "image": "miniatures/eclaireuse-v02.webp?v=98e972e1",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/eclaireuse-v02.svg"
       },
       {
        "fichier": "eclaireuse-v03",
@@ -1175,7 +1256,8 @@
        "actuelle": true,
        "empreinte": "ca4a19719256fcfa",
        "image": "miniatures/eclaireuse-v03.webp?v=ca4a1971",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/eclaireuse-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/eclaireuse-v03.svg"
       }
      ]
     },
@@ -1192,7 +1274,8 @@
        "actuelle": true,
        "empreinte": "6032e10c89729a08",
        "image": "miniatures/changelieu-v01.webp?v=6032e10c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/changelieu-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/changelieu-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/changelieu-v01.svg"
       }
      ]
     },
@@ -1209,7 +1292,8 @@
        "actuelle": true,
        "empreinte": "b3fdb0f5903ded2b",
        "image": "miniatures/forgeuse-v01.webp?v=b3fdb0f5",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/forgeuse-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/forgeuse-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/forgeuse-v01.svg"
       }
      ]
     },
@@ -1226,7 +1310,8 @@
        "actuelle": false,
        "empreinte": "10edc52707de3092",
        "image": "miniatures/simulacre-v01.webp?v=10edc527",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/simulacre-v01.svg"
       },
       {
        "fichier": "simulacre-v02",
@@ -1234,7 +1319,8 @@
        "actuelle": true,
        "empreinte": "af8fd63d85cc43d5",
        "image": "miniatures/simulacre-v02.webp?v=af8fd63d",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/simulacre-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/simulacre-v02.svg"
       }
      ]
     },
@@ -1251,7 +1337,8 @@
        "actuelle": true,
        "empreinte": "c960eb2346ba5ba5",
        "image": "miniatures/speleologie-v01.webp?v=c960eb23",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/speleologie-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/speleologie-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/speleologie-v01.svg"
       }
      ]
     },
@@ -1268,7 +1355,8 @@
        "actuelle": true,
        "empreinte": "20a53adfe8380ba2",
        "image": "miniatures/restauration-v01.webp?v=20a53adf",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/restauration-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/restauration-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/restauration-v01.svg"
       }
      ]
     },
@@ -1285,7 +1373,8 @@
        "actuelle": true,
        "empreinte": "45cdda053f14e911",
        "image": "miniatures/predilection-v01.webp?v=45cdda05",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/predilection-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/predilection-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/predilection-v01.svg"
       }
      ]
     },
@@ -1302,7 +1391,8 @@
        "actuelle": true,
        "empreinte": "e93f298ba7378ed7",
        "image": "miniatures/etudiante-v01.webp?v=e93f298b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/etudiante-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/etudiante-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/etudiante-v01.svg"
       }
      ]
     },
@@ -1319,7 +1409,8 @@
        "actuelle": true,
        "empreinte": "8f60167e87befb43",
        "image": "miniatures/taiga-v01.webp?v=8f60167e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/taiga-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/taiga-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/taiga-v01.svg"
       }
      ]
     },
@@ -1336,7 +1427,8 @@
        "actuelle": false,
        "empreinte": "44c1c7125e7d8476",
        "image": "miniatures/tannuk-v01.webp?v=44c1c712",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/tannuk-v01.svg"
       },
       {
        "fichier": "tannuk-v02",
@@ -1344,7 +1436,8 @@
        "actuelle": true,
        "empreinte": "80f74fb4af9a01d9",
        "image": "miniatures/tannuk-v02.webp?v=80f74fb4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/tannuk-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/tannuk-v02.svg"
       }
      ]
     },
@@ -1361,7 +1454,8 @@
        "actuelle": true,
        "empreinte": "8b62a11be83ace25",
        "image": "miniatures/immensite-v01.webp?v=8b62a11b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/immensite-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/immensite-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/immensite-v01.svg"
       }
      ]
     },
@@ -1378,7 +1472,8 @@
        "actuelle": false,
        "empreinte": "8adbb7289a219327",
        "image": "miniatures/roc-v01.webp?v=8adbb728",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/roc-v01.svg"
       },
       {
        "fichier": "roc-v02",
@@ -1386,7 +1481,8 @@
        "actuelle": true,
        "empreinte": "7062c9c7ffee5e4b",
        "image": "miniatures/roc-v02.webp?v=7062c9c7",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roc-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/roc-v02.svg"
       }
      ]
     },
@@ -1403,7 +1499,8 @@
        "actuelle": false,
        "empreinte": "3cb35acada2fcf59",
        "image": "miniatures/roi-v01.webp?v=3cb35aca",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/roi-v01.svg"
       },
       {
        "fichier": "roi-v02",
@@ -1411,7 +1508,8 @@
        "actuelle": true,
        "empreinte": "e62337ca11f60566",
        "image": "miniatures/roi-v02.webp?v=e62337ca",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/roi-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/roi-v02.svg"
       }
      ]
     },
@@ -1428,7 +1526,8 @@
        "actuelle": true,
        "empreinte": "3a4b5c50a7fe8735",
        "image": "miniatures/labyrinthe-v01.webp?v=3a4b5c50",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/labyrinthe-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/labyrinthe-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/labyrinthe-v01.svg"
       }
      ]
     },
@@ -1445,7 +1544,8 @@
        "actuelle": true,
        "empreinte": "b91167bee61d47cb",
        "image": "miniatures/visites-v01.webp?v=b91167be",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/visites-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/visites-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/visites-v01.svg"
       }
      ]
     },
@@ -1462,7 +1562,8 @@
        "actuelle": true,
        "empreinte": "58f4da89da669100",
        "image": "miniatures/traqueuse-v01.webp?v=58f4da89",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/traqueuse-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/traqueuse-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/traqueuse-v01.svg"
       }
      ]
     },
@@ -1479,7 +1580,8 @@
        "actuelle": true,
        "empreinte": "ce336787d6a920e3",
        "image": "miniatures/titania-v01.webp?v=ce336787",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/titania-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/titania-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/titania-v01.svg"
       }
      ]
     },
@@ -1496,7 +1598,8 @@
        "actuelle": true,
        "empreinte": "c8b5fe0bf15ccaf1",
        "image": "miniatures/toph-maitre-v01.webp?v=c8b5fe0b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-maitre-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-maitre-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/toph-maitre-v01.svg"
       }
      ]
     },
@@ -1513,7 +1616,8 @@
        "actuelle": true,
        "empreinte": "7a7bda8c3443d807",
        "image": "miniatures/toph-prof-v01.webp?v=7a7bda8c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-prof-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-prof-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/toph-prof-v01.svg"
       }
      ]
     },
@@ -1530,7 +1634,8 @@
        "actuelle": true,
        "empreinte": "3611d72790920249",
        "image": "miniatures/toph-bandit-v01.webp?v=3611d727",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-bandit-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-bandit-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/toph-bandit-v01.svg"
       }
      ]
     },
@@ -1547,7 +1652,8 @@
        "actuelle": true,
        "empreinte": "d792a34ad5b3ac33",
        "image": "miniatures/toph-v03.webp?v=d792a34a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/toph-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/toph-v03.svg"
       }
      ]
     },
@@ -1564,7 +1670,8 @@
        "actuelle": false,
        "empreinte": "eb7c174a347b92c1",
        "image": "miniatures/voyager-v01.webp?v=eb7c174a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/voyager-v01.svg"
       },
       {
        "fichier": "voyager-v02",
@@ -1572,7 +1679,8 @@
        "actuelle": false,
        "empreinte": "79a3760be900fef4",
        "image": "miniatures/voyager-v02.webp?v=79a3760b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/voyager-v02.svg"
       },
       {
        "fichier": "voyager-v03",
@@ -1580,7 +1688,8 @@
        "actuelle": false,
        "empreinte": "c20e47a3cf5ca43d",
        "image": "miniatures/voyager-v03.webp?v=c20e47a3",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/voyager-v03.svg"
       },
       {
        "fichier": "voyager-v04",
@@ -1588,7 +1697,8 @@
        "actuelle": true,
        "empreinte": "36e38c9c675132df",
        "image": "miniatures/voyager-v04.webp?v=36e38c9c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v04.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/voyager-v04.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/voyager-v04.svg"
       }
      ]
     },
@@ -1605,7 +1715,8 @@
        "actuelle": false,
        "empreinte": "1da2736d58342c87",
        "image": "miniatures/caverne-v01.webp?v=1da2736d",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/caverne-v01.svg"
       },
       {
        "fichier": "caverne-v02",
@@ -1613,7 +1724,8 @@
        "actuelle": true,
        "empreinte": "f1b53f9349776041",
        "image": "miniatures/caverne-v02.webp?v=f1b53f93",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/caverne-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/caverne-v02.svg"
       }
      ]
     },
@@ -1630,7 +1742,8 @@
        "actuelle": false,
        "empreinte": "428ddc07d1738058",
        "image": "miniatures/valakut-v01.webp?v=428ddc07",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/valakut-v01.svg"
       },
       {
        "fichier": "valakut-v02",
@@ -1638,7 +1751,8 @@
        "actuelle": true,
        "empreinte": "a377afb808b843bc",
        "image": "miniatures/valakut-v02.webp?v=a377afb8",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/valakut-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/valakut-v02.svg"
       }
      ]
     },
@@ -1655,7 +1769,8 @@
        "actuelle": true,
        "empreinte": "5d4536b80dfa3fa1",
        "image": "miniatures/catacombes-v01.webp?v=5d4536b8",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/catacombes-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/catacombes-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/catacombes-v01.svg"
       }
      ]
     },
@@ -1672,7 +1787,8 @@
        "actuelle": true,
        "empreinte": "c0a095c64419eeb3",
        "image": "miniatures/kraken-v01.webp?v=c0a095c6",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/kraken-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/kraken-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/kraken-v01.svg"
       }
      ]
     },
@@ -1689,7 +1805,8 @@
        "actuelle": true,
        "empreinte": "83584c93ff5646e9",
        "image": "miniatures/atlas-v01.webp?v=83584c93",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/atlas-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/atlas-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/atlas-v01.svg"
       }
      ]
     },
@@ -1706,7 +1823,8 @@
        "actuelle": false,
        "empreinte": "5fa4a69c0fa3fd9a",
        "image": "miniatures/will-riker-v01.webp?v=5fa4a69c",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v01.svg"
       },
       {
        "fichier": "will-riker-v02",
@@ -1714,7 +1832,8 @@
        "actuelle": false,
        "empreinte": "84c08e3ad8b7eace",
        "image": "miniatures/will-riker-v02.webp?v=84c08e3a",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v02.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v02.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v02.svg"
       },
       {
        "fichier": "will-riker-v03",
@@ -1722,7 +1841,8 @@
        "actuelle": false,
        "empreinte": "9a6d057920b508f2",
        "image": "miniatures/will-riker-v03.webp?v=9a6d0579",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v03.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v03.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v03.svg"
       },
       {
        "fichier": "will-riker-v04",
@@ -1730,7 +1850,8 @@
        "actuelle": false,
        "empreinte": "57427d5e98f2ce17",
        "image": "miniatures/will-riker-v04.webp?v=57427d5e",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v04.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v04.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v04.svg"
       },
       {
        "fichier": "will-riker-v05",
@@ -1738,7 +1859,8 @@
        "actuelle": true,
        "empreinte": "067bd4a87775a15e",
        "image": "miniatures/will-riker-v05.webp?v=067bd4a8",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v05.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/will-riker-v05.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/will-riker-v05.svg"
       }
      ]
     },
@@ -1755,7 +1877,8 @@
        "actuelle": true,
        "empreinte": "1eb099d1bc99d7cb",
        "image": "miniatures/lande-v01.webp?v=1eb099d1",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/lande-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/lande-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/lande-v01.svg"
       }
      ]
     },
@@ -1772,7 +1895,8 @@
        "actuelle": true,
        "empreinte": "d4798953cac9161b",
        "image": "miniatures/contreforts-v01.webp?v=d4798953",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/contreforts-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/contreforts-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/contreforts-v01.svg"
       }
      ]
     },
@@ -1789,7 +1913,8 @@
        "actuelle": true,
        "empreinte": "0dd8bb459cb4fa1e",
        "image": "miniatures/yavimaya-v01.webp?v=0dd8bb45",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/yavimaya-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/yavimaya-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/yavimaya-v01.svg"
       }
      ]
     },
@@ -1806,7 +1931,8 @@
        "actuelle": true,
        "empreinte": "0e9c110b3628f348",
        "image": "miniatures/zanarkand-v01.webp?v=0e9c110b",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/zanarkand-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/zanarkand-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/zanarkand-v01.svg"
       }
      ]
     },
@@ -1823,7 +1949,8 @@
        "actuelle": true,
        "empreinte": "13b376197b39ef11",
        "image": "miniatures/orbe-v01.webp?v=13b37619",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/orbe-v01.png"
+       "grande": "../cartes/01-toph-coquefoyer/apercus/orbe-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/orbe-v01.svg"
       }
      ]
     }
@@ -1846,7 +1973,8 @@
        "actuelle": true,
        "empreinte": "68d56e4e6431e128",
        "image": "miniatures/foret-jaipur-v01.webp?v=68d56e4e",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/foret-jaipur-v01.svg"
       }
      ]
     },
@@ -1861,7 +1989,8 @@
        "actuelle": false,
        "empreinte": "80cc045ae1ff9a0b",
        "image": "miniatures/foret-02-v01.webp?v=80cc045a",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-02-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/foret-02-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/foret-02-v01.svg"
       }
      ]
     },
@@ -1876,7 +2005,8 @@
        "actuelle": false,
        "empreinte": "b9abd51274f5e2e6",
        "image": "miniatures/ile-02-v01.webp?v=b9abd512",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-02-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-02-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/ile-02-v01.svg"
       }
      ]
     },
@@ -1893,7 +2023,8 @@
        "actuelle": true,
        "empreinte": "31a234cefb93d063",
        "image": "miniatures/ile-jaipur-v01.webp?v=31a234ce",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/ile-jaipur-v01.svg"
       }
      ]
     },
@@ -1908,7 +2039,8 @@
        "actuelle": false,
        "empreinte": "cb69994c6fabdc5b",
        "image": "miniatures/montagne-02-v01.webp?v=cb69994c",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-02-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-02-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-02-v01.svg"
       }
      ]
     },
@@ -1925,7 +2057,8 @@
        "actuelle": true,
        "empreinte": "97570bef13bffcc4",
        "image": "miniatures/montagne-jaipur-v01.webp?v=97570bef",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-jaipur-v01.svg"
       }
      ]
     },
@@ -1940,7 +2073,8 @@
        "actuelle": false,
        "empreinte": "cde8916b4ccedc84",
        "image": "miniatures/rashmi-v01.webp?v=cde8916b",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v01.svg"
       },
       {
        "fichier": "rashmi-v02",
@@ -1948,7 +2082,8 @@
        "actuelle": false,
        "empreinte": "f910a2028d85f58c",
        "image": "miniatures/rashmi-v02.webp?v=f910a202",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v02.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v02.svg"
       },
       {
        "fichier": "rashmi-v03",
@@ -1956,7 +2091,8 @@
        "actuelle": false,
        "empreinte": "6f183aa9f6a4cfe1",
        "image": "miniatures/rashmi-v03.webp?v=6f183aa9",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v03.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v03.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v03.svg"
       },
       {
        "fichier": "rashmi-v04",
@@ -1964,7 +2100,8 @@
        "actuelle": false,
        "empreinte": "86a300fcd324c2b9",
        "image": "miniatures/rashmi-v04.webp?v=86a300fc",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v04.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-v04.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-v04.svg"
       }
      ]
     },
@@ -1981,7 +2118,8 @@
        "actuelle": true,
        "empreinte": "893467d3fd0dd42b",
        "image": "miniatures/rashmi-jaipur-v02.webp?v=893467d3",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-jaipur-v02.svg"
       }
      ]
     },
@@ -1996,7 +2134,8 @@
        "actuelle": false,
        "empreinte": "bfbf01f149efab14",
        "image": "miniatures/saheeli-v01.webp?v=bfbf01f1",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v01.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v01.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v01.svg"
       },
       {
        "fichier": "saheeli-v02",
@@ -2004,7 +2143,8 @@
        "actuelle": false,
        "empreinte": "7a2f8cfd084fbaea",
        "image": "miniatures/saheeli-v02.webp?v=7a2f8cfd",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v02.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v02.svg"
       },
       {
        "fichier": "saheeli-v03",
@@ -2012,7 +2152,8 @@
        "actuelle": false,
        "empreinte": "35dfe74932f104f4",
        "image": "miniatures/saheeli-v03.webp?v=35dfe749",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v03.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v03.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v03.svg"
       },
       {
        "fichier": "saheeli-v04",
@@ -2020,7 +2161,8 @@
        "actuelle": false,
        "empreinte": "fc5d414dd7d52808",
        "image": "miniatures/saheeli-v04.webp?v=fc5d414d",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v04.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-v04.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-v04.svg"
       }
      ]
     },
@@ -2037,7 +2179,8 @@
        "actuelle": true,
        "empreinte": "09ba0d83426d7e2f",
        "image": "miniatures/saheeli-jaipur-v02.webp?v=09ba0d83",
-       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png"
+       "grande": "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-jaipur-v02.svg"
       }
      ]
     }
@@ -2060,7 +2203,8 @@
        "actuelle": true,
        "empreinte": "ff69aa3fe99d0d76",
        "image": "miniatures/foret-03-v01.webp?v=ff69aa3f",
-       "grande": "../cartes/03-black-panther-everforger/apercus/foret-03-v01.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/foret-03-v01.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/foret-03-v01.svg"
       }
      ]
     },
@@ -2077,7 +2221,8 @@
        "actuelle": true,
        "empreinte": "6c68842b28ba0302",
        "image": "miniatures/plaine-03-v01.webp?v=6c68842b",
-       "grande": "../cartes/03-black-panther-everforger/apercus/plaine-03-v01.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/plaine-03-v01.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/plaine-03-v01.svg"
       }
      ]
     },
@@ -2094,7 +2239,8 @@
        "actuelle": false,
        "empreinte": "43076f7644b9e3a3",
        "image": "miniatures/tchalla-v01.webp?v=43076f76",
-       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v01.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v01.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v01.svg"
       },
       {
        "fichier": "tchalla-v02",
@@ -2102,7 +2248,8 @@
        "actuelle": false,
        "empreinte": "00fd540fde191b95",
        "image": "miniatures/tchalla-v02.webp?v=00fd540f",
-       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v02.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v02.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v02.svg"
       },
       {
        "fichier": "tchalla-v03",
@@ -2110,7 +2257,8 @@
        "actuelle": false,
        "empreinte": "ad7e17ebd2311801",
        "image": "miniatures/tchalla-v03.webp?v=ad7e17eb",
-       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v03.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v03.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v03.svg"
       },
       {
        "fichier": "tchalla-v04",
@@ -2118,7 +2266,8 @@
        "actuelle": false,
        "empreinte": "d9e444cd906c978c",
        "image": "miniatures/tchalla-v04.webp?v=d9e444cd",
-       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v04.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v04.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v04.svg"
       },
       {
        "fichier": "tchalla-v05",
@@ -2126,7 +2275,8 @@
        "actuelle": true,
        "empreinte": "edcd842e0a941c7a",
        "image": "miniatures/tchalla-v05.webp?v=edcd842e",
-       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v05.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/tchalla-v05.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/tchalla-v05.svg"
       }
      ]
     },
@@ -2143,7 +2293,8 @@
        "actuelle": false,
        "empreinte": "fd2e90c4e77103e2",
        "image": "miniatures/everforger-v01.webp?v=fd2e90c4",
-       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v01.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v01.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/everforger-v01.svg"
       },
       {
        "fichier": "everforger-v02",
@@ -2151,7 +2302,8 @@
        "actuelle": false,
        "empreinte": "3023617a5bbc5fb5",
        "image": "miniatures/everforger-v02.webp?v=3023617a",
-       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v02.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v02.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/everforger-v02.svg"
       },
       {
        "fichier": "everforger-v03",
@@ -2159,7 +2311,8 @@
        "actuelle": true,
        "empreinte": "5a47a25a52080265",
        "image": "miniatures/everforger-v03.webp?v=5a47a25a",
-       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v03.png"
+       "grande": "../cartes/03-black-panther-everforger/apercus/everforger-v03.png",
+       "svg": "../cartes/03-black-panther-everforger/cartes/everforger-v03.svg"
       }
      ]
     }
@@ -2180,7 +2333,8 @@
        "actuelle": false,
        "empreinte": "45ca68fece864b02",
        "image": "miniatures/kambal-v01.webp?v=45ca68fe",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-v01.svg"
       }
      ]
     },
@@ -2197,7 +2351,8 @@
        "actuelle": false,
        "empreinte": "7f9e8b9bb78604a0",
        "image": "miniatures/kambal-cire-v01.webp?v=7f9e8b9b",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-cire-v01.svg"
       },
       {
        "fichier": "kambal-cire-v02",
@@ -2205,7 +2360,8 @@
        "actuelle": false,
        "empreinte": "4a51d8beabe7d3f2",
        "image": "miniatures/kambal-cire-v02.webp?v=4a51d8be",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v02.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v02.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-cire-v02.svg"
       },
       {
        "fichier": "kambal-cire-v03",
@@ -2213,7 +2369,8 @@
        "actuelle": true,
        "empreinte": "784273a216672504",
        "image": "miniatures/kambal-cire-v03.webp?v=784273a2",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v03.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-cire-v03.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-cire-v03.svg"
       }
      ]
     },
@@ -2228,7 +2385,8 @@
        "actuelle": false,
        "empreinte": "4aadddc70580a475",
        "image": "miniatures/kambal-accents-v01.webp?v=4aadddc7",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-accents-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-accents-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-accents-v01.svg"
       }
      ]
     },
@@ -2243,7 +2401,8 @@
        "actuelle": false,
        "empreinte": "d11e1e10a3bab2bf",
        "image": "miniatures/kambal-nb-v01.webp?v=d11e1e10",
-       "grande": "../cartes/04-kambal-teysa/apercus/kambal-nb-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/kambal-nb-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/kambal-nb-v01.svg"
       }
      ]
     },
@@ -2260,7 +2419,8 @@
        "actuelle": true,
        "empreinte": "00a56bd0fb30f71c",
        "image": "miniatures/duodrone-v01.webp?v=00a56bd0",
-       "grande": "../cartes/04-kambal-teysa/apercus/duodrone-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/duodrone-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/duodrone-v01.svg"
       }
      ]
     },
@@ -2277,7 +2437,8 @@
        "actuelle": false,
        "empreinte": "510efd7bfc3b54fd",
        "image": "miniatures/plaine-04-v01.webp?v=510efd7b",
-       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/plaine-04-v01.svg"
       },
       {
        "fichier": "plaine-04-v02",
@@ -2285,7 +2446,8 @@
        "actuelle": false,
        "empreinte": "b21ecda76248d58d",
        "image": "miniatures/plaine-04-v02.webp?v=b21ecda7",
-       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v02.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v02.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/plaine-04-v02.svg"
       },
       {
        "fichier": "plaine-04-v03",
@@ -2293,7 +2455,8 @@
        "actuelle": true,
        "empreinte": "b076a4b015f47fc6",
        "image": "miniatures/plaine-04-v03.webp?v=b076a4b0",
-       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v03.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/plaine-04-v03.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/plaine-04-v03.svg"
       }
      ]
     },
@@ -2310,7 +2473,8 @@
        "actuelle": false,
        "empreinte": "6576e1197b5690a9",
        "image": "miniatures/marais-04-v01.webp?v=6576e119",
-       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/marais-04-v01.svg"
       },
       {
        "fichier": "marais-04-v02",
@@ -2318,7 +2482,8 @@
        "actuelle": false,
        "empreinte": "3c4cf68811880398",
        "image": "miniatures/marais-04-v02.webp?v=3c4cf688",
-       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v02.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v02.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/marais-04-v02.svg"
       },
       {
        "fichier": "marais-04-v03",
@@ -2326,7 +2491,8 @@
        "actuelle": true,
        "empreinte": "60c92b0ff6ce3761",
        "image": "miniatures/marais-04-v03.webp?v=60c92b0f",
-       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v03.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/marais-04-v03.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/marais-04-v03.svg"
       }
      ]
     },
@@ -2341,7 +2507,8 @@
        "actuelle": false,
        "empreinte": "8b5c14a4fadf6e60",
        "image": "miniatures/teysa-v01.webp?v=8b5c14a4",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-v01.svg"
       }
      ]
     },
@@ -2358,7 +2525,8 @@
        "actuelle": false,
        "empreinte": "ed773a2687bb9af7",
        "image": "miniatures/teysa-cire-v01.webp?v=ed773a26",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-cire-v01.svg"
       },
       {
        "fichier": "teysa-cire-v02",
@@ -2366,7 +2534,8 @@
        "actuelle": false,
        "empreinte": "a71d998c1da744cf",
        "image": "miniatures/teysa-cire-v02.webp?v=a71d998c",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v02.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v02.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-cire-v02.svg"
       },
       {
        "fichier": "teysa-cire-v03",
@@ -2374,7 +2543,8 @@
        "actuelle": true,
        "empreinte": "07ec379aabd2aa8d",
        "image": "miniatures/teysa-cire-v03.webp?v=07ec379a",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v03.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-cire-v03.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-cire-v03.svg"
       }
      ]
     },
@@ -2389,7 +2559,8 @@
        "actuelle": false,
        "empreinte": "3068a801839c33fa",
        "image": "miniatures/teysa-accents-v01.webp?v=3068a801",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-accents-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-accents-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-accents-v01.svg"
       }
      ]
     },
@@ -2404,7 +2575,8 @@
        "actuelle": false,
        "empreinte": "1cd4c3bcad49df23",
        "image": "miniatures/teysa-nb-v01.webp?v=1cd4c3bc",
-       "grande": "../cartes/04-kambal-teysa/apercus/teysa-nb-v01.png"
+       "grande": "../cartes/04-kambal-teysa/apercus/teysa-nb-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/teysa-nb-v01.svg"
       }
      ]
     }
@@ -2427,7 +2599,8 @@
        "actuelle": false,
        "empreinte": "89c8b34687ccf9c3",
        "image": "miniatures/eriette-v01.webp?v=89c8b346",
-       "grande": "../cartes/05-killian-eriette/apercus/eriette-v01.png"
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/eriette-v01.svg"
       },
       {
        "fichier": "eriette-v02",
@@ -2435,7 +2608,8 @@
        "actuelle": false,
        "empreinte": "6dda9b7d586bba82",
        "image": "miniatures/eriette-v02.webp?v=6dda9b7d",
-       "grande": "../cartes/05-killian-eriette/apercus/eriette-v02.png"
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v02.png",
+       "svg": "../cartes/05-killian-eriette/cartes/eriette-v02.svg"
       },
       {
        "fichier": "eriette-v03",
@@ -2443,7 +2617,8 @@
        "actuelle": true,
        "empreinte": "825ad1d442a710c0",
        "image": "miniatures/eriette-v03.webp?v=825ad1d4",
-       "grande": "../cartes/05-killian-eriette/apercus/eriette-v03.png"
+       "grande": "../cartes/05-killian-eriette/apercus/eriette-v03.png",
+       "svg": "../cartes/05-killian-eriette/cartes/eriette-v03.svg"
       }
      ]
     },
@@ -2460,7 +2635,8 @@
        "actuelle": false,
        "empreinte": "4f146eb18fe07a98",
        "image": "miniatures/killian-v01.webp?v=4f146eb1",
-       "grande": "../cartes/05-killian-eriette/apercus/killian-v01.png"
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/killian-v01.svg"
       },
       {
        "fichier": "killian-v02",
@@ -2468,7 +2644,8 @@
        "actuelle": false,
        "empreinte": "e4830d9b4a21018b",
        "image": "miniatures/killian-v02.webp?v=e4830d9b",
-       "grande": "../cartes/05-killian-eriette/apercus/killian-v02.png"
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v02.png",
+       "svg": "../cartes/05-killian-eriette/cartes/killian-v02.svg"
       },
       {
        "fichier": "killian-v03",
@@ -2476,7 +2653,8 @@
        "actuelle": true,
        "empreinte": "d625209a6709b4e1",
        "image": "miniatures/killian-v03.webp?v=d625209a",
-       "grande": "../cartes/05-killian-eriette/apercus/killian-v03.png"
+       "grande": "../cartes/05-killian-eriette/apercus/killian-v03.png",
+       "svg": "../cartes/05-killian-eriette/cartes/killian-v03.svg"
       }
      ]
     },
@@ -2493,7 +2671,8 @@
        "actuelle": true,
        "empreinte": "874cf83292f601dd",
        "image": "miniatures/plaine-05-v01.webp?v=874cf832",
-       "grande": "../cartes/05-killian-eriette/apercus/plaine-05-v01.png"
+       "grande": "../cartes/05-killian-eriette/apercus/plaine-05-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/plaine-05-v01.svg"
       }
      ]
     },
@@ -2510,7 +2689,8 @@
        "actuelle": false,
        "empreinte": "5e51d2b2a681d351",
        "image": "miniatures/scriv-v01.webp?v=5e51d2b2",
-       "grande": "../cartes/05-killian-eriette/apercus/scriv-v01.png"
+       "grande": "../cartes/05-killian-eriette/apercus/scriv-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/scriv-v01.svg"
       },
       {
        "fichier": "scriv-v02",
@@ -2518,7 +2698,8 @@
        "actuelle": true,
        "empreinte": "9145a50dae9fd392",
        "image": "miniatures/scriv-v02.webp?v=9145a50d",
-       "grande": "../cartes/05-killian-eriette/apercus/scriv-v02.png"
+       "grande": "../cartes/05-killian-eriette/apercus/scriv-v02.png",
+       "svg": "../cartes/05-killian-eriette/cartes/scriv-v02.svg"
       }
      ]
     },
@@ -2535,7 +2716,8 @@
        "actuelle": true,
        "empreinte": "9b1ba07c2a34b55e",
        "image": "miniatures/marais-05-v01.webp?v=9b1ba07c",
-       "grande": "../cartes/05-killian-eriette/apercus/marais-05-v01.png"
+       "grande": "../cartes/05-killian-eriette/apercus/marais-05-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/marais-05-v01.svg"
       }
      ]
     }
@@ -2558,7 +2740,8 @@
        "actuelle": true,
        "empreinte": "7a8932ff4c9a9ced",
        "image": "miniatures/montagne-06-v01.webp?v=7a8932ff",
-       "grande": "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/montagne-06-v01.svg"
       }
      ]
     },
@@ -2575,7 +2758,8 @@
        "actuelle": false,
        "empreinte": "14c39ccdae6a519f",
        "image": "miniatures/prosper-v01.webp?v=14c39ccd",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v01.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v01.svg"
       },
       {
        "fichier": "prosper-v02",
@@ -2583,7 +2767,8 @@
        "actuelle": false,
        "empreinte": "2c823860b7404491",
        "image": "miniatures/prosper-v02.webp?v=2c823860",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v02.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v02.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v02.svg"
       },
       {
        "fichier": "prosper-v03",
@@ -2591,7 +2776,8 @@
        "actuelle": false,
        "empreinte": "901d9dd33eada8a5",
        "image": "miniatures/prosper-v03.webp?v=901d9dd3",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v03.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v03.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v03.svg"
       },
       {
        "fichier": "prosper-v04",
@@ -2599,7 +2785,8 @@
        "actuelle": false,
        "empreinte": "1be04e0a4c3b0649",
        "image": "miniatures/prosper-v04.webp?v=1be04e0a",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v04.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v04.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v04.svg"
       },
       {
        "fichier": "prosper-v05",
@@ -2607,7 +2794,8 @@
        "actuelle": false,
        "empreinte": "e7da1598d22b396e",
        "image": "miniatures/prosper-v05.webp?v=e7da1598",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v05.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v05.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v05.svg"
       },
       {
        "fichier": "prosper-v06",
@@ -2615,7 +2803,8 @@
        "actuelle": false,
        "empreinte": "014df1f6abd02a88",
        "image": "miniatures/prosper-v06.webp?v=014df1f6",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v06.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v06.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v06.svg"
       },
       {
        "fichier": "prosper-v07",
@@ -2623,7 +2812,8 @@
        "actuelle": true,
        "empreinte": "dcc0e6d5c3243e6c",
        "image": "miniatures/prosper-v07.webp?v=dcc0e6d5",
-       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v07.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/prosper-v07.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/prosper-v07.svg"
       }
      ]
     },
@@ -2640,7 +2830,8 @@
        "actuelle": false,
        "empreinte": "0cceb20e628285a3",
        "image": "miniatures/smaug-v01.webp?v=0cceb20e",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v01.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v01.svg"
       },
       {
        "fichier": "smaug-v02",
@@ -2648,7 +2839,8 @@
        "actuelle": false,
        "empreinte": "e35d1c322c1a74d4",
        "image": "miniatures/smaug-v02.webp?v=e35d1c32",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v02.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v02.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v02.svg"
       },
       {
        "fichier": "smaug-v03",
@@ -2656,7 +2848,8 @@
        "actuelle": false,
        "empreinte": "f08f1db50fb0aba9",
        "image": "miniatures/smaug-v03.webp?v=f08f1db5",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v03.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v03.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v03.svg"
       },
       {
        "fichier": "smaug-v04",
@@ -2664,7 +2857,8 @@
        "actuelle": false,
        "empreinte": "f6d7975c6df989bf",
        "image": "miniatures/smaug-v04.webp?v=f6d7975c",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v04.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v04.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v04.svg"
       },
       {
        "fichier": "smaug-v05",
@@ -2672,7 +2866,8 @@
        "actuelle": false,
        "empreinte": "b7f465f2859a176b",
        "image": "miniatures/smaug-v05.webp?v=b7f465f2",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v05.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v05.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v05.svg"
       },
       {
        "fichier": "smaug-v06",
@@ -2680,7 +2875,8 @@
        "actuelle": false,
        "empreinte": "a771dd1646b906b3",
        "image": "miniatures/smaug-v06.webp?v=a771dd16",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v06.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v06.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v06.svg"
       },
       {
        "fichier": "smaug-v07",
@@ -2688,7 +2884,8 @@
        "actuelle": true,
        "empreinte": "7499d2300ba839f1",
        "image": "miniatures/smaug-v07.webp?v=7499d230",
-       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v07.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/smaug-v07.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/smaug-v07.svg"
       }
      ]
     },
@@ -2705,7 +2902,8 @@
        "actuelle": true,
        "empreinte": "9844a5580a6ebc65",
        "image": "miniatures/marais-06-v01.webp?v=9844a558",
-       "grande": "../cartes/06-smaug-prosper/apercus/marais-06-v01.png"
+       "grande": "../cartes/06-smaug-prosper/apercus/marais-06-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/marais-06-v01.svg"
       }
      ]
     }
@@ -2726,7 +2924,8 @@
        "actuelle": false,
        "empreinte": "1809e58dba98a459",
        "image": "miniatures/kayla-v01.webp?v=1809e58d",
-       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v01.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-v01.svg"
       },
       {
        "fichier": "kayla-v02",
@@ -2734,7 +2933,8 @@
        "actuelle": false,
        "empreinte": "29ec08ee18685bf8",
        "image": "miniatures/kayla-v02.webp?v=29ec08ee",
-       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-v02.svg"
       }
      ]
     },
@@ -2749,7 +2949,8 @@
        "actuelle": false,
        "empreinte": "9ee014e7f9b0f8b0",
        "image": "miniatures/montagne-08-v01.webp?v=9ee014e7",
-       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-v01.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/montagne-08-v01.svg"
       }
      ]
     },
@@ -2766,7 +2967,8 @@
        "actuelle": true,
        "empreinte": "9871a9f0255fac40",
        "image": "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0",
-       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png",
+       "svg": null
       }
      ]
     },
@@ -2781,7 +2983,8 @@
        "actuelle": false,
        "empreinte": "86e0c54f6bc19230",
        "image": "miniatures/plaine-08-v01.webp?v=86e0c54f",
-       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-v01.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/plaine-08-v01.svg"
       }
      ]
     },
@@ -2798,7 +3001,8 @@
        "actuelle": true,
        "empreinte": "520937f014345c59",
        "image": "miniatures/plaine-08-fresque-v04.webp?v=520937f0",
-       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v04.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/plaine-08-fresque-v04.png",
+       "svg": null
       }
      ]
     },
@@ -2815,7 +3019,8 @@
        "actuelle": true,
        "empreinte": "72ca454b09f69d9c",
        "image": "miniatures/kayla-fresque-v01.webp?v=72ca454b",
-       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/kayla-fresque-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/kayla-fresque-v01.svg"
       }
      ]
     },
@@ -2830,7 +3035,8 @@
        "actuelle": false,
        "empreinte": "7e7db319dac3eb51",
        "image": "miniatures/quintorius-v01.webp?v=7e7db319",
-       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v01.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-v01.svg"
       },
       {
        "fichier": "quintorius-v02",
@@ -2838,7 +3044,8 @@
        "actuelle": false,
        "empreinte": "761557d987216666",
        "image": "miniatures/quintorius-v02.webp?v=761557d9",
-       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v02.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v02.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-v02.svg"
       },
       {
        "fichier": "quintorius-v03",
@@ -2846,7 +3053,8 @@
        "actuelle": false,
        "empreinte": "80fef7a7362d8b6a",
        "image": "miniatures/quintorius-v03.webp?v=80fef7a7",
-       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v03.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-v03.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-v03.svg"
       }
      ]
     },
@@ -2863,7 +3071,8 @@
        "actuelle": true,
        "empreinte": "dc993e05e5e849c1",
        "image": "miniatures/quintorius-fresque-v04.webp?v=dc993e05",
-       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png"
+       "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v04.svg"
       }
      ]
     }
@@ -2886,7 +3095,8 @@
        "actuelle": false,
        "empreinte": "a3833dbec3915288",
        "image": "miniatures/ile-10-v01.webp?v=a3833dbe",
-       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v01.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v01.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/ile-10-v01.svg"
       },
       {
        "fichier": "ile-10-v02",
@@ -2894,7 +3104,8 @@
        "actuelle": false,
        "empreinte": "1b27b21872e9c386",
        "image": "miniatures/ile-10-v02.webp?v=1b27b218",
-       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v02.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v02.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/ile-10-v02.svg"
       },
       {
        "fichier": "ile-10-v03",
@@ -2902,7 +3113,8 @@
        "actuelle": false,
        "empreinte": "a151a36e2c55e72d",
        "image": "miniatures/ile-10-v03.webp?v=a151a36e",
-       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v03.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v03.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/ile-10-v03.svg"
       },
       {
        "fichier": "ile-10-v04",
@@ -2910,7 +3122,8 @@
        "actuelle": true,
        "empreinte": "23c01d0526082825",
        "image": "miniatures/ile-10-v04.webp?v=23c01d05",
-       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v04.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/ile-10-v04.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/ile-10-v04.svg"
       }
      ]
     },
@@ -2927,7 +3140,8 @@
        "actuelle": false,
        "empreinte": "4e9568185f719bb7",
        "image": "miniatures/plaine-10-v01.webp?v=4e956818",
-       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v01.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v01.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/plaine-10-v01.svg"
       },
       {
        "fichier": "plaine-10-v02",
@@ -2935,7 +3149,8 @@
        "actuelle": false,
        "empreinte": "8595a0e19740942d",
        "image": "miniatures/plaine-10-v02.webp?v=8595a0e1",
-       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v02.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v02.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/plaine-10-v02.svg"
       },
       {
        "fichier": "plaine-10-v03",
@@ -2943,7 +3158,8 @@
        "actuelle": false,
        "empreinte": "c8318e47644c9b66",
        "image": "miniatures/plaine-10-v03.webp?v=c8318e47",
-       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v03.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v03.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/plaine-10-v03.svg"
       },
       {
        "fichier": "plaine-10-v04",
@@ -2951,7 +3167,8 @@
        "actuelle": true,
        "empreinte": "665236a438db996f",
        "image": "miniatures/plaine-10-v04.webp?v=665236a4",
-       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v04.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/plaine-10-v04.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/plaine-10-v04.svg"
       }
      ]
     },
@@ -2968,7 +3185,8 @@
        "actuelle": false,
        "empreinte": "b82e0f6d61d77d87",
        "image": "miniatures/whtz-v01.webp?v=b82e0f6d",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v01.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v01.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v01.svg"
       },
       {
        "fichier": "whtz-v02",
@@ -2976,7 +3194,8 @@
        "actuelle": false,
        "empreinte": "96d657730b7be117",
        "image": "miniatures/whtz-v02.webp?v=96d65773",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v02.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v02.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v02.svg"
       },
       {
        "fichier": "whtz-v03",
@@ -2984,7 +3203,8 @@
        "actuelle": false,
        "empreinte": "154230fddd35d58a",
        "image": "miniatures/whtz-v03.webp?v=154230fd",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v03.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v03.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v03.svg"
       },
       {
        "fichier": "whtz-v04",
@@ -2992,7 +3212,8 @@
        "actuelle": false,
        "empreinte": "88d7f941adc5fcac",
        "image": "miniatures/whtz-v04.webp?v=88d7f941",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v04.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v04.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v04.svg"
       },
       {
        "fichier": "whtz-v05",
@@ -3000,7 +3221,8 @@
        "actuelle": false,
        "empreinte": "72958e473303c892",
        "image": "miniatures/whtz-v05.webp?v=72958e47",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v05.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v05.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v05.svg"
       },
       {
        "fichier": "whtz-v06",
@@ -3008,7 +3230,8 @@
        "actuelle": false,
        "empreinte": "506e761f46ef22cf",
        "image": "miniatures/whtz-v06.webp?v=506e761f",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v06.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v06.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v06.svg"
       },
       {
        "fichier": "whtz-v07",
@@ -3016,7 +3239,8 @@
        "actuelle": false,
        "empreinte": "e45d3380bd4be912",
        "image": "miniatures/whtz-v07.webp?v=e45d3380",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v07.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v07.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v07.svg"
       },
       {
        "fichier": "whtz-v08",
@@ -3024,7 +3248,8 @@
        "actuelle": false,
        "empreinte": "01ab431b253e1bee",
        "image": "miniatures/whtz-v08.webp?v=01ab431b",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v08.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v08.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v08.svg"
       },
       {
        "fichier": "whtz-v09",
@@ -3032,7 +3257,8 @@
        "actuelle": false,
        "empreinte": "f9d8dd00b38284a3",
        "image": "miniatures/whtz-v09.webp?v=f9d8dd00",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v09.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v09.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v09.svg"
       },
       {
        "fichier": "whtz-v10",
@@ -3040,7 +3266,8 @@
        "actuelle": false,
        "empreinte": "722156c1b4f814e7",
        "image": "miniatures/whtz-v10.webp?v=722156c1",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v10.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v10.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v10.svg"
       },
       {
        "fichier": "whtz-v11",
@@ -3048,7 +3275,8 @@
        "actuelle": false,
        "empreinte": "cc5b9a569878e04b",
        "image": "miniatures/whtz-v11.webp?v=cc5b9a56",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v11.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v11.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v11.svg"
       },
       {
        "fichier": "whtz-v12",
@@ -3056,7 +3284,8 @@
        "actuelle": false,
        "empreinte": "0c35b07f78fc5a13",
        "image": "miniatures/whtz-v12.webp?v=0c35b07f",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v12.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v12.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v12.svg"
       },
       {
        "fichier": "whtz-v13",
@@ -3064,7 +3293,8 @@
        "actuelle": false,
        "empreinte": "9e045a892b152f83",
        "image": "miniatures/whtz-v13.webp?v=9e045a89",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v13.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v13.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v13.svg"
       },
       {
        "fichier": "whtz-v14",
@@ -3072,7 +3302,8 @@
        "actuelle": false,
        "empreinte": "1040176077fed415",
        "image": "miniatures/whtz-v14.webp?v=10401760",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v14.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v14.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v14.svg"
       },
       {
        "fichier": "whtz-v15",
@@ -3080,7 +3311,8 @@
        "actuelle": false,
        "empreinte": "50e3e4efabd289f2",
        "image": "miniatures/whtz-v15.webp?v=50e3e4ef",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v15.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v15.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v15.svg"
       },
       {
        "fichier": "whtz-v16",
@@ -3088,7 +3320,8 @@
        "actuelle": true,
        "empreinte": "59f3d3e935d5abaf",
        "image": "miniatures/whtz-v16.webp?v=59f3d3e9",
-       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v16.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/whtz-v16.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/whtz-v16.svg"
       }
      ]
     },
@@ -3105,7 +3338,8 @@
        "actuelle": false,
        "empreinte": "46b3b5a4c52129c4",
        "image": "miniatures/yorion-v01.webp?v=46b3b5a4",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v01.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v01.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v01.svg"
       },
       {
        "fichier": "yorion-v02",
@@ -3113,7 +3347,8 @@
        "actuelle": false,
        "empreinte": "5cc29db64159b01f",
        "image": "miniatures/yorion-v02.webp?v=5cc29db6",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v02.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v02.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v02.svg"
       },
       {
        "fichier": "yorion-v03",
@@ -3121,7 +3356,8 @@
        "actuelle": false,
        "empreinte": "344e896c808cc7dd",
        "image": "miniatures/yorion-v03.webp?v=344e896c",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v03.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v03.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v03.svg"
       },
       {
        "fichier": "yorion-v04",
@@ -3129,7 +3365,8 @@
        "actuelle": false,
        "empreinte": "cd6f74397bf6acf9",
        "image": "miniatures/yorion-v04.webp?v=cd6f7439",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v04.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v04.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v04.svg"
       },
       {
        "fichier": "yorion-v05",
@@ -3137,7 +3374,8 @@
        "actuelle": false,
        "empreinte": "02363406fdefe78e",
        "image": "miniatures/yorion-v05.webp?v=02363406",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v05.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v05.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v05.svg"
       },
       {
        "fichier": "yorion-v06",
@@ -3145,7 +3383,8 @@
        "actuelle": false,
        "empreinte": "b8477e7c255ea5ba",
        "image": "miniatures/yorion-v06.webp?v=b8477e7c",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v06.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v06.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v06.svg"
       },
       {
        "fichier": "yorion-v07",
@@ -3153,7 +3392,8 @@
        "actuelle": false,
        "empreinte": "5a37c4a6deeff53f",
        "image": "miniatures/yorion-v07.webp?v=5a37c4a6",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v07.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v07.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v07.svg"
       },
       {
        "fichier": "yorion-v08",
@@ -3161,7 +3401,8 @@
        "actuelle": false,
        "empreinte": "0d3a49eb4992673d",
        "image": "miniatures/yorion-v08.webp?v=0d3a49eb",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v08.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v08.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v08.svg"
       },
       {
        "fichier": "yorion-v09",
@@ -3169,7 +3410,8 @@
        "actuelle": false,
        "empreinte": "2e929da8ac351626",
        "image": "miniatures/yorion-v09.webp?v=2e929da8",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v09.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v09.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v09.svg"
       },
       {
        "fichier": "yorion-v10",
@@ -3177,7 +3419,8 @@
        "actuelle": false,
        "empreinte": "e1503f7014d1e3dc",
        "image": "miniatures/yorion-v10.webp?v=e1503f70",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v10.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v10.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v10.svg"
       },
       {
        "fichier": "yorion-v11",
@@ -3185,7 +3428,8 @@
        "actuelle": false,
        "empreinte": "4631c3ac8dc01429",
        "image": "miniatures/yorion-v11.webp?v=4631c3ac",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v11.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v11.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v11.svg"
       },
       {
        "fichier": "yorion-v12",
@@ -3193,7 +3437,8 @@
        "actuelle": false,
        "empreinte": "5b16b3eb210f80b7",
        "image": "miniatures/yorion-v12.webp?v=5b16b3eb",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v12.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v12.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v12.svg"
       },
       {
        "fichier": "yorion-v13",
@@ -3201,7 +3446,8 @@
        "actuelle": false,
        "empreinte": "472d37bee9866548",
        "image": "miniatures/yorion-v13.webp?v=472d37be",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v13.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v13.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v13.svg"
       },
       {
        "fichier": "yorion-v14",
@@ -3209,7 +3455,8 @@
        "actuelle": false,
        "empreinte": "2cdf661e1ecf6de9",
        "image": "miniatures/yorion-v14.webp?v=2cdf661e",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v14.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v14.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v14.svg"
       },
       {
        "fichier": "yorion-v15",
@@ -3217,7 +3464,8 @@
        "actuelle": false,
        "empreinte": "32666e9bf83be615",
        "image": "miniatures/yorion-v15.webp?v=32666e9b",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v15.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v15.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v15.svg"
       },
       {
        "fichier": "yorion-v16",
@@ -3225,7 +3473,8 @@
        "actuelle": true,
        "empreinte": "e26ea7c3f83ee49e",
        "image": "miniatures/yorion-v16.webp?v=e26ea7c3",
-       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v16.png"
+       "grande": "../cartes/10-whtz-yorion/apercus/yorion-v16.png",
+       "svg": "../cartes/10-whtz-yorion/cartes/yorion-v16.svg"
       }
      ]
     }
@@ -3248,7 +3497,8 @@
        "actuelle": false,
        "empreinte": "92815aa3e4b9f4cf",
        "image": "miniatures/foret-11-v01.webp?v=92815aa3",
-       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v01.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v01.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/foret-11-v01.svg"
       },
       {
        "fichier": "foret-11-v02",
@@ -3256,7 +3506,8 @@
        "actuelle": false,
        "empreinte": "368f57adfc9ff139",
        "image": "miniatures/foret-11-v02.webp?v=368f57ad",
-       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v02.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v02.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/foret-11-v02.svg"
       },
       {
        "fichier": "foret-11-v04",
@@ -3264,7 +3515,8 @@
        "actuelle": true,
        "empreinte": "b633cdeb1633a339",
        "image": "miniatures/foret-11-v04.webp?v=b633cdeb",
-       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v04.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/foret-11-v04.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/foret-11-v04.svg"
       }
      ]
     },
@@ -3281,7 +3533,8 @@
        "actuelle": true,
        "empreinte": "eb719f833e6f6af6",
        "image": "miniatures/ile-11-v01.webp?v=eb719f83",
-       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v01.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v01.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/ile-11-v01.svg"
       },
       {
        "fichier": "ile-11-v02",
@@ -3289,7 +3542,8 @@
        "actuelle": false,
        "empreinte": "bffaf9e8b6fe864b",
        "image": "miniatures/ile-11-v02.webp?v=bffaf9e8",
-       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v02.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/ile-11-v02.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/ile-11-v02.svg"
       }
      ]
     },
@@ -3306,7 +3560,8 @@
        "actuelle": false,
        "empreinte": "b0a1d3efecf9080b",
        "image": "miniatures/tolabow-v01.webp?v=b0a1d3ef",
-       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v01.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v01.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v01.svg"
       },
       {
        "fichier": "tolabow-v02",
@@ -3314,7 +3569,8 @@
        "actuelle": false,
        "empreinte": "f15a229f21a5fa9c",
        "image": "miniatures/tolabow-v02.webp?v=f15a229f",
-       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v02.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v02.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v02.svg"
       },
       {
        "fichier": "tolabow-v03",
@@ -3322,7 +3578,8 @@
        "actuelle": false,
        "empreinte": "ccd6a0bacf287c23",
        "image": "miniatures/tolabow-v03.webp?v=ccd6a0ba",
-       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v03.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v03.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v03.svg"
       },
       {
        "fichier": "tolabow-v04",
@@ -3330,7 +3587,8 @@
        "actuelle": false,
        "empreinte": "0d67b1485f84d18f",
        "image": "miniatures/tolabow-v04.webp?v=0d67b148",
-       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v04.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v04.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v04.svg"
       },
       {
        "fichier": "tolabow-v05",
@@ -3338,7 +3596,8 @@
        "actuelle": true,
        "empreinte": "21d194c42ac00e85",
        "image": "miniatures/tolabow-v05.webp?v=21d194c4",
-       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v05.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/tolabow-v05.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/tolabow-v05.svg"
       }
      ]
     },
@@ -3355,7 +3614,8 @@
        "actuelle": false,
        "empreinte": "e4408029b05b4528",
        "image": "miniatures/zimone-v01.webp?v=e4408029",
-       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v01.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v01.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v01.svg"
       },
       {
        "fichier": "zimone-v02",
@@ -3363,7 +3623,8 @@
        "actuelle": false,
        "empreinte": "6096e4e0d23d3439",
        "image": "miniatures/zimone-v02.webp?v=6096e4e0",
-       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v02.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v02.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v02.svg"
       },
       {
        "fichier": "zimone-v03",
@@ -3371,7 +3632,8 @@
        "actuelle": false,
        "empreinte": "754834374a265787",
        "image": "miniatures/zimone-v03.webp?v=75483437",
-       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v03.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v03.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v03.svg"
       },
       {
        "fichier": "zimone-v04",
@@ -3379,7 +3641,8 @@
        "actuelle": false,
        "empreinte": "6250f095de1387cb",
        "image": "miniatures/zimone-v04.webp?v=6250f095",
-       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v04.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v04.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v04.svg"
       },
       {
        "fichier": "zimone-v05",
@@ -3387,7 +3650,8 @@
        "actuelle": true,
        "empreinte": "546cbaed333442d7",
        "image": "miniatures/zimone-v05.webp?v=546cbaed",
-       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v05.png"
+       "grande": "../cartes/11-zimone-tolabow/apercus/zimone-v05.png",
+       "svg": "../cartes/11-zimone-tolabow/cartes/zimone-v05.svg"
       }
      ]
     }
@@ -3410,7 +3674,8 @@
        "actuelle": false,
        "empreinte": "04bbfbf35a05bb48",
        "image": "miniatures/ajani-goldmane-v01.webp?v=04bbfbf3",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-goldmane-v01.svg"
       },
       {
        "fichier": "ajani-goldmane-v02",
@@ -3418,7 +3683,8 @@
        "actuelle": true,
        "empreinte": "f01b5b32be08b690",
        "image": "miniatures/ajani-goldmane-v02.webp?v=f01b5b32",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-goldmane-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-goldmane-v02.svg"
       }
      ]
     },
@@ -3435,7 +3701,8 @@
        "actuelle": false,
        "empreinte": "6dae9ed3f4a2c51d",
        "image": "miniatures/ajani-resolute-v01.webp?v=6dae9ed3",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-resolute-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-resolute-v01.svg"
       },
       {
        "fichier": "ajani-resolute-v02",
@@ -3443,7 +3710,8 @@
        "actuelle": true,
        "empreinte": "47a7fdc724062ef3",
        "image": "miniatures/ajani-resolute-v02.webp?v=47a7fdc7",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-resolute-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-resolute-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-resolute-v02.svg"
       }
      ]
     },
@@ -3460,7 +3728,8 @@
        "actuelle": false,
        "empreinte": "75dd432fdc2bc7af",
        "image": "miniatures/ajani-steadfast-v01.webp?v=75dd432f",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-steadfast-v01.svg"
       },
       {
        "fichier": "ajani-steadfast-v02",
@@ -3468,7 +3737,8 @@
        "actuelle": true,
        "empreinte": "95907c7095cf5d45",
        "image": "miniatures/ajani-steadfast-v02.webp?v=95907c70",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-steadfast-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-steadfast-v02.svg"
       }
      ]
     },
@@ -3485,7 +3755,8 @@
        "actuelle": false,
        "empreinte": "f75e43bfd9cc5fe4",
        "image": "miniatures/ajani-caller-v01.webp?v=f75e43bf",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v01.svg"
       },
       {
        "fichier": "ajani-caller-v02",
@@ -3493,7 +3764,8 @@
        "actuelle": true,
        "empreinte": "3a9d4ed034599c19",
        "image": "miniatures/ajani-caller-v02.webp?v=3a9d4ed0",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v02.svg"
       }
      ]
     },
@@ -3510,7 +3782,8 @@
        "actuelle": false,
        "empreinte": "36e36071985a946a",
        "image": "miniatures/ajani-chaperone-v01.webp?v=36e36071",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v01.svg"
       },
       {
        "fichier": "ajani-chaperone-v02",
@@ -3518,7 +3791,8 @@
        "actuelle": true,
        "empreinte": "65fae64de30a5207",
        "image": "miniatures/ajani-chaperone-v02.webp?v=65fae64d",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v02.svg"
       }
      ]
     },
@@ -3535,7 +3809,8 @@
        "actuelle": false,
        "empreinte": "fe1e7fe13a6a5cb0",
        "image": "miniatures/ajani-strength-v01.webp?v=fe1e7fe1",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v01.svg"
       },
       {
        "fichier": "ajani-strength-v02",
@@ -3543,7 +3818,8 @@
        "actuelle": true,
        "empreinte": "ed98508eeddc77b8",
        "image": "miniatures/ajani-strength-v02.webp?v=ed98508e",
-       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v02.svg"
       }
      ]
     },
@@ -3560,7 +3836,8 @@
        "actuelle": true,
        "empreinte": "fa8ceb5c0276d5ee",
        "image": "miniatures/pw-elspeth-archange-v01.webp?v=fa8ceb5c",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-archange-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-archange-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-archange-v01.svg"
       }
      ]
     },
@@ -3577,7 +3854,8 @@
        "actuelle": true,
        "empreinte": "23481d92dedc25ca",
        "image": "miniatures/pw-basri-v01.webp?v=23481d92",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-basri-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-basri-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-basri-v01.svg"
       }
      ]
     },
@@ -3594,7 +3872,8 @@
        "actuelle": false,
        "empreinte": "2249ade2496b8f39",
        "image": "miniatures/bennie-bracks-v01.webp?v=2249ade2",
-       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v01.svg"
       },
       {
        "fichier": "bennie-bracks-v02",
@@ -3602,7 +3881,8 @@
        "actuelle": false,
        "empreinte": "e704433f8b9a4ef2",
        "image": "miniatures/bennie-bracks-v02.webp?v=e704433f",
-       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v02.svg"
       },
       {
        "fichier": "bennie-bracks-v03",
@@ -3610,7 +3890,8 @@
        "actuelle": true,
        "empreinte": "1bb7638e8092aa3e",
        "image": "miniatures/bennie-bracks-v03.webp?v=1bb7638e",
-       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v03.png"
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v03.svg"
       }
      ]
     },
@@ -3627,7 +3908,8 @@
        "actuelle": false,
        "empreinte": "b240f313b8086c20",
        "image": "miniatures/talent-pourvoyeur-v01.webp?v=b240f313",
-       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v01.svg"
       },
       {
        "fichier": "talent-pourvoyeur-v02",
@@ -3635,7 +3917,8 @@
        "actuelle": false,
        "empreinte": "c82e2ee15ee03244",
        "image": "miniatures/talent-pourvoyeur-v02.webp?v=c82e2ee1",
-       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v02.svg"
       },
       {
        "fichier": "talent-pourvoyeur-v03",
@@ -3643,7 +3926,8 @@
        "actuelle": true,
        "empreinte": "7ced8892214d308d",
        "image": "miniatures/talent-pourvoyeur-v03.webp?v=7ced8892",
-       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v03.png"
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v03.svg"
       }
      ]
     },
@@ -3660,7 +3944,8 @@
        "actuelle": true,
        "empreinte": "307c62ba09e21f7a",
        "image": "miniatures/wn-ardenval-v01.webp?v=307c62ba",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ardenval-v01.svg"
       }
      ]
     },
@@ -3677,7 +3962,8 @@
        "actuelle": true,
        "empreinte": "37b5c156e5bab1b9",
        "image": "miniatures/wn-eiganjo-v01.webp?v=37b5c156",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-eiganjo-v01.svg"
       }
      ]
     },
@@ -3694,7 +3980,8 @@
        "actuelle": true,
        "empreinte": "e778b728ead95f02",
        "image": "miniatures/pw-elspeth-resplendissante-v01.webp?v=e778b728",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-resplendissante-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-resplendissante-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-resplendissante-v01.svg"
       }
      ]
     },
@@ -3711,7 +3998,8 @@
        "actuelle": true,
        "empreinte": "da787f48b3e731ff",
        "image": "miniatures/pw-elspeth-errante-v01.webp?v=da787f48",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-errante-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-errante-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-errante-v01.svg"
       }
      ]
     },
@@ -3728,7 +4016,8 @@
        "actuelle": true,
        "empreinte": "42cb14fd780b86be",
        "image": "miniatures/pw-elspeth-tempetes-v01.webp?v=42cb14fd",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-tempetes-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-tempetes-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-tempetes-v01.svg"
       }
      ]
     },
@@ -3745,7 +4034,8 @@
        "actuelle": true,
        "empreinte": "1191e7a018dfd623",
        "image": "miniatures/pw-elspeth-soleil-v01.webp?v=1191e7a0",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-soleil-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-elspeth-soleil-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-elspeth-soleil-v01.svg"
       }
      ]
     },
@@ -3762,7 +4052,8 @@
        "actuelle": true,
        "empreinte": "de6f10c2e128a886",
        "image": "miniatures/wn-ench-innocence-v01.webp?v=de6f10c2",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-innocence-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-innocence-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ench-innocence-v01.svg"
       }
      ]
     },
@@ -3779,7 +4070,8 @@
        "actuelle": true,
        "empreinte": "c8b65b4d2f6c8728",
        "image": "miniatures/wn-port-v01.webp?v=c8b65b4d",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-port-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-port-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-port-v01.svg"
       }
      ]
     },
@@ -3796,7 +4088,8 @@
        "actuelle": true,
        "empreinte": "da296e83902ad1df",
        "image": "miniatures/pw-gideon-jura-v01.webp?v=da296e83",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-gideon-jura-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-gideon-jura-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-gideon-jura-v01.svg"
       }
      ]
     },
@@ -3813,7 +4106,8 @@
        "actuelle": true,
        "empreinte": "8c0b648fc832dc97",
        "image": "miniatures/memorial-gideon-v01.webp?v=8c0b648f",
-       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v01.svg"
       }
      ]
     },
@@ -3830,7 +4124,8 @@
        "actuelle": true,
        "empreinte": "95cc35e49f1e5890",
        "image": "miniatures/pw-gideon-allie-v01.webp?v=95cc35e4",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-gideon-allie-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-gideon-allie-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-gideon-allie-v01.svg"
       }
      ]
     },
@@ -3847,7 +4142,8 @@
        "actuelle": true,
        "empreinte": "40023448f5002298",
        "image": "miniatures/wn-flambeau-v01.webp?v=40023448",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-flambeau-v01.svg"
       }
      ]
     },
@@ -3864,7 +4160,8 @@
        "actuelle": true,
        "empreinte": "3593e3421f39d9fa",
        "image": "miniatures/wn-bastion-v01.webp?v=3593e342",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-bastion-v01.svg"
       }
      ]
     },
@@ -3881,7 +4178,8 @@
        "actuelle": true,
        "empreinte": "1d68dbb2d9798a06",
        "image": "miniatures/wn-myriade-v01.webp?v=1d68dbb2",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-myriade-v01.svg"
       }
      ]
     },
@@ -3898,7 +4196,8 @@
        "actuelle": true,
        "empreinte": "2e7d8cec57c4955e",
        "image": "miniatures/wn-nidification-v01.webp?v=2e7d8cec",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-nidification-v01.svg"
       }
      ]
     },
@@ -3915,7 +4214,8 @@
        "actuelle": false,
        "empreinte": "4ec31969250b62b6",
        "image": "miniatures/nils-v01.webp?v=4ec31969",
-       "grande": "../cartes/12-worzel-nils/apercus/nils-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/nils-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/nils-v01.svg"
       },
       {
        "fichier": "nils-v02",
@@ -3923,7 +4223,8 @@
        "actuelle": false,
        "empreinte": "5ec2ea057740c235",
        "image": "miniatures/nils-v02.webp?v=5ec2ea05",
-       "grande": "../cartes/12-worzel-nils/apercus/nils-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/nils-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/nils-v02.svg"
       },
       {
        "fichier": "nils-v03",
@@ -3931,7 +4232,8 @@
        "actuelle": true,
        "empreinte": "e5ced4381c7b33ed",
        "image": "miniatures/nils-v03.webp?v=e5ced438",
-       "grande": "../cartes/12-worzel-nils/apercus/nils-v03.png"
+       "grande": "../cartes/12-worzel-nils/apercus/nils-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/nils-v03.svg"
       }
      ]
     },
@@ -3948,7 +4250,8 @@
        "actuelle": true,
        "empreinte": "88d381564b62d6e0",
        "image": "miniatures/wn-nykthos-v01.webp?v=88d38156",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-nykthos-v01.svg"
       }
      ]
     },
@@ -3965,7 +4268,8 @@
        "actuelle": true,
        "empreinte": "cb176a88863c8484",
        "image": "miniatures/serment-gideon-v01.webp?v=cb176a88",
-       "grande": "../cartes/12-worzel-nils/apercus/serment-gideon-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/serment-gideon-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/serment-gideon-v01.svg"
       }
      ]
     },
@@ -3982,7 +4286,8 @@
        "actuelle": false,
        "empreinte": "06d30ee75defdab2",
        "image": "miniatures/plaine-12-v01.webp?v=06d30ee7",
-       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v01.svg"
       },
       {
        "fichier": "plaine-12-v02",
@@ -3990,7 +4295,8 @@
        "actuelle": true,
        "empreinte": "c5a0e53e13b00733",
        "image": "miniatures/plaine-12-v02.webp?v=c5a0e53e",
-       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v02.svg"
       }
      ]
     },
@@ -4007,7 +4313,8 @@
        "actuelle": true,
        "empreinte": "1a82e57a93b6d5bb",
        "image": "miniatures/pw-serra-v01.webp?v=1a82e57a",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-serra-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-serra-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-serra-v01.svg"
       }
      ]
     },
@@ -4024,7 +4331,8 @@
        "actuelle": true,
        "empreinte": "4a14cd2ef8303b0b",
        "image": "miniatures/baton-conteur-v01.webp?v=4a14cd2e",
-       "grande": "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/baton-conteur-v01.svg"
       }
      ]
     },
@@ -4041,7 +4349,8 @@
        "actuelle": true,
        "empreinte": "89acd47a52eba7cd",
        "image": "miniatures/pw-teyo-v01.webp?v=89acd47a",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-teyo-v01.svg"
       }
      ]
     },
@@ -4058,7 +4367,8 @@
        "actuelle": true,
        "empreinte": "9359224b3544be8f",
        "image": "miniatures/pw-vagabonde-v01.webp?v=9359224b",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-vagabonde-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-vagabonde-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-vagabonde-v01.svg"
       }
      ]
     },
@@ -4075,7 +4385,8 @@
        "actuelle": true,
        "empreinte": "b6193855cb454f1a",
        "image": "miniatures/pw-imperatrice-v01.webp?v=b6193855",
-       "grande": "../cartes/12-worzel-nils/apercus/pw-imperatrice-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/pw-imperatrice-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-imperatrice-v01.svg"
       }
      ]
     },
@@ -4092,7 +4403,8 @@
        "actuelle": true,
        "empreinte": "54e7056c2d1c56bf",
        "image": "miniatures/wn-ench-tocasia-v01.webp?v=54e7056c",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-tocasia-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-tocasia-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ench-tocasia-v01.svg"
       }
      ]
     },
@@ -4109,7 +4421,8 @@
        "actuelle": true,
        "empreinte": "262265029bd73797",
        "image": "miniatures/wn-salle-v01.webp?v=26226502",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-salle-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-salle-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-salle-v01.svg"
       }
      ]
     },
@@ -4126,7 +4439,8 @@
        "actuelle": true,
        "empreinte": "1e6cc2f3b7949b14",
        "image": "miniatures/wn-ench-guerisseuse-v01.webp?v=1e6cc2f3",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-guerisseuse-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-guerisseuse-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ench-guerisseuse-v01.svg"
       }
      ]
     },
@@ -4143,7 +4457,8 @@
        "actuelle": true,
        "empreinte": "b918acce0e6c95ed",
        "image": "miniatures/wn-ench-mentor-v01.webp?v=b918acce",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-mentor-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ench-mentor-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ench-mentor-v01.svg"
       }
      ]
     },
@@ -4160,7 +4475,8 @@
        "actuelle": false,
        "empreinte": "02f8635bb76532bf",
        "image": "miniatures/worzel-v01.webp?v=02f8635b",
-       "grande": "../cartes/12-worzel-nils/apercus/worzel-v01.png"
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/worzel-v01.svg"
       },
       {
        "fichier": "worzel-v02",
@@ -4168,7 +4484,8 @@
        "actuelle": false,
        "empreinte": "9084862f08631b8d",
        "image": "miniatures/worzel-v02.webp?v=9084862f",
-       "grande": "../cartes/12-worzel-nils/apercus/worzel-v02.png"
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/worzel-v02.svg"
       },
       {
        "fichier": "worzel-v03",
@@ -4176,7 +4493,8 @@
        "actuelle": false,
        "empreinte": "f2c2f2c917679bb0",
        "image": "miniatures/worzel-v03.webp?v=f2c2f2c9",
-       "grande": "../cartes/12-worzel-nils/apercus/worzel-v03.png"
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/worzel-v03.svg"
       },
       {
        "fichier": "worzel-v04",
@@ -4184,7 +4502,8 @@
        "actuelle": true,
        "empreinte": "fa62acd48f5f0484",
        "image": "miniatures/worzel-v04.webp?v=fa62acd4",
-       "grande": "../cartes/12-worzel-nils/apercus/worzel-v04.png"
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v04.png",
+       "svg": "../cartes/12-worzel-nils/cartes/worzel-v04.svg"
       }
      ]
     }
@@ -4207,7 +4526,8 @@
        "actuelle": false,
        "empreinte": "7d28402b42505c1e",
        "image": "miniatures/grouilleur-v01.webp?v=7d28402b",
-       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v01.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/grouilleur-v01.svg"
       },
       {
        "fichier": "grouilleur-v02",
@@ -4215,7 +4535,8 @@
        "actuelle": true,
        "empreinte": "738f0de3ac9af408",
        "image": "miniatures/grouilleur-v02.webp?v=738f0de3",
-       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v02.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/grouilleur-v02.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/grouilleur-v02.svg"
       }
      ]
     },
@@ -4232,7 +4553,8 @@
        "actuelle": false,
        "empreinte": "11645ac8c9cb236a",
        "image": "miniatures/olinda-v01.webp?v=11645ac8",
-       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v01.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/olinda-v01.svg"
       },
       {
        "fichier": "olinda-v02",
@@ -4240,7 +4562,8 @@
        "actuelle": false,
        "empreinte": "1736438291a7986d",
        "image": "miniatures/olinda-v02.webp?v=17364382",
-       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v02.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v02.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/olinda-v02.svg"
       },
       {
        "fichier": "olinda-v03",
@@ -4248,7 +4571,8 @@
        "actuelle": true,
        "empreinte": "ac6a407e111714d2",
        "image": "miniatures/olinda-v03.webp?v=ac6a407e",
-       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v03.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/olinda-v03.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/olinda-v03.svg"
       }
      ]
     },
@@ -4265,7 +4589,8 @@
        "actuelle": true,
        "empreinte": "055f4bae2dcfc884",
        "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-c-v01.svg"
       }
      ]
     },
@@ -4282,7 +4607,8 @@
        "actuelle": true,
        "empreinte": "f9f8b7a96c6afc77",
        "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
       }
      ]
     },
@@ -4299,7 +4625,8 @@
        "actuelle": true,
        "empreinte": "c01bd7480c2b0918",
        "image": "miniatures/marais-13-a-v01.webp?v=c01bd748",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-a-v01.png"
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-a-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-a-v01.svg"
       }
      ]
     }
@@ -4322,7 +4649,8 @@
        "actuelle": false,
        "empreinte": "e64fa5e5324dab22",
        "image": "miniatures/azula-v01.webp?v=e64fa5e5",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v01.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v01.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v01.svg"
       },
       {
        "fichier": "azula-v02",
@@ -4330,7 +4658,8 @@
        "actuelle": false,
        "empreinte": "f2ed65c907516567",
        "image": "miniatures/azula-v02.webp?v=f2ed65c9",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v02.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v02.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v02.svg"
       },
       {
        "fichier": "azula-v03",
@@ -4338,7 +4667,8 @@
        "actuelle": false,
        "empreinte": "8debb94cfb21de8c",
        "image": "miniatures/azula-v03.webp?v=8debb94c",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v03.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v03.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v03.svg"
       },
       {
        "fichier": "azula-v04",
@@ -4346,7 +4676,8 @@
        "actuelle": false,
        "empreinte": "5ad85d19f46bb3b6",
        "image": "miniatures/azula-v04.webp?v=5ad85d19",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v04.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v04.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v04.svg"
       },
       {
        "fichier": "azula-v05",
@@ -4354,7 +4685,8 @@
        "actuelle": false,
        "empreinte": "97ea7aa1fe893420",
        "image": "miniatures/azula-v05.webp?v=97ea7aa1",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v05.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v05.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v05.svg"
       },
       {
        "fichier": "azula-v06",
@@ -4362,7 +4694,8 @@
        "actuelle": true,
        "empreinte": "ba98278eafee96a4",
        "image": "miniatures/azula-v06.webp?v=ba98278e",
-       "grande": "../cartes/07-azula-tasha/apercus/azula-v06.png"
+       "grande": "../cartes/07-azula-tasha/apercus/azula-v06.png",
+       "svg": "../cartes/07-azula-tasha/cartes/azula-v06.svg"
       }
      ]
     },
@@ -4379,7 +4712,8 @@
        "actuelle": false,
        "empreinte": "78e550f6b0b1a329",
        "image": "miniatures/ile-07-v01.webp?v=78e550f6",
-       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v01.png"
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v01.png",
+       "svg": "../cartes/07-azula-tasha/cartes/ile-07-v01.svg"
       },
       {
        "fichier": "ile-07-v02",
@@ -4387,7 +4721,8 @@
        "actuelle": false,
        "empreinte": "c268f1a2a16b1f26",
        "image": "miniatures/ile-07-v02.webp?v=c268f1a2",
-       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v02.png"
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v02.png",
+       "svg": "../cartes/07-azula-tasha/cartes/ile-07-v02.svg"
       },
       {
        "fichier": "ile-07-v03",
@@ -4395,7 +4730,8 @@
        "actuelle": true,
        "empreinte": "18a6bc46ad2643ff",
        "image": "miniatures/ile-07-v03.webp?v=18a6bc46",
-       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v03.png"
+       "grande": "../cartes/07-azula-tasha/apercus/ile-07-v03.png",
+       "svg": "../cartes/07-azula-tasha/cartes/ile-07-v03.svg"
       }
      ]
     },
@@ -4412,7 +4748,8 @@
        "actuelle": false,
        "empreinte": "566be56d3f9c37fe",
        "image": "miniatures/marais-07-v01.webp?v=566be56d",
-       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v01.png"
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v01.png",
+       "svg": "../cartes/07-azula-tasha/cartes/marais-07-v01.svg"
       },
       {
        "fichier": "marais-07-v02",
@@ -4420,7 +4757,8 @@
        "actuelle": false,
        "empreinte": "0874464e03f45a2a",
        "image": "miniatures/marais-07-v02.webp?v=0874464e",
-       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v02.png"
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v02.png",
+       "svg": "../cartes/07-azula-tasha/cartes/marais-07-v02.svg"
       },
       {
        "fichier": "marais-07-v03",
@@ -4428,7 +4766,8 @@
        "actuelle": true,
        "empreinte": "8d2d4147849123c0",
        "image": "miniatures/marais-07-v03.webp?v=8d2d4147",
-       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v03.png"
+       "grande": "../cartes/07-azula-tasha/apercus/marais-07-v03.png",
+       "svg": "../cartes/07-azula-tasha/cartes/marais-07-v03.svg"
       }
      ]
     },
@@ -4445,7 +4784,8 @@
        "actuelle": false,
        "empreinte": "f8a62592baf39e5b",
        "image": "miniatures/tasha-v01.webp?v=f8a62592",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v01.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v01.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v01.svg"
       },
       {
        "fichier": "tasha-v02",
@@ -4453,7 +4793,8 @@
        "actuelle": false,
        "empreinte": "ffce2d6e291b7318",
        "image": "miniatures/tasha-v02.webp?v=ffce2d6e",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v02.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v02.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v02.svg"
       },
       {
        "fichier": "tasha-v03",
@@ -4461,7 +4802,8 @@
        "actuelle": false,
        "empreinte": "ba98b0febfe78d78",
        "image": "miniatures/tasha-v03.webp?v=ba98b0fe",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v03.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v03.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v03.svg"
       },
       {
        "fichier": "tasha-v04",
@@ -4469,7 +4811,8 @@
        "actuelle": false,
        "empreinte": "79e88e7082b923a2",
        "image": "miniatures/tasha-v04.webp?v=79e88e70",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v04.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v04.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v04.svg"
       },
       {
        "fichier": "tasha-v05",
@@ -4477,7 +4820,8 @@
        "actuelle": false,
        "empreinte": "e19ec88da658c6f9",
        "image": "miniatures/tasha-v05.webp?v=e19ec88d",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v05.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v05.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v05.svg"
       },
       {
        "fichier": "tasha-v06",
@@ -4485,7 +4829,8 @@
        "actuelle": true,
        "empreinte": "42dd72a14080cc47",
        "image": "miniatures/tasha-v06.webp?v=42dd72a1",
-       "grande": "../cartes/07-azula-tasha/apercus/tasha-v06.png"
+       "grande": "../cartes/07-azula-tasha/apercus/tasha-v06.png",
+       "svg": "../cartes/07-azula-tasha/cartes/tasha-v06.svg"
       }
      ]
     }
@@ -4508,7 +4853,8 @@
        "actuelle": false,
        "empreinte": "52044a06fc76417d",
        "image": "miniatures/abrise-v03.webp?v=52044a06",
-       "grande": "../cartes/09-abrise-breena/apercus/abrise-v03.png"
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v03.png",
+       "svg": "../cartes/09-abrise-breena/cartes/abrise-v03.svg"
       },
       {
        "fichier": "abrise-v04",
@@ -4516,7 +4862,8 @@
        "actuelle": false,
        "empreinte": "62f07174f1919e9c",
        "image": "miniatures/abrise-v04.webp?v=62f07174",
-       "grande": "../cartes/09-abrise-breena/apercus/abrise-v04.png"
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v04.png",
+       "svg": "../cartes/09-abrise-breena/cartes/abrise-v04.svg"
       },
       {
        "fichier": "abrise-v05",
@@ -4524,7 +4871,8 @@
        "actuelle": true,
        "empreinte": "716d5d5011fe880e",
        "image": "miniatures/abrise-v05.webp?v=716d5d50",
-       "grande": "../cartes/09-abrise-breena/apercus/abrise-v05.png"
+       "grande": "../cartes/09-abrise-breena/apercus/abrise-v05.png",
+       "svg": "../cartes/09-abrise-breena/cartes/abrise-v05.svg"
       }
      ]
     },
@@ -4541,7 +4889,8 @@
        "actuelle": false,
        "empreinte": "51d978cd7ebd024d",
        "image": "miniatures/breena-v03.webp?v=51d978cd",
-       "grande": "../cartes/09-abrise-breena/apercus/breena-v03.png"
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v03.png",
+       "svg": "../cartes/09-abrise-breena/cartes/breena-v03.svg"
       },
       {
        "fichier": "breena-v04",
@@ -4549,7 +4898,8 @@
        "actuelle": false,
        "empreinte": "a6bf45ee00a11384",
        "image": "miniatures/breena-v04.webp?v=a6bf45ee",
-       "grande": "../cartes/09-abrise-breena/apercus/breena-v04.png"
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v04.png",
+       "svg": "../cartes/09-abrise-breena/cartes/breena-v04.svg"
       },
       {
        "fichier": "breena-v05",
@@ -4557,7 +4907,8 @@
        "actuelle": true,
        "empreinte": "7653b270b7b91c2c",
        "image": "miniatures/breena-v05.webp?v=7653b270",
-       "grande": "../cartes/09-abrise-breena/apercus/breena-v05.png"
+       "grande": "../cartes/09-abrise-breena/apercus/breena-v05.png",
+       "svg": "../cartes/09-abrise-breena/cartes/breena-v05.svg"
       }
      ]
     }

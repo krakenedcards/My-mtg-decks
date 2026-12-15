@@ -639,6 +639,9 @@ async function afficher() {
   try {
     donnees = await (await fetch('donnees.json?v=titres4', { cache: 'no-cache' })).json();
     forge = await fetch('simulations.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+    // Choix des proxies lu en direct sur GitHub : pris en compte sans attendre la republication.
+    const [direct, fv] = await Promise.all([Direct.proxies(), Direct.fichiers().catch(() => null)]);
+    if (direct && fv) Direct.appliquerDonnees(donnees, direct, fv.m);
   } catch (e) {
     $('#vue').innerHTML = '<p class="attente">Impossible de lire donnees.json. Ouvre la page par son adresse GitHub Pages, ou lance un petit serveur local (python3 -m http.server) depuis la racine du dépôt.</p>';
     return;
