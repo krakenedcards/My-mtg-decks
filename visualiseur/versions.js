@@ -156,6 +156,14 @@ async function importer(fichier) {
 async function demarrer() {
   const rep = await fetch('versions.json', { cache: 'no-cache' });
   projets = (await rep.json()).projets;
+  // Version actuelle lue en direct sur GitHub : un choix récent apparaît sans attendre la republication.
+  const direct = await Direct.proxies();
+  if (direct) for (const p of projets) {
+    const info = direct[p.projet];
+    if (!info) continue;
+    const enJeu = new Set(Object.values(info.cartes).flatMap(Direct.bases));
+    for (const c of p.cartes) for (const v of c.versions) v.actuelle = enJeu.has(v.fichier);
+  }
   notes = lire().notes || {};
   $('#portee').insertAdjacentHTML('beforeend', projets.map(p =>
     `<option value="${esc(p.projet)}">${esc(p.deck)} (${p.cartes.filter(c => c.versions.length > 1).length} / ${p.cartes.length})</option>`).join(''));

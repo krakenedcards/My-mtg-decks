@@ -138,16 +138,15 @@ def catalogue_duels(proxies, mini, noms_projets):
     liste = []
     for (projet, bases), noms in groupes.items():
         info = proxies[projet]
-        h = hashlib.sha1()
         sources = [RACINE / info['dossier'] / f'{b}.png' for b in bases]
         if not all(s.exists() for s in sources):
             continue
-        for s in sources:
-            h.update(s.read_bytes())
+        # Même calcul que la page (direct.js) : empreinte de chaque face, jointes par « + ».
+        empreinte = '+'.join(hashlib.sha1(s.read_bytes()).hexdigest()[:16] for s in sources)
         liste.append(dict(
             id=f"{projet}|{' / '.join(noms)}", projet=projet,
             deck=noms_projets.get(projet[:2], projet), cartes=noms,
-            fichiers=list(bases), empreinte=h.hexdigest()[:16],
+            fichiers=list(bases), empreinte=empreinte,
             images=[mini.get((projet, b), f"../{info['dossier']}/{b}.png") for b in bases],
             grandes=[f"../{info['dossier']}/{b}.png" for b in bases]))
     liste.sort(key=lambda x: (x['projet'], x['id']))
@@ -184,7 +183,8 @@ def catalogue_versions(proxies, mini, noms_projets):
                 fichier=source.stem, v=num, actuelle=source.stem in actuels,
                 empreinte=hashlib.sha1(source.read_bytes()).hexdigest()[:16],
                 image=mini.get((projet, source.stem), f"../{info['dossier']}/{source.name}"),
-                grande=f"../{info['dossier']}/{source.name}"))
+                grande=f"../{info['dossier']}/{source.name}",
+                svg=f"../{svg.relative_to(RACINE).as_posix()}" if (svg := dossier.parent / 'cartes' / f'{source.stem}.svg').exists() else None))
         cartes = []
         for souche, versions in groupes.items():
             versions.sort(key=lambda x: x['v'])
