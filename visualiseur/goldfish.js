@@ -7,7 +7,7 @@
 'use strict';
 
 const API = 'https://api.scryfall.com';
-const CLE_CARTES = 'goldfish-cartes-v1';
+const CLE_CARTES = 'goldfish-cartes-v2';
 const CLE_PARTIE = 'goldfish-partie-v1';
 const CLE_HISTO = 'goldfish-historique-v1';
 const CLE_REGLAGES = 'goldfish-reglages-v1';
@@ -93,6 +93,9 @@ async function charger(noms, progression) {
         const faces = fr.card_faces || [fr];
         c.fr = fr.printed_name || faces.map(f => f.printed_name).filter(Boolean).join(' // ') || null;
         c.imgFr = imgsDe(fr);
+        // Texte et ligne de type imprimés en français (affichage) ; l'Oracle anglais reste pour les automatismes.
+        c.texteFr = faces.map(f => f.printed_text ?? fr.printed_text ?? null);
+        c.typeFr = faces.map(f => f.printed_type_line ?? fr.printed_type_line ?? null);
       }
       url = rep?.has_more ? rep.next_page : null;
     }
@@ -126,6 +129,17 @@ function typeDe(carte) {
 function texteDe(carte) {
   if (carte.jeton) return defJeton(carte.jeton).texte || '';
   return faceDe(carte).texte || '';
+}
+// Textes affichés : français imprimé si Scryfall le connaît, sinon Oracle anglais.
+function texteAffiche(carte, face = carte.face || 0) {
+  if (carte.jeton) { const d = defJeton(carte.jeton); return d.texte_fr ?? d.texte ?? ''; }
+  const i = info(carte.nom);
+  return i?.texteFr?.[face] || i?.faces?.[face]?.texte || '';
+}
+function typeAffiche(carte, face = carte.face || 0) {
+  if (carte.jeton) return defJeton(carte.jeton).type_fr || '';
+  const i = info(carte.nom);
+  return i?.typeFr?.[face] || i?.faces?.[face]?.type || '';
 }
 const est = (carte, t) => typeDe(carte).includes(t);
 const estTerrain = carte => est(carte, 'Land');
@@ -314,6 +328,10 @@ function capacitesLoyaute(carte) {
     const n = m[2] === 'X' ? null : +m[2];
     res.push({ cout: m[1] === '+' ? n : m[1] ? (n === null ? null : -n) : 0, signe: m[1] === '+' ? '+' : m[1] ? '−' : '', brut: m[2], texte: m[3] });
   }
+  // Même capacité dans le texte français (« +1 : … »), dans le même ordre.
+  const fr = (info(carte.nom)?.texteFr?.[carte.face || 0] || '').split('\n').map(l => l.match(/^\[?([+−\-]?)(\d+|X)\]?\s*:\s*(.+)$/)).filter(Boolean);
+  if (fr.length === res.length) res.forEach((r, k) => { r.fr = fr[k][3]; });
+  res.forEach(r => { r.aff = r.fr || r.texte; });
   return res;
 }
 const NOMBRES = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
@@ -340,7 +358,7 @@ function activerLoyaute(uid, i, x = 0) {
   c.m.loy = (c.m.loy || 0) + delta;
   c.pwTour = partie.tour;
   const nom = court(c.nom);
-  journal(`${nom} ${cap.signe}${cap.brut} (loyauté ${c.m.loy}) : ${cap.texte}`);
+  journal(`${nom} ${cap.signe}${cap.brut} (loyauté ${c.m.loy}) : ${cap.aff}`);
   const js = jetonsDuTexte(c, cap.texte);
   for (const j of js) creerJeton(j.id, j.n);
   if (/[Yy]ou gain (\d+) life/.test(cap.texte)) partie.vie += +cap.texte.match(/[Yy]ou gain (\d+) life/)[1];
@@ -350,14 +368,14 @@ function activerLoyaute(uid, i, x = 0) {
   const fait = js.length || /gain \d+ life|[Dd]raw (a card|two cards)|\+1\/\+1 counter on each creature you control/.test(cap.texte);
   const regard = cap.texte.match(/[Ll]ook at the top (\w+) cards/);
   const r = analyseRecherche(cap.texte);
-  if (!fait && !regard) toast(`${nom} ${cap.signe}${cap.brut} : ${cap.texte}`, [], 9000);
+  if (!fait && !regard) toast(`${nom} ${cap.signe}${cap.brut} : ${cap.aff}`, [], 9000);
   if (r) toast(`${nom} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, nom)]]);
   if (c.m.loy <= 0) deplacer(uid, 'cim');
   fin();
   // « Regardez les N cartes du dessus… le reste au-dessous » : la feuille s'ouvre directement.
   if (regard) {
     const k = NOMBRES[regard[1]] || parseInt(regard[1], 10) || 1;
-    feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.texte);
+    feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.aff);
   }
 }
 function proliferer() {
@@ -693,7 +711,7 @@ function feuilleJetons() {
 function rappel(titre, cartes, face) {
   const noms = cartes.map(c => c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom));
   toast(`${titre} : ${noms.join(', ')}`, [['Voir', () => {
-    ouvrir(`<h2>${esc(titre)}</h2>${cartes.map(c => `<div class="apercu" style="margin-bottom:10px">${carteHtml(c, face)}<div><b>${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}</b><p class="oracle">${esc(face != null && !c.jeton ? (info(c.nom)?.faces?.[face]?.texte || texteDe(c)) : texteDe(c))}</p></div></div>`).join('')}`, () => {});
+    ouvrir(`<h2>${esc(titre)}</h2>${cartes.map(c => `<div class="apercu" style="margin-bottom:10px">${carteHtml(c, face)}<div><b>${esc(c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom))}</b><p class="oracle">${esc(texteAffiche(c, face ?? c.face ?? 0))}</p></div></div>`).join('')}`, () => {});
   }]], 9000);
 }
 
@@ -726,7 +744,7 @@ function carteHtml(c, face, extra = '') {
     contenu = `<span class="texte"><b>${esc(d.nom_fr)}</b><small>${esc(d.type_fr)}</small><span>${esc(d.texte_fr ?? d.texte ?? '')}</span>${d.pt && !(partie && zoneDe(c.uid) === 'champ') ? `<i>${esc(d.pt)}</i>` : ''}</span>`;
   } else {
     const f = info(c.nom)?.faces?.[face] || {};
-    contenu = `<span class="texte"><b>${esc(nomFr(c.nom))}</b><small>${esc(f.cout || '')}</small><small>${esc(f.type || '')}</small>${f.f != null && !(partie && zoneDe(c.uid) === 'champ') ? `<i>${esc(f.f)}/${esc(f.e)}</i>` : ''}</span>`;
+    contenu = `<span class="texte"><b>${esc(nomFr(c.nom))}</b><small>${esc(f.cout || '')}</small><small>${esc(typeAffiche(c, face))}</small>${f.f != null && !(partie && zoneDe(c.uid) === 'champ') ? `<i>${esc(f.f)}/${esc(f.e)}</i>` : ''}</span>`;
   }
   return `<span class="c${c.engage && partie && zoneDe(c.uid) === 'champ' ? ' engagee' : ''}${c.jeton ? ' jeton' : ''} ${extra}">${contenu}${b.length ? `<span class="badges">${b.join('')}</span>` : ''}</span>`;
 }
@@ -874,7 +892,7 @@ function feuilleCarte(uid) {
   const nom = c.jeton ? defJeton(c.jeton).nom_fr : nomFr(c.nom);
   const faces = i?.faces || [];
   const a = [];
-  if (!partie.garde) { ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2><p class="oracle">${esc(texteDe(c))}</p></div></div>`, () => {}); return; }
+  if (!partie.garde) { ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2><p class="oracle">${esc(texteAffiche(c))}</p></div></div>`, () => {}); return; }
   if (z === 'main') {
     const terrain = estTerrain(c);
     const cout = f.cout || '';
@@ -886,7 +904,7 @@ function feuilleCarte(uid) {
     const caps = capacitesLoyaute(c);
     if (est(c, 'Planeswalker') && caps.length) {
       const deja = c.pwTour === partie.tour;
-      caps.forEach((cap, k) => a.push([`loyaute:${k}`, `<b>${cap.signe}${cap.brut}</b> · ${esc(cap.texte.length > 60 ? cap.texte.slice(0, 58) + '…' : cap.texte)}`, (k === 0 && !deja ? 'principal' : '') + (cap.cout !== null && (c.m?.loy || 0) + cap.cout < 0 ? '" disabled data-x="' : '')]));
+      caps.forEach((cap, k) => a.push([`loyaute:${k}`, `<b>${cap.signe}${cap.brut}</b> · ${esc(cap.aff.length > 60 ? cap.aff.slice(0, 58) + '…' : cap.aff)}`, (k === 0 && !deja ? 'principal' : '') + (cap.cout !== null && (c.m?.loy || 0) + cap.cout < 0 ? '" disabled data-x="' : '')]));
       if (deja) a.unshift(['info', 'Déjà activé ce tour (tu peux quand même)']);
     }
     if (/(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c)) a.push(['loyauteChacun', 'Engager : +1 loyauté à chaque planeswalker', caps.length ? '' : 'principal']);
@@ -913,10 +931,10 @@ function feuilleCarte(uid) {
   }
   const nTete = Math.max(1, a.filter(([k]) => k.startsWith('loyaute:') || k === 'info').length);
   ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2>
-      <p class="sous">${esc(f.type || defJeton(c.jeton || '').type_fr || '')}</p>
+      <p class="sous">${esc(typeAffiche(c))}</p>
       <div class="colonne">${a.slice(0, nTete).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div></div></div>
     <div class="boutons">${a.slice(nTete).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div>
-    <details><summary class="discret">Texte Oracle</summary><p class="oracle">${esc(faces.length > 1 && !c.jeton ? faces.map(x => x.nom + '\n' + x.texte).join('\n\n') : texteDe(c))}</p></details>`, act => actionCarte(uid, act));
+    <details><summary class="discret">Texte de la carte</summary><p class="oracle">${esc(faces.length > 1 && !c.jeton ? faces.map((x, k) => (i.fr?.split(' // ')[k] || x.nom) + '\n' + texteAffiche(c, k)).join('\n\n') : texteAffiche(c))}</p></details>`, act => actionCarte(uid, act));
 }
 function actionCarte(uid, act) {
   const c = partie.cartes[uid];
@@ -929,7 +947,7 @@ function actionCarte(uid, act) {
     const k = +act.slice(8), cap = capacitesLoyaute(c)[k];
     if (cap.cout === null) {
       let x = cap.signe === '−' ? Math.max(0, c.m?.loy || 0) : 1;
-      return ouvrir(`<h2>${esc(court(c.nom))} ${cap.signe}X</h2><p class="sous">${esc(cap.texte)}</p><div class="compteur"><button data-a="-">−</button><b id="valx">${x}</b><button data-a="+">+</button></div><div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`, b => {
+      return ouvrir(`<h2>${esc(court(c.nom))} ${cap.signe}X</h2><p class="sous">${esc(cap.aff)}</p><div class="compteur"><button data-a="-">−</button><b id="valx">${x}</b><button data-a="+">+</button></div><div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`, b => {
         if (b === '-') x = Math.max(0, x - 1); if (b === '+') x++;
         if (b === 'ok') { fermer(); return activerLoyaute(uid, k, x); }
         $('#valx').textContent = x;
