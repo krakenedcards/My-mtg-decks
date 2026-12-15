@@ -390,7 +390,7 @@ function activerLoyaute(uid, i, x = 0) {
   journal(`${nom} ${cap.signe}${cap.brut} (loyauté ${c.m.loy}) : ${cap.aff}`);
   const js = jetonsDuTexte(c, cap.texte);
   for (const j of js) creerJeton(j.id, j.n);
-  if (/[Yy]ou gain (\d+) life/.test(cap.texte)) partie.vie += +cap.texte.match(/[Yy]ou gain (\d+) life/)[1];
+  if (/[Yy]ou gain (\d+) life/.test(cap.texte)) gagnerVie(+cap.texte.match(/[Yy]ou gain (\d+) life/)[1], nom);
   if (/[Dd]raw a card/.test(cap.texte) && !/[Dd]raw a card for each|then discard/.test(cap.texte)) piocher(1);
   if (/[Dd]raw two cards/.test(cap.texte)) piocher(2);
   if (/put a \+1\/\+1 counter on each creature you control/i.test(cap.texte)) for (const u of partie.zones.champ) { const x2 = partie.cartes[u]; if (estCreature(x2)) { x2.m = x2.m || {}; x2.m.p1 = (x2.m.p1 || 0) + 1; } }
@@ -406,6 +406,36 @@ function activerLoyaute(uid, i, x = 0) {
     const k = NOMBRES[regard[1]] || parseInt(regard[1], 10) || 1;
     feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.aff);
   }
+}
+// Gain de points de vie et ses déclencheurs (« Whenever you gain life, … ») : Ajani résolu,
+// Frère de bande d'Ajani, Voie du mentor, Lyra archange de l'aube… Une fois par gain.
+function gagnerVie(n, origine = '') {
+  if (n <= 0) return;
+  partie.vie += n;
+  const effets = [];
+  const champ = partie.zones.champ.map(u => partie.cartes[u]);
+  const nom = c => c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom);
+  const ajouter = (c, k, v = 1) => { c.m = c.m || {}; c.m[k] = (c.m[k] || 0) + v; };
+  for (const c of champ) {
+    for (const l of texteDe(c).split('\n').map(l => l.replace(/"[^"]*"/g, '')).filter(l => !/^\[/.test(l) && /[Ww]henever you gain life/.test(l))) {
+      if (/loyalty counter on each planeswalker you control/.test(l)) {
+        const pws = champ.filter(x => est(x, 'Planeswalker'));
+        pws.forEach(x => ajouter(x, 'loy'));
+        effets.push(`${nom(c)} : +1 loyauté sur ${pws.length} planeswalker${pws.length > 1 ? 's' : ''}`);
+      } else if (/loyalty counter on/.test(l)) {
+        ajouter(c, 'loy'); effets.push(`${nom(c)} : +1 loyauté`);
+      } else if (/\+1\/\+1 counter on each (\w+) you control/.test(l)) {
+        const type = l.match(/\+1\/\+1 counter on each (\w+) you control/)[1];
+        const cibles = champ.filter(x => estCreature(x) && (type === 'creature' || typeDe(x).includes(type)));
+        cibles.forEach(x => ajouter(x, 'p1'));
+        effets.push(`${nom(c)} : +1/+1 sur ${cibles.length} ${type === 'creature' ? 'créature' : type}${cibles.length > 1 ? 's' : ''}`);
+      } else if (/\+1\/\+1 counter on (this|it|[A-Z])/.test(l)) {
+        ajouter(c, 'p1'); effets.push(`${nom(c)} : +1/+1`);
+      } else effets.push(`${nom(c)} : ${l}`);
+    }
+  }
+  journal(`+${n} PV${origine ? ' (' + origine + ')' : ''}${effets.length ? ' → ' + effets.join(' ; ') : ''}.`);
+  if (effets.length) toast(`Gain de vie : ${effets.join(' ; ')}`);
 }
 function proliferer() {
   memoriser();
@@ -680,7 +710,9 @@ function feuilleAttaque() {
         if (aLeMot(c, 'Double strike')) { deg += Math.max(0, force(c)); if (c.estCmd) degCmd += Math.max(0, force(c)); }
       }
       partie.adv -= deg; partie.degatsCmd += degCmd;
-      journal(`Attaque avec ${att.map(c => court(c.nom || defJeton(c.jeton).nom_fr)).join(', ')} : ${deg} dégâts (adversaire à ${partie.adv}).`);
+      journal(`Attaque avec ${att.map(c => c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom)).join(', ')} : ${deg} dégâts (adversaire à ${partie.adv}).`);
+      // Lien de vie : un gain de vie par créature (chacun déclenche « à chaque fois que vous gagnez des points de vie »).
+      for (const c of att) if (aLeMot(c, 'Lifelink') && force(c) > 0) gagnerVie(force(c) * (aLeMot(c, 'Double strike') ? 2 : 1), `lien de vie de ${c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom)}`);
       const declenche = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /Whenever (a creature you control|one or more creatures you control|this creature|[^,]{0,40}) attacks/.test(texteDe(c)));
       if (declenche.length) rappel('Attaque', declenche);
       fin();
@@ -1198,7 +1230,7 @@ function feuilleVies() {
     if (!m) return;
     if (!modifie) { memoriser(); modifie = true; }
     const d = +m[2];
-    if (m[1] === 'v') partie.vie += d;
+    if (m[1] === 'v') { if (d > 0) gagnerVie(d, 'ajout manuel'); else partie.vie += d; }
     if (m[1] === 'a') partie.adv += d;
     if (m[1] === 'c') partie.degatsCmd = Math.max(0, partie.degatsCmd + d);
     sauver(); $('#feuille-corps').innerHTML = corps();
