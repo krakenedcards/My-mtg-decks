@@ -151,3 +151,6 @@ dialog::backdrop { background: #000b; }
 .carte.jeton .jeton-texte small { color: var(--doux); }
 .carte.jeton .jeton-texte i { position: absolute; right: 9%; bottom: 6%; font-style: normal; font-weight: 700; font-size: 15px; }
 .carte.jeton .jeton-texte ~ .nom { display: none; }
+
+.marque-c { position: absolute; left: 6px; right: 6px; bottom: 32px; font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 10px; color: #fff; background: #000c; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jeton-texte ~ .marque-c { display: none; }
