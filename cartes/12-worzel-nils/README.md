@@ -79,3 +79,13 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 - [L’éternelle Vagabonde](apercus/pw-vagabonde-v01.png) · [SVG](cartes/pw-vagabonde-v01.svg) · [FR](https://scryfall.com/card/one/11/fr)
 - [Serra la bienveillante](apercus/pw-serra-v01.png) · [SVG](cartes/pw-serra-v01.svg) · [FR](https://scryfall.com/card/mh1/26/fr)
 - [Teyo, tacticien géométrique](apercus/pw-teyo-v01.png) · [SVG](cartes/pw-teyo-v01.svg) · [FR](https://scryfall.com/card/cmm/725/fr)
+
+## Gideon et les compagnons · webtoon v01
+
+[Diptyque de Gideon](illustrations/gideon-duo-v01.jpg) · [Triptyque des compagnons](illustrations/compagnons-v01.jpg)
+
+- [Serment de Gideon](apercus/serment-gideon-v01.png) · [SVG](cartes/serment-gideon-v01.svg) · [FR](https://scryfall.com/card/cmm/830/fr)
+- [Mémorial de Gideon](apercus/memorial-gideon-v01.png) · [SVG](cartes/memorial-gideon-v01.svg) · [FR](https://scryfall.com/card/fra/198/fr) · hors liste v0.5
+- [Talent du pourvoyeur](apercus/talent-pourvoyeur-v01.png) · [SVG](cartes/talent-pourvoyeur-v01.svg) · [FR](https://scryfall.com/card/blb/6/fr)
+- [Bâton du conteur](apercus/baton-conteur-v01.png) · [SVG](cartes/baton-conteur-v01.svg) · [FR](https://scryfall.com/card/frc/34/fr)
+- [Bennie Bracks, zoologiste](apercus/bennie-bracks-v01.png) · [SVG](cartes/bennie-bracks-v01.svg) · [FR](https://scryfall.com/card/mkc/57/fr)
