@@ -172,7 +172,7 @@ Les quatre planches ci-dessous sont des variantes reconstituées après la perte
 
 ### Cartes tirées des planches R01 (15 décembre 2026)
 
-Les quatre planches sont découpées case par case dans [illustrations/chaton-r01](illustrations/chaton-r01/). Chaque carte reçoit une nouvelle version, avec le cadre et le texte de la version précédente. Les versions actives dans le visualiseur restent inchangées jusqu’au choix de David (page Versions ou proxies.json).
+Les quatre planches sont découpées case par case dans [illustrations/chaton-r01](illustrations/chaton-r01/). Chaque carte reçoit une nouvelle version, avec le cadre et le texte de la version précédente. Les versions R01 validées sont activées, dont le Mémorial v03.
 
 - Les cases des planeswalkers et des compagnons sont en paysage : la scène occupe le haut de la carte et se prolonge en miroir sous le texte.
 - Mémorial v02 : la scène est agrandie et remontée, la tête de la statue sort du cadre. Mémorial v03 : case entière (statue et chaton visibles), texte en colonne à gauche, chaton à droite sur son socle.
@@ -212,3 +212,70 @@ Pour chaque nouvelle carte, varier la silhouette, les appuis, la direction du re
 - [Innocence perpétuelle](apercus/wn-ench-innocence-v01.png) · [SVG](cartes/wn-ench-innocence-v01.svg) · [FR](https://scryfall.com/card/dsk/6/fr)
 - [Voie de la guérisseuse](apercus/wn-ench-guerisseuse-v01.png) · [SVG](cartes/wn-ench-guerisseuse-v01.svg) · [FR](https://scryfall.com/card/fra/207/fr)
 - [Voie du mentor](apercus/wn-ench-mentor-v01.png) · [SVG](cartes/wn-ench-mentor-v01.svg) · [FR](https://scryfall.com/card/fra/208/fr)
+
+## Validation et intégration des visuels · v0.7
+
+Les quatre enchantements v01 et les vingt illustrations reconstituées R01 sont validés. Cette décision remplace le statut provisoire des planches R01 ci-dessus. Les versions antérieures sont conservées.
+
+- [Worzel, the Protector](apercus/worzel-v05.png) · [SVG](cartes/worzel-v05.svg)
+- [Ajani, Caller of the Pride](apercus/ajani-caller-v03.png) · [SVG](cartes/ajani-caller-v03.svg)
+- [Serra the Benevolent](apercus/pw-serra-v02.png) · [SVG](cartes/pw-serra-v02.svg)
+- [Teyo, Geometric Tactician](apercus/pw-teyo-v02.png) · [SVG](cartes/pw-teyo-v02.svg)
+- [Plains](apercus/plaine-12-v03.png) · [SVG](cartes/plaine-12-v03.svg)
+- [Gideon's Memorial](apercus/memorial-gideon-v03.png) · [SVG](cartes/memorial-gideon-v03.svg)
+- [Staff of the Storyteller](apercus/baton-conteur-v02.png) · [SVG](cartes/baton-conteur-v02.svg)
+- [Bennie Bracks, Zoologist](apercus/bennie-bracks-v04.png) · [SVG](cartes/bennie-bracks-v04.svg)
+- [Ajani, Strength of the Pride](apercus/ajani-strength-v03.png) · [SVG](cartes/ajani-strength-v03.svg)
+- [Ajani, Outland Chaperone](apercus/ajani-chaperone-v03.png) · [SVG](cartes/ajani-chaperone-v03.svg)
+- [Caretaker's Talent](apercus/talent-pourvoyeur-v04.png) · [SVG](cartes/talent-pourvoyeur-v04.svg)
+- [Karn's Bastion](apercus/wn-bastion-v02.png) · [SVG](cartes/wn-bastion-v02.svg)
+- [War Room](apercus/wn-salle-v02.png) · [SVG](cartes/wn-salle-v02.svg)
+- [Nesting Grounds](apercus/wn-nidification-v02.png) · [SVG](cartes/wn-nidification-v02.svg)
+- [Myriad Landscape](apercus/wn-myriade-v02.png) · [SVG](cartes/wn-myriade-v02.svg)
+- [Eiganjo, Seat of the Empire](apercus/wn-eiganjo-v02.png) · [SVG](cartes/wn-eiganjo-v02.svg)
+- [Castle Ardenvale](apercus/wn-ardenval-v02.png) · [SVG](cartes/wn-ardenval-v02.svg)
+- [Nykthos, Shrine to Nyx](apercus/wn-nykthos-v02.png) · [SVG](cartes/wn-nykthos-v02.svg)
+- [Interplanar Beacon](apercus/wn-flambeau-v02.png) · [SVG](cartes/wn-flambeau-v02.svg)
+- [Fountainport](apercus/wn-port-v02.png) · [SVG](cartes/wn-port-v02.svg)
+
+## Autres cartes · propositions v01
+
+34 cartes et 35 faces, dont le Temple de la civilisation au verso d’Ojer Taq. Chaque scène contient un félin. Quand le sujet ne comporte pas déjà de félin, intégrer le chaton directement à la scène en interaction avec le décor. Ne pas le remplacer par un emblème. Textes français adaptés des impressions Scryfall, rappels entre parenthèses omis. Les deux dernières planches remplacent douze scènes des six premières.
+
+[Planche 1](illustrations/wn-serie-1-v01.png) · [Planche 2](illustrations/wn-serie-2-v01.png) · [Planche 3](illustrations/wn-serie-3-v01.png) · [Planche 4](illustrations/wn-serie-4-v01.png) · [Planche 5](illustrations/wn-serie-5-v01.png) · [Planche 6](illustrations/wn-serie-6-v01.png) · [Planche 7](illustrations/wn-serie-7-v01.png) · [Planche 8](illustrations/wn-serie-8-v01.png)
+
+- [Érudit des nouveaux horizons](apercus/wn-erudit-v01.png) · [SVG](cartes/wn-erudit-v01.svg) · [FR](https://scryfall.com/card/brc/6/fr)
+- [Cachet d’ésotérisme](apercus/wn-cachet-v01.png) · [SVG](cartes/wn-cachet-v01.svg) · [FR](https://scryfall.com/card/trc/485/fr)
+- [Pierre de l’esprit](apercus/wn-pierre-v01.png) · [SVG](cartes/wn-pierre-v01.svg) · [FR](https://scryfall.com/card/trc/497/fr)
+- [Diamant du marbre](apercus/wn-diamant-v01.png) · [SVG](cartes/wn-diamant-v01.svg) · [FR](https://scryfall.com/card/clb/320/fr)
+- [Médaillon de perle](apercus/wn-medaillon-v01.png) · [SVG](cartes/wn-medaillon-v01.svg) · [FR](https://scryfall.com/card/mh3/294/fr)
+- [Chevalier de l’Orchidée blanche](apercus/wn-orchidee-v01.png) · [SVG](cartes/wn-orchidee-v01.svg) · [FR](https://scryfall.com/card/moc/193/fr)
+- [Carte de l’archéomancien](apercus/wn-carte-v01.png) · [SVG](cartes/wn-carte-v01.svg) · [FR](https://scryfall.com/card/soc/136/fr)
+- [Flambeau des Sentinelles](apercus/wn-flambeau-sentinelles-v01.png) · [SVG](cartes/wn-flambeau-sentinelles-v01.svg) · [FR](https://scryfall.com/card/cmm/721/fr)
+- [Apparition reconnaissante](apercus/wn-apparition-v01.png) · [SVG](cartes/wn-apparition-v01.svg) · [FR](https://scryfall.com/card/cmm/824/fr)
+- [Prédictateur métastatique](apercus/wn-predicateur-v01.png) · [SVG](cartes/wn-predicateur-v01.svg) · [FR](https://scryfall.com/card/mh3/35/fr)
+- [Bâton de parachèvement](apercus/wn-baton-v01.png) · [SVG](cartes/wn-baton-v01.svg) · [FR](https://scryfall.com/card/tdc/326/fr)
+- [Boucle de contagion](apercus/wn-boucle-v01.png) · [SVG](cartes/wn-boucle-v01.svg) · [FR](https://scryfall.com/card/ecc/140/fr)
+- [Sphère luisante](apercus/wn-sphere-v01.png) · [SVG](cartes/wn-sphere-v01.svg) · [FR](https://scryfall.com/card/onc/20/fr)
+- [Beuglebatteur](apercus/wn-beuglebatteur-v01.png) · [SVG](cartes/wn-beuglebatteur-v01.svg) · [FR](https://scryfall.com/card/soc/143/fr)
+- [Potentiel illimité](apercus/wn-potentiel-v01.png) · [SVG](cartes/wn-potentiel-v01.svg) · [FR](https://scryfall.com/card/cmm/67/fr)
+- [Fier rhinocéros porteur](apercus/wn-rhinoceros-v01.png) · [SVG](cartes/wn-rhinoceros-v01.svg) · [FR](https://scryfall.com/card/mh3/41/fr)
+- [Lae’zel, championne de Vlaakith](apercus/wn-laezel-v01.png) · [SVG](cartes/wn-laezel-v01.svg) · [FR](https://scryfall.com/card/clb/29/fr)
+- [Ojer Taq, Fondation des profondeurs](apercus/wn-ojer-v01.png) · [SVG](cartes/wn-ojer-v01.svg) · [FR](https://scryfall.com/card/lci/26/fr)
+- [Machine à contagion](apercus/wn-machine-v01.png) · [SVG](cartes/wn-machine-v01.svg) · [FR](https://scryfall.com/card/som/145/fr)
+- [Retour au pays](apercus/wn-retour-v01.png) · [SVG](cartes/wn-retour-v01.svg) · [FR](https://scryfall.com/card/frc/37/fr)
+- [Chemin vers l’exil](apercus/wn-chemin-v01.png) · [SVG](cartes/wn-chemin-v01.svg) · [FR](https://scryfall.com/card/trc/425/fr)
+- [Cadeau généreux](apercus/wn-cadeau-v01.png) · [SVG](cartes/wn-cadeau-v01.svg) · [FR](https://scryfall.com/card/lcc/128/fr)
+- [Coup de minuit](apercus/wn-minuit-v01.png) · [SVG](cartes/wn-minuit-v01.svg) · [FR](https://scryfall.com/card/frc/35/fr)
+- [Sortie explosive](apercus/wn-sortie-v01.png) · [SVG](cartes/wn-sortie-v01.svg) · [FR](https://scryfall.com/card/lci/14/fr)
+- [Commandement d’austérité](apercus/wn-commandement-v01.png) · [SVG](cartes/wn-commandement-v01.svg) · [FR](https://scryfall.com/card/mkc/56/fr)
+- [Promesse de fidélité](apercus/wn-promesse-v01.png) · [SVG](cartes/wn-promesse-v01.svg) · [FR](https://scryfall.com/card/trc/426/fr)
+- [Victoire contre la horde](apercus/wn-victoire-v01.png) · [SVG](cartes/wn-victoire-v01.svg) · [FR](https://scryfall.com/card/trc/432/fr)
+- [Avoquiste d’Orzhov](apercus/wn-avoquiste-v01.png) · [SVG](cartes/wn-avoquiste-v01.svg) · [FR](https://scryfall.com/card/mkc/77/fr)
+- [Baird, intendant d’Argive](apercus/wn-baird-v01.png) · [SVG](cartes/wn-baird-v01.svg) · [FR](https://scryfall.com/card/cmm/15/fr)
+- [Tomik, mageloi d’Orzhov](apercus/wn-tomik-v01.png) · [SVG](cartes/wn-tomik-v01.svg) · [FR](https://scryfall.com/card/fra/206/fr)
+- [Dissimulation astucieuse](apercus/wn-dissimulation-v01.png) · [SVG](cartes/wn-dissimulation-v01.svg) · [FR](https://scryfall.com/card/msc/125/fr)
+- [Vampire accueillante](apercus/wn-vampire-v01.png) · [SVG](cartes/wn-vampire-v01.svg) · [FR](https://scryfall.com/card/tdc/140/fr)
+- [Pincecrâne](apercus/wn-pincecrane-v01.png) · [SVG](cartes/wn-pincecrane-v01.svg) · [FR](https://scryfall.com/card/trc/498/fr)
+- [Volonté d’Akroma](apercus/wn-akroma-v01.png) · [SVG](cartes/wn-akroma-v01.svg) · [FR](https://scryfall.com/card/lcc/125/fr)
+- [Temple de la civilisation](apercus/wn-temple-v01.png) · [SVG](cartes/wn-temple-v01.svg) · [FR](https://scryfall.com/card/lci/26/fr)

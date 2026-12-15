@@ -2340,14 +2340,14 @@
     "Ajani, Caller of the Pride"
    ],
    "fichiers": [
-    "ajani-caller-v02"
+    "ajani-caller-v03"
    ],
-   "empreinte": "3a9d4ed034599c19",
+   "empreinte": "e0622358e4b5a75c",
    "images": [
-    "miniatures/ajani-caller-v02.webp?v=3a9d4ed0"
+    "miniatures/ajani-caller-v03.webp?v=e0622358"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png"
+    "../cartes/12-worzel-nils/apercus/ajani-caller-v03.png"
    ]
   },
   {
@@ -2358,14 +2358,14 @@
     "Ajani, Outland Chaperone"
    ],
    "fichiers": [
-    "ajani-chaperone-v02"
+    "ajani-chaperone-v03"
    ],
-   "empreinte": "65fae64de30a5207",
+   "empreinte": "1872e54b732234bb",
    "images": [
-    "miniatures/ajani-chaperone-v02.webp?v=65fae64d"
+    "miniatures/ajani-chaperone-v03.webp?v=1872e54b"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png"
+    "../cartes/12-worzel-nils/apercus/ajani-chaperone-v03.png"
    ]
   },
   {
@@ -2376,14 +2376,68 @@
     "Ajani, Strength of the Pride"
    ],
    "fichiers": [
-    "ajani-strength-v02"
+    "ajani-strength-v03"
    ],
-   "empreinte": "ed98508eeddc77b8",
+   "empreinte": "51e9ccc45d854e17",
    "images": [
-    "miniatures/ajani-strength-v02.webp?v=ed98508e"
+    "miniatures/ajani-strength-v03.webp?v=51e9ccc4"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png"
+    "../cartes/12-worzel-nils/apercus/ajani-strength-v03.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Akroma's Will",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Akroma's Will"
+   ],
+   "fichiers": [
+    "wn-akroma-v01"
+   ],
+   "empreinte": "0e5d9c9e5345fd14",
+   "images": [
+    "miniatures/wn-akroma-v01.webp?v=0e5d9c9e"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-akroma-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Arcane Signet",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Arcane Signet"
+   ],
+   "fichiers": [
+    "wn-cachet-v01"
+   ],
+   "empreinte": "87d7972de966db9d",
+   "images": [
+    "miniatures/wn-cachet-v01.webp?v=87d7972d"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-cachet-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Archaeomancer's Map",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Archaeomancer's Map"
+   ],
+   "fichiers": [
+    "wn-carte-v01"
+   ],
+   "empreinte": "bdbe049a74d1c8e7",
+   "images": [
+    "miniatures/wn-carte-v01.webp?v=bdbe049a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-carte-v01.png"
    ]
   },
   {
@@ -2402,6 +2456,42 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/pw-elspeth-archange-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Austere Command",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Austere Command"
+   ],
+   "fichiers": [
+    "wn-commandement-v01"
+   ],
+   "empreinte": "bb3abc4691b7a2c4",
+   "images": [
+    "miniatures/wn-commandement-v01.webp?v=bb3abc46"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-commandement-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Baird, Steward of Argive",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Baird, Steward of Argive"
+   ],
+   "fichiers": [
+    "wn-baird-v01"
+   ],
+   "empreinte": "30b3e9f16b2f5534",
+   "images": [
+    "miniatures/wn-baird-v01.webp?v=30b3e9f1"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-baird-v01.png"
    ]
   },
   {
@@ -2430,14 +2520,14 @@
     "Bennie Bracks, Zoologist"
    ],
    "fichiers": [
-    "bennie-bracks-v03"
+    "bennie-bracks-v04"
    ],
-   "empreinte": "1bb7638e8092aa3e",
+   "empreinte": "9e078529536ab861",
    "images": [
-    "miniatures/bennie-bracks-v03.webp?v=1bb7638e"
+    "miniatures/bennie-bracks-v04.webp?v=9e078529"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/bennie-bracks-v03.png"
+    "../cartes/12-worzel-nils/apercus/bennie-bracks-v04.png"
    ]
   },
   {
@@ -2448,14 +2538,14 @@
     "Caretaker's Talent"
    ],
    "fichiers": [
-    "talent-pourvoyeur-v03"
+    "talent-pourvoyeur-v04"
    ],
-   "empreinte": "7ced8892214d308d",
+   "empreinte": "51afb92a4086937c",
    "images": [
-    "miniatures/talent-pourvoyeur-v03.webp?v=7ced8892"
+    "miniatures/talent-pourvoyeur-v04.webp?v=51afb92a"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v03.png"
+    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v04.png"
    ]
   },
   {
@@ -2466,14 +2556,86 @@
     "Castle Ardenvale"
    ],
    "fichiers": [
-    "wn-ardenval-v01"
+    "wn-ardenval-v02"
    ],
-   "empreinte": "307c62ba09e21f7a",
+   "empreinte": "babd6c1221747308",
    "images": [
-    "miniatures/wn-ardenval-v01.webp?v=307c62ba"
+    "miniatures/wn-ardenval-v02.webp?v=babd6c12"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-ardenval-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Clever Concealment",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Clever Concealment"
+   ],
+   "fichiers": [
+    "wn-dissimulation-v01"
+   ],
+   "empreinte": "a74a2156d36bb7fb",
+   "images": [
+    "miniatures/wn-dissimulation-v01.webp?v=a74a2156"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-dissimulation-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Contagion Clasp",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Contagion Clasp"
+   ],
+   "fichiers": [
+    "wn-boucle-v01"
+   ],
+   "empreinte": "14f19f3e8e3368f2",
+   "images": [
+    "miniatures/wn-boucle-v01.webp?v=14f19f3e"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-boucle-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Contagion Engine",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Contagion Engine"
+   ],
+   "fichiers": [
+    "wn-machine-v01"
+   ],
+   "empreinte": "3e128e3e3505b536",
+   "images": [
+    "miniatures/wn-machine-v01.webp?v=3e128e3e"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-machine-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Drumbellower",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Drumbellower"
+   ],
+   "fichiers": [
+    "wn-beuglebatteur-v01"
+   ],
+   "empreinte": "61e6687f44e5d935",
+   "images": [
+    "miniatures/wn-beuglebatteur-v01.webp?v=61e6687f"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-beuglebatteur-v01.png"
    ]
   },
   {
@@ -2484,14 +2646,14 @@
     "Eiganjo, Seat of the Empire"
    ],
    "fichiers": [
-    "wn-eiganjo-v01"
+    "wn-eiganjo-v02"
    ],
-   "empreinte": "37b5c156e5bab1b9",
+   "empreinte": "4b3efdbf4218c487",
    "images": [
-    "miniatures/wn-eiganjo-v01.webp?v=37b5c156"
+    "miniatures/wn-eiganjo-v02.webp?v=4b3efdbf"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-eiganjo-v02.png"
    ]
   },
   {
@@ -2592,14 +2754,68 @@
     "Fountainport"
    ],
    "fichiers": [
-    "wn-port-v01"
+    "wn-port-v02"
    ],
-   "empreinte": "c8b65b4d2f6c8728",
+   "empreinte": "08631c991abdbd8b",
    "images": [
-    "miniatures/wn-port-v01.webp?v=c8b65b4d"
+    "miniatures/wn-port-v02.webp?v=08631c99"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-port-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-port-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Gatewatch Beacon",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Gatewatch Beacon"
+   ],
+   "fichiers": [
+    "wn-flambeau-sentinelles-v01"
+   ],
+   "empreinte": "6ad53703bbf89219",
+   "images": [
+    "miniatures/wn-flambeau-sentinelles-v01.webp?v=6ad53703"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-flambeau-sentinelles-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Generous Gift",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Generous Gift"
+   ],
+   "fichiers": [
+    "wn-cadeau-v01"
+   ],
+   "empreinte": "da72a8648575a6ed",
+   "images": [
+    "miniatures/wn-cadeau-v01.webp?v=da72a864"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-cadeau-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Get Lost",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Get Lost"
+   ],
+   "fichiers": [
+    "wn-sortie-v01"
+   ],
+   "empreinte": "edb38f0b8d1aa342",
+   "images": [
+    "miniatures/wn-sortie-v01.webp?v=edb38f0b"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-sortie-v01.png"
    ]
   },
   {
@@ -2628,14 +2844,14 @@
     "Gideon's Memorial"
    ],
    "fichiers": [
-    "memorial-gideon-v01"
+    "memorial-gideon-v03"
    ],
-   "empreinte": "8c0b648fc832dc97",
+   "empreinte": "c1597d6c9e101d45",
    "images": [
-    "miniatures/memorial-gideon-v01.webp?v=8c0b648f"
+    "miniatures/memorial-gideon-v03.webp?v=c1597d6c"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
+    "../cartes/12-worzel-nils/apercus/memorial-gideon-v03.png"
    ]
   },
   {
@@ -2657,6 +2873,42 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Glistening Sphere",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Glistening Sphere"
+   ],
+   "fichiers": [
+    "wn-sphere-v01"
+   ],
+   "empreinte": "5dce17b467c732c1",
+   "images": [
+    "miniatures/wn-sphere-v01.webp?v=5dce17b4"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-sphere-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Grateful Apparition",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Grateful Apparition"
+   ],
+   "fichiers": [
+    "wn-apparition-v01"
+   ],
+   "empreinte": "a1c6367b17351ba5",
+   "images": [
+    "miniatures/wn-apparition-v01.webp?v=a1c6367b"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-apparition-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Interplanar Beacon",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2664,14 +2916,14 @@
     "Interplanar Beacon"
    ],
    "fichiers": [
-    "wn-flambeau-v01"
+    "wn-flambeau-v02"
    ],
-   "empreinte": "40023448f5002298",
+   "empreinte": "4447309c8e286668",
    "images": [
-    "miniatures/wn-flambeau-v01.webp?v=40023448"
+    "miniatures/wn-flambeau-v02.webp?v=4447309c"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-flambeau-v02.png"
    ]
   },
   {
@@ -2682,14 +2934,104 @@
     "Karn's Bastion"
    ],
    "fichiers": [
-    "wn-bastion-v01"
+    "wn-bastion-v02"
    ],
-   "empreinte": "3593e3421f39d9fa",
+   "empreinte": "12fd769fbd40e4ef",
    "images": [
-    "miniatures/wn-bastion-v01.webp?v=3593e342"
+    "miniatures/wn-bastion-v02.webp?v=12fd769f"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-bastion-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Knight of the White Orchid",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Knight of the White Orchid"
+   ],
+   "fichiers": [
+    "wn-orchidee-v01"
+   ],
+   "empreinte": "fee463a1141af898",
+   "images": [
+    "miniatures/wn-orchidee-v01.webp?v=fee463a1"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-orchidee-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Lae'zel, Vlaakith's Champion",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Lae'zel, Vlaakith's Champion"
+   ],
+   "fichiers": [
+    "wn-laezel-v01"
+   ],
+   "empreinte": "9a02a46329f44a22",
+   "images": [
+    "miniatures/wn-laezel-v01.webp?v=9a02a463"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-laezel-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Marble Diamond",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Marble Diamond"
+   ],
+   "fichiers": [
+    "wn-diamant-v01"
+   ],
+   "empreinte": "a76b1875c58e4ab1",
+   "images": [
+    "miniatures/wn-diamant-v01.webp?v=a76b1875"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-diamant-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Metastatic Evangel",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Metastatic Evangel"
+   ],
+   "fichiers": [
+    "wn-predicateur-v01"
+   ],
+   "empreinte": "ba9915aff9f69df9",
+   "images": [
+    "miniatures/wn-predicateur-v01.webp?v=ba9915af"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-predicateur-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Mind Stone",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Mind Stone"
+   ],
+   "fichiers": [
+    "wn-pierre-v01"
+   ],
+   "empreinte": "04d4d08b667910e5",
+   "images": [
+    "miniatures/wn-pierre-v01.webp?v=04d4d08b"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-pierre-v01.png"
    ]
   },
   {
@@ -2700,14 +3042,14 @@
     "Myriad Landscape"
    ],
    "fichiers": [
-    "wn-myriade-v01"
+    "wn-myriade-v02"
    ],
-   "empreinte": "1d68dbb2d9798a06",
+   "empreinte": "688e278a66b10d42",
    "images": [
-    "miniatures/wn-myriade-v01.webp?v=1d68dbb2"
+    "miniatures/wn-myriade-v02.webp?v=688e278a"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-myriade-v02.png"
    ]
   },
   {
@@ -2718,14 +3060,14 @@
     "Nesting Grounds"
    ],
    "fichiers": [
-    "wn-nidification-v01"
+    "wn-nidification-v02"
    ],
-   "empreinte": "2e7d8cec57c4955e",
+   "empreinte": "1002a626d43f0fb2",
    "images": [
-    "miniatures/wn-nidification-v01.webp?v=2e7d8cec"
+    "miniatures/wn-nidification-v02.webp?v=1002a626"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-nidification-v02.png"
    ]
   },
   {
@@ -2754,14 +3096,14 @@
     "Nykthos, Shrine to Nyx"
    ],
    "fichiers": [
-    "wn-nykthos-v01"
+    "wn-nykthos-v02"
    ],
-   "empreinte": "88d381564b62d6e0",
+   "empreinte": "5d417bca5cd736a6",
    "images": [
-    "miniatures/wn-nykthos-v01.webp?v=88d38156"
+    "miniatures/wn-nykthos-v02.webp?v=5d417bca"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-nykthos-v02.png"
    ]
   },
   {
@@ -2783,6 +3125,81 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Ojer Taq, Deepest Foundation",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Ojer Taq, Deepest Foundation"
+   ],
+   "fichiers": [
+    "wn-ojer-v01",
+    "wn-temple-v01"
+   ],
+   "empreinte": "738faac68ca7ce4d+c90315b9342849a4",
+   "images": [
+    "miniatures/wn-ojer-v01.webp?v=738faac6",
+    "miniatures/wn-temple-v01.webp?v=c90315b9"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ojer-v01.png",
+    "../cartes/12-worzel-nils/apercus/wn-temple-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Orzhov Advokist",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Orzhov Advokist"
+   ],
+   "fichiers": [
+    "wn-avoquiste-v01"
+   ],
+   "empreinte": "4cc5a87c4d539d38",
+   "images": [
+    "miniatures/wn-avoquiste-v01.webp?v=4cc5a87c"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-avoquiste-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Path to Exile",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Path to Exile"
+   ],
+   "fichiers": [
+    "wn-chemin-v01"
+   ],
+   "empreinte": "c2b49e6ef5838a1f",
+   "images": [
+    "miniatures/wn-chemin-v01.webp?v=c2b49e6e"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-chemin-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Pearl Medallion",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Pearl Medallion"
+   ],
+   "fichiers": [
+    "wn-medaillon-v01"
+   ],
+   "empreinte": "25162433e308bef3",
+   "images": [
+    "miniatures/wn-medaillon-v01.webp?v=25162433"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-medaillon-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Plains",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2790,14 +3207,68 @@
     "Plains"
    ],
    "fichiers": [
-    "plaine-12-v02"
+    "plaine-12-v03"
    ],
-   "empreinte": "c5a0e53e13b00733",
+   "empreinte": "a9f1e9ae4fccbe1f",
    "images": [
-    "miniatures/plaine-12-v02.webp?v=c5a0e53e"
+    "miniatures/plaine-12-v03.webp?v=a9f1e9ae"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/plaine-12-v02.png"
+    "../cartes/12-worzel-nils/apercus/plaine-12-v03.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Promise of Loyalty",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Promise of Loyalty"
+   ],
+   "fichiers": [
+    "wn-promesse-v01"
+   ],
+   "empreinte": "d20dbc7a388aa726",
+   "images": [
+    "miniatures/wn-promesse-v01.webp?v=d20dbc7a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-promesse-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Proud Pack-Rhino",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Proud Pack-Rhino"
+   ],
+   "fichiers": [
+    "wn-rhinoceros-v01"
+   ],
+   "empreinte": "ed9be16c4589a8bd",
+   "images": [
+    "miniatures/wn-rhinoceros-v01.webp?v=ed9be16c"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-rhinoceros-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Scholar of New Horizons",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Scholar of New Horizons"
+   ],
+   "fichiers": [
+    "wn-erudit-v01"
+   ],
+   "empreinte": "fef597b49b01d13e",
+   "images": [
+    "miniatures/wn-erudit-v01.webp?v=fef597b4"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-erudit-v01.png"
    ]
   },
   {
@@ -2808,14 +3279,50 @@
     "Serra the Benevolent"
    ],
    "fichiers": [
-    "pw-serra-v01"
+    "pw-serra-v02"
    ],
-   "empreinte": "1a82e57a93b6d5bb",
+   "empreinte": "ff68c282308ccefe",
    "images": [
-    "miniatures/pw-serra-v01.webp?v=1a82e57a"
+    "miniatures/pw-serra-v02.webp?v=ff68c282"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/pw-serra-v01.png"
+    "../cartes/12-worzel-nils/apercus/pw-serra-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Skullclamp",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Skullclamp"
+   ],
+   "fichiers": [
+    "wn-pincecrane-v01"
+   ],
+   "empreinte": "d2469e475a800358",
+   "images": [
+    "miniatures/wn-pincecrane-v01.webp?v=d2469e47"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-pincecrane-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Staff of Compleation",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Staff of Compleation"
+   ],
+   "fichiers": [
+    "wn-baton-v01"
+   ],
+   "empreinte": "87f0ccce33787aee",
+   "images": [
+    "miniatures/wn-baton-v01.webp?v=87f0ccce"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-baton-v01.png"
    ]
   },
   {
@@ -2826,14 +3333,50 @@
     "Staff of the Storyteller"
    ],
    "fichiers": [
-    "baton-conteur-v01"
+    "baton-conteur-v02"
    ],
-   "empreinte": "4a14cd2ef8303b0b",
+   "empreinte": "1a362d82a3f349a7",
    "images": [
-    "miniatures/baton-conteur-v01.webp?v=4a14cd2e"
+    "miniatures/baton-conteur-v02.webp?v=1a362d82"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png"
+    "../cartes/12-worzel-nils/apercus/baton-conteur-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Stroke of Midnight",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Stroke of Midnight"
+   ],
+   "fichiers": [
+    "wn-minuit-v01"
+   ],
+   "empreinte": "2dffc686ba05eb47",
+   "images": [
+    "miniatures/wn-minuit-v01.webp?v=2dffc686"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-minuit-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Swords to Plowshares",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Swords to Plowshares"
+   ],
+   "fichiers": [
+    "wn-retour-v01"
+   ],
+   "empreinte": "2a117e71f3ec0779",
+   "images": [
+    "miniatures/wn-retour-v01.webp?v=2a117e71"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-retour-v01.png"
    ]
   },
   {
@@ -2844,14 +3387,14 @@
     "Teyo, Geometric Tactician"
    ],
    "fichiers": [
-    "pw-teyo-v01"
+    "pw-teyo-v02"
    ],
-   "empreinte": "89acd47a52eba7cd",
+   "empreinte": "9ecd997802fdf388",
    "images": [
-    "miniatures/pw-teyo-v01.webp?v=89acd47a"
+    "miniatures/pw-teyo-v02.webp?v=9ecd9978"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png"
+    "../cartes/12-worzel-nils/apercus/pw-teyo-v02.png"
    ]
   },
   {
@@ -2909,6 +3452,60 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Tomik, Orzhov Lawmage",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Tomik, Orzhov Lawmage"
+   ],
+   "fichiers": [
+    "wn-tomik-v01"
+   ],
+   "empreinte": "fc4ec731f9266389",
+   "images": [
+    "miniatures/wn-tomik-v01.webp?v=fc4ec731"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-tomik-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Unbounded Potential",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Unbounded Potential"
+   ],
+   "fichiers": [
+    "wn-potentiel-v01"
+   ],
+   "empreinte": "34d8bf1c9fbb7866",
+   "images": [
+    "miniatures/wn-potentiel-v01.webp?v=34d8bf1c"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-potentiel-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Vanquish the Horde",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Vanquish the Horde"
+   ],
+   "fichiers": [
+    "wn-victoire-v01"
+   ],
+   "empreinte": "b278556ae3635f2d",
+   "images": [
+    "miniatures/wn-victoire-v01.webp?v=b278556a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-victoire-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|War Room",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2916,14 +3513,14 @@
     "War Room"
    ],
    "fichiers": [
-    "wn-salle-v01"
+    "wn-salle-v02"
    ],
-   "empreinte": "262265029bd73797",
+   "empreinte": "59a921d7686db453",
    "images": [
-    "miniatures/wn-salle-v01.webp?v=26226502"
+    "miniatures/wn-salle-v02.webp?v=59a921d7"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-salle-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-salle-v02.png"
    ]
   },
   {
@@ -2963,6 +3560,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Welcoming Vampire",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Welcoming Vampire"
+   ],
+   "fichiers": [
+    "wn-vampire-v01"
+   ],
+   "empreinte": "af1480b51c2d0131",
+   "images": [
+    "miniatures/wn-vampire-v01.webp?v=af1480b5"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-vampire-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Worzel, the Protector",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2970,14 +3585,14 @@
     "Worzel, the Protector"
    ],
    "fichiers": [
-    "worzel-v04"
+    "worzel-v05"
    ],
-   "empreinte": "fa62acd48f5f0484",
+   "empreinte": "7fe81bc479c303e1",
    "images": [
-    "miniatures/worzel-v04.webp?v=fa62acd4"
+    "miniatures/worzel-v05.webp?v=7fe81bc4"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/worzel-v04.png"
+    "../cartes/12-worzel-nils/apercus/worzel-v05.png"
    ]
   },
   {
