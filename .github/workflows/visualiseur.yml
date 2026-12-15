@@ -1,5 +1,7 @@
 # Régénère le visualiseur après chaque envoi sur main qui touche les listes, les cartes, les simulations ou le visualiseur,
-# contrôle les proxies, enregistre les fichiers générés s'ils ont changé, puis relance GitHub Pages.
+# contrôle les proxies, enregistre les fichiers générés s'ils ont changé, puis publie le site sur GitHub Pages.
+# Une seule publication par envoi : Pages doit avoir « GitHub Actions » comme source (Settings > Pages),
+# le commit automatique du robot ne relance donc plus de publication.
 name: Visualiseur
 
 on:
@@ -12,11 +14,14 @@ on:
       - 'simulation/**'
       - 'visualiseur/**'
       - '.github/workflows/visualiseur.yml'
+      # Le bouton « Choisir comme proxy » (page Versions) écrit ce fichier : il est lu en direct (direct.js), pas besoin de republier.
+      - '!visualiseur/proxies.json'
   workflow_dispatch:
 
 permissions:
   contents: write
   pages: write
+  id-token: write
 
 concurrency:
   group: visualiseur
@@ -70,9 +75,19 @@ jobs:
             echo "change=true" >> "$GITHUB_OUTPUT"
           fi
 
-      # Un envoi fait avec GITHUB_TOKEN ne relance pas Pages : on demande la construction explicitement.
-      - name: Relancer GitHub Pages
-        if: steps.commit.outputs.change == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "::warning::Relance de Pages refusée ; la page se mettra à jour au prochain envoi."
+      # Le site publié = le dépôt tel qu'il est après la régénération (.git et .github exclus).
+      - name: Préparer le site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+
+  publier:
+    needs: regenerer
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - name: Publier sur GitHub Pages
+        id: deploiement
+        uses: actions/deploy-pages@v4
