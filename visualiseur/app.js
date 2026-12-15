@@ -266,31 +266,44 @@ const COUL_FR = { W: 'blanc', U: 'bleu', B: 'noir', R: 'rouge', G: 'vert' };
 const defJeton = id => donnees.jetons?.[id] || { nom: id, nom_fr: id, type_fr: '', couleurs: [], pt: null, texte: '' };
 function imageJeton(p, id) {
   const prox = p.proxies?.[CLE_JETON(id)];
-  return prox ? prox[0] : cache[`jeton:${id}`]?.img || '';
+  return prox ? prox[0] : cache[`jeton2:${id}`]?.img || '';
 }
-function jetonHtml(p, j) {
+// Deux jetons de même nom, couleur et force/endurance (Rat, Rat qui ne peut pas bloquer) :
+// on affiche ce qui les distingue sous la carte.
+const capacites = d => (d.texte_fr ?? d.texte ?? '').replace(/\s*\(.*?\)/g, '').replace(/\n/g, ', ').trim();
+function jetonHtml(p, j, jetons = []) {
   const d = defJeton(j.id), src = imageJeton(p, j.id), prox = p.proxies?.[CLE_JETON(j.id)];
-  const libelle = d.nom_fr + (d.pt ? ` ${d.pt}` : '');
+  const memeAllure = jetons.some(x => x.id !== j.id && (y => y.nom_fr === d.nom_fr && y.pt === d.pt && y.couleurs.join() === d.couleurs.join())(defJeton(x.id)));
+  const libelle = d.nom_fr + (d.pt ? ` ${d.pt}` : '') + (memeAllure ? ` · ${capacites(d) || 'sans capacité'}` : '');
   const texte = (d.texte_fr ?? d.texte ?? '').split('\n').filter(Boolean).slice(0, 3).map(esc).join('<br>');
   return `<button class="carte jeton" type="button" data-jeton="${esc(j.id)}" data-nom="${esc(d.nom_fr + ' ' + d.nom + ' ' + j.sources.join(' '))}" title="${esc(libelle)}">
     ${src ? `<img loading="lazy" alt="${esc(libelle)}" src="${esc(src)}" onload="this.dataset.ok=1">`
       : `<span class="jeton-texte"><b>${esc(d.nom_fr)}</b><small>${esc(d.type_fr)}</small><span>${texte}</span>${d.pt ? `<i>${esc(d.pt)}</i>` : ''}</span>`}
     <span class="nom">${esc(libelle)}</span>
+    ${memeAllure ? `<span class="marque-c">${esc(capacites(d) || 'sans capacité')}</span>` : ''}
     ${prox ? '<span class="marque-p">Proxy</span>' : ''}</button>`;
 }
 // Image officielle du jeton sur Scryfall (même type, couleur et force/endurance), en attendant le proxy.
 async function chargerJetons(p, jetons) {
-  const manquants = jetons.filter(j => !p.proxies?.[CLE_JETON(j.id)] && !(`jeton:${j.id}` in cache));
+  const manquants = jetons.filter(j => !p.proxies?.[CLE_JETON(j.id)] && !(`jeton2:${j.id}` in cache));
   for (const j of manquants) {
     const d = defJeton(j.id);
     const mots = (d.type || '').split(/\s+/).filter(Boolean).map(t => `t:${t.toLowerCase()}`);
     const q = ['t:token', ...mots, `c=${d.couleurs.length ? d.couleurs.join('').toLowerCase() : 'c'}`];
     const m = /^(\d+)\/(\d+)$/.exec(d.pt || '');
     if (m) q.push(`pow=${m[1]}`, `tou=${m[2]}`);
+    // Capacités : mots-clés et phrase du texte, pour ne pas montrer la même image pour deux jetons différents.
+    const texte = (d.texte || '').replace(/\s*\(.*?\)/g, '').trim();
+    if (!texte) q.push('is:vanilla');
+    for (const ligne of texte.split('\n').filter(Boolean)) {
+      const mots = ligne.split(',').map(x => x.trim().replace(/\.$/, ''));
+      if (mots.every(x => /^[A-Za-z ]+$/.test(x) && x.split(' ').length <= 3)) mots.forEach(x => q.push(`keyword:"${x.toLowerCase()}"`));
+      else q.push(`o:"${ligne.replace(/^This (creature|token) /, '').replace(/[."]/g, '').slice(0, 40).trim()}"`);
+    }
     let rep = null;
     try { rep = await appel(`${API}/cards/search?order=released&dir=desc&q=${encodeURIComponent(q.join(' '))}`); } catch (e) { /* sans image */ }
     const c = rep?.data?.[0];
-    cache[`jeton:${j.id}`] = c ? { img: imgs(c)[0] || '', uri: c.scryfall_uri } : { img: '', uri: '' };
+    cache[`jeton2:${j.id}`] = c ? { img: imgs(c)[0] || '', uri: c.scryfall_uri } : { img: '', uri: '' };
     const img = c && imgs(c)[0];
     const el = document.querySelector(`.carte[data-jeton="${CSS.escape(j.id)}"]`);
     if (el && img && !el.querySelector('img')) {
@@ -399,7 +412,7 @@ function deck() {
   ${jetons.length ? `<section class="jetons"><h2>Jetons <small>${jetons.length}</small></h2>
     <p class="discret">Jetons créés par au moins une carte de la liste. ${jetonsProxy ? `${jetonsProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
     <a href="${DEPOT}/blob/main/cartes/${esc(p.dossier)}/JETONS.md" target="_blank" rel="noopener">Fiche des jetons à illustrer</a></p>
-    <div class="grille">${jetons.map(j => jetonHtml(p, j)).join('')}</div>
+    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}</div>
     ${v.copies?.length ? `<p class="discret">Copies-jetons de cartes (proxy de la carte copiée) : ${esc(v.copies.map(nomFr).join(', '))}.</p>` : ''}</section>` : ''}
   </div>`;
   filtrer();
@@ -451,7 +464,7 @@ function ouvrirJeton(id) {
   $('#fiche-type').textContent = `Créé par : ${j.sources.map(nomFr).join(', ')}`;
   $('#fiche-retourner').hidden = true;
   $('#fiche-source').hidden = true;
-  const uri = cache[`jeton:${id}`]?.uri;
+  const uri = cache[`jeton2:${id}`]?.uri;
   $('#fiche-lien').href = uri || `https://scryfall.com/search?q=${encodeURIComponent('t:token t:' + (d.type || '').split(' ').at(-1))}`;
   $('#fiche').showModal();
 }
