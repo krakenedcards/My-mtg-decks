@@ -2376,14 +2376,14 @@
     "Ajani, Strength of the Pride"
    ],
    "fichiers": [
-    "ajani-strength-v03"
+    "ajani-strength-v04"
    ],
-   "empreinte": "51e9ccc45d854e17",
+   "empreinte": "3fc9659909c66dc5",
    "images": [
-    "miniatures/ajani-strength-v03.webp?v=51e9ccc4"
+    "miniatures/ajani-strength-v04.webp?v=3fc96599"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/ajani-strength-v03.png"
+    "../cartes/12-worzel-nils/apercus/ajani-strength-v04.png"
    ]
   },
   {
@@ -2538,14 +2538,14 @@
     "Caretaker's Talent"
    ],
    "fichiers": [
-    "talent-pourvoyeur-v04"
+    "talent-pourvoyeur-v05"
    ],
-   "empreinte": "51afb92a4086937c",
+   "empreinte": "3aa959b2be15053a",
    "images": [
-    "miniatures/talent-pourvoyeur-v04.webp?v=51afb92a"
+    "miniatures/talent-pourvoyeur-v05.webp?v=3aa959b2"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v04.png"
+    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v05.png"
    ]
   },
   {
@@ -2844,14 +2844,14 @@
     "Gideon's Memorial"
    ],
    "fichiers": [
-    "memorial-gideon-v03"
+    "memorial-gideon-v04"
    ],
-   "empreinte": "c1597d6c9e101d45",
+   "empreinte": "901a96388827bcac",
    "images": [
-    "miniatures/memorial-gideon-v03.webp?v=c1597d6c"
+    "miniatures/memorial-gideon-v04.webp?v=901a9638"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/memorial-gideon-v03.png"
+    "../cartes/12-worzel-nils/apercus/memorial-gideon-v04.png"
    ]
   },
   {
@@ -2924,6 +2924,420 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/wn-flambeau-v02.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Ange 3/3",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Ange 3/3"
+   ],
+   "fichiers": [
+    "jeton-wn-w-3-3-angel-flying-v01"
+   ],
+   "empreinte": "91fd5f934342a0a9",
+   "images": [
+    "miniatures/jeton-wn-w-3-3-angel-flying-v01.webp?v=91fd5f93"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-3-3-angel-flying-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Ange 4/4",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Ange 4/4"
+   ],
+   "fichiers": [
+    "jeton-wn-w-4-4-angel-flying-vigilance-v01"
+   ],
+   "empreinte": "f0218a3542eeb741",
+   "images": [
+    "miniatures/jeton-wn-w-4-4-angel-flying-vigilance-v01.webp?v=f0218a35"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-4-4-angel-flying-vigilance-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Avatar */*",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Avatar */*"
+   ],
+   "fichiers": [
+    "jeton-wn-w-x-x-avatar-life-total-v01"
+   ],
+   "empreinte": "b87dee4022a0d42b",
+   "images": [
+    "miniatures/jeton-wn-w-x-x-avatar-life-total-v01.webp?v=b87dee40"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-x-x-avatar-life-total-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Cadet 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Cadet 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-cadet-v01"
+   ],
+   "empreinte": "637a89174d7be31f",
+   "images": [
+    "miniatures/jeton-wn-cadet-v01.webp?v=637a8917"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-cadet-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Carte",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Carte"
+   ],
+   "fichiers": [
+    "jeton-wn-c-a-map-sac-explore-v01"
+   ],
+   "empreinte": "dacc94bb058e4fad",
+   "images": [
+    "miniatures/jeton-wn-c-a-map-sac-explore-v01.webp?v=dacc94bb"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-map-sac-explore-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Chat 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Chat 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-cat-loyalty-v01"
+   ],
+   "empreinte": "59f7a043e5a15abd",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-cat-loyalty-v01.webp?v=59f7a043"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-cat-loyalty-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Chat 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Chat 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-w-2-2-cat-v01"
+   ],
+   "empreinte": "a889bd6953ea8dfb",
+   "images": [
+    "miniatures/jeton-wn-w-2-2-cat-v01.webp?v=a889bd69"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-cat-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Chevalier et Allié 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Chevalier et Allié 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-w-2-2-knight-ally-v01"
+   ],
+   "empreinte": "ab11dcf1a40b333d",
+   "images": [
+    "miniatures/jeton-wn-w-2-2-knight-ally-v01.webp?v=ab11dcf1"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-knight-ally-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Esprit 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Esprit 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-spirit-flying-v01"
+   ],
+   "empreinte": "a94e0df8768fb4f5",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-spirit-flying-v01.webp?v=a94e0df8"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-spirit-flying-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Farfadets de la scrutaie 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Farfadets de la scrutaie 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-g-1-1-scryb-sprites-v01"
+   ],
+   "empreinte": "66e964374eb068f9",
+   "images": [
+    "miniatures/jeton-wn-g-1-1-scryb-sprites-v01.webp?v=66e96437"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-g-1-1-scryb-sprites-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Frère de bande d'Ajani 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Frère de bande d'Ajani 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-ajanis-pridemate-v01"
+   ],
+   "empreinte": "f821221d2673d589",
+   "images": [
+    "miniatures/jeton-wn-ajanis-pridemate-v01.webp?v=f821221d"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-ajanis-pridemate-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Humain 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Humain 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-human-v01"
+   ],
+   "empreinte": "490bfb945054aefd",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-human-v01.webp?v=490bfb94"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-human-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Jace",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Jace"
+   ],
+   "fichiers": [
+    "jeton-wn-u-empower-jace-v01"
+   ],
+   "empreinte": "238e5940be7ea62b",
+   "images": [
+    "miniatures/jeton-wn-u-empower-jace-v01.webp?v=238e5940"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-u-empower-jace-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Kor et Allié 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Kor et Allié 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-kor-ally-v01"
+   ],
+   "empreinte": "e7bd4166b5768cd4",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-kor-ally-v01.webp?v=e7bd4166"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-kor-ally-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Mur 0/4",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Mur 0/4"
+   ],
+   "fichiers": [
+    "jeton-wn-w-0-4-wall-defender-flying-v01"
+   ],
+   "empreinte": "ad3ccfeeb8b7abbe",
+   "images": [
+    "miniatures/jeton-wn-w-0-4-wall-defender-flying-v01.webp?v=ad3ccfee"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-0-4-wall-defender-flying-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Poisson 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Poisson 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-u-1-1-fish-v01"
+   ],
+   "empreinte": "ce77dc5a29cc5c01",
+   "images": [
+    "miniatures/jeton-wn-u-1-1-fish-v01.webp?v=ce77dc5a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-u-1-1-fish-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Samouraï 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Samouraï 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-w-2-2-samurai-double-strike-v01"
+   ],
+   "empreinte": "7527f8f3844354c8",
+   "images": [
+    "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Samouraï 2/2",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Samouraï 2/2"
+   ],
+   "fichiers": [
+    "jeton-wn-w-2-2-samurai-vigilance-v01"
+   ],
+   "empreinte": "c72bc1b14dedcd2b",
+   "images": [
+    "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Sangami 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Sangami 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-gw-1-1-kithkin-v01"
+   ],
+   "empreinte": "4ea12d441f08850f",
+   "images": [
+    "miniatures/jeton-wn-gw-1-1-kithkin-v01.webp?v=4ea12d44"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-gw-1-1-kithkin-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Soldat 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Soldat 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-soldier-lifelink-v01"
+   ],
+   "empreinte": "b32d89c98dac4649",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Soldat 1/1",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Soldat 1/1"
+   ],
+   "fichiers": [
+    "jeton-wn-w-1-1-soldier-v01"
+   ],
+   "empreinte": "839de030bb9ae43b",
+   "images": [
+    "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Trésor",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Trésor"
+   ],
+   "fichiers": [
+    "jeton-wn-c-a-treasure-sac-v01"
+   ],
+   "empreinte": "04874b5a9d3ed1e4",
+   "images": [
+    "miniatures/jeton-wn-c-a-treasure-sac-v01.webp?v=04874b5a"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-treasure-sac-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Jeton Éléphant 3/3",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Jeton Éléphant 3/3"
+   ],
+   "fichiers": [
+    "jeton-wn-g-3-3-elephant-v01"
+   ],
+   "empreinte": "ebc053bb583efdae",
+   "images": [
+    "miniatures/jeton-wn-g-3-3-elephant-v01.webp?v=ebc053bb"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/jeton-wn-g-3-3-elephant-v01.png"
    ]
   },
   {
@@ -3495,14 +3909,14 @@
     "Vanquish the Horde"
    ],
    "fichiers": [
-    "wn-victoire-v01"
+    "wn-victoire-v02"
    ],
-   "empreinte": "b278556ae3635f2d",
+   "empreinte": "1859b653b85dab3c",
    "images": [
-    "miniatures/wn-victoire-v01.webp?v=b278556a"
+    "miniatures/wn-victoire-v02.webp?v=1859b653"
    ],
    "grandes": [
-    "../cartes/12-worzel-nils/apercus/wn-victoire-v01.png"
+    "../cartes/12-worzel-nils/apercus/wn-victoire-v02.png"
    ]
   },
   {

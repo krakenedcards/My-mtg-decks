@@ -536,6 +536,20 @@
    "texte_fr": "",
    "creature": true
   },
+  "g_1_1_scryb_sprites": {
+   "id": "g_1_1_scryb_sprites",
+   "nom": "Scryb Sprites",
+   "nom_fr": "Farfadets de la scrutaie",
+   "type": "Creature Faerie",
+   "type_fr": "Créature-jeton : peuple fée",
+   "couleurs": [
+    "G"
+   ],
+   "pt": "1/1",
+   "texte": "Flying",
+   "texte_fr": "Vol",
+   "creature": true
+  },
   "g_1_2_spider_reach": {
    "id": "g_1_2_spider_reach",
    "nom": "Spider",
@@ -1027,6 +1041,20 @@
    "texte": "",
    "texte_fr": "",
    "creature": true
+  },
+  "u_empower_jace": {
+   "id": "u_empower_jace",
+   "nom": "Jace",
+   "nom_fr": "Jace",
+   "type": "Planeswalker Jace",
+   "type_fr": "Planeswalker-jeton : Jace",
+   "couleurs": [
+    "U"
+   ],
+   "pt": null,
+   "texte": "−1: Surveil 1.\n−3: Draw a card.",
+   "texte_fr": "−1 : Surveillez 1.\n−3 : Piochez une carte.",
+   "creature": false
   },
   "u_x_x_illusion": {
    "id": "u_x_x_illusion",
@@ -6670,8 +6698,7 @@
     "chemin": "decks/12-worzel-nils/v0.3.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -6780,6 +6807,14 @@
       "sources_fr": {
        "Staff of the Storyteller": "Bâton du conteur"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -6991,8 +7026,7 @@
     "chemin": "decks/12-worzel-nils/v0.4.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -7101,6 +7135,14 @@
       "sources_fr": {
        "Staff of the Storyteller": "Bâton du conteur"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -7312,8 +7354,7 @@
     "chemin": "decks/12-worzel-nils/v0.5.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -7422,6 +7463,14 @@
       "sources_fr": {
        "Staff of the Storyteller": "Bâton du conteur"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -7633,8 +7682,7 @@
     "chemin": "decks/12-worzel-nils/v0.6.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -7737,6 +7785,14 @@
       "sources_fr": {
        "Staff of the Storyteller": "Bâton du conteur"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -7927,6 +7983,14 @@
       "sources_fr": {
        "Get Lost": "Sortie explosive"
       }
+     },
+     {
+      "id": "u_empower_jace",
+      "sources": [
+       "Way of the Healer"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "c_a_treasure_sac",
@@ -7948,8 +8012,7 @@
     "chemin": "decks/12-worzel-nils/v0.7.md",
     "actif": true,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -8052,6 +8115,14 @@
       "sources_fr": {
        "Staff of the Storyteller": "Bâton du conteur"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -8242,6 +8313,15 @@
       "sources_fr": {
        "Get Lost": "Sortie explosive"
       }
+     },
+     {
+      "id": "u_empower_jace",
+      "sources": [
+       "Way of the Healer",
+       "Way of the Mentor"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "c_a_treasure_sac",

@@ -257,24 +257,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|dokai",
-     "souche": "dokai",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "dokai-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "b9b19420b2ca54c5",
-       "image": "miniatures/dokai-v01.webp?v=b9b19420",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|jardinier",
      "souche": "jardinier",
      "cartes": [
@@ -289,6 +271,24 @@
        "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
        "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|dokai",
+     "souche": "dokai",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "dokai-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b9b19420b2ca54c5",
+       "image": "miniatures/dokai-v01.webp?v=b9b19420",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
       }
      ]
     },
@@ -788,24 +788,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|mammouth",
-     "souche": "mammouth",
-     "cartes": [
-      "Kazandu Mammoth // Kazandu Valley"
-     ],
-     "versions": [
-      {
-       "fichier": "mammouth-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "441c74a205dcfb6a",
-       "image": "miniatures/mammouth-v01.webp?v=441c74a2",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|vallee",
      "souche": "vallee",
      "cartes": [
@@ -820,6 +802,24 @@
        "image": "miniatures/vallee-v01.webp?v=86999b1f",
        "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|mammouth",
+     "souche": "mammouth",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "mammouth-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "441c74a205dcfb6a",
+       "image": "miniatures/mammouth-v01.webp?v=441c74a2",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
       }
      ]
     },
@@ -3842,11 +3842,20 @@
       {
        "fichier": "ajani-strength-v03",
        "v": 3,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "51e9ccc45d854e17",
        "image": "miniatures/ajani-strength-v03.webp?v=51e9ccc4",
        "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v03.png",
        "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v03.svg"
+      },
+      {
+       "fichier": "ajani-strength-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "3fc9659909c66dc5",
+       "image": "miniatures/ajani-strength-v04.webp?v=3fc96599",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v04.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v04.svg"
       }
      ]
     },
@@ -4058,11 +4067,20 @@
       {
        "fichier": "talent-pourvoyeur-v04",
        "v": 4,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "51afb92a4086937c",
        "image": "miniatures/talent-pourvoyeur-v04.webp?v=51afb92a",
        "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v04.png",
        "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v04.svg"
+      },
+      {
+       "fichier": "talent-pourvoyeur-v05",
+       "v": 5,
+       "actuelle": true,
+       "empreinte": "3aa959b2be15053a",
+       "image": "miniatures/talent-pourvoyeur-v05.webp?v=3aa959b2",
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v05.png",
+       "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v05.svg"
       }
      ]
     },
@@ -4409,11 +4427,20 @@
       {
        "fichier": "memorial-gideon-v03",
        "v": 3,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "c1597d6c9e101d45",
        "image": "miniatures/memorial-gideon-v03.webp?v=c1597d6c",
        "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v03.png",
        "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v03.svg"
+      },
+      {
+       "fichier": "memorial-gideon-v04",
+       "v": 4,
+       "actuelle": true,
+       "empreinte": "901a96388827bcac",
+       "image": "miniatures/memorial-gideon-v04.webp?v=901a9638",
+       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v04.png",
+       "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v04.svg"
       }
      ]
     },
@@ -4495,6 +4522,420 @@
        "image": "miniatures/wn-flambeau-v02.webp?v=4447309c",
        "grande": "../cartes/12-worzel-nils/apercus/wn-flambeau-v02.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-flambeau-v02.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-3-3-angel-flying",
+     "souche": "jeton-wn-w-3-3-angel-flying",
+     "cartes": [
+      "Jeton Ange 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-3-3-angel-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "91fd5f934342a0a9",
+       "image": "miniatures/jeton-wn-w-3-3-angel-flying-v01.webp?v=91fd5f93",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-3-3-angel-flying-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-3-3-angel-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-4-4-angel-flying-vigilance",
+     "souche": "jeton-wn-w-4-4-angel-flying-vigilance",
+     "cartes": [
+      "Jeton Ange 4/4"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-4-4-angel-flying-vigilance-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f0218a3542eeb741",
+       "image": "miniatures/jeton-wn-w-4-4-angel-flying-vigilance-v01.webp?v=f0218a35",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-4-4-angel-flying-vigilance-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-4-4-angel-flying-vigilance-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-x-x-avatar-life-total",
+     "souche": "jeton-wn-w-x-x-avatar-life-total",
+     "cartes": [
+      "Jeton Avatar */*"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-x-x-avatar-life-total-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b87dee4022a0d42b",
+       "image": "miniatures/jeton-wn-w-x-x-avatar-life-total-v01.webp?v=b87dee40",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-x-x-avatar-life-total-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-x-x-avatar-life-total-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-cadet",
+     "souche": "jeton-wn-cadet",
+     "cartes": [
+      "Jeton Cadet 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-cadet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "637a89174d7be31f",
+       "image": "miniatures/jeton-wn-cadet-v01.webp?v=637a8917",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-cadet-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-cadet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-c-a-map-sac-explore",
+     "souche": "jeton-wn-c-a-map-sac-explore",
+     "cartes": [
+      "Jeton Carte"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-c-a-map-sac-explore-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "dacc94bb058e4fad",
+       "image": "miniatures/jeton-wn-c-a-map-sac-explore-v01.webp?v=dacc94bb",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-map-sac-explore-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-c-a-map-sac-explore-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-cat-loyalty",
+     "souche": "jeton-wn-w-1-1-cat-loyalty",
+     "cartes": [
+      "Jeton Chat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-cat-loyalty-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "59f7a043e5a15abd",
+       "image": "miniatures/jeton-wn-w-1-1-cat-loyalty-v01.webp?v=59f7a043",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-cat-loyalty-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-cat-loyalty-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-cat",
+     "souche": "jeton-wn-w-2-2-cat",
+     "cartes": [
+      "Jeton Chat 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-cat-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a889bd6953ea8dfb",
+       "image": "miniatures/jeton-wn-w-2-2-cat-v01.webp?v=a889bd69",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-cat-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-cat-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-knight-ally",
+     "souche": "jeton-wn-w-2-2-knight-ally",
+     "cartes": [
+      "Jeton Chevalier et Allié 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-knight-ally-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ab11dcf1a40b333d",
+       "image": "miniatures/jeton-wn-w-2-2-knight-ally-v01.webp?v=ab11dcf1",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-knight-ally-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-knight-ally-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-spirit-flying",
+     "souche": "jeton-wn-w-1-1-spirit-flying",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-spirit-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a94e0df8768fb4f5",
+       "image": "miniatures/jeton-wn-w-1-1-spirit-flying-v01.webp?v=a94e0df8",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-spirit-flying-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-spirit-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-g-1-1-scryb-sprites",
+     "souche": "jeton-wn-g-1-1-scryb-sprites",
+     "cartes": [
+      "Jeton Farfadets de la scrutaie 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-g-1-1-scryb-sprites-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "66e964374eb068f9",
+       "image": "miniatures/jeton-wn-g-1-1-scryb-sprites-v01.webp?v=66e96437",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-g-1-1-scryb-sprites-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-g-1-1-scryb-sprites-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-ajanis-pridemate",
+     "souche": "jeton-wn-ajanis-pridemate",
+     "cartes": [
+      "Jeton Frère de bande d'Ajani 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-ajanis-pridemate-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f821221d2673d589",
+       "image": "miniatures/jeton-wn-ajanis-pridemate-v01.webp?v=f821221d",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-ajanis-pridemate-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-ajanis-pridemate-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-human",
+     "souche": "jeton-wn-w-1-1-human",
+     "cartes": [
+      "Jeton Humain 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-human-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "490bfb945054aefd",
+       "image": "miniatures/jeton-wn-w-1-1-human-v01.webp?v=490bfb94",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-human-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-human-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-u-empower-jace",
+     "souche": "jeton-wn-u-empower-jace",
+     "cartes": [
+      "Jeton Jace"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-u-empower-jace-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "238e5940be7ea62b",
+       "image": "miniatures/jeton-wn-u-empower-jace-v01.webp?v=238e5940",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-u-empower-jace-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-u-empower-jace-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-kor-ally",
+     "souche": "jeton-wn-w-1-1-kor-ally",
+     "cartes": [
+      "Jeton Kor et Allié 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-kor-ally-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e7bd4166b5768cd4",
+       "image": "miniatures/jeton-wn-w-1-1-kor-ally-v01.webp?v=e7bd4166",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-kor-ally-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-kor-ally-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-0-4-wall-defender-flying",
+     "souche": "jeton-wn-w-0-4-wall-defender-flying",
+     "cartes": [
+      "Jeton Mur 0/4"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-0-4-wall-defender-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ad3ccfeeb8b7abbe",
+       "image": "miniatures/jeton-wn-w-0-4-wall-defender-flying-v01.webp?v=ad3ccfee",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-0-4-wall-defender-flying-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-0-4-wall-defender-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-u-1-1-fish",
+     "souche": "jeton-wn-u-1-1-fish",
+     "cartes": [
+      "Jeton Poisson 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-u-1-1-fish-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ce77dc5a29cc5c01",
+       "image": "miniatures/jeton-wn-u-1-1-fish-v01.webp?v=ce77dc5a",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-u-1-1-fish-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-u-1-1-fish-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
+     "souche": "jeton-wn-w-2-2-samurai-vigilance",
+     "cartes": [
+      "Jeton Samouraï 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-samurai-vigilance-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c72bc1b14dedcd2b",
+       "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-double-strike",
+     "souche": "jeton-wn-w-2-2-samurai-double-strike",
+     "cartes": [
+      "Jeton Samouraï 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-samurai-double-strike-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7527f8f3844354c8",
+       "image": "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-gw-1-1-kithkin",
+     "souche": "jeton-wn-gw-1-1-kithkin",
+     "cartes": [
+      "Jeton Sangami 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-gw-1-1-kithkin-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4ea12d441f08850f",
+       "image": "miniatures/jeton-wn-gw-1-1-kithkin-v01.webp?v=4ea12d44",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-gw-1-1-kithkin-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-gw-1-1-kithkin-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier",
+     "souche": "jeton-wn-w-1-1-soldier",
+     "cartes": [
+      "Jeton Soldat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-soldier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "839de030bb9ae43b",
+       "image": "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier-lifelink",
+     "souche": "jeton-wn-w-1-1-soldier-lifelink",
+     "cartes": [
+      "Jeton Soldat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-soldier-lifelink-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b32d89c98dac4649",
+       "image": "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-lifelink-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-c-a-treasure-sac",
+     "souche": "jeton-wn-c-a-treasure-sac",
+     "cartes": [
+      "Jeton Trésor"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-c-a-treasure-sac-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "04874b5a9d3ed1e4",
+       "image": "miniatures/jeton-wn-c-a-treasure-sac-v01.webp?v=04874b5a",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-treasure-sac-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-c-a-treasure-sac-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-g-3-3-elephant",
+     "souche": "jeton-wn-g-3-3-elephant",
+     "cartes": [
+      "Jeton Éléphant 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-g-3-3-elephant-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ebc053bb583efdae",
+       "image": "miniatures/jeton-wn-g-3-3-elephant-v01.webp?v=ebc053bb",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-g-3-3-elephant-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-g-3-3-elephant-v01.svg"
       }
      ]
     },
@@ -5183,11 +5624,20 @@
       {
        "fichier": "wn-victoire-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "b278556ae3635f2d",
        "image": "miniatures/wn-victoire-v01.webp?v=b278556a",
        "grande": "../cartes/12-worzel-nils/apercus/wn-victoire-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-victoire-v01.svg"
+      },
+      {
+       "fichier": "wn-victoire-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "1859b653b85dab3c",
+       "image": "miniatures/wn-victoire-v02.webp?v=1859b653",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-victoire-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-victoire-v02.svg"
       }
      ]
     },
@@ -5396,24 +5846,6 @@
      ]
     },
     {
-     "cle": "13-olinda-skitter|marais-13-b",
-     "souche": "marais-13-b",
-     "cartes": [
-      "Swamp"
-     ],
-     "versions": [
-      {
-       "fichier": "marais-13-b-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "f9f8b7a96c6afc77",
-       "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
-       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "13-olinda-skitter|marais-13-c",
      "souche": "marais-13-c",
      "cartes": [
@@ -5428,6 +5860,24 @@
        "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
        "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png",
        "svg": "../cartes/13-olinda-skitter/cartes/marais-13-c-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-b",
+     "souche": "marais-13-b",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-b-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f9f8b7a96c6afc77",
+       "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
       }
      ]
     },

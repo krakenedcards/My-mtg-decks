@@ -17368,6 +17368,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani Resolute",
@@ -17452,8 +17458,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {
@@ -17841,6 +17846,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani Resolute",
@@ -17925,8 +17936,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {
@@ -18314,6 +18324,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani Resolute",
@@ -18398,8 +18414,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {
@@ -18787,6 +18802,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani Resolute",
@@ -18864,6 +18885,12 @@
        ]
       },
       {
+       "id": "u_empower_jace",
+       "sources": [
+        "Way of the Healer"
+       ]
+      },
+      {
        "id": "c_a_treasure_sac",
        "sources": [
         "Fountainport"
@@ -18871,8 +18898,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {
@@ -19260,6 +19286,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani Resolute",
@@ -19337,6 +19369,13 @@
        ]
       },
       {
+       "id": "u_empower_jace",
+       "sources": [
+        "Way of the Healer",
+        "Way of the Mentor"
+       ]
+      },
+      {
        "id": "c_a_treasure_sac",
        "sources": [
         "Fountainport"
@@ -19344,8 +19383,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     }
    ],
@@ -19364,7 +19402,7 @@
      "miniatures/ajani-caller-v03.webp?v=e0622358"
     ],
     "Ajani, Strength of the Pride": [
-     "miniatures/ajani-strength-v03.webp?v=51e9ccc4"
+     "miniatures/ajani-strength-v04.webp?v=3fc96599"
     ],
     "Ajani Resolute": [
      "miniatures/ajani-resolute-v02.webp?v=47a7fdc7"
@@ -19421,7 +19459,7 @@
      "miniatures/serment-gideon-v01.webp?v=cb176a88"
     ],
     "Caretaker's Talent": [
-     "miniatures/talent-pourvoyeur-v04.webp?v=51afb92a"
+     "miniatures/talent-pourvoyeur-v05.webp?v=3aa959b2"
     ],
     "Staff of the Storyteller": [
      "miniatures/baton-conteur-v02.webp?v=1a362d82"
@@ -19430,7 +19468,7 @@
      "miniatures/bennie-bracks-v04.webp?v=9e078529"
     ],
     "Gideon's Memorial": [
-     "miniatures/memorial-gideon-v03.webp?v=c1597d6c"
+     "miniatures/memorial-gideon-v04.webp?v=901a9638"
     ],
     "Karn's Bastion": [
      "miniatures/wn-bastion-v02.webp?v=12fd769f"
@@ -19551,7 +19589,7 @@
      "miniatures/wn-promesse-v01.webp?v=d20dbc7a"
     ],
     "Vanquish the Horde": [
-     "miniatures/wn-victoire-v01.webp?v=b278556a"
+     "miniatures/wn-victoire-v02.webp?v=1859b653"
     ],
     "Orzhov Advokist": [
      "miniatures/wn-avoquiste-v01.webp?v=4cc5a87c"
@@ -19573,6 +19611,75 @@
     ],
     "Akroma's Will": [
      "miniatures/wn-akroma-v01.webp?v=0e5d9c9e"
+    ],
+    "Jeton/w_3_3_angel_flying": [
+     "miniatures/jeton-wn-w-3-3-angel-flying-v01.webp?v=91fd5f93"
+    ],
+    "Jeton/w_4_4_angel_flying_vigilance": [
+     "miniatures/jeton-wn-w-4-4-angel-flying-vigilance-v01.webp?v=f0218a35"
+    ],
+    "Jeton/w_x_x_avatar_life_total": [
+     "miniatures/jeton-wn-w-x-x-avatar-life-total-v01.webp?v=b87dee40"
+    ],
+    "Jeton/cadet": [
+     "miniatures/jeton-wn-cadet-v01.webp?v=637a8917"
+    ],
+    "Jeton/w_2_2_cat": [
+     "miniatures/jeton-wn-w-2-2-cat-v01.webp?v=a889bd69"
+    ],
+    "Jeton/w_1_1_cat_loyalty": [
+     "miniatures/jeton-wn-w-1-1-cat-loyalty-v01.webp?v=59f7a043"
+    ],
+    "Jeton/w_2_2_knight_ally": [
+     "miniatures/jeton-wn-w-2-2-knight-ally-v01.webp?v=ab11dcf1"
+    ],
+    "Jeton/w_1_1_spirit_flying": [
+     "miniatures/jeton-wn-w-1-1-spirit-flying-v01.webp?v=a94e0df8"
+    ],
+    "Jeton/ajanis_pridemate": [
+     "miniatures/jeton-wn-ajanis-pridemate-v01.webp?v=f821221d"
+    ],
+    "Jeton/w_1_1_human": [
+     "miniatures/jeton-wn-w-1-1-human-v01.webp?v=490bfb94"
+    ],
+    "Jeton/w_1_1_kor_ally": [
+     "miniatures/jeton-wn-w-1-1-kor-ally-v01.webp?v=e7bd4166"
+    ],
+    "Jeton/w_0_4_wall_defender_flying": [
+     "miniatures/jeton-wn-w-0-4-wall-defender-flying-v01.webp?v=ad3ccfee"
+    ],
+    "Jeton/u_1_1_fish": [
+     "miniatures/jeton-wn-u-1-1-fish-v01.webp?v=ce77dc5a"
+    ],
+    "Jeton/w_2_2_samurai_double_strike": [
+     "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3"
+    ],
+    "Jeton/w_2_2_samurai_vigilance": [
+     "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1"
+    ],
+    "Jeton/gw_1_1_kithkin": [
+     "miniatures/jeton-wn-gw-1-1-kithkin-v01.webp?v=4ea12d44"
+    ],
+    "Jeton/w_1_1_soldier_lifelink": [
+     "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9"
+    ],
+    "Jeton/w_1_1_soldier": [
+     "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030"
+    ],
+    "Jeton/g_3_3_elephant": [
+     "miniatures/jeton-wn-g-3-3-elephant-v01.webp?v=ebc053bb"
+    ],
+    "Jeton/c_a_map_sac_explore": [
+     "miniatures/jeton-wn-c-a-map-sac-explore-v01.webp?v=dacc94bb"
+    ],
+    "Jeton/c_a_treasure_sac": [
+     "miniatures/jeton-wn-c-a-treasure-sac-v01.webp?v=04874b5a"
+    ],
+    "Jeton/u_empower_jace": [
+     "miniatures/jeton-wn-u-empower-jace-v01.webp?v=238e5940"
+    ],
+    "Jeton/g_1_1_scryb_sprites": [
+     "miniatures/jeton-wn-g-1-1-scryb-sprites-v01.webp?v=66e96437"
     ]
    },
    "impression": {
@@ -19596,8 +19703,8 @@
     ],
     "Ajani, Strength of the Pride": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/ajani-strength-v03.png",
-      "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v03.svg"
+      "png": "../cartes/12-worzel-nils/apercus/ajani-strength-v04.png",
+      "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v04.svg"
      }
     ],
     "Ajani Resolute": [
@@ -19710,8 +19817,8 @@
     ],
     "Caretaker's Talent": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v04.png",
-      "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v04.svg"
+      "png": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v05.png",
+      "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v05.svg"
      }
     ],
     "Staff of the Storyteller": [
@@ -19728,8 +19835,8 @@
     ],
     "Gideon's Memorial": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/memorial-gideon-v03.png",
-      "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v03.svg"
+      "png": "../cartes/12-worzel-nils/apercus/memorial-gideon-v04.png",
+      "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v04.svg"
      }
     ],
     "Karn's Bastion": [
@@ -19972,8 +20079,8 @@
     ],
     "Vanquish the Horde": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/wn-victoire-v01.png",
-      "svg": "../cartes/12-worzel-nils/cartes/wn-victoire-v01.svg"
+      "png": "../cartes/12-worzel-nils/apercus/wn-victoire-v02.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-victoire-v02.svg"
      }
     ],
     "Orzhov Advokist": [
@@ -20016,6 +20123,144 @@
      {
       "png": "../cartes/12-worzel-nils/apercus/wn-akroma-v01.png",
       "svg": "../cartes/12-worzel-nils/cartes/wn-akroma-v01.svg"
+     }
+    ],
+    "Jeton/w_3_3_angel_flying": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-3-3-angel-flying-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-3-3-angel-flying-v01.svg"
+     }
+    ],
+    "Jeton/w_4_4_angel_flying_vigilance": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-4-4-angel-flying-vigilance-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-4-4-angel-flying-vigilance-v01.svg"
+     }
+    ],
+    "Jeton/w_x_x_avatar_life_total": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-x-x-avatar-life-total-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-x-x-avatar-life-total-v01.svg"
+     }
+    ],
+    "Jeton/cadet": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-cadet-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-cadet-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_cat": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-cat-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-cat-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_cat_loyalty": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-cat-loyalty-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-cat-loyalty-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_knight_ally": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-knight-ally-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-knight-ally-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_spirit_flying": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-spirit-flying-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-spirit-flying-v01.svg"
+     }
+    ],
+    "Jeton/ajanis_pridemate": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-ajanis-pridemate-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-ajanis-pridemate-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_human": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-human-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-human-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_kor_ally": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-kor-ally-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-kor-ally-v01.svg"
+     }
+    ],
+    "Jeton/w_0_4_wall_defender_flying": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-0-4-wall-defender-flying-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-0-4-wall-defender-flying-v01.svg"
+     }
+    ],
+    "Jeton/u_1_1_fish": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-u-1-1-fish-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-u-1-1-fish-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_samurai_double_strike": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_samurai_vigilance": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
+     }
+    ],
+    "Jeton/gw_1_1_kithkin": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-gw-1-1-kithkin-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-gw-1-1-kithkin-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_soldier_lifelink": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-lifelink-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_soldier": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_elephant": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-g-3-3-elephant-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-g-3-3-elephant-v01.svg"
+     }
+    ],
+    "Jeton/c_a_map_sac_explore": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-map-sac-explore-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-c-a-map-sac-explore-v01.svg"
+     }
+    ],
+    "Jeton/c_a_treasure_sac": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-c-a-treasure-sac-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-c-a-treasure-sac-v01.svg"
+     }
+    ],
+    "Jeton/u_empower_jace": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-u-empower-jace-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-u-empower-jace-v01.svg"
+     }
+    ],
+    "Jeton/g_1_1_scryb_sprites": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/jeton-wn-g-1-1-scryb-sprites-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-g-1-1-scryb-sprites-v01.svg"
      }
     ]
    }
@@ -21763,6 +22008,18 @@
    "texte_fr": "",
    "type": "Creature Insect"
   },
+  "g_1_1_scryb_sprites": {
+   "nom": "Scryb Sprites",
+   "nom_fr": "Farfadets de la scrutaie",
+   "type_fr": "Créature-jeton : peuple fée",
+   "couleurs": [
+    "G"
+   ],
+   "pt": "1/1",
+   "texte": "Flying",
+   "texte_fr": "Vol",
+   "type": "Creature Faerie"
+  },
   "g_1_2_spider_reach": {
    "nom": "Spider",
    "nom_fr": "Araignée",
@@ -22184,6 +22441,18 @@
    "texte": "",
    "texte_fr": "",
    "type": "Creature Kraken"
+  },
+  "u_empower_jace": {
+   "nom": "Jace",
+   "nom_fr": "Jace",
+   "type_fr": "Planeswalker-jeton : Jace",
+   "couleurs": [
+    "U"
+   ],
+   "pt": null,
+   "texte": "−1: Surveil 1.\n−3: Draw a card.",
+   "texte_fr": "−1 : Surveillez 1.\n−3 : Piochez une carte.",
+   "type": "Planeswalker Jace"
   },
   "u_x_x_illusion": {
    "nom": "Illusion",

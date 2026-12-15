@@ -279,3 +279,16 @@ Validation artistique des 34 cartes et des 35 faces de la série v01 pour Worzel
 - [Pincecrâne](apercus/wn-pincecrane-v01.png) · [SVG](cartes/wn-pincecrane-v01.svg) · [FR](https://scryfall.com/card/trc/498/fr)
 - [Volonté d’Akroma](apercus/wn-akroma-v01.png) · [SVG](cartes/wn-akroma-v01.svg) · [FR](https://scryfall.com/card/lcc/125/fr)
 - [Temple de la civilisation](apercus/wn-temple-v01.png) · [SVG](cartes/wn-temple-v01.svg) · [FR](https://scryfall.com/card/lci/26/fr)
+
+## Retouches et jetons · propositions pour la v0.7
+
+Les versions précédentes restent disponibles. Les nouveaux aperçus sont actifs dans le visualiseur pour relecture.
+
+- [Victoire contre la horde v02](apercus/wn-victoire-v02.png) fait exception à la règle du chaton. Le lion de lumière occupe seul la vague.
+- [Mémorial de Gideon v04](apercus/memorial-gideon-v04.png) reprend le lion du diptyque du Serment et le cadre standard des artefacts.
+- [Ajani, force de la bande v04](apercus/ajani-strength-v04.png) dégage le visage sous le titre.
+- [Talent du pourvoyeur v05](apercus/talent-pourvoyeur-v05.png) conserve le cadre de classe. Le pâtissier regarde les chatons.
+
+Les [23 modèles de jetons](JETONS.md) comprennent un seul modèle pour les dix Farfadets de la scrutaie du −8 de Worzel. Jace a une loyauté imprimée de 0. Les deux Voies ajoutent chacune cinq marqueurs de loyauté à la résolution de leur capacité. Pour la copie du Talent, reprendre le modèle du jeton copié.
+
+Les illustrations sont dans `illustrations/wn-jetons-1-v01.png` à `wn-jetons-5-v01.png`. Chaque fichier SVG utilise la planche correspondante par chemin relatif. Les PNG sont autonomes.

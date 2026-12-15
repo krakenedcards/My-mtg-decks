@@ -157,11 +157,24 @@ def sources_jetons(t):
     for k, s in MOTS_CLES.items():
         if re.search(rf'^K:{k}', t, re.M):
             ids.add(s)
+    if re.search(r'\$ Empower\b[^\n]*Type\$ Jace\b', t):
+        ids.add('u_empower_jace')
+    if 'DefinedName$ Scryb Sprites' in t:
+        ids.add('g_1_1_scryb_sprites')
+        t = '\n'.join(line for line in t.splitlines() if 'Scryb Sprites' not in line)
     copie = bool(re.search(r'\$ CopyPermanent\b', t) or COPIES.search(t))
     return ids, copie
 
 
 def decrire(jid, res, sous_fr, fr):
+    if jid == 'u_empower_jace':
+        return dict(id=jid, nom='Jace', nom_fr='Jace', type='Planeswalker Jace',
+                    type_fr='Planeswalker-jeton : Jace', couleurs=['U'], pt=None,
+                    texte='−1: Surveil 1.\n−3: Draw a card.', texte_fr='−1 : Surveillez 1.\n−3 : Piochez une carte.', creature=False)
+    if jid == 'g_1_1_scryb_sprites':
+        return dict(id=jid, nom='Scryb Sprites', nom_fr='Farfadets de la scrutaie', type='Creature Faerie',
+                    type_fr='Créature-jeton : peuple fée', couleurs=['G'], pt='1/1',
+                    texte='Flying', texte_fr='Vol', creature=True)
     f = res / 'tokenscripts' / f'{jid}.txt'
     if not f.exists():
         return None
