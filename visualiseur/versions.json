@@ -3616,10 +3616,18 @@
       {
        "fichier": "talent-pourvoyeur-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "b240f313b8086c20",
        "image": "miniatures/talent-pourvoyeur-v01.webp?v=b240f313",
        "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png"
+      },
+      {
+       "fichier": "talent-pourvoyeur-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "c82e2ee15ee03244",
+       "image": "miniatures/talent-pourvoyeur-v02.webp?v=c82e2ee1",
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v02.png"
       }
      ]
     },
