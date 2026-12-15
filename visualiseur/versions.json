@@ -3766,6 +3766,15 @@
        "image": "miniatures/ajani-caller-v02.webp?v=3a9d4ed0",
        "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v02.png",
        "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v02.svg"
+      },
+      {
+       "fichier": "ajani-caller-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "e0622358e4b5a75c",
+       "image": "miniatures/ajani-caller-v03.webp?v=e0622358",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-caller-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-caller-v03.svg"
       }
      ]
     },
@@ -3793,6 +3802,15 @@
        "image": "miniatures/ajani-chaperone-v02.webp?v=65fae64d",
        "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v02.png",
        "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v02.svg"
+      },
+      {
+       "fichier": "ajani-chaperone-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "1872e54b732234bb",
+       "image": "miniatures/ajani-chaperone-v03.webp?v=1872e54b",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-chaperone-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-chaperone-v03.svg"
       }
      ]
     },
@@ -3820,6 +3838,15 @@
        "image": "miniatures/ajani-strength-v02.webp?v=ed98508e",
        "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v02.png",
        "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v02.svg"
+      },
+      {
+       "fichier": "ajani-strength-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "51e9ccc45d854e17",
+       "image": "miniatures/ajani-strength-v03.webp?v=51e9ccc4",
+       "grande": "../cartes/12-worzel-nils/apercus/ajani-strength-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/ajani-strength-v03.svg"
       }
      ]
     },
@@ -3892,6 +3919,15 @@
        "image": "miniatures/bennie-bracks-v03.webp?v=1bb7638e",
        "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v03.png",
        "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v03.svg"
+      },
+      {
+       "fichier": "bennie-bracks-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "9e078529536ab861",
+       "image": "miniatures/bennie-bracks-v04.webp?v=9e078529",
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v04.png",
+       "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v04.svg"
       }
      ]
     },
@@ -3928,6 +3964,15 @@
        "image": "miniatures/talent-pourvoyeur-v03.webp?v=7ced8892",
        "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v03.png",
        "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v03.svg"
+      },
+      {
+       "fichier": "talent-pourvoyeur-v04",
+       "v": 4,
+       "actuelle": false,
+       "empreinte": "51afb92a4086937c",
+       "image": "miniatures/talent-pourvoyeur-v04.webp?v=51afb92a",
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v04.png",
+       "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v04.svg"
       }
      ]
     },
@@ -3946,6 +3991,15 @@
        "image": "miniatures/wn-ardenval-v01.webp?v=307c62ba",
        "grande": "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-ardenval-v01.svg"
+      },
+      {
+       "fichier": "wn-ardenval-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "babd6c1221747308",
+       "image": "miniatures/wn-ardenval-v02.webp?v=babd6c12",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ardenval-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ardenval-v02.svg"
       }
      ]
     },
@@ -3964,6 +4018,15 @@
        "image": "miniatures/wn-eiganjo-v01.webp?v=37b5c156",
        "grande": "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-eiganjo-v01.svg"
+      },
+      {
+       "fichier": "wn-eiganjo-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "4b3efdbf4218c487",
+       "image": "miniatures/wn-eiganjo-v02.webp?v=4b3efdbf",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-eiganjo-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-eiganjo-v02.svg"
       }
      ]
     },
@@ -4072,6 +4135,15 @@
        "image": "miniatures/wn-port-v01.webp?v=c8b65b4d",
        "grande": "../cartes/12-worzel-nils/apercus/wn-port-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-port-v01.svg"
+      },
+      {
+       "fichier": "wn-port-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "08631c991abdbd8b",
+       "image": "miniatures/wn-port-v02.webp?v=08631c99",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-port-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-port-v02.svg"
       }
      ]
     },
@@ -4108,6 +4180,15 @@
        "image": "miniatures/memorial-gideon-v01.webp?v=8c0b648f",
        "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v01.svg"
+      },
+      {
+       "fichier": "memorial-gideon-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "dcdf60632151d40a",
+       "image": "miniatures/memorial-gideon-v02.webp?v=dcdf6063",
+       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v02.svg"
       }
      ]
     },
@@ -4144,6 +4225,15 @@
        "image": "miniatures/wn-flambeau-v01.webp?v=40023448",
        "grande": "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-flambeau-v01.svg"
+      },
+      {
+       "fichier": "wn-flambeau-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "4447309c8e286668",
+       "image": "miniatures/wn-flambeau-v02.webp?v=4447309c",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-flambeau-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-flambeau-v02.svg"
       }
      ]
     },
@@ -4162,6 +4252,15 @@
        "image": "miniatures/wn-bastion-v01.webp?v=3593e342",
        "grande": "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-bastion-v01.svg"
+      },
+      {
+       "fichier": "wn-bastion-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "12fd769fbd40e4ef",
+       "image": "miniatures/wn-bastion-v02.webp?v=12fd769f",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-bastion-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-bastion-v02.svg"
       }
      ]
     },
@@ -4180,6 +4279,15 @@
        "image": "miniatures/wn-myriade-v01.webp?v=1d68dbb2",
        "grande": "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-myriade-v01.svg"
+      },
+      {
+       "fichier": "wn-myriade-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "688e278a66b10d42",
+       "image": "miniatures/wn-myriade-v02.webp?v=688e278a",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-myriade-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-myriade-v02.svg"
       }
      ]
     },
@@ -4198,6 +4306,15 @@
        "image": "miniatures/wn-nidification-v01.webp?v=2e7d8cec",
        "grande": "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-nidification-v01.svg"
+      },
+      {
+       "fichier": "wn-nidification-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "1002a626d43f0fb2",
+       "image": "miniatures/wn-nidification-v02.webp?v=1002a626",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-nidification-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-nidification-v02.svg"
       }
      ]
     },
@@ -4252,6 +4369,15 @@
        "image": "miniatures/wn-nykthos-v01.webp?v=88d38156",
        "grande": "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-nykthos-v01.svg"
+      },
+      {
+       "fichier": "wn-nykthos-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "5d417bca5cd736a6",
+       "image": "miniatures/wn-nykthos-v02.webp?v=5d417bca",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-nykthos-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-nykthos-v02.svg"
       }
      ]
     },
@@ -4297,6 +4423,15 @@
        "image": "miniatures/plaine-12-v02.webp?v=c5a0e53e",
        "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v02.png",
        "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v02.svg"
+      },
+      {
+       "fichier": "plaine-12-v03",
+       "v": 3,
+       "actuelle": false,
+       "empreinte": "a9f1e9ae4fccbe1f",
+       "image": "miniatures/plaine-12-v03.webp?v=a9f1e9ae",
+       "grande": "../cartes/12-worzel-nils/apercus/plaine-12-v03.png",
+       "svg": "../cartes/12-worzel-nils/cartes/plaine-12-v03.svg"
       }
      ]
     },
@@ -4315,6 +4450,15 @@
        "image": "miniatures/pw-serra-v01.webp?v=1a82e57a",
        "grande": "../cartes/12-worzel-nils/apercus/pw-serra-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/pw-serra-v01.svg"
+      },
+      {
+       "fichier": "pw-serra-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "ff68c282308ccefe",
+       "image": "miniatures/pw-serra-v02.webp?v=ff68c282",
+       "grande": "../cartes/12-worzel-nils/apercus/pw-serra-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-serra-v02.svg"
       }
      ]
     },
@@ -4333,6 +4477,15 @@
        "image": "miniatures/baton-conteur-v01.webp?v=4a14cd2e",
        "grande": "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/baton-conteur-v01.svg"
+      },
+      {
+       "fichier": "baton-conteur-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "1a362d82a3f349a7",
+       "image": "miniatures/baton-conteur-v02.webp?v=1a362d82",
+       "grande": "../cartes/12-worzel-nils/apercus/baton-conteur-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/baton-conteur-v02.svg"
       }
      ]
     },
@@ -4351,6 +4504,15 @@
        "image": "miniatures/pw-teyo-v01.webp?v=89acd47a",
        "grande": "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/pw-teyo-v01.svg"
+      },
+      {
+       "fichier": "pw-teyo-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "9ecd997802fdf388",
+       "image": "miniatures/pw-teyo-v02.webp?v=9ecd9978",
+       "grande": "../cartes/12-worzel-nils/apercus/pw-teyo-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/pw-teyo-v02.svg"
       }
      ]
     },
@@ -4423,6 +4585,15 @@
        "image": "miniatures/wn-salle-v01.webp?v=26226502",
        "grande": "../cartes/12-worzel-nils/apercus/wn-salle-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-salle-v01.svg"
+      },
+      {
+       "fichier": "wn-salle-v02",
+       "v": 2,
+       "actuelle": false,
+       "empreinte": "59a921d7686db453",
+       "image": "miniatures/wn-salle-v02.webp?v=59a921d7",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-salle-v02.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-salle-v02.svg"
       }
      ]
     },
@@ -4504,6 +4675,15 @@
        "image": "miniatures/worzel-v04.webp?v=fa62acd4",
        "grande": "../cartes/12-worzel-nils/apercus/worzel-v04.png",
        "svg": "../cartes/12-worzel-nils/cartes/worzel-v04.svg"
+      },
+      {
+       "fichier": "worzel-v05",
+       "v": 5,
+       "actuelle": false,
+       "empreinte": "7fe81bc479c303e1",
+       "image": "miniatures/worzel-v05.webp?v=7fe81bc4",
+       "grande": "../cartes/12-worzel-nils/apercus/worzel-v05.png",
+       "svg": "../cartes/12-worzel-nils/cartes/worzel-v05.svg"
       }
      ]
     }
@@ -4577,24 +4757,6 @@
      ]
     },
     {
-     "cle": "13-olinda-skitter|marais-13-b",
-     "souche": "marais-13-b",
-     "cartes": [
-      "Swamp"
-     ],
-     "versions": [
-      {
-       "fichier": "marais-13-b-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "f9f8b7a96c6afc77",
-       "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
-       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
-       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "13-olinda-skitter|marais-13-c",
      "souche": "marais-13-c",
      "cartes": [
@@ -4609,6 +4771,24 @@
        "image": "miniatures/marais-13-c-v01.webp?v=055f4bae",
        "grande": "../cartes/13-olinda-skitter/apercus/marais-13-c-v01.png",
        "svg": "../cartes/13-olinda-skitter/cartes/marais-13-c-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "13-olinda-skitter|marais-13-b",
+     "souche": "marais-13-b",
+     "cartes": [
+      "Swamp"
+     ],
+     "versions": [
+      {
+       "fichier": "marais-13-b-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f9f8b7a96c6afc77",
+       "image": "miniatures/marais-13-b-v01.webp?v=f9f8b7a9",
+       "grande": "../cartes/13-olinda-skitter/apercus/marais-13-b-v01.png",
+       "svg": "../cartes/13-olinda-skitter/cartes/marais-13-b-v01.svg"
       }
      ]
     },
