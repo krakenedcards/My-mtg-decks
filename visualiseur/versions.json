@@ -3582,6 +3582,40 @@
      ]
     },
     {
+     "cle": "12-worzel-nils|bennie-bracks",
+     "souche": "bennie-bracks",
+     "cartes": [
+      "Bennie Bracks, Zoologist"
+     ],
+     "versions": [
+      {
+       "fichier": "bennie-bracks-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2249ade2496b8f39",
+       "image": "miniatures/bennie-bracks-v01.webp?v=2249ade2",
+       "grande": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|talent-pourvoyeur",
+     "souche": "talent-pourvoyeur",
+     "cartes": [
+      "Caretaker's Talent"
+     ],
+     "versions": [
+      {
+       "fichier": "talent-pourvoyeur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b240f313b8086c20",
+       "image": "miniatures/talent-pourvoyeur-v01.webp?v=b240f313",
+       "grande": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png"
+      }
+     ]
+    },
+    {
      "cle": "12-worzel-nils|pw-elspeth-resplendissante",
      "souche": "pw-elspeth-resplendissante",
      "cartes": [
@@ -3684,6 +3718,21 @@
      ]
     },
     {
+     "cle": "12-worzel-nils|memorial-gideon",
+     "souche": "memorial-gideon",
+     "cartes": [],
+     "versions": [
+      {
+       "fichier": "memorial-gideon-v01",
+       "v": 1,
+       "actuelle": false,
+       "empreinte": "8c0b648fc832dc97",
+       "image": "miniatures/memorial-gideon-v01.webp?v=8c0b648f",
+       "grande": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png"
+      }
+     ]
+    },
+    {
      "cle": "12-worzel-nils|nils",
      "souche": "nils",
      "cartes": [
@@ -3713,6 +3762,23 @@
        "empreinte": "e5ced4381c7b33ed",
        "image": "miniatures/nils-v03.webp?v=e5ced438",
        "grande": "../cartes/12-worzel-nils/apercus/nils-v03.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|serment-gideon",
+     "souche": "serment-gideon",
+     "cartes": [
+      "Oath of Gideon"
+     ],
+     "versions": [
+      {
+       "fichier": "serment-gideon-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cb176a88863c8484",
+       "image": "miniatures/serment-gideon-v01.webp?v=cb176a88",
+       "grande": "../cartes/12-worzel-nils/apercus/serment-gideon-v01.png"
       }
      ]
     },
@@ -3755,6 +3821,23 @@
        "empreinte": "1a82e57a93b6d5bb",
        "image": "miniatures/pw-serra-v01.webp?v=1a82e57a",
        "grande": "../cartes/12-worzel-nils/apercus/pw-serra-v01.png"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|baton-conteur",
+     "souche": "baton-conteur",
+     "cartes": [
+      "Staff of the Storyteller"
+     ],
+     "versions": [
+      {
+       "fichier": "baton-conteur-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4a14cd2ef8303b0b",
+       "image": "miniatures/baton-conteur-v01.webp?v=4a14cd2e",
+       "grande": "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png"
       }
      ]
     },

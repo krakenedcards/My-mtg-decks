@@ -2423,6 +2423,42 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Bennie Bracks, Zoologist",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Bennie Bracks, Zoologist"
+   ],
+   "fichiers": [
+    "bennie-bracks-v01"
+   ],
+   "empreinte": "2249ade2496b8f39",
+   "images": [
+    "miniatures/bennie-bracks-v01.webp?v=2249ade2"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Caretaker's Talent",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Caretaker's Talent"
+   ],
+   "fichiers": [
+    "talent-pourvoyeur-v01"
+   ],
+   "empreinte": "b240f313b8086c20",
+   "images": [
+    "miniatures/talent-pourvoyeur-v01.webp?v=b240f313"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Elspeth Resplendent",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2549,6 +2585,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Oath of Gideon",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Oath of Gideon"
+   ],
+   "fichiers": [
+    "serment-gideon-v01"
+   ],
+   "empreinte": "cb176a88863c8484",
+   "images": [
+    "miniatures/serment-gideon-v01.webp?v=cb176a88"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/serment-gideon-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Plains",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2582,6 +2636,24 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/pw-serra-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Staff of the Storyteller",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Staff of the Storyteller"
+   ],
+   "fichiers": [
+    "baton-conteur-v01"
+   ],
+   "empreinte": "4a14cd2ef8303b0b",
+   "images": [
+    "miniatures/baton-conteur-v01.webp?v=4a14cd2e"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png"
    ]
   },
   {

@@ -5746,13 +5746,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_flying",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6178,13 +6178,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_flying",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -18470,6 +18470,18 @@
     ],
     "Teyo, Geometric Tactician": [
      "miniatures/pw-teyo-v01.webp?v=89acd47a"
+    ],
+    "Oath of Gideon": [
+     "miniatures/serment-gideon-v01.webp?v=cb176a88"
+    ],
+    "Caretaker's Talent": [
+     "miniatures/talent-pourvoyeur-v01.webp?v=b240f313"
+    ],
+    "Staff of the Storyteller": [
+     "miniatures/baton-conteur-v01.webp?v=4a14cd2e"
+    ],
+    "Bennie Bracks, Zoologist": [
+     "miniatures/bennie-bracks-v01.webp?v=2249ade2"
     ]
    },
    "impression": {
@@ -18597,6 +18609,30 @@
      {
       "png": "../cartes/12-worzel-nils/apercus/pw-teyo-v01.png",
       "svg": "../cartes/12-worzel-nils/cartes/pw-teyo-v01.svg"
+     }
+    ],
+    "Oath of Gideon": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/serment-gideon-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/serment-gideon-v01.svg"
+     }
+    ],
+    "Caretaker's Talent": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/talent-pourvoyeur-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/talent-pourvoyeur-v01.svg"
+     }
+    ],
+    "Staff of the Storyteller": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/baton-conteur-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/baton-conteur-v01.svg"
+     }
+    ],
+    "Bennie Bracks, Zoologist": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/bennie-bracks-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v01.svg"
      }
     ]
    }
