@@ -258,7 +258,7 @@ Conservées sans être imprimées : Tour de commandement ([v01](cartes/tour-v01.
 
 ## Lumra et jetons · v0.9
 
-Propositions à valider. Le point vert indique la couleur du jeton. L’Élémental de Dokai conserve la valeur de X déterminée à la résolution. Le Héros reçoit ses marqueurs en plus de sa force et de son endurance de base.
+Les visuels v01 de Lumra et des dix modèles de jetons sont validés. Le point vert indique la couleur du jeton. L’Élémental de Dokai conserve la valeur de X déterminée à la résolution. Le Héros reçoit ses marqueurs en plus de sa force et de son endurance de base.
 
 | Aperçu | Assemblage | Source |
 |---|---|---|
