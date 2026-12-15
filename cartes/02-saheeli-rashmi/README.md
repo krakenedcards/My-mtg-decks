@@ -56,6 +56,12 @@ Chignon, bijou de tempe, col sculpté et étoffes croisées inspirés de [Saheel
 
 [Forêt](essais/foret-jaipur-v01.png) · [Île](essais/ile-jaipur-v01.png) · [Montagne](essais/montagne-jaipur-v01.png). Placer dans cet ordre pour reconstituer le [panorama](essais/terrains-jaipur-v01.png). La liste v0.2 compte respectivement 6, 7 et 5 exemplaires. Cartouches inférieurs avec nom et symbole centrés ensemble. Étude hors visualiseur.
 
+## Direction Fullmetal Alchemist (en cours)
+
+[Concept carte par carte](fma/CONCEPT.md) · [Maquette v01](essais/maquette-fma-v01.jpg) · [Consignes v02](fma/consignes-commandants-v02.md)
+
+Habillage proposé le 14/12/2026 : Ed et Al pour Saheeli, Mei Chang et Xiao-Mei pour Rashmi et Ragavan, encre manga noir et blanc avec du rouge. Maquette des commandants en cours de correction. Hors visualiseur tant que David ne l’a pas validée.
+
 ## Versions validées et actives dans le visualiseur
 
 [saheeli](apercus/saheeli-jaipur-v02.png) · [rashmi](apercus/rashmi-jaipur-v02.png) · [foret](apercus/foret-jaipur-v01.png) · [ile](apercus/ile-jaipur-v01.png) · [montagne](apercus/montagne-jaipur-v01.png)
