@@ -127,7 +127,16 @@ const sansRappel = t => t.replace(/\(([^)]*)\)/g, (m, x) => /^\{T\}: Add/.test(x
 function faceDe(carte) { const i = info(carte.nom); return i?.faces?.[carte.face || 0] || i?.faces?.[0] || { type: '', cout: '', texte: '' }; }
 function typeDe(carte) {
   if (carte.jeton) { const d = defJeton(carte.jeton); return (d.type || d.type_fr || '') + ' Token' + (/Créature/.test(d.type_fr) ? ' Creature' : '') + (/[Aa]rtefact/.test(d.type_fr) ? ' Artifact' : ''); }
-  return faceDe(carte).type;
+  const t = faceDe(carte).type;
+  const s = seuilStation(carte);
+  return s && (carte.m?.autre || 0) >= s && !/Creature/.test(t) ? t + ' Creature' : t;
+}
+// Vaisseaux (Station) : créature-artefact à partir de N marqueurs de charge (gardés dans m.autre).
+function seuilStation(carte) {
+  const t = faceDe(carte).texte || '';
+  if (!/\bStation\b/.test(t)) return 0;
+  const m = t.match(/It's an artifact creature at (\d+)\+/) || [...t.matchAll(/STATION (\d+)\+/g)].pop();
+  return m ? +m[1] : 0;
 }
 function texteDe(carte) {
   if (carte.jeton) return defJeton(carte.jeton).texte || '';
@@ -477,6 +486,42 @@ function proliferer() {
   }
   journal(`Prolifération : ${n} marqueur${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''}.`);
   fin();
+}
+function feuilleStation(uid) {
+  const c = partie.cartes[uid];
+  const s = seuilStation(c);
+  const dispo = partie.zones.champ.map(u => partie.cartes[u]).filter(x => x.uid !== uid && estCreature(x) && !x.engage);
+  if (!dispo.length) return toast('Aucune créature dégagée pour stationner.');
+  ouvrir(`<h2>Stationner ${esc(court(c.nom))}</h2><p class="sous">${c.m?.autre || 0}/${s} marqueurs de charge. Touche une créature à engager : elle ajoute autant de charges que sa force.</p>
+    <div class="grille-cartes">${dispo.map(x => `<div data-a="t:${x.uid}">${carteHtml(x)}<small class="discret">+${Math.max(0, force(x))}</small></div>`).join('')}</div>`, a => {
+    if (!a.startsWith('t:')) return;
+    const x = partie.cartes[a.slice(2)];
+    fermer(); memoriser();
+    x.engage = true;
+    c.m = c.m || {};
+    const avant = c.m.autre || 0;
+    c.m.autre = avant + Math.max(0, force(x));
+    const nx = x.jeton ? defJeton(x.jeton).nom_fr : court(x.nom);
+    journal(`${court(c.nom)} : stationné par ${nx}, ${c.m.autre}/${s} charges.`);
+    if (avant < s && c.m.autre >= s) toast(`${court(c.nom)} devient une créature-artefact (${faceDe(c).f ?? '?'}/${faceDe(c).e ?? '?'}).`, [], 7000);
+    fin();
+  });
+}
+// Début de tour : les jetons Chat de Worzel (« {T}: Put a loyalty counter on each planeswalker ») en un geste.
+function chatsLoyaute() {
+  const chats = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c));
+  const pws = partie.zones.champ.map(u => partie.cartes[u]).filter(c => est(c, 'Planeswalker'));
+  if (!chats.length || !pws.length) return;
+  const n = chats.length;
+  toast(`${n} chat${n > 1 ? 's' : ''} prêt${n > 1 ? 's' : ''} : +${n} loyauté sur ${pws.length} planeswalker${pws.length > 1 ? 's' : ''}`, [[`Engager ${n > 1 ? 'les ' + n + ' chats' : 'le chat'}`, () => {
+    memoriser();
+    const vivants = chats.filter(c => partie.cartes[c.uid] && !partie.cartes[c.uid].engage);
+    const ps = partie.zones.champ.map(u => partie.cartes[u]).filter(c => est(c, 'Planeswalker'));
+    vivants.forEach(c => { partie.cartes[c.uid].engage = true; });
+    for (const p of ps) { p.m = p.m || {}; p.m.loy = (p.m.loy || 0) + vivants.length; }
+    journal(`${vivants.length} chat${vivants.length > 1 ? 's' : ''} engagé${vivants.length > 1 ? 's' : ''} : +${vivants.length} loyauté sur ${ps.length} planeswalker${ps.length > 1 ? 's' : ''}.`);
+    fin();
+  }, true]], 15000);
 }
 function loyauteChacun(uid) {
   memoriser();
@@ -870,6 +915,7 @@ function tourSuivant() {
   if (partie.tour > 1 || reglages.piocheT1) piocher(1, true);
   journal(`— Tour ${partie.tour} — dégagement${partie.tour > 1 || reglages.piocheT1 ? ', pioche' : ''}.`);
   if (entretien.length) rappel('Début de tour', entretien);
+  chatsLoyaute();
   for (const e of emblemes()) if (/At the beginning of/.test(e.texte)) toast(`Emblème (${e.source}) : ${e.aff}`, [], 9000);
   partie.stats.manaTour[partie.tour] = resumeMana().total;
   fin();
@@ -1179,6 +1225,8 @@ function feuilleCarte(uid) {
       if (deja) a.unshift(['info', 'Déjà activé ce tour (tu peux quand même)']);
     }
     if (/(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c)) a.push(['loyauteChacun', 'Engager : +1 loyauté à chaque planeswalker', caps.length ? '' : 'principal']);
+    else if (/(^|\n)\{T\}: Put a loyalty counter/.test(texteDe(c)) && !c.engage) a.push(['info', 'Mal d\'invocation : +1 loyauté utilisable au prochain tour']);
+    if (seuilStation(c)) a.push(['station', `Stationner (${c.m?.autre || 0}/${seuilStation(c)} charges)`, 'principal']);
     if (/[Pp]roliferate/.test(texteDe(c))) a.push(['proliferer', 'Proliférer']);
     a.push(['engager', c.engage ? 'Dégager' : 'Engager', a.length ? '' : 'principal']);
     const r = analyseRecherche(texteDe(c));
@@ -1227,6 +1275,7 @@ function actionCarte(uid, act) {
     return activerLoyaute(uid, k);
   }
   if (act === 'loyauteChacun') return loyauteChacun(uid);
+  if (act === 'station') return feuilleStation(uid);
   if (act === 'proliferer') return proliferer();
   memoriser();
   const m = c.m || (c.m = {});
