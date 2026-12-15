@@ -149,24 +149,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|recuperation",
-     "souche": "recuperation",
-     "cartes": [
-      "Bala Ged Recovery // Bala Ged Sanctuary"
-     ],
-     "versions": [
-      {
-       "fichier": "recuperation-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "24b623801e9a94ac",
-       "image": "miniatures/recuperation-v01.webp?v=24b62380",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/recuperation-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|sanctuaire",
      "souche": "sanctuaire",
      "cartes": [
@@ -181,6 +163,24 @@
        "image": "miniatures/sanctuaire-v01.webp?v=1c6d4c2c",
        "grande": "../cartes/01-toph-coquefoyer/apercus/sanctuaire-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/sanctuaire-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|recuperation",
+     "souche": "recuperation",
+     "cartes": [
+      "Bala Ged Recovery // Bala Ged Sanctuary"
+     ],
+     "versions": [
+      {
+       "fichier": "recuperation-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "24b623801e9a94ac",
+       "image": "miniatures/recuperation-v01.webp?v=24b62380",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/recuperation-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/recuperation-v01.svg"
       }
      ]
     },
@@ -257,24 +257,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|jardinier",
-     "souche": "jardinier",
-     "cartes": [
-      "Budoka Gardener // Dokai, Weaver of Life"
-     ],
-     "versions": [
-      {
-       "fichier": "jardinier-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "3ac490f4a04f800d",
-       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|dokai",
      "souche": "dokai",
      "cartes": [
@@ -289,6 +271,24 @@
        "image": "miniatures/dokai-v01.webp?v=b9b19420",
        "grande": "../cartes/01-toph-coquefoyer/apercus/dokai-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/dokai-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|jardinier",
+     "souche": "jardinier",
+     "cartes": [
+      "Budoka Gardener // Dokai, Weaver of Life"
+     ],
+     "versions": [
+      {
+       "fichier": "jardinier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ac490f4a04f800d",
+       "image": "miniatures/jardinier-v01.webp?v=3ac490f4",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/jardinier-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/jardinier-v01.svg"
       }
      ]
     },
@@ -4751,24 +4751,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|wn-ojer",
-     "souche": "wn-ojer",
-     "cartes": [
-      "Ojer Taq, Deepest Foundation"
-     ],
-     "versions": [
-      {
-       "fichier": "wn-ojer-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "738faac68ca7ce4d",
-       "image": "miniatures/wn-ojer-v01.webp?v=738faac6",
-       "grande": "../cartes/12-worzel-nils/apercus/wn-ojer-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/wn-ojer-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|wn-temple",
      "souche": "wn-temple",
      "cartes": [
@@ -4783,6 +4765,24 @@
        "image": "miniatures/wn-temple-v01.webp?v=c90315b9",
        "grande": "../cartes/12-worzel-nils/apercus/wn-temple-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/wn-temple-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|wn-ojer",
+     "souche": "wn-ojer",
+     "cartes": [
+      "Ojer Taq, Deepest Foundation"
+     ],
+     "versions": [
+      {
+       "fichier": "wn-ojer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "738faac68ca7ce4d",
+       "image": "miniatures/wn-ojer-v01.webp?v=738faac6",
+       "grande": "../cartes/12-worzel-nils/apercus/wn-ojer-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/wn-ojer-v01.svg"
       }
      ]
     },
