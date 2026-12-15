@@ -167,3 +167,9 @@ dialog::backdrop { background: #000a; }
 
 .colonne button b { font-size: 16px; margin-right: 2px; }
 .colonne button { font-size: 14px; line-height: 1.25; }
+
+.emblemes { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0; }
+.embleme { display: flex; align-items: center; gap: 6px; max-width: 100%; padding: 5px 10px; border-radius: 999px; border: 1px solid #c9a34a; background: linear-gradient(135deg, #3b2f14, #2a2418); color: #f3e2b0; font-size: 13px; text-align: left; }
+.embleme b { color: #e8c35a; }
+.embleme span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #e9dcc0; }
+.embleme i { font-style: normal; white-space: nowrap; font-weight: 600; }
