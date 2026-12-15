@@ -17,3 +17,10 @@
 .fiche-versions { max-width: min(900px, 96vw) !important; }
 .fiche-versions .fiche-duel { grid-template-columns: minmax(0, 420px) 1fr; }
 @media (max-width: 560px) { .version { flex-basis: 140px; } .fiche-versions .fiche-duel { grid-template-columns: 1fr; } }
+.version .choisir { min-height: 30px; padding: 3px 8px; font-size: 13px; border-color: var(--jade); color: var(--jade); }
+.version .choisir:hover { background: var(--jade); color: #fff; }
+.fiche-jeton { border: 0; border-radius: 14px; background: var(--pan); color: var(--ink); max-width: min(560px, 94vw); padding: 18px 22px; }
+.fiche-jeton::backdrop { background: rgb(0 0 0 / .6); }
+.fiche-jeton h2 { margin: 0 0 8px; font-size: 20px; }
+.fiche-jeton ol { padding-left: 20px; line-height: 1.45; }
+.fiche-jeton input { width: 100%; min-height: 42px; padding: 8px 10px; border: 1px solid var(--trait); border-radius: 8px; background: var(--bg); }

@@ -4,6 +4,8 @@
 'use strict';
 
 const CLE = 'versions-proxies-v1';
+const CLE_JETON = 'versions-proxies-jeton';
+const DEPOT = 'krakenedcards/My-mtg-decks', BRANCHE = 'main', FICHIER = 'visualiseur/proxies.json';
 const AVIS = [
   ['bravo', 'Bravo', 'Le design me plaît, on tient quelque chose'],
   ['chemin', 'Chemin', 'Le design me plaît, on est sur la bonne voie'],
@@ -83,6 +85,7 @@ function afficher() {
         <div class="avis-choix">${boutonsHTML(carte, v)}</div>
         ${perimeHTML(carte, v)}
         <textarea rows="2" placeholder="Commentaire">${esc(n?.txt || '')}</textarea>
+        ${carte.cartes.length && !v.actuelle ? `<button type="button" class="choisir" title="Écrit ce choix dans visualiseur/proxies.json sur GitHub">Choisir comme proxy</button>` : ''}
       </div>`;
     }).join('')}</div></article>`).join('') || '<p class="discret">Aucune carte à afficher avec ce filtre.</p>';
   compter();
@@ -165,6 +168,7 @@ $('#liste').addEventListener('click', e => {
   const el = e.target.closest('.version');
   if (!el) return;
   const ic = +el.closest('.carte-versions').dataset.ic, iv = +el.dataset.iv;
+  if (e.target.closest('.choisir')) { choisir(affichees[ic], affichees[ic].versions[iv], e.target.closest('.choisir')); return; }
   const b = e.target.closest('.avis-choix button');
   if (b) { noter(affichees[ic], affichees[ic].versions[iv], b.dataset.c); rafraichirVersion(ic, iv); }
   else if (e.target.closest('.vignette')) ouvrirFiche(ic, iv);
@@ -214,5 +218,98 @@ $('#effacer').addEventListener('click', () => {
   if (!nb || !confirm(`Effacer les ${nb} notes et commentaires enregistrés dans ce navigateur ?`)) return;
   notes = {}; enregistrer(); afficher(); alerte('');
 });
+
+// --- Choisir la version du proxy : modifie visualiseur/proxies.json sur GitHub ---------------
+// Le jeton (fine-grained, limité à ce dépôt, permission Contents en écriture) reste dans ce navigateur.
+const jeton = () => localStorage.getItem(CLE_JETON) || '';
+const decoder = b64 => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), c => c.charCodeAt(0)));
+const encoder = txt => { let bin = ''; for (const o of new TextEncoder().encode(txt)) bin += String.fromCharCode(o); return btoa(bin); };
+
+async function api(chemin, options = {}) {
+  const rep = await fetch(`https://api.github.com/repos/${DEPOT}/${chemin}`, {
+    ...options,
+    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${jeton()}`, 'X-GitHub-Api-Version': '2022-11-28', ...(options.headers || {}) },
+  });
+  if (!rep.ok) {
+    const err = new Error((await rep.json().catch(() => ({}))).message || rep.statusText);
+    err.status = rep.status;
+    throw err;
+  }
+  return rep.json();
+}
+
+function demanderJeton() {
+  return new Promise(resolve => {
+    const d = $('#jeton');
+    $('#jeton-valeur').value = '';
+    d.returnValue = '';
+    d.showModal();
+    d.addEventListener('close', () => {
+      const v = $('#jeton-valeur').value.trim();
+      if (d.returnValue === 'ok' && v) { localStorage.setItem(CLE_JETON, v); afficherJeton(); resolve(true); }
+      else resolve(false);
+    }, { once: true });
+  });
+}
+
+function afficherJeton() {
+  $('#etat-jeton').textContent = jeton() ? 'Jeton GitHub enregistré dans ce navigateur.' : 'Aucun jeton GitHub : il sera demandé au premier choix de version.';
+  $('#oublier-jeton').hidden = !jeton();
+}
+
+async function choisir(carte, v, bouton) {
+  const projet = carte.cle.split('|')[0];
+  const ancienne = carte.versions.find(x => x.actuelle);
+  if (!confirm(`Utiliser ${v.fichier} comme proxy de « ${titre(carte)} »${ancienne ? ` à la place de ${ancienne.fichier}` : ''} ?\n\nLe fichier visualiseur/proxies.json sera modifié sur GitHub.`)) return;
+  if (!jeton() && !(await demanderJeton())) return;
+  bouton.disabled = true;
+  bouton.textContent = 'Envoi…';
+  try {
+    for (let essai = 0; ; essai++) {
+      const actuel = await api(`contents/${FICHIER}?ref=${BRANCHE}`);
+      const donnees = JSON.parse(decoder(actuel.content));
+      const info = donnees[projet];
+      if (!info) throw new Error(`projet ${projet} absent de proxies.json`);
+      const souche = f => f.replace(/-v\d+$/, '');
+      let remplaces = [];
+      for (const [nom, fichiers] of Object.entries(info.cartes)) {
+        const liste = typeof fichiers === 'string' ? [fichiers] : fichiers;
+        if (!liste.some(f => souche(f) === carte.souche)) continue;
+        const nouv = liste.map(f => (souche(f) === carte.souche ? v.fichier : f));
+        remplaces.push(...liste.filter(f => souche(f) === carte.souche && f !== v.fichier));
+        info.cartes[nom] = typeof fichiers === 'string' ? nouv[0] : nouv;
+      }
+      remplaces = [...new Set(remplaces)];
+      if (!remplaces.length) { alerte(`${v.fichier} est déjà le proxy de « ${titre(carte)} » sur GitHub.`); break; }
+      try {
+        await api(`contents/${FICHIER}`, {
+          method: 'PUT',
+          body: JSON.stringify({
+            message: `Proxies — ${titre(carte)} : ${remplaces.join(', ')} → ${v.fichier} (choisi depuis la page Versions)`,
+            content: encoder(JSON.stringify(donnees, null, 2) + '\n'), sha: actuel.sha, branch: BRANCHE,
+          }),
+        });
+      } catch (e) {
+        if (e.status === 409 && essai < 2) continue;  // proxies.json a changé entre-temps : on relit
+        throw e;
+      }
+      carte.versions.forEach(x => { x.actuelle = x === v; });
+      for (const p of projets) for (const c of p.cartes) if (c.cle === carte.cle) c.versions.forEach(x => { x.actuelle = x.fichier === v.fichier; });
+      afficher();
+      alerte(`C'est fait : ${v.fichier} est le proxy de « ${titre(carte)} ». Le visualiseur et les duels seront à jour dans une ou deux minutes, après la régénération automatique.`);
+      return;
+    }
+  } catch (e) {
+    if (e.status === 401 || e.status === 403 || e.status === 404) {
+      localStorage.removeItem(CLE_JETON); afficherJeton();
+      alerte(`GitHub a refusé le jeton (${e.message}). Il a été oublié : crée-en un avec l'accès en écriture à « Contents » sur ce dépôt, puis réessaie.`);
+    } else alerte(`Échec de l'envoi sur GitHub : ${e.message}`);
+  }
+  bouton.disabled = false;
+  bouton.textContent = 'Choisir comme proxy';
+}
+
+$('#oublier-jeton').addEventListener('click', () => { localStorage.removeItem(CLE_JETON); afficherJeton(); });
+afficherJeton();
 
 demarrer().catch(() => alerte('Impossible de lire versions.json.'));
