@@ -57,3 +57,7 @@ Nouveau projet 14, mono-vert Nourriture. Profils : vitesse 3,5 (13 sources d'acc
 ### Worzel et Nils · v0.6 · 15 décembre 2026
 
 Gideon's Memorial, Tomik, Orzhov Lawmage et Way of the Healer (Reality Fracture) remplacent Wayfarer's Bauble, Onakke Oathkeeper et Idol of Oblivion. Accélération réservée aux planeswalkers, limite d'un attaquant par planeswalker et jetons supplémentaires : gains possibles en vitesse et résilience non chiffrés avant essais, notes inchangées. La série Forge antérieure ne mesure pas cette révision.
+
+### Worzel et Nils · v0.7 · 15 décembre 2026
+
+Way of the Mentor remplace Loyal Warhound : une loyauté sur chaque planeswalker à chaque gain de vie (Ajani Resolute, Ajani, Strength of the Pride), au prix d'une accélération conditionnelle. Notes inchangées ; la série Forge antérieure ne mesure pas cette révision.

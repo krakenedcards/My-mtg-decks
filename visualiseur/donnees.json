@@ -18409,7 +18409,7 @@
      "titre": "Worzel / Nils — v0.6",
      "intro": "100 cartes, commandant compris ; 38 terrains, 18 planeswalkers hors commandant dont six Ajani. Commandant principal : Worzel, the Protector. Alternative : Nils, Discipline Enforcer (99 cartes communes). Lae'zel dans le noyau commun. Bracket cible 3, non validé en partie. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026 ; pas de tuteur générique. Pas de Sol Ring ni de fast mana générique ; mana rocks classiques conservés.",
      "proposition": false,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "Worzel, the Protector",
@@ -18874,12 +18874,485 @@
       "Caretaker's Talent",
       "Worzel, the Protector"
      ]
+    },
+    {
+     "version": "v0.7",
+     "chemin": "decks/12-worzel-nils/v0.7.md",
+     "dossier": "12-worzel-nils",
+     "titre": "Worzel / Nils — v0.7",
+     "intro": "100 cartes, commandant compris ; 38 terrains, 18 planeswalkers hors commandant dont six Ajani. Commandant principal : Worzel, the Protector. Alternative : Nils, Discipline Enforcer (99 cartes communes). Lae'zel dans le noyau commun. Bracket cible 3, non validé en partie. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026 ; pas de tuteur générique. Pas de Sol Ring ni de fast mana générique ; mana rocks classiques conservés.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Worzel, the Protector",
+       "ajouts": []
+      },
+      {
+       "nom": "Nils, Discipline Enforcer",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 29,
+         "nom": "Plains"
+        },
+        {
+         "n": 1,
+         "nom": "Karn's Bastion"
+        },
+        {
+         "n": 1,
+         "nom": "War Room"
+        },
+        {
+         "n": 1,
+         "nom": "Nesting Grounds"
+        },
+        {
+         "n": 1,
+         "nom": "Myriad Landscape"
+        },
+        {
+         "n": 1,
+         "nom": "Eiganjo, Seat of the Empire"
+        },
+        {
+         "n": 1,
+         "nom": "Castle Ardenvale"
+        },
+        {
+         "n": 1,
+         "nom": "Nykthos, Shrine to Nyx"
+        },
+        {
+         "n": 1,
+         "nom": "Interplanar Beacon"
+        },
+        {
+         "n": 1,
+         "nom": "Fountainport"
+        }
+       ]
+      },
+      {
+       "titre": "Planeswalkers",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Ajani Goldmane"
+        },
+        {
+         "n": 1,
+         "nom": "Ajani Steadfast"
+        },
+        {
+         "n": 1,
+         "nom": "Ajani, Caller of the Pride"
+        },
+        {
+         "n": 1,
+         "nom": "Ajani, Strength of the Pride"
+        },
+        {
+         "n": 1,
+         "nom": "Basri Ket"
+        },
+        {
+         "n": 1,
+         "nom": "Elspeth, Knight-Errant"
+        },
+        {
+         "n": 1,
+         "nom": "Elspeth, Sun's Champion"
+        },
+        {
+         "n": 1,
+         "nom": "Elspeth, Storm Slayer"
+        },
+        {
+         "n": 1,
+         "nom": "Elspeth Resplendent"
+        },
+        {
+         "n": 1,
+         "nom": "Archangel Elspeth"
+        },
+        {
+         "n": 1,
+         "nom": "Gideon, Ally of Zendikar"
+        },
+        {
+         "n": 1,
+         "nom": "Gideon Jura"
+        },
+        {
+         "n": 1,
+         "nom": "The Wandering Emperor"
+        },
+        {
+         "n": 1,
+         "nom": "The Eternal Wanderer"
+        },
+        {
+         "n": 1,
+         "nom": "Serra the Benevolent"
+        },
+        {
+         "n": 1,
+         "nom": "Teyo, Geometric Tactician"
+        },
+        {
+         "n": 1,
+         "nom": "Ajani Resolute"
+        },
+        {
+         "n": 1,
+         "nom": "Ajani, Outland Chaperone"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Scholar of New Horizons"
+        },
+        {
+         "n": 1,
+         "nom": "Arcane Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Mind Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Marble Diamond"
+        },
+        {
+         "n": 1,
+         "nom": "Pearl Medallion"
+        },
+        {
+         "n": 1,
+         "nom": "Gideon's Memorial"
+        },
+        {
+         "n": 1,
+         "nom": "Knight of the White Orchid"
+        },
+        {
+         "n": 1,
+         "nom": "Archaeomancer's Map"
+        },
+        {
+         "n": 1,
+         "nom": "Gatewatch Beacon"
+        }
+       ]
+      },
+      {
+       "titre": "Loyauté, prolifération et jetons",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Grateful Apparition"
+        },
+        {
+         "n": 1,
+         "nom": "Metastatic Evangel"
+        },
+        {
+         "n": 1,
+         "nom": "Staff of Compleation"
+        },
+        {
+         "n": 1,
+         "nom": "Contagion Clasp"
+        },
+        {
+         "n": 1,
+         "nom": "Glistening Sphere"
+        },
+        {
+         "n": 1,
+         "nom": "Drumbellower"
+        },
+        {
+         "n": 1,
+         "nom": "Unbounded Potential"
+        },
+        {
+         "n": 1,
+         "nom": "Proud Pack-Rhino"
+        },
+        {
+         "n": 1,
+         "nom": "Oath of Gideon"
+        },
+        {
+         "n": 1,
+         "nom": "Lae'zel, Vlaakith's Champion"
+        },
+        {
+         "n": 1,
+         "nom": "Ojer Taq, Deepest Foundation"
+        },
+        {
+         "n": 1,
+         "nom": "Contagion Engine"
+        },
+        {
+         "n": 1,
+         "nom": "Way of the Mentor"
+        }
+       ]
+      },
+      {
+       "titre": "Défense et gestion",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Swords to Plowshares"
+        },
+        {
+         "n": 1,
+         "nom": "Path to Exile"
+        },
+        {
+         "n": 1,
+         "nom": "Generous Gift"
+        },
+        {
+         "n": 1,
+         "nom": "Stroke of Midnight"
+        },
+        {
+         "n": 1,
+         "nom": "Get Lost"
+        },
+        {
+         "n": 1,
+         "nom": "Austere Command"
+        },
+        {
+         "n": 1,
+         "nom": "Promise of Loyalty"
+        },
+        {
+         "n": 1,
+         "nom": "Vanquish the Horde"
+        },
+        {
+         "n": 1,
+         "nom": "Orzhov Advokist"
+        },
+        {
+         "n": 1,
+         "nom": "Baird, Steward of Argive"
+        },
+        {
+         "n": 1,
+         "nom": "Tomik, Orzhov Lawmage"
+        },
+        {
+         "n": 1,
+         "nom": "Clever Concealment"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche et finisseurs",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Welcoming Vampire"
+        },
+        {
+         "n": 1,
+         "nom": "Tocasia's Welcome"
+        },
+        {
+         "n": 1,
+         "nom": "Enduring Innocence"
+        },
+        {
+         "n": 1,
+         "nom": "Bennie Bracks, Zoologist"
+        },
+        {
+         "n": 1,
+         "nom": "Staff of the Storyteller"
+        },
+        {
+         "n": 1,
+         "nom": "Caretaker's Talent"
+        },
+        {
+         "n": 1,
+         "nom": "Skullclamp"
+        },
+        {
+         "n": 1,
+         "nom": "Way of the Healer"
+        },
+        {
+         "n": 1,
+         "nom": "Akroma's Will"
+        }
+       ]
+      }
+     ],
+     "presentation": "100 cartes, commandant compris ; 38 terrains, 18 planeswalkers hors commandant dont six Ajani. Commandant principal : Worzel, the Protector. Alternative : Nils, Discipline Enforcer (99 cartes communes). Lae'zel dans le noyau commun. Bracket cible 3, non validé en partie. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026 ; pas de tuteur générique. Pas de Sol Ring ni de fast mana générique ; mana rocks classiques conservés.\n## Historique\n\n- [v0.1](../12-worzel-laezel/v0.1.md) — Worzel / Lae'zel, référence des simulations initiales.\n- [v0.2](../12-worzel-laezel/v0.2.md) — Worzel / Nils, Lae'zel intégrée.\n- [v0.3](v0.3.md) — onze échanges approuvés, six Ajani et nouveau dossier canonique.\n- [v0.4](v0.4.md) — retrait de Sol Ring et de Norn's Choirmaster.\n- [v0.5](v0.5.md) — Proud Pack-Rhino remplace Sword of Truth and Justice.\n- [v0.6](v0.6.md) — Gideon's Memorial, Tomik, Orzhov Lawmage et Way of the Healer (Reality Fracture).\n- v0.7 — Way of the Mentor remplace Loyal Warhound.\n\n## Changements v0.2 → v0.3\n\n| Sortie | Entrée |\n| --- | --- |\n| Windborn Muse | Baird, Steward of Argive |\n| Ghostly Prison | Orzhov Advokist |\n| Selfless Spirit | Clever Concealment |\n| Day of Judgment | Promise of Loyalty |\n| Throne of Geth | Drumbellower |\n| Gideon Blackblade | Ojer Taq, Deepest Foundation |\n| Gideon of the Trials | Contagion Engine |\n| Bonders' Enclave | Nesting Grounds |\n| Dawn of Hope | Akroma's Will |\n| Ugin, the Ineffable | Ajani Resolute |\n| Mentor of the Meek | Ajani, Outland Chaperone |\n\n## Changements v0.3 → v0.4\n\n| Sortie | Entrée |\n| --- | --- |\n| Norn's Choirmaster | Unbounded Potential |\n| Sol Ring | Scholar of New Horizons |\n\nLe premier remplacement privilégie la prolifération indépendante des attaques du commandant. Le second apporte une accélération liée aux marqueurs et aux plaines, plutôt qu'un fast mana générique. Les deux configurations conservent 99 cartes communes.\n\n## Changements v0.4 → v0.5\n\n| Sortie | Entrée |\n| --- | --- |\n| Sword of Truth and Justice | Proud Pack-Rhino |\n\nLe rhino fournit immédiatement un bloqueur 3/3 et, au choix, un marqueur bouclier sur un permanent ou une prolifération, sans devoir infliger des blessures de combat à un joueur. En contrepartie, perte d'un moteur répétable de prolifération et des protections blanc/bleu de l'épée. Source : https://www.mtg.wtf/card/mh3/41/Proud-Pack-Rhino .\n\n## Changements v0.5 → v0.6\n\nÉchanges validés par David le 15 décembre 2026. Les trois entrées viennent de Reality Fracture (sortie le 2 octobre 2026), absente de la base Forge 2.0.16 qui avait servi aux audits précédents.\n\n| Sortie | Entrée |\n| --- | --- |\n| Wayfarer's Bauble | Gideon's Memorial |\n| Onakke Oathkeeper | Tomik, Orzhov Lawmage |\n| Idol of Oblivion | Way of the Healer |\n\n- Gideon's Memorial ({1}{W}, artefact légendaire) : jetons créatures +1/+0 et vigilance, mana de n'importe quelle couleur réservé aux sorts de planeswalker, et en fin de partie {1}{W}, défausser : 4 blessures à une créature attaquante ou bloqueuse. Plus rapide que le Bauble (3 manas au total pour une seule terre). Ce mana lance aussi Worzel, qui est un planeswalker, mais pas Nils, qui est une créature.\n- Tomik, Orzhov Lawmage ({1}{W}, 2/1 vol) : une seule créature peut attaquer chacun de vos planeswalkers à chaque combat. Plus solide qu'une taxe de {1} par créature face aux grosses attaques.\n- Way of the Healer ({3}{W}, enchantement légendaire) : vos planeswalkers gagnent « −2 : créez un jeton 2/2 Cadet, surveillance 1 » ; à l'arrivée, empower Jace 5 crée un planeswalker Jace jeton à 5 loyautés (cible de prolifération et d'Oath of Gideon). Remplace un moteur de pioche lié aux jetons par un moteur de jetons lié aux planeswalkers.\n- Aucune des trois n'est Game Changer (liste de décembre 2026). Proposition écartée par David : The Chain Veil (se marie mal au thème félin).\n- Sources : https://mtg.wtf/card/fra/198/Gideons-Memorial ; Oracle Forge (cardsfolder, dépôt Card-Forge/forge) pour Tomik, Orzhov Lawmage et Way of the Healer ; https://commanderfox.com/game-changers .\n\n## Changements v0.6 → v0.7\n\nÉchange validé par David le 15 décembre 2026.\n\n| Sortie | Entrée |\n| --- | --- |\n| Loyal Warhound | Way of the Mentor |\n\n- Way of the Mentor ({2}{W}, enchantement légendaire, Reality Fracture) : à chaque gain de vie, un marqueur de loyauté sur chacun de vos planeswalkers ; à l'arrivée, empower Jace 5 (ajoute 5 loyautés au Jace jeton de Way of the Healer s'il est là, sinon en crée un). Gains de vie répétables : Ajani Resolute (0) et Ajani, Strength of the Pride (+1), soit +1 loyauté à tous les planeswalkers à chaque tour ; aussi Archangel Elspeth, Enduring Innocence et Akroma's Will. Dépend de l'un des deux Ajani pour être régulier.\n- Loyal Warhound n'accélérait que si l'on était en retard de terrains. Accélération : 9 sources au lieu de 10.\n- Pas Game Changer (liste de décembre 2026). Écartés lors de la même revue : Repurposed Enforcer (n'agit qu'en attaquant), Paladin Class, Cleric Class et Leader's Talent.\n\n## Plan de jeu\n\n- Worzel : les chats, Lae'zel, Drumbellower et Ojer Taq accélèrent la loyauté ; six Ajani, dont Ajani Resolute et Ajani, Outland Chaperone, améliorent l'activité précoce. Nils : taxation des créatures avec des marqueurs, Baird pour taxer aussi celles sans marqueurs, Orzhov Advokist et prolifération pour renforcer la défense. Tomik limite chaque planeswalker à un seul attaquant par combat ; Way of the Healer et Gideon's Memorial alimentent la défense en jetons.\n- Clever Concealment protège les permanents non-terrains ; Promise of Loyalty place des marqueurs serment, dissuade les attaques et réduit les armées. Contagion Engine augmente la densité de prolifération. Nesting Grounds peut déplacer un marqueur d'un permanent contrôlé vers un autre, en rituel. Akroma's Will est un finisseur de combat.\n- Vérifier les sorties aux tours 1–3, la courbe (notamment Ojer Taq et Contagion Engine à six manas), la pioche après retrait de Mentor of the Meek et Dawn of Hope, et la protection des planeswalkers. Les simulations v0.1 restent historiques : aucune nouvelle simulation ni test Moxfield à ce stade. Contrôle du compte et des doublons effectué, pas d'audit automatisé exhaustif de toutes les cartes.\n- Sources : https://magic.wizards.com/en/formats/commander ; https://commanderfox.com/game-changers ; https://mtg.wtf/card/fra/195/Ajani-Resolute ; https://mtg.wtf/card/ecl/284/Ajani-Outland-Chaperone ; https://mtg.wtf/card/c21/21/Promise-of-Loyalty .",
+     "jetons": [
+      {
+       "id": "w_3_3_angel_flying",
+       "sources": [
+        "Elspeth Resplendent"
+       ]
+      },
+      {
+       "id": "w_4_4_angel_flying_vigilance",
+       "sources": [
+        "Serra the Benevolent"
+       ]
+      },
+      {
+       "id": "w_x_x_avatar_life_total",
+       "sources": [
+        "Ajani Goldmane"
+       ]
+      },
+      {
+       "id": "cadet",
+       "sources": [
+        "Way of the Healer"
+       ]
+      },
+      {
+       "id": "w_2_2_cat",
+       "sources": [
+        "Ajani, Caller of the Pride"
+       ]
+      },
+      {
+       "id": "w_1_1_cat_loyalty",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
+       "id": "w_2_2_knight_ally",
+       "sources": [
+        "Gideon, Ally of Zendikar"
+       ]
+      },
+      {
+       "id": "w_1_1_spirit_flying",
+       "sources": [
+        "Staff of the Storyteller"
+       ]
+      },
+      {
+       "id": "ajanis_pridemate",
+       "sources": [
+        "Ajani Resolute",
+        "Ajani, Strength of the Pride"
+       ]
+      },
+      {
+       "id": "w_1_1_human",
+       "sources": [
+        "Castle Ardenvale",
+        "Stroke of Midnight"
+       ]
+      },
+      {
+       "id": "w_1_1_kor_ally",
+       "sources": [
+        "Oath of Gideon"
+       ]
+      },
+      {
+       "id": "w_0_4_wall_defender_flying",
+       "sources": [
+        "Teyo, Geometric Tactician"
+       ]
+      },
+      {
+       "id": "u_1_1_fish",
+       "sources": [
+        "Fountainport"
+       ]
+      },
+      {
+       "id": "w_2_2_samurai_double_strike",
+       "sources": [
+        "The Eternal Wanderer"
+       ]
+      },
+      {
+       "id": "w_2_2_samurai_vigilance",
+       "sources": [
+        "The Wandering Emperor"
+       ]
+      },
+      {
+       "id": "gw_1_1_kithkin",
+       "sources": [
+        "Ajani, Outland Chaperone"
+       ]
+      },
+      {
+       "id": "w_1_1_soldier_lifelink",
+       "sources": [
+        "Archangel Elspeth"
+       ]
+      },
+      {
+       "id": "w_1_1_soldier",
+       "sources": [
+        "Basri Ket",
+        "Elspeth, Knight-Errant",
+        "Elspeth, Storm Slayer",
+        "Elspeth, Sun's Champion"
+       ]
+      },
+      {
+       "id": "g_3_3_elephant",
+       "sources": [
+        "Generous Gift"
+       ]
+      },
+      {
+       "id": "c_a_map_sac_explore",
+       "sources": [
+        "Get Lost"
+       ]
+      },
+      {
+       "id": "c_a_treasure_sac",
+       "sources": [
+        "Fountainport"
+       ]
+      }
+     ],
+     "copies": [
+      "Caretaker's Talent",
+      "Worzel, the Protector"
+     ]
     }
    ],
    "nom": "Worzel / Nils",
    "dossier": "12-worzel-nils",
    "compagnon": null,
-   "actif": "v0.6",
+   "actif": "v0.7",
    "proxies": {
     "Ajani Goldmane": [
      "miniatures/ajani-goldmane-v02.webp?v=f01b5b32"
@@ -22629,7 +23102,7 @@
      ]
     ],
     "rang": 16,
-    "version": "v0.6",
+    "version": "v0.7",
     "score": 3.48,
     "part": 21.5,
     "indiceDuel": 47.0
@@ -22666,7 +23139,7 @@
      ]
     ],
     "rang": 22,
-    "version": "v0.6",
+    "version": "v0.7",
     "score": 3.3,
     "part": 18.8,
     "indiceDuel": 40.6

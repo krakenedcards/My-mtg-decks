@@ -48,8 +48,8 @@
       "blob": "3e87505ed9063533eacd9a4391cbeb5567bb6771"
     },
     {
-      "path": "decks/12-worzel-nils/v0.6.md",
-      "blob": "2279f32f178ebef072a7a1583682abec5cdb4135"
+      "path": "decks/12-worzel-nils/v0.7.md",
+      "blob": "310f4a12a9e858157c6c37098b184eef11be5ad2"
     },
     {
       "path": "decks/13-olinda-skitter/v0.2.md",
@@ -700,7 +700,7 @@
         1
       ],
       "multiplayer": 0.05,
-      "note": "18 planeswalkers, prolifération, défense et jetons. v0.6 : Gideon's Memorial, Tomik et Way of the Healer (accélération des planeswalkers, protection, jetons) ; notes inchangées."
+      "note": "18 planeswalkers, prolifération, défense et jetons. v0.6 : Gideon's Memorial, Tomik et Way of the Healer (accélération des planeswalkers, protection, jetons) ; notes inchangées. v0.7 : Way of the Mentor remplace Loyal Warhound (loyauté sur gain de vie) ; notes inchangées."
     },
     {
       "project": 12,

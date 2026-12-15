@@ -53,7 +53,7 @@ Le cadre mono-blanc associe cartouches nacrés, lettres brun foncé et motifs de
 
 ## Terrains de base v01 — La plaine des gardiens
 
-[Illustration](illustrations/terrains-v01.png) · [Liste v0.6](../../decks/12-worzel-nils/v0.6.md)
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.7](../../decks/12-worzel-nils/v0.7.md)
 
 Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
 
