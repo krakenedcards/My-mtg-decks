@@ -47,13 +47,16 @@ jobs:
       - name: Régénérer les données et les miniatures
         run: python3 visualiseur/generer.py
 
+      - name: Textes français des cartes (page Goldfish)
+        run: python3 visualiseur/textes_fr.py || echo "::warning::Traductions de Forge injoignables ; on garde textes-fr.json."
+
       - name: Rassembler les résultats des simulations
         run: python3 visualiseur/simulations.py
 
       - name: Enregistrer les fichiers générés
         id: commit
         run: |
-          git add visualiseur/jetons.json cartes/*/JETONS.md visualiseur/donnees.json visualiseur/duels.json visualiseur/versions.json visualiseur/miniatures visualiseur/simulations.json
+          git add visualiseur/jetons.json cartes/*/JETONS.md visualiseur/donnees.json visualiseur/duels.json visualiseur/versions.json visualiseur/miniatures visualiseur/simulations.json visualiseur/textes-fr.json
           if git diff --cached --quiet; then
             echo "Rien à mettre à jour." >> "$GITHUB_STEP_SUMMARY"
             echo "change=false" >> "$GITHUB_OUTPUT"

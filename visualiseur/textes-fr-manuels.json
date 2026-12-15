@@ -1,0 +1,143 @@
+{
+  "_note": "Traductions françaises des cartes absentes des traductions officielles de Forge (cartes récentes ou sans impression française). Traductions non officielles, au gabarit des textes Wizards. Clé : nom Oracle anglais (face par face pour les cartes doubles).",
+  "Abigale, Poet Laureate": {
+    "nom": "Abigale, poétesse lauréate",
+    "type": "Créature légendaire : oiseau et barde",
+    "texte": "Vol\nÀ chaque fois que vous lancez un sort de créature, Abigale devient préparée. (Tant qu'elle est préparée, vous pouvez lancer une copie de son sort. Cela la rend non préparée.)"
+  },
+  "Heroic Stanza": {
+    "nom": "Strophe héroïque",
+    "type": "Rituel",
+    "texte": "Mettez un marqueur +1/+1 sur la créature ciblée."
+  },
+  "Ajani Resolute": {
+    "nom": "Ajani résolu",
+    "type": "Planeswalker légendaire : Ajani",
+    "texte": "À chaque fois que vous gagnez des points de vie, mettez un marqueur de loyauté sur Ajani.\n0 : Vous gagnez 1 point de vie.\n−4 : Créez un jeton de créature 2/2 blanche Chat et Soldat appelé Frère de bande d'Ajani avec « À chaque fois que vous gagnez des points de vie, mettez un marqueur +1/+1 sur ce jeton. »\n−10 : Vous obtenez un emblème avec « Les créatures que vous contrôlez gagnent +2/+2. »"
+  },
+  "Budoka Gardener": {
+    "nom": "Jardinier budoka",
+    "type": "Créature : humain et moine",
+    "texte": "{T} : Vous pouvez mettre sur le champ de bataille une carte de terrain de votre main. Si vous contrôlez dix terrains ou plus, retournez le Jardinier budoka."
+  },
+  "Dokai, Weaver of Life": {
+    "nom": "Dokai, tisseur de vie",
+    "type": "Créature légendaire : humain et moine",
+    "texte": "{4}{G}{G}, {T} : Créez un jeton de créature X/X verte Élémental, X étant le nombre de terrains que vous contrôlez."
+  },
+  "Court of Locthwain": {
+    "nom": "Cour de Locthwain",
+    "type": "Enchantement",
+    "texte": "Quand la Cour de Locthwain arrive, vous devenez le monarque.\nAu début de votre entretien, exilez la carte du dessus de la bibliothèque de l'adversaire ciblé. Vous pouvez jouer cette carte tant qu'elle reste exilée, et du mana de n'importe quel type peut être dépensé pour la lancer. Si vous êtes le monarque, jusqu'à la fin du tour, vous pouvez lancer un sort parmi les cartes exilées avec la Cour de Locthwain sans payer son coût de mana."
+  },
+  "Elven Passage": {
+    "nom": "Passage elfique",
+    "type": "Terrain",
+    "texte": "{T}, payez 1 point de vie, sacrifiez ce terrain : Cherchez une carte de terrain de base dans votre bibliothèque, mettez-la sur le champ de bataille engagée, puis mélangez. Vous pouvez contempler un elfe. Si vous faites ainsi, dégagez ce terrain. (Pour contempler un elfe, choisissez un elfe que vous contrôlez ou révélez une carte d'elfe de votre main.)"
+  },
+  "Fblthp, Impossibly Lost": {
+    "nom": "Fblthp, perdu à jamais",
+    "type": "Créature légendaire : homoncule",
+    "texte": "Quand un ou plusieurs de vos adversaires subissent des blessures de combat pendant votre tour, piochez deux cartes. S'il n'y a aucune carte dans votre bibliothèque, vous gagnez la partie. Le propriétaire de Fblthp le mélange dans sa bibliothèque. (Si vous piochez dans une bibliothèque vide de cette façon, vous gagnez quand même la partie.)"
+  },
+  "Gideon's Memorial": {
+    "nom": "Mémorial de Gideon",
+    "type": "Artefact légendaire",
+    "texte": "Les jetons de créature que vous contrôlez gagnent +1/+0 et ont la vigilance.\n{T} : Ajoutez un mana de la couleur de votre choix. Ne dépensez ce mana que pour lancer un sort de planeswalker.\n{1}{W}, défaussez-vous de cette carte : Elle inflige 4 blessures à une créature attaquante ou bloqueuse ciblée."
+  },
+  "Hobbit Hole": {
+    "nom": "Trou de hobbit",
+    "type": "Terrain",
+    "texte": "{T}, sacrifiez ce terrain : Cherchez une carte de terrain de base dans votre bibliothèque, mettez-la sur le champ de bataille engagée, puis mélangez.\nCyclage de semi-homme {4} ({4}, défaussez-vous de cette carte : Cherchez une carte de semi-homme dans votre bibliothèque, révélez-la, mettez-la dans votre main, puis mélangez.)"
+  },
+  "Lyra, Archangel of Dawn": {
+    "nom": "Lyra, archange de l'aube",
+    "type": "Créature légendaire : ange et chevalier",
+    "texte": "Vol\nÀ chaque fois que vous gagnez des points de vie, mettez un marqueur +1/+1 sur chaque ange que vous contrôlez."
+  },
+  "Lyra, Tolarian Archangel": {
+    "nom": "Lyra, archange tolarienne",
+    "type": "Créature légendaire : ange et sorcier",
+    "texte": "Vol\nAu début de chaque étape de fin, si vous avez pioché trois cartes ou plus ce tour-ci, créez un jeton de créature 3/3 bleue Ange avec le vol.\n{3}{U}{U} : Jusqu'à la fin du tour, à chaque fois que Lyra inflige des blessures de combat à un joueur, piochez deux cartes."
+  },
+  "Marwyn, the Preserver": {
+    "nom": "Marwyn, la gardienne",
+    "type": "Créature légendaire : elfe et druide",
+    "texte": "Les terrains que vous contrôlez ont la défense talismanique. (Ils ne peuvent pas être la cible de sorts ou de capacités que vos adversaires contrôlent.)\n{2} : Renvoyez une carte de terrain ciblée de votre cimetière dans votre main."
+  },
+  "Olinda the Oblivious": {
+    "nom": "Olinda l'insouciante",
+    "type": "Créature légendaire : mouffette et gredin",
+    "texte": "À chaque fois qu'Olinda arrive ou attaque, pour chaque adversaire, mettez un marqueur « odeur » sur jusqu'à une créature ciblée que ce joueur contrôle et qui n'a pas de marqueur « odeur ». Chacune de ces créatures a « Au début de votre entretien, vous perdez 2 points de vie » tant qu'elle a un marqueur « odeur ». (Elles continuent de sentir après qu'Olinda a quitté le champ de bataille.)"
+  },
+  "Simulacrum Shaper": {
+    "nom": "Façonneuse de simulacres",
+    "type": "Créature : elfe et druide",
+    "texte": "Quand cette créature arrive, vous pouvez chercher une carte de terrain de base dans votre bibliothèque, la mettre sur le champ de bataille engagée, puis mélanger.\nQuand cette créature meurt, piochez une carte."
+  },
+  "Smaug the Impenetrable": {
+    "nom": "Smaug l'impénétrable",
+    "type": "Créature légendaire : dragon",
+    "texte": "Vol, indestructible, célérité\nÀ chaque fois que Smaug subit des blessures non-combat, créez autant de jetons Trésor."
+  },
+  "The Everforger": {
+    "nom": "Le Forgeur éternel",
+    "type": "Créature-artefact légendaire : construction",
+    "texte": "Briseur de règles — Un deck avec ce commandant peut contenir des cartes de créature-artefact et d'équipement de n'importe quelle identité couleur et n'importe quelles cartes de terrain de base.\nÀ chaque fois que vous lancez un sort de créature-artefact ou d'équipement, vous pouvez copier ce sort. Ne faites cela qu'une seule fois par tour. (La copie devient un jeton.)"
+  },
+  "Tolabow, Loch Rascal": {
+    "nom": "Tolabow, chenapan du loch",
+    "type": "Créature légendaire : loutre",
+    "texte": "Briseur de règles — Si Tolabow, chenapan du loch est votre commandant, l'identité couleur des cartes d'éphémère et de rituel de votre deck peut inclure une couleur de votre choix absente de l'identité couleur de votre commandant, et votre deck peut contenir n'importe quelles cartes de terrain de base.\nÀ chaque fois que vous lancez un sort d'éphémère ou de rituel, créez un jeton de créature 1/1 bleue et rouge Loutre avec la prouesse. (À chaque fois que vous lancez un sort non-créature, cette créature gagne +1/+1 jusqu'à la fin du tour.)"
+  },
+  "Tomik, Orzhov Lawmage": {
+    "nom": "Tomik, légiste orzhov",
+    "type": "Créature légendaire : humain et conseiller",
+    "texte": "Vol\nLes planeswalkers que vous contrôlez ont « Une seule créature au plus peut attaquer ce planeswalker à chaque combat. »\n{T} : Une créature ciblée avec un marqueur +1/+1 acquiert le vol jusqu'à la fin du tour."
+  },
+  "Toothy, Imaginary Friend": {
+    "nom": "Dentu, ami imaginaire",
+    "type": "Créature légendaire : illusion",
+    "texte": "Partenariat avec Pir, chenapan imaginatif (Quand cette créature arrive, le joueur ciblé peut mettre Pir dans sa main depuis sa bibliothèque, puis mélanger.)\nÀ chaque fois que vous piochez une carte, mettez un marqueur +1/+1 sur Dentu, ami imaginaire.\nQuand Dentu quitte le champ de bataille, piochez une carte pour chaque marqueur +1/+1 sur lui."
+  },
+  "U.S.S. Voyager, Lone Wanderer": {
+    "nom": "U.S.S. Voyager, vagabond solitaire",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Quand l'U.S.S. Voyager arrive, révélez les cartes du dessus de votre bibliothèque jusqu'à ce que vous révéliez deux cartes de terrain. Mettez ces cartes de terrain sur le champ de bataille engagées et le reste au-dessous de votre bibliothèque dans un ordre aléatoire.\nStation (Engagez une autre créature que vous contrôlez : Mettez autant de marqueurs « charge » que sa force sur ce vaisseau spatial. N'utilisez la station qu'à la vitesse d'un rituel. C'est une créature-artefact à 8+.)\nSTATION 8+\nVol, vigilance"
+  },
+  "Verdant Kraken": {
+    "nom": "Kraken verdoyant",
+    "type": "Créature : plante et kraken",
+    "texte": "Au début de l'entretien de chaque joueur, vous créez un jeton de créature-terrain 3/3 vert Forêt et Tentacule. (Il a « {T} : Ajoutez {G}. » Il est affecté par le mal d'invocation jusqu'à votre prochain tour.)"
+  },
+  "Way of the Healer": {
+    "nom": "Voie de la guérisseuse",
+    "type": "Enchantement légendaire",
+    "texte": "Quand la Voie de la guérisseuse arrive, renforcez Jace 5. (Mettez cinq marqueurs de loyauté sur un jeton Jace que vous contrôlez. Si vous n'en contrôlez pas, créez d'abord un jeton de planeswalker bleu Jace avec « −1 : Surveillance 1 » et « −3 : Piochez une carte. »)\nLes planeswalkers que vous contrôlez ont « −2 : Créez un jeton de créature 2/2 incolore Sorcier et Soldat appelé Cadet. Surveillance 1. »"
+  },
+  "Way of the Mentor": {
+    "nom": "Voie du mentor",
+    "type": "Enchantement légendaire",
+    "texte": "Quand la Voie du mentor arrive, renforcez Jace 5. (Mettez cinq marqueurs de loyauté sur un jeton Jace que vous contrôlez. Si vous n'en contrôlez pas, créez d'abord un jeton de planeswalker bleu Jace avec « −1 : Surveillance 1 » et « −3 : Piochez une carte. »)\nÀ chaque fois que vous gagnez des points de vie, mettez un marqueur de loyauté sur chaque planeswalker que vous contrôlez."
+  },
+  "Whtz, the Bibliophile": {
+    "nom": "Whtz, le bibliophile",
+    "type": "Créature légendaire : homoncule",
+    "texte": "Briseur de règles — Un deck avec ce commandant n'a pas de taille maximale.\n{3}, {T} : Vous piochez une carte et vous gagnez 1 point de vie. Cette capacité coûte {3} de moins à activer si votre deck de départ comptait 200 cartes ou plus."
+  },
+  "Will Riker, First in the Field": {
+    "nom": "Will Riker, premier sur le terrain",
+    "type": "Créature légendaire : humain et officier",
+    "texte": "Au début du combat pendant votre tour, révélez les cartes du dessus de votre bibliothèque jusqu'à ce que vous révéliez deux cartes de terrain. Mettez ces cartes de terrain sur le champ de bataille et le reste au-dessous de votre bibliothèque dans un ordre aléatoire. Sacrifiez ces terrains au début de votre prochaine étape de fin."
+  },
+  "Worzel, the Protector": {
+    "nom": "Worzel, la protectrice",
+    "type": "Planeswalker légendaire : Worzel",
+    "texte": "0 : Créez un jeton de créature 1/1 blanche Chat avec « {T} : Mettez un marqueur de loyauté sur chaque planeswalker que vous contrôlez. »\n−1 : Regardez les six cartes du dessus de votre bibliothèque. Vous pouvez révéler une carte de planeswalker ou de plaine de base parmi elles et la mettre dans votre main. Mettez le reste au-dessous de votre bibliothèque dans un ordre aléatoire.\n−8 : Créez dix jetons Farfadets de la scrutaie. (Ce sont des créatures 1/1 vertes Peuple fée avec le vol.)\nWorzel, la protectrice peut être votre commandant."
+  },
+  "Mirkwood Pathmaker": {
+    "nom": "Éclaireur de Grand'Peur",
+    "type": "Créature : elfe et rôdeur",
+    "texte": "La force et l'endurance de l'Éclaireur de Grand'Peur sont chacune égales au nombre de terrains que vous contrôlez."
+  }
+}

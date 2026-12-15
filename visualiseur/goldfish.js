@@ -21,7 +21,7 @@ const cle = n => n.toLowerCase().split(' // ')[0].trim();
 const pause = ms => new Promise(r => setTimeout(r, ms));
 const melanger = t => { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
 
-let donnees = null, cache = {};
+let donnees = null, cache = {}, textesFr = {};
 let partie = null;           // état de la partie en cours (sérialisable)
 let pile = [];               // états précédents, pour Annuler
 let choix = { projet: null, cmd: 0 };
@@ -107,7 +107,10 @@ async function charger(noms, progression) {
 // ---------- Données du deck ----------
 const projet = id => donnees.projets.find(p => p.id === id);
 const versionActive = p => p.versions.find(v => v.version === p.actif) || p.versions.at(-1);
-const nomFr = n => info(n)?.fr?.split(' // ')[0] || n.split(' // ')[0];
+// Textes français enregistrés dans le dépôt (textes-fr.json) : traductions faites à la main pour les cartes
+// sans version française, sinon traductions officielles reprises de Forge.
+const frStocke = (nom, face = 0) => textesFr[nom.split(' // ')[face] ?? nom.split(' // ')[0]] || null;
+const nomFr = n => { const s = frStocke(n); return (s?.manuel && s.nom) || info(n)?.fr?.split(' // ')[0] || s?.nom || n.split(' // ')[0]; };
 const court = n => nomFr(n).split(',')[0];
 const defJeton = id => donnees.jetons?.[id] || { nom: id, nom_fr: id, type_fr: '', couleurs: [], pt: null, texte: '' };
 
@@ -133,13 +136,15 @@ function texteDe(carte) {
 // Textes affichés : français imprimé si Scryfall le connaît, sinon Oracle anglais.
 function texteAffiche(carte, face = carte.face || 0) {
   if (carte.jeton) { const d = defJeton(carte.jeton); return d.texte_fr ?? d.texte ?? ''; }
-  const i = info(carte.nom);
-  return i?.texteFr?.[face] || i?.faces?.[face]?.texte || '';
+  const i = info(carte.nom), s = frStocke(i?.faces?.[face]?.nom || carte.nom);
+  if (s?.manuel && s.texte) return s.texte;
+  return i?.texteFr?.[face] || s?.texte || i?.faces?.[face]?.texte || '';
 }
 function typeAffiche(carte, face = carte.face || 0) {
   if (carte.jeton) return defJeton(carte.jeton).type_fr || '';
-  const i = info(carte.nom);
-  return i?.typeFr?.[face] || i?.faces?.[face]?.type || '';
+  const i = info(carte.nom), s = frStocke(i?.faces?.[face]?.nom || carte.nom);
+  if (s?.manuel && s.type) return s.type;
+  return i?.typeFr?.[face] || s?.type || i?.faces?.[face]?.type || '';
 }
 const est = (carte, t) => typeDe(carte).includes(t);
 const estTerrain = carte => est(carte, 'Land');
@@ -329,8 +334,13 @@ function capacitesLoyaute(carte) {
     res.push({ cout: m[1] === '+' ? n : m[1] ? (n === null ? null : -n) : 0, signe: m[1] === '+' ? '+' : m[1] ? '−' : '', brut: m[2], texte: m[3] });
   }
   // Même capacité dans le texte français (« +1 : … »), dans le même ordre.
-  const fr = (info(carte.nom)?.texteFr?.[carte.face || 0] || '').split('\n').map(l => l.match(/^\[?([+−\-]?)(\d+|X)\]?\s*:\s*(.+)$/)).filter(Boolean);
+  const fr = texteAffiche(carte).split('\n').map(l => l.match(/^\[?([+−\-]?)(\d+|X)\]?\s*:\s*(.+)$/)).filter(Boolean);
   if (fr.length === res.length) res.forEach((r, k) => { r.fr = fr[k][3]; });
+  else {
+    // Nombre de lignes différent : on apparie par coût de loyauté, dans l'ordre.
+    const reste = fr.map(m => ({ cle: (m[1] && m[1] !== '+' ? '−' : m[1]) + m[2], texte: m[3] }));
+    for (const r of res) { const i = reste.findIndex(x => x.cle === r.signe + r.brut); if (i >= 0) { r.fr = reste[i].texte; reste.splice(0, i + 1); } }
+  }
   res.forEach(r => { r.aff = r.fr || r.texte; });
   return res;
 }
@@ -1338,6 +1348,7 @@ document.addEventListener('dblclick', e => {
 (async () => {
   try {
     donnees = await (await fetch('donnees.json?v=gf1', { cache: 'no-cache' })).json();
+    textesFr = await fetch('textes-fr.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
     const [direct, fv] = await Promise.all([Direct.proxies(), Direct.fichiers().catch(() => null)]);
     if (direct && fv) Direct.appliquerDonnees(donnees, direct, fv.m);
   } catch {
