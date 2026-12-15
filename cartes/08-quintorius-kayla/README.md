@@ -103,3 +103,13 @@ Tablettes et textes inchangés. Variantes hors visualiseur.
 ## Étude G — Palais gravé
 
 [Quintorius](essais/quintorius-portrait-g-v01.png) · [Kayla](essais/kayla-portrait-g-v01.png) · [Diptyque](essais/portraits-g-v01.png). Palais, trône, oiseau et esprits en gravure colorée. Le relief reste sur les deux protagonistes et le parchemin tenu par Quintorius. Variante hors visualiseur.
+
+## Essais rangés comme versions (15/12/2026)
+
+Les essais ci-dessus figurent maintenant sur la page Versions du visualiseur, sous la carte qu’ils représentent. Copies dans `apercus/` et `cartes/` (les SVG chargent leurs illustrations depuis `essais/`). `proxies.json` est inchangé : les modèles actifs restent Quintorius fresque v04, Kayla fresque v01, Plaine et Montagne fresque v04.
+
+- Quintorius (`quintorius-fresque`) : v01 à v03 = fresques v01 à v03 ; v04 = modèle actif ; v05 à v11 = portraits A à G.
+- Kayla (`kayla-fresque`) : v01 = modèle actif ; v02 à v08 = portraits A à G.
+- Plaine (`plaine-08-fresque`) et Montagne (`montagne-08-fresque`) : v01 à v03 = terrains en fresque v01 à v03 ; v04 = modèle actif.
+
+Les études d’ambiance (calcaire, reine, vallée, fresque-v01, planches portraits-*) ne sont pas des cartes complètes et restent dans `essais/`.
