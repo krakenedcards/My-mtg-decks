@@ -185,7 +185,12 @@ function capacitesMana(carte, identite) {
 function source(carte, identite) {
   const caps = capacitesMana(carte, identite);
   if (!caps.length) return null;
-  return { uid: carte.uid, n: Math.max(...caps.map(c => c.n)), c: [...new Set(caps.flatMap(c => [...c.c]))].join(''), sac: caps.every(c => c.sac) };
+  const seul = /Spend this mana only to cast (a|an) planeswalker spell/.test(texteDe(carte)) ? 'Planeswalker' : null;
+  return { uid: carte.uid, n: Math.max(...caps.map(c => c.n)), c: [...new Set(caps.flatMap(c => [...c.c]))].join(''), sac: caps.every(c => c.sac), seul };
+}
+// Terrains jouables par tour : 1 + « You may play an additional land » (Exploration, Dryade, Burgeoning…).
+function terrainsMax() {
+  return 1 + partie.zones.champ.map(u => partie.cartes[u]).reduce((a, c) => a + (/[Yy]ou may play an additional land/.test(texteDe(c)) ? 1 : /[Yy]ou may play two additional lands/.test(texteDe(c)) ? 2 : 0), 0);
 }
 function peutAgir(carte) {
   if (!estCreature(carte) || !carte.malade) return true;
@@ -195,13 +200,26 @@ function aLeMot(carte, mot) {
   if (carte.jeton) return new RegExp(`\\b${mot}\\b`, 'i').test(defJeton(carte.jeton).texte || '');
   return (info(carte.nom)?.mots || []).includes(mot);
 }
-function sourcesDispo() {
+// pour : ligne de type du sort à payer (le mana réservé, comme le Mémorial de Gideon, n'est compté que s'il convient).
+function sourcesDispo(pour = null) {
   const id = partie.identite;
   const l = partie.zones.champ.map(u => partie.cartes[u]).filter(c => !c.engage && peutAgir(c)).map(c => source(c, id)).filter(Boolean);
   // « Un mana d'un type qu'un terrain que vous contrôlez pourrait produire » : couleurs des autres terrains.
   const terres = [...new Set(partie.zones.champ.map(u => partie.cartes[u]).filter(estTerrain).map(c => source(c, id)).filter(s => s && !s.c.includes('L')).flatMap(s => [...s.c]))].join('');
   for (const s of l) if (s.c.includes('L')) s.c = s.c.replace('L', '') + terres || 'C';
-  return l;
+  // Effets globaux sur les types de terrain : Dryade du bosquet ilysien (tous les types de base), Yavimaya (Forêt).
+  const champ = partie.zones.champ.map(u => partie.cartes[u]);
+  let ajout = '';
+  if (champ.some(c => /Lands you control are every basic land type/.test(texteDe(c)))) ajout += 'WUBRG';
+  if (champ.some(c => /Each land is a Forest/.test(texteDe(c)))) ajout += 'G';
+  if (ajout) {
+    for (const c of champ.filter(c => estTerrain(c) && !c.engage && peutAgir(c))) {
+      const s = l.find(x => x.uid === c.uid);
+      if (s) s.c = [...new Set(s.c + ajout)].join('');
+      else l.push({ uid: c.uid, n: 1, c: ajout, sac: false });
+    }
+  }
+  return l.filter(s => !s.seul || (pour && pour.includes(s.seul)));
 }
 function resumeMana() {
   const s = sourcesDispo();
@@ -230,10 +248,10 @@ const valeurCout = c => { const l = lireCout(c); return l.generique + l.pips.len
 // Paiement automatique : affecte les sources aux symboles colorés (recherche en profondeur),
 // puis le générique avec les sources restantes. Préfère les sources mono-couleur, garde les
 // Trésors (sacrifiés) pour la fin et utilise d'abord le reste d'une source déjà engagée.
-function payer(cout, sup = 0) {
+function payer(cout, sup = 0, pour = null) {
   const l = lireCout(cout);
   l.generique += sup;
-  const sources = sourcesDispo();
+  const sources = sourcesDispo(pour);
   const unites = [];
   for (const s of sources) for (let k = 0; k < s.n; k++) unites.push({ uid: s.uid, c: s.c, sac: s.sac, k });
   const poids = u => (u.sac ? 100 : 0) + u.c.length * 2 + (u.c === 'C' ? -1 : 0);
@@ -278,9 +296,9 @@ function payer(cout, sup = 0) {
   const uids = [...engages()];
   return { ok: true, uids, vie, sac: uids.filter(u => sources.find(s => s.uid === u)?.sac) };
 }
-function maxX(cout, sup = 0) {
+function maxX(cout, sup = 0, pour = null) {
   let x = 0;
-  while (x < 40 && payer(cout, sup + x + 1).ok) x++;
+  while (x < 40 && payer(cout, sup + x + 1, pour).ok) x++;
   return x;
 }
 
@@ -296,6 +314,7 @@ function arriveEngage(carte) {
   if (/two or more other lands/.test(suite)) return { engage: autres.length < 2 };
   if (/pay 2 life/.test(suite)) return { engage: false, vie: 2 };
   if (/two or more opponents/.test(suite)) return { engage: false };
+  if (/basic land/.test(suite)) return { engage: !autres.some(c => typeDe(c).includes('Basic')) };
   const types = [...suite.matchAll(/\b(Plains|Island|Swamp|Mountain|Forest)\b/g)].map(x => x[1]);
   if (types.length) return { engage: !autres.some(c => types.some(ty => typeDe(c).includes(ty))) };
   if (/legendary creature|legendary/.test(suite)) return { engage: !partie.zones.champ.some(u => /Legendary Creature/.test(typeDe(partie.cartes[u]))) };
@@ -428,7 +447,8 @@ function retirer(uid) { const z = zoneDe(uid); if (z) partie.zones[z] = partie.z
 
 function demarrer(p, iCmd) {
   const { v, cfg, cartes } = listeDeck(p, iCmd);
-  const id = info(cfg.nom)?.ci || [];
+  // Identité couleur du commandant (Scryfall), à défaut les symboles de son coût.
+  const id = info(cfg.nom)?.ci?.length ? info(cfg.nom).ci : [...new Set((info(cfg.nom)?.faces || []).flatMap(f => (f.cout || '').match(/[WUBRG]/g) || []))];
   partie = {
     projet: p.id, version: v.version, cmd: cfg.nom, iCmd, tour: 0, vie: 40, adv: 40, degatsCmd: 0, terrains: 0,
     lancesCmd: 0, identite: id, mulligans: 0, garde: false, fini: false, journal: [], cartes: {},
@@ -481,13 +501,19 @@ function entrer(uid, opts = {}) {
     const atterr = partie.zones.champ.map(u => partie.cartes[u]).filter(x => x.uid !== uid && /Landfall|Whenever a land (you control )?enters|Whenever one or more lands (you control )?enter/.test(texteDe(x)));
     if (atterr.length) rappel('Atterrissage', atterr);
   }
-  if (!c.jeton && /When (this|[^,]*?) enters|enters, /.test(texteDe(c)) && !estTerrain(c)) rappel('Arrivée', [c]);
+  if (!c.jeton && /When (this|[^,]*?) enters|enters, /.test(texteDe(c)) && !estTerrain(c)) {
+    rappel('Arrivée', [c]);
+    const etb = (texteDe(c).split('\n').find(l => /When (this|[^,]*?) enters|enters, /.test(l)) || '');
+    const r = analyseRecherche(etb);
+    if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
+  }
   if (estTerrain(c) && /When this land enters/.test(texteDe(c))) {
     const r = analyseRecherche(texteDe(c));
     if (r) { toast(`${court(c.nom)} : sacrifier et chercher un terrain ?`, [['Chercher', () => activerRecherche(uid, true)]]); }
     else rappel('Arrivée', [c]);
   }
-  proposerJetons(c);
+  // Jetons proposés seulement si la carte les crée en arrivant (sinon : boutons « Créer » de sa fiche, capacités de loyauté).
+  if (!est(c, 'Planeswalker') && (texteDe(c).split('\n').some(l => /enters/.test(l) && /[Cc]reate/.test(l)))) proposerJetons(c);
 }
 function quitterChamp(uid, vers, opts = {}) {
   const c = partie.cartes[uid];
@@ -529,7 +555,7 @@ function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
   const terrain = /Land/.test(f.type) && !/\/\//.test(f.type);
   memoriser();
   if (terrain) {
-    if (partie.terrains >= 1 && !gratuit) toast(`C'est ton ${partie.terrains + 1}e terrain ce tour-ci.`);
+    if (partie.terrains >= terrainsMax() && !gratuit) toast(`C'est ton ${partie.terrains + 1}e terrain ce tour-ci (${terrainsMax()} permis).`);
     c.face = face;
     partie.terrains++;
     entrer(uid);
@@ -549,7 +575,7 @@ function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
     return choisirX(uid, face, cout, taxe);
   }
   if (!gratuit) {
-    const r = payer(cout, taxe + (x || 0) * lireCout(cout).x);
+    const r = payer(cout, taxe + (x || 0) * lireCout(cout).x, f.type);
     if (!r.ok) {
       pile.pop();
       toast(`Impossible de payer ${court(c.nom)} : ${r.raison}.`, [['Jouer quand même', () => jouer(uid, { gratuit: true, face, x })]]);
@@ -769,9 +795,9 @@ function trierMain() {
   });
 }
 function jouable(c) {
-  if (estTerrain(c)) return partie.terrains < 1;
+  if (estTerrain(c)) return partie.terrains < terrainsMax();
   const f = faceDe(c);
-  return payer(f.cout || '', lireCout(f.cout || '').x ? 0 : 0).ok;
+  return payer(f.cout || '', 0, f.type).ok;
 }
 
 function rendre() {
@@ -806,7 +832,7 @@ function rendre() {
         </div>
       </div>
       <div class="mana"><span>Mana dispo</span><b>${m.total}</b>${m.couleurs.map(c => `<span class="pip ${c}">${c}</span>`).join('')}
-        <span class="discret" style="margin-left:auto">Terrain ${partie.terrains ? 'joué' : 'à jouer'}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
+        <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
       ${rang('Créatures', creatures)}${rang('Autres permanents', autres)}${rang('Terrains', terrains)}
       ${champ.length ? '' : '<p class="discret" style="text-align:center;margin-top:24px">Touche une carte de ta main pour la jouer.<br>Le mana est payé automatiquement.</p>'}
     </div>
@@ -906,7 +932,7 @@ function feuilleCarte(uid) {
   if (z === 'main') {
     const terrain = estTerrain(c);
     const cout = f.cout || '';
-    const r = terrain ? null : payer(cout);
+    const r = terrain ? null : payer(cout, z === 'cmd' ? 2 * partie.lancesCmd : 0, f.type);
     a.push(['jouer', terrain ? 'Jouer le terrain' : `Lancer ${cout ? esc(cout) : ''}${r && !r.ok ? ' (mana insuffisant)' : ''}`, 'principal']);
     if (faces.length > 1 && ['modal_dfc', 'adventure', 'split'].includes(i.layout)) a.push(['jouer1', `${/Land/.test(faces[1].type) ? 'Jouer' : 'Lancer'} ${esc(faces[1].nom)} ${esc(faces[1].cout || '')}`]);
     a.push(['gratuit', 'Jouer sans payer'], ['cim', 'Défausser'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque'], ['champEngage', 'Mettre sur le champ engagé']);
