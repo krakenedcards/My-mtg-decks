@@ -113,6 +113,17 @@ def miniatures(proxies):
     return chemins
 
 
+def libelle_jeton(nom):
+    """« Jeton/c_a_treasure_sac » → « Jeton Trésor » (noms lisibles pour les pages Duels et Versions)."""
+    if not nom.startswith('Jeton/'):
+        return nom
+    fichier = ICI / 'jetons.json'
+    if not hasattr(libelle_jeton, 'defs'):
+        libelle_jeton.defs = json.loads(fichier.read_text())['jetons'] if fichier.exists() else {}
+    d = libelle_jeton.defs.get(nom[6:])
+    return f"Jeton {d['nom_fr']}{' ' + d['pt'] if d.get('pt') else ''}" if d else nom
+
+
 def catalogue_duels(proxies, mini, noms_projets):
     """Liste des proxies pour la page Duels : un élément par image (recto + verso éventuel).
 
@@ -123,7 +134,7 @@ def catalogue_duels(proxies, mini, noms_projets):
     for projet, info in proxies.items():
         for nom, fichiers in info['cartes'].items():
             bases = tuple([fichiers] if isinstance(fichiers, str) else fichiers)
-            groupes.setdefault((projet, bases), []).append(nom)
+            groupes.setdefault((projet, bases), []).append(libelle_jeton(nom))
     liste = []
     for (projet, bases), noms in groupes.items():
         info = proxies[projet]
@@ -164,7 +175,7 @@ def catalogue_versions(proxies, mini, noms_projets):
             for base in ([fichiers] if isinstance(fichiers, str) else fichiers):
                 actuels.add(base)
                 m = VERSION.match(base)
-                noms.setdefault(m[1] if m else base, []).append(nom)
+                noms.setdefault(m[1] if m else base, []).append(libelle_jeton(nom))
         groupes = {}
         for source in dossier.glob('*.png'):
             m = VERSION.match(source.stem)
@@ -270,7 +281,21 @@ def main():
                          svg=f"../{cartes_svg.relative_to(RACINE).as_posix()}/{b}.svg" if (cartes_svg / f'{b}.svg').exists() else None)
                     for b in bases]
 
-    sortie = dict(projets=list(projets.values()), simulation=lire_simulation(registre))
+    # Jetons créés par les cartes de chaque version (visualiseur/jetons.py, à relancer après une nouvelle liste).
+    fichier_jetons = ICI / 'jetons.json'
+    definitions = {}
+    if fichier_jetons.exists():
+        jetons = json.loads(fichier_jetons.read_text())
+        champs = ('nom', 'nom_fr', 'type_fr', 'couleurs', 'pt', 'texte', 'texte_fr', 'type')
+        definitions = {k: {c: d[c] for c in champs} for k, d in jetons['jetons'].items()}
+        for projet in projets.values():
+            for v in projet['versions']:
+                info = jetons['projets'].get(v['dossier'], {}).get(v['version'])
+                if info:
+                    v['jetons'] = [dict(id=j['id'], sources=j['sources']) for j in info['jetons']]
+                    v['copies'] = info['copies']
+
+    sortie = dict(projets=list(projets.values()), jetons=definitions, simulation=lire_simulation(registre))
     (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')
     duels = catalogue_duels(proxies, mini, {num: p['nom'] for num, p in projets.items()})
     (ICI / 'duels.json').write_text(json.dumps(dict(proxies=duels), ensure_ascii=False, indent=1) + '\n')
