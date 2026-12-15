@@ -5839,13 +5839,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -5870,13 +5870,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6271,13 +6271,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6302,13 +6302,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6735,13 +6735,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
