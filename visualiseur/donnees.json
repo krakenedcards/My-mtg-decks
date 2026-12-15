@@ -19458,6 +19458,18 @@
     ],
     "Fountainport": [
      "miniatures/wn-port-v01.webp?v=c8b65b4d"
+    ],
+    "Tocasia's Welcome": [
+     "miniatures/wn-ench-tocasia-v01.webp?v=54e7056c"
+    ],
+    "Enduring Innocence": [
+     "miniatures/wn-ench-innocence-v01.webp?v=de6f10c2"
+    ],
+    "Way of the Healer": [
+     "miniatures/wn-ench-guerisseuse-v01.webp?v=1e6cc2f3"
+    ],
+    "Way of the Mentor": [
+     "miniatures/wn-ench-mentor-v01.webp?v=b918acce"
     ]
    },
    "impression": {
@@ -19669,6 +19681,30 @@
      {
       "png": "../cartes/12-worzel-nils/apercus/wn-port-v01.png",
       "svg": "../cartes/12-worzel-nils/cartes/wn-port-v01.svg"
+     }
+    ],
+    "Tocasia's Welcome": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-ench-tocasia-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-ench-tocasia-v01.svg"
+     }
+    ],
+    "Enduring Innocence": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-ench-innocence-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-ench-innocence-v01.svg"
+     }
+    ],
+    "Way of the Healer": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-ench-guerisseuse-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-ench-guerisseuse-v01.svg"
+     }
+    ],
+    "Way of the Mentor": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-ench-mentor-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-ench-mentor-v01.svg"
      }
     ]
    }

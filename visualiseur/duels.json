@@ -2567,6 +2567,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Enduring Innocence",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Enduring Innocence"
+   ],
+   "fichiers": [
+    "wn-ench-innocence-v01"
+   ],
+   "empreinte": "de6f10c2e128a886",
+   "images": [
+    "miniatures/wn-ench-innocence-v01.webp?v=de6f10c2"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ench-innocence-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Fountainport",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2873,6 +2891,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Tocasia's Welcome",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Tocasia's Welcome"
+   ],
+   "fichiers": [
+    "wn-ench-tocasia-v01"
+   ],
+   "empreinte": "54e7056c2d1c56bf",
+   "images": [
+    "miniatures/wn-ench-tocasia-v01.webp?v=54e7056c"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ench-tocasia-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|War Room",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2888,6 +2924,42 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/wn-salle-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Way of the Healer",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Way of the Healer"
+   ],
+   "fichiers": [
+    "wn-ench-guerisseuse-v01"
+   ],
+   "empreinte": "1e6cc2f3b7949b14",
+   "images": [
+    "miniatures/wn-ench-guerisseuse-v01.webp?v=1e6cc2f3"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ench-guerisseuse-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Way of the Mentor",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Way of the Mentor"
+   ],
+   "fichiers": [
+    "wn-ench-mentor-v01"
+   ],
+   "empreinte": "b918acce0e6c95ed",
+   "images": [
+    "miniatures/wn-ench-mentor-v01.webp?v=b918acce"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ench-mentor-v01.png"
    ]
   },
   {

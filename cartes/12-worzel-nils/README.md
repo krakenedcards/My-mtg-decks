@@ -171,3 +171,12 @@ Les quatre planches ci-dessous sont des variantes reconstituées après la perte
 - [Deux compagnons d’Ajani et Talent du pourvoyeur](essais/chaton-r01/compagnons.jpg)
 
 Pour chaque nouvelle carte, varier la silhouette, les appuis, la direction du regard et l’émotion du chaton selon le lieu et l’action. Comparer les poses côte à côte avant validation. Garder les traits distinctifs du chaton webtoon et éviter de répéter la même posture de course ou de vol.
+
+## Enchantements · v01 · liste v0.7
+
+[Accueil et Innocence](illustrations/ench-decouvertes-v01.jpg) · [Les deux Voies](illustrations/ench-voies-v01.jpg). Le rappel de renforcement de Jace figure en italique. Le Serment de Gideon et le Talent du pourvoyeur conservent leurs versions actives.
+
+- [Accueil de Tocasia](apercus/wn-ench-tocasia-v01.png) · [SVG](cartes/wn-ench-tocasia-v01.svg) · [FR](https://scryfall.com/card/soc/181/fr)
+- [Innocence perpétuelle](apercus/wn-ench-innocence-v01.png) · [SVG](cartes/wn-ench-innocence-v01.svg) · [FR](https://scryfall.com/card/dsk/6/fr)
+- [Voie de la guérisseuse](apercus/wn-ench-guerisseuse-v01.png) · [SVG](cartes/wn-ench-guerisseuse-v01.svg) · [FR](https://scryfall.com/card/fra/207/fr)
+- [Voie du mentor](apercus/wn-ench-mentor-v01.png) · [SVG](cartes/wn-ench-mentor-v01.svg) · [FR](https://scryfall.com/card/fra/208/fr)

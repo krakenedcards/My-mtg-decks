@@ -211,7 +211,11 @@
       "Castle Ardenvale": "wn-ardenval-v01",
       "Nykthos, Shrine to Nyx": "wn-nykthos-v01",
       "Interplanar Beacon": "wn-flambeau-v01",
-      "Fountainport": "wn-port-v01"
+      "Fountainport": "wn-port-v01",
+      "Tocasia's Welcome": "wn-ench-tocasia-v01",
+      "Enduring Innocence": "wn-ench-innocence-v01",
+      "Way of the Healer": "wn-ench-guerisseuse-v01",
+      "Way of the Mentor": "wn-ench-mentor-v01"
     }
   },
   "13-olinda-skitter": {
