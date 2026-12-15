@@ -403,6 +403,7 @@ function deck() {
   <div class="outils">
     <input id="recherche" type="search" placeholder="Chercher une carte (français ou anglais)" value="${esc(etat.recherche)}" aria-label="Chercher une carte">
     ${p.impression ? '<button type="button" data-export="1">Export impression</button>' : ''}
+    <a class="bouton-lien" href="goldfish.html#${esc(p.id)}">Tester (goldfish)</a>
     ${v.configurations.map((c, i) => `<button type="button" data-copier="${i}">Copier${v.configurations.length > 1 ? ' pour ' + esc(etiquetteCmd(c)) : ' la liste'}</button>`).join('')}
   </div>
   <section><h2>${v.configurations.length > 1 ? 'Commandants' : 'Commandant'}${p.compagnon ? ' et compagnon' : ''} <small>${v.configurations.length + (p.compagnon ? 1 : 0)}</small></h2>
