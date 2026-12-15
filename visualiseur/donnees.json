@@ -5740,13 +5740,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6172,13 +6172,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -16422,6 +16422,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani, Strength of the Pride"
@@ -16506,8 +16512,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {
@@ -16901,6 +16906,12 @@
        ]
       },
       {
+       "id": "g_1_1_scryb_sprites",
+       "sources": [
+        "Worzel, the Protector"
+       ]
+      },
+      {
        "id": "ajanis_pridemate",
        "sources": [
         "Ajani, Strength of the Pride"
@@ -16979,8 +16990,7 @@
       }
      ],
      "copies": [
-      "Caretaker's Talent",
-      "Worzel, the Protector"
+      "Caretaker's Talent"
      ]
     },
     {

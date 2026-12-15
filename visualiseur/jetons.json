@@ -2989,7 +2989,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3003,7 +3003,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3166,7 +3166,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3180,7 +3180,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -6032,8 +6032,7 @@
     "chemin": "decks/12-worzel-laezel/v0.1.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -6156,6 +6155,14 @@
       "sources_fr": {
        "Ugin, the Ineffable": "Ugin, l'ineffable"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
@@ -6371,8 +6378,7 @@
     "chemin": "decks/12-worzel-laezel/v0.2.md",
     "actif": false,
     "copies": [
-     "Caretaker's Talent",
-     "Worzel, the Protector"
+     "Caretaker's Talent"
     ],
     "inconnus": [],
     "jetons": [
@@ -6495,6 +6501,14 @@
       "sources_fr": {
        "Ugin, the Ineffable": "Ugin, l'ineffable"
       }
+     },
+     {
+      "id": "g_1_1_scryb_sprites",
+      "sources": [
+       "Worzel, the Protector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      },
      {
       "id": "ajanis_pridemate",
