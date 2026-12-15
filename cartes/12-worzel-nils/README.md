@@ -89,3 +89,7 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 - [Talent du pourvoyeur](apercus/talent-pourvoyeur-v01.png) · [SVG](cartes/talent-pourvoyeur-v01.svg) · [FR](https://scryfall.com/card/blb/6/fr)
 - [Bâton du conteur](apercus/baton-conteur-v01.png) · [SVG](cartes/baton-conteur-v01.svg) · [FR](https://scryfall.com/card/frc/34/fr)
 - [Bennie Bracks, zoologiste](apercus/bennie-bracks-v01.png) · [SVG](cartes/bennie-bracks-v01.svg) · [FR](https://scryfall.com/card/mkc/57/fr)
+
+### Bennie Bracks · v02
+
+[Version au chaton ailé](apercus/bennie-bracks-v02.png) · [SVG](cartes/bennie-bracks-v02.svg) · [Illustration initiale, volet droit](illustrations/compagnons-initial-v01.jpg). La v01 au bureau reste archivée.
