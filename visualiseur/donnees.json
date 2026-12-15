@@ -5746,13 +5746,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_flying",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6178,13 +6178,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_flying",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -18481,7 +18481,7 @@
      "miniatures/baton-conteur-v01.webp?v=4a14cd2e"
     ],
     "Bennie Bracks, Zoologist": [
-     "miniatures/bennie-bracks-v02.webp?v=e704433f"
+     "miniatures/bennie-bracks-v03.webp?v=1bb7638e"
     ]
    },
    "impression": {
@@ -18631,8 +18631,8 @@
     ],
     "Bennie Bracks, Zoologist": [
      {
-      "png": "../cartes/12-worzel-nils/apercus/bennie-bracks-v02.png",
-      "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v02.svg"
+      "png": "../cartes/12-worzel-nils/apercus/bennie-bracks-v03.png",
+      "svg": "../cartes/12-worzel-nils/cartes/bennie-bracks-v03.svg"
      }
     ]
    }
