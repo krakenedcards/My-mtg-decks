@@ -1,6 +1,6 @@
 # Jetons à illustrer — 12-worzel-nils
 
-Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.6](../../decks/12-worzel-nils/v0.6.md). Ne pas modifier à la main : relancer le script après un changement de liste.
+Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.7](../../decks/12-worzel-nils/v0.7.md). Ne pas modifier à la main : relancer le script après un changement de liste.
 
 Un jeton est associé au deck dès qu’au moins une carte de la liste peut le créer. Suivre la direction artistique du [README de ce dossier](README.md), comme pour les cartes du deck.
 
