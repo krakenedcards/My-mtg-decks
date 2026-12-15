@@ -170,6 +170,38 @@ Les quatre planches ci-dessous sont des variantes reconstituées après la perte
 - [Plaine, Mémorial, Bâton et Bennie](essais/chaton-r01/plaine-objets.jpg)
 - [Deux compagnons d’Ajani et Talent du pourvoyeur](essais/chaton-r01/compagnons.jpg)
 
+### Cartes tirées des planches R01 (15 décembre 2026)
+
+Les quatre planches sont découpées case par case dans [illustrations/chaton-r01](illustrations/chaton-r01/). Chaque carte reçoit une nouvelle version, avec le cadre et le texte de la version précédente. Les versions actives dans le visualiseur restent inchangées jusqu’au choix de David (page Versions ou proxies.json).
+
+- Les cases des planeswalkers et des compagnons sont en paysage : la scène occupe le haut de la carte et se prolonge en miroir sous le texte.
+- Mémorial : la scène est agrandie et remontée pour garder le chaton au-dessus du cadre de texte. La tête de la statue sort du cadre.
+- Talent : le débordement du plat et de la queue (v03) est retiré, car il suivait l’ancienne illustration.
+- Bennie : base v02, sans les avant-bras et la table rapportés de la v03.
+
+| Carte | Nouvelle version |
+|---|---|
+| Karn's Bastion | [wn-bastion-v02](apercus/wn-bastion-v02.png) · [SVG](cartes/wn-bastion-v02.svg) |
+| War Room | [wn-salle-v02](apercus/wn-salle-v02.png) · [SVG](cartes/wn-salle-v02.svg) |
+| Nesting Grounds | [wn-nidification-v02](apercus/wn-nidification-v02.png) · [SVG](cartes/wn-nidification-v02.svg) |
+| Myriad Landscape | [wn-myriade-v02](apercus/wn-myriade-v02.png) · [SVG](cartes/wn-myriade-v02.svg) |
+| Eiganjo, Seat of the Empire | [wn-eiganjo-v02](apercus/wn-eiganjo-v02.png) · [SVG](cartes/wn-eiganjo-v02.svg) |
+| Castle Ardenvale | [wn-ardenval-v02](apercus/wn-ardenval-v02.png) · [SVG](cartes/wn-ardenval-v02.svg) |
+| Nykthos, Shrine to Nyx | [wn-nykthos-v02](apercus/wn-nykthos-v02.png) · [SVG](cartes/wn-nykthos-v02.svg) |
+| Interplanar Beacon | [wn-flambeau-v02](apercus/wn-flambeau-v02.png) · [SVG](cartes/wn-flambeau-v02.svg) |
+| Fountainport | [wn-port-v02](apercus/wn-port-v02.png) · [SVG](cartes/wn-port-v02.svg) |
+| Worzel, the Protector | [worzel-v05](apercus/worzel-v05.png) · [SVG](cartes/worzel-v05.svg) |
+| Ajani, Caller of the Pride | [ajani-caller-v03](apercus/ajani-caller-v03.png) · [SVG](cartes/ajani-caller-v03.svg) |
+| Serra the Benevolent | [pw-serra-v02](apercus/pw-serra-v02.png) · [SVG](cartes/pw-serra-v02.svg) |
+| Teyo, Geometric Tactician | [pw-teyo-v02](apercus/pw-teyo-v02.png) · [SVG](cartes/pw-teyo-v02.svg) |
+| Plains | [plaine-12-v03](apercus/plaine-12-v03.png) · [SVG](cartes/plaine-12-v03.svg) |
+| Gideon's Memorial | [memorial-gideon-v02](apercus/memorial-gideon-v02.png) · [SVG](cartes/memorial-gideon-v02.svg) |
+| Staff of the Storyteller | [baton-conteur-v02](apercus/baton-conteur-v02.png) · [SVG](cartes/baton-conteur-v02.svg) |
+| Bennie Bracks, Zoologist | [bennie-bracks-v04](apercus/bennie-bracks-v04.png) · [SVG](cartes/bennie-bracks-v04.svg) |
+| Ajani, Strength of the Pride | [ajani-strength-v03](apercus/ajani-strength-v03.png) · [SVG](cartes/ajani-strength-v03.svg) |
+| Ajani, Outland Chaperone | [ajani-chaperone-v03](apercus/ajani-chaperone-v03.png) · [SVG](cartes/ajani-chaperone-v03.svg) |
+| Caretaker's Talent | [talent-pourvoyeur-v04](apercus/talent-pourvoyeur-v04.png) · [SVG](cartes/talent-pourvoyeur-v04.svg) |
+
 Pour chaque nouvelle carte, varier la silhouette, les appuis, la direction du regard et l’émotion du chaton selon le lieu et l’action. Comparer les poses côte à côte avant validation. Garder les traits distinctifs du chaton webtoon et éviter de répéter la même posture de course ou de vol.
 
 ## Enchantements · v01 · liste v0.7
