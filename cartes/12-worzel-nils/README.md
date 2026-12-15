@@ -160,3 +160,14 @@ Les neuf terrains complètent les 29 exemplaires de la [Plaine v02](apercus/plai
 - [Nykthos, reliquaire de Nyx](apercus/wn-nykthos-v01.png) · [SVG](cartes/wn-nykthos-v01.svg) · [Référence](https://scryfall.com/card/ths/223/fr)
 - [Flambeau interplanaire](apercus/wn-flambeau-v01.png) · [SVG](cartes/wn-flambeau-v01.svg) · [Référence](https://scryfall.com/card/cmm/1004/fr)
 - [Port-Fontaine](apercus/wn-port-v01.png) · [SVG](cartes/wn-port-v01.svg) · [Référence](https://scryfall.com/card/blb/253/fr)
+
+## Chaton webtoon — reconstitutions R01
+
+Les quatre planches ci-dessous sont des variantes reconstituées après la perte des fichiers source. Elles restent à comparer aux scènes validées avant de changer les cartes actives. La cape du chaton et certains cadrages diffèrent.
+
+- [Neuf terrains](essais/chaton-r01/terrains.jpg)
+- [Worzel, Ajani, Serra et Teyo](essais/chaton-r01/planeswalkers.jpg)
+- [Plaine, Mémorial, Bâton et Bennie](essais/chaton-r01/plaine-objets.jpg)
+- [Deux compagnons d’Ajani et Talent du pourvoyeur](essais/chaton-r01/compagnons.jpg)
+
+Pour chaque nouvelle carte, varier la silhouette, les appuis, la direction du regard et l’émotion du chaton selon le lieu et l’action. Comparer les poses côte à côte avant validation. Garder les traits distinctifs du chaton webtoon et éviter de répéter la même posture de course ou de vol.
