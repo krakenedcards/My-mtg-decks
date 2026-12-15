@@ -6,7 +6,8 @@ Direction artistique en cours pour les proxies de la [liste v0.3](../../../decks
 
 | Date | Étape |
 | --- | --- |
-| 15/12/2026 | Concept proposé, [maquette du cadre v01](../essais/maquette-cadre-comic-v01.jpg) (illustrations provisoires reprises des proxies actuels), [consignes ChatGPT v01](consignes-chatgpt-v01.md). En attente de l'avis de David. |
+| 15/12/2026 | Concept proposé, [maquette du cadre v01](../essais/maquette-cadre-comic-v01.jpg) (illustrations provisoires reprises des proxies actuels), [consignes ChatGPT v01](consignes-chatgpt-v01.md). |
+| 16/12/2026 | David : « Je veux que ça se rapproche de la frame magic ». [Maquette v02](../essais/maquette-cadre-comic-v02.jpg) ([source HTML](maquette-cadre-v02.html)) : structure exacte d'une carte Magic, habillage comic. En attente de l'avis de David. |
 
 Toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
@@ -23,19 +24,19 @@ Le générateur d'images de ChatGPT refuse les personnages et costumes protégé
 3. **Quand il faut l'armure, elle est différente** : écailles hexagonales violet sombre bordées d'or, col et ceinture à motifs géométriques ouest-africains dorés, petite cape courte, casque arrondi aux oreilles courtes avec deux fentes lumineuses violettes. Pas de colliers de griffes, pas de combinaison noire intégrale lisse.
 4. **Le minerai violet** remplace le vibranium dans les consignes (« violet star-metal »). Le royaume devient « un royaume africain caché, afrofuturiste ».
 
-## Cadre « case de comic »
+## Cadre « carte Magic habillée en comic » (v02)
 
-Voir la [maquette v01](../essais/maquette-cadre-comic-v01.jpg). Les proxies actuels (Comic Neue, Bangers, trames) sont gardés comme base.
+Voir la [maquette v02](../essais/maquette-cadre-comic-v02.jpg) et sa [source HTML](maquette-cadre-v02.html). Retour de David du 16/12 : rester proche du cadre Magic. On garde donc **toutes les zones d'une carte Magic, à leur place**, et le comic n'est qu'un habillage. La [v01](../essais/maquette-cadre-comic-v01.jpg) (cartouches flottants, texte en capitales, F/E en explosion) est abandonnée.
 
-- **Fond** : papier de comic ivoire à trame de points violet pâle, coins arrondis.
-- **Cases** : l'illustration est découpée en 1 à 3 cases, contour d'encre noire épais (6 px à 630 × 880), gouttières ivoire, coupes en biais. Trame de points multipliée sur l'illustration.
-- **Nom** : cartouche de narration jaune (#ffd83a), contour noir, ombre portée noire décalée, légèrement incliné, police Bangers.
-- **Coût de mana** : petit encadré blanc incliné en haut à droite, symboles officiels (comme sur T'Challa v05).
-- **Ligne de type** : bandeau violet nuit (#3b1f5c), texte blanc Comic Neue gras italique, format français « Créature légendaire : … ».
-- **Texte de règles** : encadré de narration blanc, contour noir, Comic Neue gras italique en capitales, sans rappels entre parenthèses si la place manque.
-- **Force/endurance** : explosion rose (#ff3d6e) à contour noir, chiffres Bangers blancs.
-- **Onomatopée** : une seule par carte, dans l'illustration seulement, jamais sur le texte (même règle que FMA). Optionnelle.
-- **Terrains de base** : une seule case pleine illustration, cartouche du nom en bas (exception permanente d'AGENTS.md), petit encadré « N° 03 » façon couverture.
+- **Bordure noire** et cadre coloré selon la carte, comme Magic : or pour T'Challa (multicolore vert-blanc), acier pour les artefacts incolores, vert pour Verdurous Gearhulk, blanc pour Cataclysmic Gearhulk. Trame de points sur le cadre.
+- **Barre du nom** en haut, pleine largeur, bouts arrondis, jaune, contour d'encre noire et ombre décalée. Nom en Bangers, coût de mana à droite avec les symboles officiels.
+- **Boîte d'illustration** à sa place habituelle, contour noir épais. À l'intérieur, l'image est découpée en cases de comic (gouttières blanches, coupes en biais) avec une trame de points.
+- **Ligne de type** à sa place, même barre arrondie, Comic Neue gras italique, format français « Créature légendaire : … ». **Symbole d'extension** à droite : une tête de panthère violette.
+- **Boîte de texte** ivoire, contour noir. Texte en Comic Neue gras, casse normale comme sur une vraie carte, italique pour les rappels et le texte d'ambiance.
+- **Force/endurance** dans le cadre habituel en bas à droite, jaune, Bangers.
+- **Ligne d'infos** en bas sur la bordure noire (numéro, rareté, langue, illustrateur).
+- **Onomatopée** : une seule par carte, dans l'illustration seulement, jamais sur le texte. Optionnelle.
+- **Terrains de base** : pleine illustration, barre du nom en bas avec le symbole de mana (exception permanente d'AGENTS.md).
 
 ### Mises en page
 
@@ -43,8 +44,9 @@ Voir la [maquette v01](../essais/maquette-cadre-comic-v01.jpg). Les proxies actu
 | --- | --- | --- |
 | Commandant | T'Challa, The Everforger | 3 cases : grande case du haut + 2 petites en biais (avant / pendant / après). |
 | Courant | Artefacts, créatures, sorts | 1 grande case + 1 médaillon incliné « pendant ce temps… » qui montre le détail clé. |
-| Planeswalker | Ugin, Karn | Grande case + bandeau de capacités en cartouches empilés. |
-| Terrain | Terrains de base et non-base | 1 case pleine illustration, cartouche en bas. |
+| Planeswalker | Ugin, Karn | Cadre planeswalker Magic habituel, capacités en lignes, loyauté en bas à droite. |
+| Terrain de base | Forêt, Plaine | Pleine illustration, barre du nom en bas. |
+| Terrain non-base | Les 12 autres | Cadre Magic de terrain habituel, une case. |
 
 ## Palette
 
