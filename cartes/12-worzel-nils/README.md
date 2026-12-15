@@ -115,3 +115,19 @@ Les dix-huit cartes communes à Worzel et Nils utilisent le drapé des commandan
 ### Talent du pourvoyeur · v03
 
 [Aperçu](apercus/talent-pourvoyeur-v03.png) · [SVG](cartes/talent-pourvoyeur-v03.svg). Les deux cartouches de niveau dépassent de 1,9 mm de chaque côté du cadre.
+
+## Terrains non-base · v01 · liste v0.6
+
+Les neuf terrains complètent les 29 exemplaires de la [Plaine v02](apercus/plaine-12-v02.png). Textes français adaptés à Oracle, rappels omis.
+
+[Illustrations 1 à 3](illustrations/terrains-1-v01.jpg) · [4 à 6](illustrations/terrains-2-v01.jpg) · [7 à 9](illustrations/terrains-3-v01.jpg)
+
+- [Bastion de Karn](apercus/wn-bastion-v01.png) · [SVG](cartes/wn-bastion-v01.svg) · [Référence](https://scryfall.com/card/war/248/fr)
+- [Salle de guerre](apercus/wn-salle-v01.png) · [SVG](cartes/wn-salle-v01.svg) · [Référence](https://scryfall.com/card/cmr/361/fr)
+- [Terrains de nidification](apercus/wn-nidification-v01.png) · [SVG](cartes/wn-nidification-v01.svg) · [Référence](https://scryfall.com/card/ecc/155/fr)
+- [Paysage myriadaire](apercus/wn-myriade-v01.png) · [SVG](cartes/wn-myriade-v01.svg) · [Référence](https://scryfall.com/card/eoc/169/fr)
+- [Eiganjo, siège de l’Empire](apercus/wn-eiganjo-v01.png) · [SVG](cartes/wn-eiganjo-v01.svg) · [Référence](https://scryfall.com/card/neo/268/fr)
+- [Château Ardenval](apercus/wn-ardenval-v01.png) · [SVG](cartes/wn-ardenval-v01.svg) · [Référence](https://scryfall.com/card/tdc/346/fr)
+- [Nykthos, reliquaire de Nyx](apercus/wn-nykthos-v01.png) · [SVG](cartes/wn-nykthos-v01.svg) · [Référence](https://scryfall.com/card/ths/223/fr)
+- [Flambeau interplanaire](apercus/wn-flambeau-v01.png) · [SVG](cartes/wn-flambeau-v01.svg) · [Référence](https://scryfall.com/card/cmm/1004/fr)
+- [Port-Fontaine](apercus/wn-port-v01.png) · [SVG](cartes/wn-port-v01.svg) · [Référence](https://scryfall.com/card/blb/253/fr)

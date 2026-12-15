@@ -2459,6 +2459,42 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Castle Ardenvale",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Castle Ardenvale"
+   ],
+   "fichiers": [
+    "wn-ardenval-v01"
+   ],
+   "empreinte": "307c62ba09e21f7a",
+   "images": [
+    "miniatures/wn-ardenval-v01.webp?v=307c62ba"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Eiganjo, Seat of the Empire",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Eiganjo, Seat of the Empire"
+   ],
+   "fichiers": [
+    "wn-eiganjo-v01"
+   ],
+   "empreinte": "37b5c156e5bab1b9",
+   "images": [
+    "miniatures/wn-eiganjo-v01.webp?v=37b5c156"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Elspeth Resplendent",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2531,6 +2567,24 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Fountainport",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Fountainport"
+   ],
+   "fichiers": [
+    "wn-port-v01"
+   ],
+   "empreinte": "c8b65b4d2f6c8728",
+   "images": [
+    "miniatures/wn-port-v01.webp?v=c8b65b4d"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-port-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Gideon Jura",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2585,6 +2639,78 @@
    ]
   },
   {
+   "id": "12-worzel-nils|Interplanar Beacon",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Interplanar Beacon"
+   ],
+   "fichiers": [
+    "wn-flambeau-v01"
+   ],
+   "empreinte": "40023448f5002298",
+   "images": [
+    "miniatures/wn-flambeau-v01.webp?v=40023448"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Karn's Bastion",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Karn's Bastion"
+   ],
+   "fichiers": [
+    "wn-bastion-v01"
+   ],
+   "empreinte": "3593e3421f39d9fa",
+   "images": [
+    "miniatures/wn-bastion-v01.webp?v=3593e342"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Myriad Landscape",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Myriad Landscape"
+   ],
+   "fichiers": [
+    "wn-myriade-v01"
+   ],
+   "empreinte": "1d68dbb2d9798a06",
+   "images": [
+    "miniatures/wn-myriade-v01.webp?v=1d68dbb2"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Nesting Grounds",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Nesting Grounds"
+   ],
+   "fichiers": [
+    "wn-nidification-v01"
+   ],
+   "empreinte": "2e7d8cec57c4955e",
+   "images": [
+    "miniatures/wn-nidification-v01.webp?v=2e7d8cec"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png"
+   ]
+  },
+  {
    "id": "12-worzel-nils|Nils, Discipline Enforcer",
    "projet": "12-worzel-nils",
    "deck": "Worzel / Nils",
@@ -2600,6 +2726,24 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/nils-v03.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|Nykthos, Shrine to Nyx",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "Nykthos, Shrine to Nyx"
+   ],
+   "fichiers": [
+    "wn-nykthos-v01"
+   ],
+   "empreinte": "88d381564b62d6e0",
+   "images": [
+    "miniatures/wn-nykthos-v01.webp?v=88d38156"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png"
    ]
   },
   {
@@ -2726,6 +2870,24 @@
    ],
    "grandes": [
     "../cartes/12-worzel-nils/apercus/pw-imperatrice-v01.png"
+   ]
+  },
+  {
+   "id": "12-worzel-nils|War Room",
+   "projet": "12-worzel-nils",
+   "deck": "Worzel / Nils",
+   "cartes": [
+    "War Room"
+   ],
+   "fichiers": [
+    "wn-salle-v01"
+   ],
+   "empreinte": "262265029bd73797",
+   "images": [
+    "miniatures/wn-salle-v01.webp?v=26226502"
+   ],
+   "grandes": [
+    "../cartes/12-worzel-nils/apercus/wn-salle-v01.png"
    ]
   },
   {

@@ -18958,6 +18958,33 @@
     ],
     "Gideon's Memorial": [
      "miniatures/memorial-gideon-v01.webp?v=8c0b648f"
+    ],
+    "Karn's Bastion": [
+     "miniatures/wn-bastion-v01.webp?v=3593e342"
+    ],
+    "War Room": [
+     "miniatures/wn-salle-v01.webp?v=26226502"
+    ],
+    "Nesting Grounds": [
+     "miniatures/wn-nidification-v01.webp?v=2e7d8cec"
+    ],
+    "Myriad Landscape": [
+     "miniatures/wn-myriade-v01.webp?v=1d68dbb2"
+    ],
+    "Eiganjo, Seat of the Empire": [
+     "miniatures/wn-eiganjo-v01.webp?v=37b5c156"
+    ],
+    "Castle Ardenvale": [
+     "miniatures/wn-ardenval-v01.webp?v=307c62ba"
+    ],
+    "Nykthos, Shrine to Nyx": [
+     "miniatures/wn-nykthos-v01.webp?v=88d38156"
+    ],
+    "Interplanar Beacon": [
+     "miniatures/wn-flambeau-v01.webp?v=40023448"
+    ],
+    "Fountainport": [
+     "miniatures/wn-port-v01.webp?v=c8b65b4d"
     ]
    },
    "impression": {
@@ -19115,6 +19142,60 @@
      {
       "png": "../cartes/12-worzel-nils/apercus/memorial-gideon-v01.png",
       "svg": "../cartes/12-worzel-nils/cartes/memorial-gideon-v01.svg"
+     }
+    ],
+    "Karn's Bastion": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-bastion-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-bastion-v01.svg"
+     }
+    ],
+    "War Room": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-salle-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-salle-v01.svg"
+     }
+    ],
+    "Nesting Grounds": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-nidification-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-nidification-v01.svg"
+     }
+    ],
+    "Myriad Landscape": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-myriade-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-myriade-v01.svg"
+     }
+    ],
+    "Eiganjo, Seat of the Empire": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-eiganjo-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-eiganjo-v01.svg"
+     }
+    ],
+    "Castle Ardenvale": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-ardenval-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-ardenval-v01.svg"
+     }
+    ],
+    "Nykthos, Shrine to Nyx": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-nykthos-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-nykthos-v01.svg"
+     }
+    ],
+    "Interplanar Beacon": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-flambeau-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-flambeau-v01.svg"
+     }
+    ],
+    "Fountainport": [
+     {
+      "png": "../cartes/12-worzel-nils/apercus/wn-port-v01.png",
+      "svg": "../cartes/12-worzel-nils/cartes/wn-port-v01.svg"
      }
     ]
    }
