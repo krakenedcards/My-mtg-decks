@@ -1739,6 +1739,60 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Enthusiastic Mechanaut",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Enthusiastic Mechanaut"
+   ],
+   "fichiers": [
+    "mechanaute-fma-v01"
+   ],
+   "empreinte": "95bf71c0faf1a6f9",
+   "images": [
+    "miniatures/mechanaute-fma-v01.webp?v=95bf71c0"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/mechanaute-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Etherium Sculptor",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Etherium Sculptor"
+   ],
+   "fichiers": [
+    "sculpteur-etherium-fma-v01"
+   ],
+   "empreinte": "a82ac480525c4a97",
+   "images": [
+    "miniatures/sculpteur-etherium-fma-v01.webp?v=a82ac480"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/sculpteur-etherium-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Everflowing Chalice",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Everflowing Chalice"
+   ],
+   "fichiers": [
+    "calice-fma-v01"
+   ],
+   "empreinte": "692b5cd43470e4a4",
+   "images": [
+    "miniatures/calice-fma-v01.webp?v=692b5cd4"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/calice-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Forest",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1754,6 +1808,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Foundry Inspector",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Foundry Inspector"
+   ],
+   "fichiers": [
+    "inspecteur-fonderie-fma-v01"
+   ],
+   "empreinte": "164a62aedac148ed",
+   "images": [
+    "miniatures/inspecteur-fonderie-fma-v01.webp?v=164a62ae"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/inspecteur-fonderie-fma-v01.png"
    ]
   },
   {
@@ -1775,6 +1847,42 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Memnite",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Memnite"
+   ],
+   "fichiers": [
+    "memnite-fma-v01"
+   ],
+   "empreinte": "de5658794d5e98a9",
+   "images": [
+    "miniatures/memnite-fma-v01.webp?v=de565879"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/memnite-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Mishra's Bauble",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Mishra's Bauble"
+   ],
+   "fichiers": [
+    "babiole-de-mishra-fma-v01"
+   ],
+   "empreinte": "a13921af418bd04f",
+   "images": [
+    "miniatures/babiole-de-mishra-fma-v01.webp?v=a13921af"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/babiole-de-mishra-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Mountain",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1790,6 +1898,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Ornithopter",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Ornithopter"
+   ],
+   "fichiers": [
+    "ornithoptere-fma-v01"
+   ],
+   "empreinte": "bd5af28221958a8e",
+   "images": [
+    "miniatures/ornithoptere-fma-v01.webp?v=bd5af282"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/ornithoptere-fma-v01.png"
    ]
   },
   {
@@ -1826,6 +1952,60 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v04.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Tormod's Crypt",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Tormod's Crypt"
+   ],
+   "fichiers": [
+    "crypte-de-tormod-fma-v01"
+   ],
+   "empreinte": "489f19c71b276b03",
+   "images": [
+    "miniatures/crypte-de-tormod-fma-v01.webp?v=489f19c7"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/crypte-de-tormod-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Urza's Bauble",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Urza's Bauble"
+   ],
+   "fichiers": [
+    "babiole-urza-fma-v01"
+   ],
+   "empreinte": "c257e755aabe2984",
+   "images": [
+    "miniatures/babiole-urza-fma-v01.webp?v=c257e755"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/babiole-urza-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Welding Jar",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Welding Jar"
+   ],
+   "fichiers": [
+    "jarre-a-souder-fma-v01"
+   ],
+   "empreinte": "4bfe6c1801786bc1",
+   "images": [
+    "miniatures/jarre-a-souder-fma-v01.webp?v=4bfe6c18"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/jarre-a-souder-fma-v01.png"
    ]
   },
   {

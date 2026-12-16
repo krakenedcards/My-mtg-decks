@@ -11,6 +11,8 @@ Direction artistique en cours pour les proxies de la [liste v0.2](../../../decks
 
 **Diptyque v04 validé par David** — [Saheeli](../apercus/saheeli-fma-v04.png) à gauche et [Rashmi](../apercus/rashmi-fma-v04.png) à droite. Pour ces deux cartes, la continuité de la rue et des transmutations au sol est validée. Les cartouches restent dégagés.
 
+Les sept artefacts à zéro mana et les trois cartes de réduction des coûts sont validés en v01 et actifs dans le visualiseur.
+
 Le reste du tableau n'est pas encore validé : toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
 ## Style

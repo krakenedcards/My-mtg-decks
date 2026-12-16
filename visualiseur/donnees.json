@@ -5430,6 +5430,36 @@
     ],
     "Mountain": [
      "miniatures/montagne-jaipur-v01.webp?v=97570bef"
+    ],
+    "Ornithopter": [
+     "miniatures/ornithoptere-fma-v01.webp?v=bd5af282"
+    ],
+    "Memnite": [
+     "miniatures/memnite-fma-v01.webp?v=de565879"
+    ],
+    "Welding Jar": [
+     "miniatures/jarre-a-souder-fma-v01.webp?v=4bfe6c18"
+    ],
+    "Tormod's Crypt": [
+     "miniatures/crypte-de-tormod-fma-v01.webp?v=489f19c7"
+    ],
+    "Mishra's Bauble": [
+     "miniatures/babiole-de-mishra-fma-v01.webp?v=a13921af"
+    ],
+    "Urza's Bauble": [
+     "miniatures/babiole-urza-fma-v01.webp?v=c257e755"
+    ],
+    "Everflowing Chalice": [
+     "miniatures/calice-fma-v01.webp?v=692b5cd4"
+    ],
+    "Etherium Sculptor": [
+     "miniatures/sculpteur-etherium-fma-v01.webp?v=a82ac480"
+    ],
+    "Foundry Inspector": [
+     "miniatures/inspecteur-fonderie-fma-v01.webp?v=164a62ae"
+    ],
+    "Enthusiastic Mechanaut": [
+     "miniatures/mechanaute-fma-v01.webp?v=95bf71c0"
     ]
    },
    "impression": {
@@ -5461,6 +5491,66 @@
      {
       "png": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png",
       "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-jaipur-v01.svg"
+     }
+    ],
+    "Ornithopter": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/ornithoptere-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ornithoptere-fma-v01.svg"
+     }
+    ],
+    "Memnite": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/memnite-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/memnite-fma-v01.svg"
+     }
+    ],
+    "Welding Jar": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jarre-a-souder-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jarre-a-souder-fma-v01.svg"
+     }
+    ],
+    "Tormod's Crypt": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/crypte-de-tormod-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/crypte-de-tormod-fma-v01.svg"
+     }
+    ],
+    "Mishra's Bauble": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/babiole-de-mishra-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/babiole-de-mishra-fma-v01.svg"
+     }
+    ],
+    "Urza's Bauble": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/babiole-urza-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/babiole-urza-fma-v01.svg"
+     }
+    ],
+    "Everflowing Chalice": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/calice-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/calice-fma-v01.svg"
+     }
+    ],
+    "Etherium Sculptor": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/sculpteur-etherium-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/sculpteur-etherium-fma-v01.svg"
+     }
+    ],
+    "Foundry Inspector": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/inspecteur-fonderie-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/inspecteur-fonderie-fma-v01.svg"
+     }
+    ],
+    "Enthusiastic Mechanaut": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/mechanaute-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mechanaute-fma-v01.svg"
      }
     ]
    }

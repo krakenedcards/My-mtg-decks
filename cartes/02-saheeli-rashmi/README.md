@@ -7,6 +7,23 @@ Le diptyque FMA v04 est validé pour la [liste v0.2](../../decks/02-saheeli-rash
 | Saheeli, Radiant Creator | [Edward et Alphonse Elric](illustrations/saheeli-fma-v04-illustration.jpg) | [v04](cartes/saheeli-fma-v04.svg) | [PNG](apercus/saheeli-fma-v04.png) |
 | Rashmi and Ragavan | [Mei Chang et Xiao-Mei](illustrations/rashmi-fma-v04-illustration.jpg) | [v04](cartes/rashmi-fma-v04.svg) | [PNG](apercus/rashmi-fma-v04.png) |
 
+## FMA · première série validée
+
+Sept artefacts à zéro mana et trois réducteurs de coût. Chaque SVG référence son illustration dans le dossier voisin.
+
+| Aperçu | Correspondance FMA | Carte |
+|---|---|---|
+| [Ornithoptère](apercus/ornithoptere-fma-v01.png) | [Oiseau de métal transmuté](illustrations/ornithoptere-fma-v01-illustration.jpg) | [v01](cartes/ornithoptere-fma-v01.svg) |
+| [Memnite](apercus/memnite-fma-v01.png) | [Le chaton d’Alphonse](illustrations/memnite-fma-v01-illustration.jpg) | [v01](cartes/memnite-fma-v01.svg) |
+| [Jarre à souder](apercus/jarre-a-souder-fma-v01.png) | [Burette des Rockbell](illustrations/jarre-a-souder-fma-v01-illustration.jpg) | [v01](cartes/jarre-a-souder-fma-v01.svg) |
+| [Crypte de Tormod](apercus/crypte-de-tormod-fma-v01.png) | [Tombe de Trisha Elric](illustrations/crypte-de-tormod-fma-v01-illustration.jpg) | [v01](cartes/crypte-de-tormod-fma-v01.svg) |
+| [Babiole de Mishra](apercus/babiole-de-mishra-fma-v01.png) | [Montre d’alchimiste d’État](illustrations/babiole-de-mishra-fma-v01-illustration.jpg) | [v01](cartes/babiole-de-mishra-fma-v01.svg) |
+| [Babiole d'Urza](apercus/babiole-urza-fma-v01.png) | [Notes du Dr Marcoh](illustrations/babiole-urza-fma-v01-illustration.jpg) | [v01](cartes/babiole-urza-fma-v01.svg) |
+| [Calice toujours ruisselant](apercus/calice-fma-v01.png) | [Calice du temple de Lior](illustrations/calice-fma-v01-illustration.jpg) | [v01](cartes/calice-fma-v01.svg) |
+| [Sculpteur d'étherium](apercus/sculpteur-etherium-fma-v01.png) | [Winry Rockbell](illustrations/sculpteur-etherium-fma-v01-illustration.jpg) | [v01](cartes/sculpteur-etherium-fma-v01.svg) |
+| [Inspecteur de la fonderie](apercus/inspecteur-fonderie-fma-v01.png) | [Pinako Rockbell](illustrations/inspecteur-fonderie-fma-v01-illustration.jpg) | [v01](cartes/inspecteur-fonderie-fma-v01.svg) |
+| [Mechanaute enthousiaste](apercus/mechanaute-fma-v01.png) | [Paninya](illustrations/mechanaute-fma-v01-illustration.jpg) | [v01](cartes/mechanaute-fma-v01.svg) |
+
 ## Archives des propositions précédentes
 
 # Holi à Avishkar — proposition v01
