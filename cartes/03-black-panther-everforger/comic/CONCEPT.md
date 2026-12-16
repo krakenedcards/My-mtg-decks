@@ -8,7 +8,8 @@ Direction artistique en cours pour les proxies de la [liste v0.3](../../../decks
 | --- | --- |
 | 15/12/2026 | Concept proposé, [maquette du cadre v01](../essais/maquette-cadre-comic-v01.jpg) (illustrations provisoires reprises des proxies actuels), [consignes ChatGPT v01](consignes-chatgpt-v01.md). |
 | 16/12/2026 | David : « Je veux que ça se rapproche de la frame magic ». [Maquette v02](../essais/maquette-cadre-comic-v02.jpg) ([source HTML](maquette-cadre-v02.html)) : structure exacte d'une carte Magic, habillage comic. Écartée le 16/12. |
-| 16/12/2026 | David donne le cadre exact : [Multiversal Incursion MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). [Maquette v03](../essais/maquette-cadre-comic-v03.jpg) ([source HTML](maquette-cadre-v03.html)) sur ce modèle. En attente de l'avis de David. |
+| 16/12/2026 | David donne le cadre exact : [Multiversal Incursion MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). [Maquette v03](../essais/maquette-cadre-comic-v03.jpg) ([source HTML](maquette-cadre-v03.html)) sur ce modèle. |
+| 16/12/2026 | David : « Plus arrondi, sans la partie crédit en bas ». [Maquette v04](../essais/maquette-cadre-comic-v04.jpg) ([source HTML](maquette-cadre-v04.html)) : coins arrondis, illustration jusqu'en bas. En attente de l'avis de David. |
 
 Toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
@@ -25,16 +26,16 @@ Le générateur d'images de ChatGPT refuse les personnages et costumes protégé
 3. **Quand il faut l'armure, elle est différente** : écailles hexagonales violet sombre bordées d'or, col et ceinture à motifs géométriques ouest-africains dorés, petite cape courte, casque arrondi aux oreilles courtes avec deux fentes lumineuses violettes. Pas de colliers de griffes, pas de combinaison noire intégrale lisse.
 4. **Le minerai violet** remplace le vibranium dans les consignes (« violet star-metal »). Le royaume devient « un royaume africain caché, afrofuturiste ».
 
-## Cadre « Multiversal Incursion » (v03)
+## Cadre « Multiversal Incursion » arrondi (v04)
 
-Modèle donné par David le 16/12 : [Multiversal Incursion, MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). Voir la [maquette v03](../essais/maquette-cadre-comic-v03.jpg) et sa [source HTML](maquette-cadre-v03.html). Les maquettes [v01](../essais/maquette-cadre-comic-v01.jpg) et [v02](../essais/maquette-cadre-comic-v02.jpg) sont écartées.
+Modèle donné par David le 16/12 : [Multiversal Incursion, MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). Voir la [maquette v04](../essais/maquette-cadre-comic-v04.jpg) et sa [source HTML](maquette-cadre-v04.html). Retour du 16/12 : tout plus arrondi, pas de bandeau de crédits en bas. Les maquettes [v01](../essais/maquette-cadre-comic-v01.jpg) et [v02](../essais/maquette-cadre-comic-v02.jpg) sont écartées.
 
-- **Sans bord** : l'illustration couvre toute la carte jusqu'au bandeau noir du bas. Elle est découpée en cases de comic : une grande case à gauche et deux petites empilées à droite, gouttières blanches, contours noirs fins. Les cases continuent derrière la boîte de texte sur les côtés.
-- **Barre du nom** rectangulaire, pleine largeur, à la couleur de la carte, trame de points claire, filet intérieur clair, contour noir. Nom en capitales blanches, lettrage de BD (Comic Neue gras), coût de mana à droite.
+- **Sans bord** : l'illustration couvre toute la carte, jusqu'en bas. Elle est découpée en cases de comic : une grande case à gauche et deux petites empilées à droite, gouttières blanches, contours noirs fins, coins de cases arrondis. Les cases continuent derrière la boîte de texte sur les côtés.
+- **Barre du nom** pleine largeur, bouts arrondis, à la couleur de la carte, trame de points claire, filet intérieur clair, contour noir. Nom en capitales blanches, lettrage de BD (Comic Neue gras), coût de mana à droite.
 - **Ligne de type** : même bandeau, juste sous l'illustration, symbole d'extension (tête de panthère) à droite.
-- **Boîte de texte** gris clair, cadre épais à la couleur de la carte, texte en capitales lettrage de BD, texte d'ambiance en italique sous un filet. Languette au milieu du bord bas, comme le tampon holographique.
-- **Force/endurance** : petit bandeau à la couleur de la carte en bas à droite.
-- **Bandeau noir** en bas : rareté, numéro, langue, illustrateur, mention proxy.
+- **Boîte de texte** gris clair, coins arrondis, cadre épais à la couleur de la carte, texte en capitales lettrage de BD, texte d'ambiance en italique sous un filet.
+- **Force/endurance** : petit cartouche arrondi à la couleur de la carte, à cheval sur le coin bas droit de la boîte de texte.
+- **Pas de bandeau de crédits** en bas (retour du 16/12).
 - **Couleurs du cadre** : or pour T'Challa (vert-blanc), acier pour les artefacts incolores, vert pour Verdurous Gearhulk et les Forêts, blanc cassé pour Cataclysmic Gearhulk et les Plaines.
 - **Onomatopée** : aucune sur le modèle ; à éviter.
 - **Terrains de base** : pleine illustration, bandeau du nom en bas avec le symbole de mana (exception permanente d'AGENTS.md).

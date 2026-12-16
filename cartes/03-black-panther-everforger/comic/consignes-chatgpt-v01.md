@@ -1,10 +1,10 @@
 # Consignes pour ChatGPT : illustrations comic Black Panther / Everforger (v01)
 
-À copier-coller dans ChatGPT, avec la [maquette du cadre v03](../essais/maquette-cadre-comic-v03.jpg) (modèle Multiversal Incursion, les v01 et v02 sont écartées). La consigne d'image est en anglais et ne contient **aucun nom protégé** : c'est ce qui évite le blocage.
+À copier-coller dans ChatGPT, avec la [maquette du cadre v04](../essais/maquette-cadre-comic-v04.jpg) (modèle Multiversal Incursion, arrondi, sans crédits en bas). La consigne d'image est en anglais et ne contient **aucun nom protégé** : c'est ce qui évite le blocage.
 
 ## Règles pour l'agent
 
-1. Le générateur ne fait que l'**illustration**, sans texte, sans cadre, sans nom de carte. Le cadre comic (cartouches, texte français, coût) est ajouté ensuite dans le SVG, sur le modèle de [maquette-cadre-v03.html](maquette-cadre-v03.html).
+1. Le générateur ne fait que l'**illustration**, sans texte, sans cadre, sans nom de carte. Le cadre comic (cartouches, texte français, coût) est ajouté ensuite dans le SVG, sur le modèle de [maquette-cadre-v04.html](maquette-cadre-v04.html).
 2. Dans la consigne d'image, **ne jamais écrire** : Black Panther, T'Challa, Wakanda, Marvel, Shuri, Okoye, Dora Milaje, Killmonger, Klaue, vibranium, ni le nom d'un acteur. Utiliser le vocabulaire ci-dessous.
 3. Ne pas décrire la combinaison noire intégrale à oreilles pointues ni les colliers de griffes. Montrer le roi **démasqué**, ou dans l'armure originale décrite ci-dessous.
 4. Si la génération est refusée : retirer le mot qui pose problème, ne pas réessayer la même phrase. Rapporter le refus et la phrase.
