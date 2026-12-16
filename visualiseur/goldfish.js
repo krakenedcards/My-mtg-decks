@@ -130,6 +130,7 @@ function typeDe(carte) {
   if (carte.cache) return 'Creature';
   let t = faceDe(carte).type;
   if (carte.anime && carte.anime === partie?.tour && !/Creature/.test(t)) t += ' Creature';
+  if (carte.typePlus) t += carte.typePlus;
   const s = seuilStation(carte);
   return s && (carte.m?.autre || 0) >= s && !/Creature/.test(t) ? t + ' Creature' : t;
 }
@@ -203,7 +204,7 @@ function capacitesMana(carte, identite) {
 function source(carte, identite) {
   const caps = capacitesMana(carte, identite);
   if (!caps.length) return null;
-  const seul = /Spend this mana only to cast (a|an) planeswalker spell/.test(texteDe(carte)) ? 'Planeswalker' : null;
+  const seul = /Spend this mana only to cast (a|an) planeswalker spell/.test(texteDe(carte)) ? 'Planeswalker' : /can't be spent to cast a nonartifact spell/.test(texteDe(carte)) ? 'Artifact' : null;
   // peine : PV perdus quand la source est utilisée (terrains douloureux, « Pay 1 life ») ;
   // si la source a aussi une capacité gratuite (souvent {C}), on ne paie que pour une couleur.
   const peine = Math.max(0, ...caps.map(c => c.vie || 0));
@@ -539,6 +540,25 @@ function feuilleStation(uid) {
     fin();
   });
 }
+// Saheeli, créatrice radieuse : au début du combat, payer {E}{E}{E} pour copier un permanent en 5/5 artefact avec célérité.
+function copieSaheeli() {
+  const s = partie.zones.champ.map(u => partie.cartes[u]).find(c => /you may pay \{E\}\{E\}\{E\}\. When you do, create a token that's a copy of target permanent you control, except it's a 5\/5/.test(texteDe(c)));
+  if (!s || (partie.energie || 0) < 3) return;
+  toast(`${court(s.nom)} : ${partie.energie} énergie, copier un permanent en 5/5 ?`, [['Copier', () => {
+    const cibles = partie.zones.champ.map(u => partie.cartes[u]).filter(x => !estTerrain(x) || estCreature(x));
+    ouvrir(`<h2>Copie de ${esc(court(s.nom))}</h2><p class="sous">{E}{E}{E} : copie 5/5 artefact avec célérité, sacrifiée en fin de tour.</p><div class="grille-cartes">${cibles.map(x => `<div data-a="t:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`, a => {
+      if (!a.startsWith('t:')) return;
+      fermer(); memoriser();
+      const x = partie.cartes[a.slice(2)];
+      partie.energie -= 3;
+      const u = nouvelleCarte(x.nom, { copie: true, jeton: x.jeton, face: x.face });
+      entrer(u);
+      Object.assign(partie.cartes[u], { proto: [5, 5], typePlus: (estCreature(x) ? '' : ' Artifact Creature').replace(/^$/, est(x, 'Artifact') ? '' : ' Artifact'), malade: false, finTour: 'sac' });
+      journal(`${court(s.nom)} : copie 5/5 de ${x.jeton ? defJeton(x.jeton).nom_fr : court(x.nom)} (célérité, sacrifiée en fin de tour).`);
+      fin();
+    });
+  }, true]], 15000);
+}
 // Début de tour : les jetons Chat de Worzel (« {T}: Put a loyalty counter on each planeswalker ») en un geste.
 function chatsLoyaute() {
   const chats = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c));
@@ -745,7 +765,13 @@ function activerCapacite(uid, i, x = null) {
   if (!cap) return;
   const nom = c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom);
   if (/\{X\}/.test(cap.mana) && x === null) return demanderX(nom, cap.mana, 0, x2 => activerCapacite(uid, i, x2), cap.tap ? uid : null);
-  const sup = (x || 0) * lireCout(cap.mana).x;
+  let sup = (x || 0) * lireCout(cap.mana).x;
+  if (est(c, 'Artifact') && cap.mana) {
+    const n = partie.zones.champ.filter(u => /Activated abilities of artifacts you control cost \{1\} less to activate/.test(texteDe(partie.cartes[u]))).length;
+    const total = valeurCout(cap.mana.replace(/\{X\}/g, '')) + sup;
+    const red = Math.min(n, Math.max(0, total - 1));
+    if (red) { sup -= red; journal(`${court(c.nom)} : capacité réduite de {${red}}.`); }
+  }
   payerPuis(x !== null ? `${nom} (X = ${x})` : nom, cap.mana.replace(/\{X\}/g, ''), sup, () => {
     const c2 = partie.cartes[uid];
     if (cap.tap) c2.engage = true;
@@ -923,7 +949,7 @@ function lancerOption(uid, k) {
   }
 }
 // Réductions de coût : « X spells you cast cost {1} less », affinité, « costs {1} less for each … ».
-function reductionCout(c, f) {
+function reductionCout(c, f, opts = {}) {
   let red = 0;
   const type = f.type || '', t = sansRappel(f.texte || '');
   const pips = new Set(lireCout(f.cout).pips.flatMap(p => [...p.c]));
@@ -945,7 +971,7 @@ function reductionCout(c, f) {
     red += +m[1] * k;
   }
   if (/This spell costs \{X\} less to cast, where X is the total mana value of noncreature artifacts you control/.test(t)) red += champ.filter(x => est(x, 'Artifact') && !estCreature(x) && !x.jeton).reduce((a, x) => a + valeurCout(faceDe(x).cout), 0);
-  return red;
+  return Math.min(red, lireCout(f.cout).generique + (opts.sup || 0));
 }
 // Lancement avec modes éventuels, puis jouer().
 function lancer(uid, opts = {}) {
@@ -996,6 +1022,43 @@ function arriveeAuto(c, ligne, opts = {}) {
   journal(`${nom} arrive : ${fx.join(', ')}.`);
   if (!reste) toast(`${nom} : ${fx.join(', ')}.`, [], 6000);
   return !reste;
+}
+// « Whenever you cast … » : applique ce qui est sûr (jetons, énergie, PV, enquête, Trésor de Rashmi).
+// Renvoie true si toutes les lignes de déclenchement de p ont été traitées.
+function sortCorrespond(desc, c, f) {
+  const t = (f.type || '').toLowerCase();
+  return desc.split(/ or /).some(d => {
+    d = d.trim().toLowerCase();
+    if (!d || d === 'a' || d === 'an') return true;
+    if (d.startsWith('non')) return !t.includes(d.slice(3));
+    return d.split(' ').every(w => t.includes(w));
+  });
+}
+function declencheurLancement(p, c, f) {
+  const lignes = sansRappel(texteDe(p)).split('\n').filter(l => /^Whenever you cast/.test(l));
+  if (!lignes.length) return false;
+  const np = p.jeton ? defJeton(p.jeton).nom_fr : court(p.nom);
+  let tout = true;
+  for (const l of lignes) {
+    let m = l.match(/^Whenever you cast (your first spell during each of your turns|(?:an? )?[A-Za-z ]+? spell(?: from [^,]+)?), (.+)$/);
+    if (m) m = [m[0], m[1].replace(/^an? /, '').replace(/ spell(?: from .*)?$/, ''), m[2]];
+    if (!m) { tout = false; continue; }
+    const [, desc, effet] = m;
+    if (/first spell/.test(desc)) { if (partie.sortsTour !== 1) continue; }
+    else if (!sortCorrespond(desc, c, f)) continue;
+    const fx = [];
+    if ((m = effet.match(/^you get ((?:\{E\})+)/))) { const e = m[1].length / 3; partie.energie = (partie.energie || 0) + e; fx.push(`+${e} énergie`); }
+    else if ((m = effet.match(/^you gain (\d+) life\.?$/))) { gagnerVie(+m[1], np); fx.push(`+${m[1]} PV`); }
+    else if (/^investigate/.test(effet)) { const j = jetonsDuDeck().find(j => /clue/.test(j.id)); if (j) { creerJeton(j.id, 1); fx.push('1 Indice'); } else tout = false; }
+    else if (/^create /.test(effet) && !/you may/.test(effet.split('.')[0])) { const js = jetonsDuTexte(p, effet); if (js.length) { creerJeton(js[0].id, js[0].n); fx.push(`${js[0].n} ${defJeton(js[0].id).nom_fr}`); } else tout = false; }
+    else if (/create a Treasure token/.test(effet)) {
+      const j = jetonsDuDeck().find(j => /treasure/.test(j.id)) || { id: 'c_a_treasure_sac' };
+      creerJeton(j.id, 1); fx.push('1 Trésor');
+      if (/opponent's library/.test(effet)) fx.push('(carte de l\'adversaire : sans objet en goldfish)');
+    } else tout = false;
+    if (fx.length) journal(`${np} : ${fx.join(', ')}.`);
+  }
+  return tout;
 }
 // Applique les effets reconnus d'un texte (arrivée, capacité activée, mode, sort). Renvoie
 // { fx : effets appliqués, reste : il reste une décision (cible, « you may », choix…) }.
@@ -1197,7 +1260,7 @@ function quitterChamp(uid, vers, opts = {}) {
   const c = partie.cartes[uid];
   retirer(uid);
   c.engage = false; c.m = {}; c.mod = 0; c.face = 0;
-  for (const k of ['proto', 'anime', 'animePT', 'cache', 'retourCache', 'finTour', 'kicke', 'jetonsAuto']) delete c[k];
+  for (const k of ['typePlus', 'proto', 'anime', 'animePT', 'cache', 'retourCache', 'finTour', 'kicke', 'jetonsAuto']) delete c[k];
   if (c.jeton || c.copie) { delete partie.cartes[uid]; return 'disparu'; }
   if (c.estCmd && ['cim', 'exil', 'main', 'bib', 'bibDessous'].includes(vers) && reglages.auto && !opts.forcer) {
     partie.zones.cmd.push(uid);
@@ -1254,9 +1317,9 @@ function jouer(uid, opts = {}) {
     pile.pop();
     return choisirX(uid, face, cout, taxe, opts);
   }
-  const red = reductionCout(c, f);
+  const red = reductionCout({ ...c }, { ...f, cout }, { sup: taxe + (x || 0) * lireCout(cout).x });
   const txt = f.texte || '';
-  const extra = { convoke: /\bConvoke\b/.test(txt), improvise: /\bImprovise\b/.test(txt), delve: /\bDelve\b/.test(txt) ? uid : null };
+  const extra = extrasSort(c, f);
   if (!gratuit) {
     const r = payer(cout.replace(/\{X\}/g, ''), taxe + (x || 0) * lireCout(cout).x - red, f.type, extra);
     if (!r.ok) {
@@ -1286,12 +1349,8 @@ function jouer(uid, opts = {}) {
   c.face = face;
   // Déclencheurs « Whenever you cast »
   const surLancement = partie.zones.champ.map(u => partie.cartes[u]).filter(p => /Whenever you cast|Whenever a player casts|Whenever you (cast|copy)/.test(texteDe(p)));
-  const restants = surLancement.filter(p => {
-    const m = texteDe(p).match(/Whenever you cast an? (?:(\w+) )?spell, you gain (\d+) life\.?$/m);
-    if (!m || (m[1] && !f.type.toLowerCase().includes(m[1].toLowerCase()))) return !m;
-    gagnerVie(+m[2], court(p.nom));
-    return texteDe(p).split('\n').filter(l => /Whenever you cast/.test(l)).length > 1;
-  });
+  partie.sortsTour = (partie.sortsTour || 0) + 1;
+  const restants = surLancement.filter(p => p.uid !== uid && !declencheurLancement(p, c, f));
   if (restants.length) rappel('Lancement', restants);
   if (c.aventure && de === 'exil') delete c.aventure;
   if (info(c.nom)?.layout === 'adventure' && face === 1) {
@@ -1362,12 +1421,14 @@ function tourSuivant() {
   }
   partie.tour++;
   partie.terrains = 0;
+  partie.sortsTour = 0;
   for (const u of partie.zones.champ) { const c = partie.cartes[u]; if (!/doesn't untap/.test(texteDe(c)) || !c.engage) c.engage = false; c.malade = false; }
   const entretien = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /At the beginning of (your|each) upkeep|At the beginning of your draw step|At the beginning of (combat on )?your (precombat main phase|combat)/i.test(texteDe(c)));
   if (partie.tour > 1 || reglages.piocheT1) piocher(1, true);
   journal(`— Tour ${partie.tour} — dégagement${partie.tour > 1 || reglages.piocheT1 ? ', pioche' : ''}.`);
   if (entretien.length) rappel('Début de tour', entretien);
   chatsLoyaute();
+  copieSaheeli();
   for (const u of [...partie.zones.exil]) {
     const c = partie.cartes[u];
     if (!c.temps) continue;
@@ -1542,8 +1603,18 @@ function trierMain() {
 }
 function jouable(c) {
   if (estTerrain(c)) return partie.terrains < terrainsMax();
-  const f = faceDe(c);
-  return payer(f.cout || '', 0, f.type).ok;
+  return essaiPaiement(c, zoneDe(c.uid)).ok;
+}
+// Paiement « à blanc » d'un sort avec taxe, réductions, convocation, improvisation et fouille.
+function extrasSort(c, f) {
+  const t = f.texte || '';
+  return { convoke: /\bConvoke\b/.test(t), improvise: /\bImprovise\b/.test(t), delve: /\bDelve\b/.test(t) ? c.uid : null };
+}
+function essaiPaiement(c, z, face = c.face || 0) {
+  const f = info(c.nom)?.faces?.[face] || faceDe(c);
+  const taxe = z === 'cmd' ? 2 * partie.lancesCmd : 0;
+  const red = reductionCout(c, f, { sup: taxe });
+  return { ...payer((f.cout || '').replace(/\{X\}/g, ''), taxe - red, f.type, extrasSort(c, f)), red };
 }
 
 function rendre() {
@@ -1679,8 +1750,8 @@ function feuilleCarte(uid) {
   if (z === 'main') {
     const terrain = estTerrain(c);
     const cout = f.cout || '';
-    const r = terrain ? null : payer(cout, z === 'cmd' ? 2 * partie.lancesCmd : 0, f.type);
-    a.push(['jouer', terrain ? 'Jouer le terrain' : `Lancer ${cout ? esc(cout) : ''}${r && !r.ok ? ' (mana insuffisant)' : ''}`, 'principal']);
+    const r = terrain ? null : essaiPaiement(c, z);
+    a.push(['jouer', terrain ? 'Jouer le terrain' : `Lancer ${cout ? esc(cout) : ''}${r?.red > 0 ? ` (−{${r.red}})` : ''}${r && !r.ok ? ' (mana insuffisant)' : ''}`, 'principal']);
     optionsSort(c, z).forEach((o, k) => a.push([`opt:${k}`, esc(o.label)]));
     if (faces.length > 1 && ['modal_dfc', 'adventure', 'split'].includes(i.layout)) a.push(['jouer1', `${/Land/.test(faces[1].type) ? 'Jouer' : 'Lancer'} ${esc(faces[1].nom)} ${esc(faces[1].cout || '')}`]);
     a.push(['gratuit', 'Jouer sans payer'], ['cim', 'Défausser'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque'], ['champEngage', 'Mettre sur le champ engagé']);
