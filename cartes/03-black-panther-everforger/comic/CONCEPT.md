@@ -7,13 +7,14 @@ Direction artistique en cours pour les proxies de la [liste v0.3](../../../decks
 | Date | Étape |
 | --- | --- |
 | 15/12/2026 | Concept proposé, [maquette du cadre v01](../essais/maquette-cadre-comic-v01.jpg) (illustrations provisoires reprises des proxies actuels), [consignes ChatGPT v01](consignes-chatgpt-v01.md). |
-| 16/12/2026 | David : « Je veux que ça se rapproche de la frame magic ». [Maquette v02](../essais/maquette-cadre-comic-v02.jpg) ([source HTML](maquette-cadre-v02.html)) : structure exacte d'une carte Magic, habillage comic. En attente de l'avis de David. |
+| 16/12/2026 | David : « Je veux que ça se rapproche de la frame magic ». [Maquette v02](../essais/maquette-cadre-comic-v02.jpg) ([source HTML](maquette-cadre-v02.html)) : structure exacte d'une carte Magic, habillage comic. Écartée le 16/12. |
+| 16/12/2026 | David donne le cadre exact : [Multiversal Incursion MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). [Maquette v03](../essais/maquette-cadre-comic-v03.jpg) ([source HTML](maquette-cadre-v03.html)) sur ce modèle. En attente de l'avis de David. |
 
 Toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
 ## Références
 
-Cadre inspiré des cartes « Panel » (Showcase Panel) des sets Marvel's Spider-Man et Marvel Super Heroes, choisies par David : [Avengers Disassembled](https://scryfall.com/card/msh/302/avengers-disassembled), [Black Cat, Cunning Thief](https://scryfall.com/card/spm/222/black-cat-cunning-thief), [Captain America's Shield](https://scryfall.com/card/msh/311/captain-americas-shield), [Carnage, Crimson Chaos](https://scryfall.com/card/spm/227/carnage-crimson-chaos), [Doctor Octopus, Master Planner](https://scryfall.com/card/spm/228/doctor-octopus-master-planner), [Kraven's Last Hunt](https://scryfall.com/card/spm/226/kravens-last-hunt). On reprend l'esprit (cases, cartouches de narration, onomatopées), sans copier leur cadre au pixel près.
+Cadre inspiré des cartes « Panel » (Showcase Panel) des sets Marvel's Spider-Man et Marvel Super Heroes, choisies par David : [Avengers Disassembled](https://scryfall.com/card/msh/302/avengers-disassembled), [Black Cat, Cunning Thief](https://scryfall.com/card/spm/222/black-cat-cunning-thief), [Captain America's Shield](https://scryfall.com/card/msh/311/captain-americas-shield), [Carnage, Crimson Chaos](https://scryfall.com/card/spm/227/carnage-crimson-chaos), [Doctor Octopus, Master Planner](https://scryfall.com/card/spm/228/doctor-octopus-master-planner), [Kraven's Last Hunt](https://scryfall.com/card/spm/226/kravens-last-hunt). Le modèle exact retenu par David est [Multiversal Incursion](https://scryfall.com/card/msh/300/multiversal-incursion) (voir le cadre v03 ci-dessous), redessiné sans copier le cadre officiel au pixel près.
 
 ## Pourquoi la génération bloquait
 
@@ -24,29 +25,29 @@ Le générateur d'images de ChatGPT refuse les personnages et costumes protégé
 3. **Quand il faut l'armure, elle est différente** : écailles hexagonales violet sombre bordées d'or, col et ceinture à motifs géométriques ouest-africains dorés, petite cape courte, casque arrondi aux oreilles courtes avec deux fentes lumineuses violettes. Pas de colliers de griffes, pas de combinaison noire intégrale lisse.
 4. **Le minerai violet** remplace le vibranium dans les consignes (« violet star-metal »). Le royaume devient « un royaume africain caché, afrofuturiste ».
 
-## Cadre « carte Magic habillée en comic » (v02)
+## Cadre « Multiversal Incursion » (v03)
 
-Voir la [maquette v02](../essais/maquette-cadre-comic-v02.jpg) et sa [source HTML](maquette-cadre-v02.html). Retour de David du 16/12 : rester proche du cadre Magic. On garde donc **toutes les zones d'une carte Magic, à leur place**, et le comic n'est qu'un habillage. La [v01](../essais/maquette-cadre-comic-v01.jpg) (cartouches flottants, texte en capitales, F/E en explosion) est abandonnée.
+Modèle donné par David le 16/12 : [Multiversal Incursion, MSH 300](https://scryfall.com/card/msh/300/multiversal-incursion). Voir la [maquette v03](../essais/maquette-cadre-comic-v03.jpg) et sa [source HTML](maquette-cadre-v03.html). Les maquettes [v01](../essais/maquette-cadre-comic-v01.jpg) et [v02](../essais/maquette-cadre-comic-v02.jpg) sont écartées.
 
-- **Bordure noire** et cadre coloré selon la carte, comme Magic : or pour T'Challa (multicolore vert-blanc), acier pour les artefacts incolores, vert pour Verdurous Gearhulk, blanc pour Cataclysmic Gearhulk. Trame de points sur le cadre.
-- **Barre du nom** en haut, pleine largeur, bouts arrondis, jaune, contour d'encre noire et ombre décalée. Nom en Bangers, coût de mana à droite avec les symboles officiels.
-- **Boîte d'illustration** à sa place habituelle, contour noir épais. À l'intérieur, l'image est découpée en cases de comic (gouttières blanches, coupes en biais) avec une trame de points.
-- **Ligne de type** à sa place, même barre arrondie, Comic Neue gras italique, format français « Créature légendaire : … ». **Symbole d'extension** à droite : une tête de panthère violette.
-- **Boîte de texte** ivoire, contour noir. Texte en Comic Neue gras, casse normale comme sur une vraie carte, italique pour les rappels et le texte d'ambiance.
-- **Force/endurance** dans le cadre habituel en bas à droite, jaune, Bangers.
-- **Ligne d'infos** en bas sur la bordure noire (numéro, rareté, langue, illustrateur).
-- **Onomatopée** : une seule par carte, dans l'illustration seulement, jamais sur le texte. Optionnelle.
-- **Terrains de base** : pleine illustration, barre du nom en bas avec le symbole de mana (exception permanente d'AGENTS.md).
+- **Sans bord** : l'illustration couvre toute la carte jusqu'au bandeau noir du bas. Elle est découpée en cases de comic : une grande case à gauche et deux petites empilées à droite, gouttières blanches, contours noirs fins. Les cases continuent derrière la boîte de texte sur les côtés.
+- **Barre du nom** rectangulaire, pleine largeur, à la couleur de la carte, trame de points claire, filet intérieur clair, contour noir. Nom en capitales blanches, lettrage de BD (Comic Neue gras), coût de mana à droite.
+- **Ligne de type** : même bandeau, juste sous l'illustration, symbole d'extension (tête de panthère) à droite.
+- **Boîte de texte** gris clair, cadre épais à la couleur de la carte, texte en capitales lettrage de BD, texte d'ambiance en italique sous un filet. Languette au milieu du bord bas, comme le tampon holographique.
+- **Force/endurance** : petit bandeau à la couleur de la carte en bas à droite.
+- **Bandeau noir** en bas : rareté, numéro, langue, illustrateur, mention proxy.
+- **Couleurs du cadre** : or pour T'Challa (vert-blanc), acier pour les artefacts incolores, vert pour Verdurous Gearhulk et les Forêts, blanc cassé pour Cataclysmic Gearhulk et les Plaines.
+- **Onomatopée** : aucune sur le modèle ; à éviter.
+- **Terrains de base** : pleine illustration, bandeau du nom en bas avec le symbole de mana (exception permanente d'AGENTS.md).
 
 ### Mises en page
 
 | Gabarit | Cartes | Cases |
 | --- | --- | --- |
-| Commandant | T'Challa, The Everforger | 3 cases : grande case du haut + 2 petites en biais (avant / pendant / après). |
-| Courant | Artefacts, créatures, sorts | 1 grande case + 1 médaillon incliné « pendant ce temps… » qui montre le détail clé. |
-| Planeswalker | Ugin, Karn | Cadre planeswalker Magic habituel, capacités en lignes, loyauté en bas à droite. |
+| Commandant | T'Challa, The Everforger | 3 cases : grande case à gauche + 2 petites empilées à droite. |
+| Courant | Artefacts, créatures, sorts | 1 grande case + 1 ou 2 petites cases à droite pour le détail clé. |
+| Planeswalker | Ugin, Karn | Même habillage, boîte de capacités de planeswalker, loyauté en bas à droite. |
 | Terrain de base | Forêt, Plaine | Pleine illustration, barre du nom en bas. |
-| Terrain non-base | Les 12 autres | Cadre Magic de terrain habituel, une case. |
+| Terrain non-base | Les 12 autres | Même cadre que les cartes courantes, couleur acier. |
 
 ## Palette
 
