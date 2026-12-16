@@ -8,11 +8,11 @@ Chaque trio de projets adverses est équiprobable ; pour chaque projet, ses conf
 
 | ID | Configuration | Version | Score brut /5 | Part estimée à quatre (%) | Indice moyen duel (%) |
 |---|---|---|---:|---:|---:|
-| 12 | Prosper | v0.1 | 4.03 | 49.9 | 73.1 |
+| 12 | Prosper | v0.2 | 4.03 | 49.9 | 73.1 |
 | 20 | Zimone | v0.2 | 3.95 | 41.9 | 67.8 |
 | 07 | Kambal | v0.1 | 3.92 | 37.0 | 59.7 |
 | 19 | Whtz + Yorion | v0.5 | 3.73 | 33.9 | 60.1 |
-| 11 | Smaug | v0.1 | 3.53 | 32.8 | 56.2 |
+| 11 | Smaug | v0.2 | 3.53 | 32.8 | 56.2 |
 | 21 | Tolabow | v0.2 | 3.75 | 30.4 | 57.5 |
 | 13 | Azula | v0.2 | 3.63 | 29.9 | 54.9 |
 | 03 | Saheeli | v0.2 | 4.15 | 29.5 | 60.5 |
@@ -119,8 +119,8 @@ Les deux autres projets sont tirés uniformément parmi les projets restants, le
 - 08 **Teysa** : Indices et esprits, drain autonome. ([liste](../decks/04-kambal-teysa/v0.1.md)).
 - 09 **Killian** : Auras politiques, pioche sur attaques, récursivité; goad moins utile en duel. ([liste](../decks/05-killian-eriette/v0.2.md)).
 - 10 **Eriette** : Drain par auras et défense; sensible aux destructions d'enchantements. ([liste](../decks/05-killian-eriette/v0.2.md)).
-- 11 **Smaug** : Commandant à 7, balayages et trésors, gros sorts X. ([liste](../decks/06-smaug-prosper/v0.1.md)).
-- 12 **Prosper** : Exil impulsif, trésors et sorts X; Vandalblast et balayages. ([liste](../decks/06-smaug-prosper/v0.1.md)).
+- 11 **Smaug** : Commandant à 7, balayages et trésors, gros sorts X. v0.2 : Smaug the Magnificent et Smaug, Wicked Worm remplacent Hoarding Ogre et Crime Novelist (Trésors et pioche) ; notes inchangées. ([liste](../decks/06-smaug-prosper/v0.2.md)).
+- 12 **Prosper** : Exil impulsif, trésors et sorts X; Vandalblast et balayages. v0.2 : deux Smaug à 4-5 manas (Trésors, pioche) ; notes inchangées. ([liste](../decks/06-smaug-prosper/v0.2.md)).
 - 13 **Azula** : Vol de cartes, blink et contrôle; dépend des ressources adverses. v0.2 : sans Sol Ring, courbe allégée et pioche renforcée. ([liste](../decks/07-azula-tasha/v0.2.md)).
 - 14 **Tasha** : Planeswalker, démons et sorts adverses; protection nécessaire. v0.2 : sans Sol Ring, courbe allégée et pioche renforcée. ([liste](../decks/07-azula-tasha/v0.2.md)).
 - 15 **Quintorius** : Récursivité, esprits, nombreux exils ciblés. ([liste](../decks/08-quintorius-kayla/v0.2.md)).

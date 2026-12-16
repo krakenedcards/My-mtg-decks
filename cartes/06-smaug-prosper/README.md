@@ -53,7 +53,7 @@ Le cartouche remonte de 2,5 mm pour se centrer sur le filet inférieur. Les quat
 
 ## Terrains de base v01 — Les eaux et les feux de la montagne
 
-[Illustration](illustrations/terrains-v01.png) · [Liste v0.1](../../decks/06-smaug-prosper/v0.1.md)
+[Illustration](illustrations/terrains-v01.png) · [Liste v0.2](../../decks/06-smaug-prosper/v0.2.md)
 
 Ordre de gauche à droite, avec les quantités par configuration. Cartouches en bas, sans encadré de règles.
 

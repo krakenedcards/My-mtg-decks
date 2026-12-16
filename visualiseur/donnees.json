@@ -6793,7 +6793,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6805,7 +6805,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6824,13 +6824,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -7225,7 +7225,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7237,7 +7237,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7256,13 +7256,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -7689,13 +7689,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -9236,7 +9236,7 @@
      "titre": "Smaug / Prosper — v0.1 (proposition)",
      "intro": "100 cartes, dont 1 commandant et 99 cartes communes. Commandant principal : Smaug the Impenetrable. Alternative : Prosper, Tome-Bound (remplacer uniquement le commandant). 37 terrains véritables. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026. Mana rocks autorisés par hypothèse, à confirmer. Liste non testée, aucune décision d'achat.",
      "proposition": true,
-     "actif": true,
+     "actif": false,
      "configurations": [
       {
        "nom": "Smaug the Impenetrable",
@@ -9641,12 +9641,426 @@
      "copies": [
       "Fathom Fleet Swordjack"
      ]
+    },
+    {
+     "version": "v0.2",
+     "chemin": "decks/06-smaug-prosper/v0.2.md",
+     "dossier": "06-smaug-prosper",
+     "titre": "Smaug / Prosper — v0.2",
+     "intro": "100 cartes, dont 1 commandant et 99 cartes communes. Commandant principal : Smaug the Impenetrable. Alternative : Prosper, Tome-Bound (remplacer uniquement le commandant). 37 terrains véritables. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026. Mana rocks autorisés par hypothèse, à confirmer. Liste non testée, aucune décision d'achat.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Smaug the Impenetrable",
+       "ajouts": []
+      },
+      {
+       "nom": "Prosper, Tome-Bound",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 11,
+         "nom": "Swamp"
+        },
+        {
+         "n": 11,
+         "nom": "Mountain"
+        },
+        {
+         "n": 1,
+         "nom": "Command Tower"
+        },
+        {
+         "n": 1,
+         "nom": "Blood Crypt"
+        },
+        {
+         "n": 1,
+         "nom": "Dragonskull Summit"
+        },
+        {
+         "n": 1,
+         "nom": "Sulfurous Springs"
+        },
+        {
+         "n": 1,
+         "nom": "Luxury Suite"
+        },
+        {
+         "n": 1,
+         "nom": "Haunted Ridge"
+        },
+        {
+         "n": 1,
+         "nom": "Graven Cairns"
+        },
+        {
+         "n": 1,
+         "nom": "Tainted Peak"
+        },
+        {
+         "n": 1,
+         "nom": "Blightstep Pathway // Searstep Pathway"
+        },
+        {
+         "n": 1,
+         "nom": "Blackcleave Cliffs"
+        },
+        {
+         "n": 1,
+         "nom": "Foreboding Ruins"
+        },
+        {
+         "n": 1,
+         "nom": "Spire of Industry"
+        },
+        {
+         "n": 1,
+         "nom": "Treasure Vault"
+        },
+        {
+         "n": 1,
+         "nom": "Bojuka Bog"
+        },
+        {
+         "n": 1,
+         "nom": "Den of the Bugbear"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Sol Ring"
+        },
+        {
+         "n": 1,
+         "nom": "Arcane Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Rakdos Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Talisman of Indulgence"
+        },
+        {
+         "n": 1,
+         "nom": "Mind Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Fellwar Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Worn Powerstone"
+        },
+        {
+         "n": 1,
+         "nom": "Big Score"
+        },
+        {
+         "n": 1,
+         "nom": "Unexpected Windfall"
+        },
+        {
+         "n": 1,
+         "nom": "Seize the Spoils"
+        },
+        {
+         "n": 1,
+         "nom": "Strike It Rich"
+        },
+        {
+         "n": 1,
+         "nom": "Goldspan Dragon"
+        }
+       ]
+      },
+      {
+       "titre": "Exil de nos cartes",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Light Up the Stage"
+        },
+        {
+         "n": 1,
+         "nom": "Reckless Impulse"
+        },
+        {
+         "n": 1,
+         "nom": "Wrenn's Resolve"
+        },
+        {
+         "n": 1,
+         "nom": "Outpost Siege"
+        },
+        {
+         "n": 1,
+         "nom": "Chandra, Torch of Defiance"
+        },
+        {
+         "n": 1,
+         "nom": "Valakut Exploration"
+        },
+        {
+         "n": 1,
+         "nom": "Passionate Archaeologist"
+        },
+        {
+         "n": 1,
+         "nom": "Wild-Magic Sorcerer"
+        },
+        {
+         "n": 1,
+         "nom": "Laelia, the Blade Reforged"
+        },
+        {
+         "n": 1,
+         "nom": "Nalfeshnee"
+        },
+        {
+         "n": 1,
+         "nom": "Tectonic Giant"
+        },
+        {
+         "n": 1,
+         "nom": "Ignite the Future"
+        },
+        {
+         "n": 1,
+         "nom": "Inspired Tinkering"
+        }
+       ]
+      },
+      {
+       "titre": "Trésors et valeur",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Xorn"
+        },
+        {
+         "n": 1,
+         "nom": "Professional Face-Breaker"
+        },
+        {
+         "n": 1,
+         "nom": "Storm-Kiln Artist"
+        },
+        {
+         "n": 1,
+         "nom": "Mahadi, Emporium Master"
+        },
+        {
+         "n": 1,
+         "nom": "Smaug the Magnificent"
+        },
+        {
+         "n": 1,
+         "nom": "Captain Lannery Storm"
+        },
+        {
+         "n": 1,
+         "nom": "Grim Hireling"
+        },
+        {
+         "n": 1,
+         "nom": "Smaug, Wicked Worm"
+        },
+        {
+         "n": 1,
+         "nom": "Marionette Master"
+        }
+       ]
+      },
+      {
+       "titre": "Blessures et gestion",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Blasphemous Act"
+        },
+        {
+         "n": 1,
+         "nom": "Chain Reaction"
+        },
+        {
+         "n": 1,
+         "nom": "Brotherhood's End"
+        },
+        {
+         "n": 1,
+         "nom": "Sweltering Suns"
+        },
+        {
+         "n": 1,
+         "nom": "Volcanic Fallout"
+        },
+        {
+         "n": 1,
+         "nom": "Shivan Meteor"
+        },
+        {
+         "n": 1,
+         "nom": "Flame Slash"
+        },
+        {
+         "n": 1,
+         "nom": "Rending Flame"
+        },
+        {
+         "n": 1,
+         "nom": "Star of Extinction"
+        },
+        {
+         "n": 1,
+         "nom": "Chaos Warp"
+        },
+        {
+         "n": 1,
+         "nom": "Feed the Swarm"
+        },
+        {
+         "n": 1,
+         "nom": "Bedevil"
+        },
+        {
+         "n": 1,
+         "nom": "Abrade"
+        },
+        {
+         "n": 1,
+         "nom": "Vandalblast"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche, protection et récupération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Night's Whisper"
+        },
+        {
+         "n": 1,
+         "nom": "Sign in Blood"
+        },
+        {
+         "n": 1,
+         "nom": "Read the Bones"
+        },
+        {
+         "n": 1,
+         "nom": "Deadly Dispute"
+        },
+        {
+         "n": 1,
+         "nom": "Reckoner's Bargain"
+        },
+        {
+         "n": 1,
+         "nom": "Swiftfoot Boots"
+        },
+        {
+         "n": 1,
+         "nom": "Lightning Greaves"
+        },
+        {
+         "n": 1,
+         "nom": "Malakir Rebirth // Malakir Mire"
+        }
+       ]
+      },
+      {
+       "titre": "Finisseurs",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Revel in Riches"
+        },
+        {
+         "n": 1,
+         "nom": "Hellkite Tyrant"
+        },
+        {
+         "n": 1,
+         "nom": "Torment of Hailfire"
+        },
+        {
+         "n": 1,
+         "nom": "Exsanguinate"
+        },
+        {
+         "n": 1,
+         "nom": "Crackle with Power"
+        },
+        {
+         "n": 1,
+         "nom": "Fathom Fleet Swordjack"
+        }
+       ]
+      }
+     ],
+     "presentation": "100 cartes, dont 1 commandant et 99 cartes communes. Commandant principal : Smaug the Impenetrable. Alternative : Prosper, Tome-Bound (remplacer uniquement le commandant). 37 terrains véritables. Zéro Game Changer identifié par comparaison avec la liste de décembre 2026. Mana rocks autorisés par hypothèse, à confirmer. Liste non testée, aucune décision d'achat.\n## Orientations et tests\n\n- v0.2 (16 décembre 2026, validée par David) : Smaug the Magnificent et Smaug, Wicked Worm remplacent Hoarding Ogre et Crime Novelist. Noms différents : pas de conflit de légende avec le commandant. Le Magnificent peut viser Smaug the Impenetrable avec son attaque pour créer des Trésors ; Wicked Worm pioche à chaque sort payé avec un Trésor.\n\n- Smaug (5BR) crée autant de trésors que de blessures non-combat reçues ; vol, indestructible et célérité. Blasphemous Act crée 13 trésors si ses blessures ne sont pas prévenues. Prosper (2BR) génère des trésors en jouant nos cartes exilées ; l'exil impulsif assure un fonctionnement autonome.\n- Éviter les boucles intentionnelles avec Mayhem Devil, Pyrohemia, Pestilence ou Chain Lightning. Shivan Meteor, Flame Slash, Rending Flame et les balayages donnent aussi des trésors avec Smaug. Star of Extinction détruit un terrain et inflige 20 blessures aux créatures et planeswalkers. Attention à Lightning Greaves / Swiftfoot Boots : déplacer l'équipement avant de cibler Smaug avec un sort de dégâts si nécessaire pour le linceul (hexproof de Swiftfoot ne bloque pas nos propres sorts).\n- Finisseurs : Marionette Master et Fathom Fleet Swordjack, Revel in Riches, Hellkite Tyrant, gros sorts à X. Tester la vitesse d'accès à 7 manas et la disponibilité des cartes d'exil sans Prosper ; Malakir Rebirth est comptée comme sort, mais offre une 38e possibilité de terrain.\n- Commandants : https://www.fetch-mtg.com/cards/smaug-the-impenetrable ; https://mtg.wtf/card/sld/2496/Prosper-Tome-Bound\n- 8 cartes non-basiques communes aux deux projets, essentiellement des cartes génériques. Comptage et doublons contrôlés ; pas de test d'import Moxfield ni audit automatisé exhaustif des textes, noms et identités couleur.\n- Sources : https://magic.wizards.com/en/formats/commander ; https://commanderfox.com/game-changers (10 décembre 2026).",
+     "jetons": [
+      {
+       "id": "r_1_1_goblin",
+       "sources": [
+        "Den of the Bugbear"
+       ]
+      },
+      {
+       "id": "c_1_1_a_servo",
+       "sources": [
+        "Marionette Master"
+       ]
+      },
+      {
+       "id": "c_a_treasure_sac",
+       "sources": [
+        "Big Score",
+        "Captain Lannery Storm",
+        "Deadly Dispute",
+        "Goldspan Dragon",
+        "Grim Hireling",
+        "Inspired Tinkering",
+        "Mahadi, Emporium Master",
+        "Professional Face-Breaker",
+        "Prosper, Tome-Bound",
+        "Revel in Riches",
+        "Seize the Spoils",
+        "Smaug the Impenetrable",
+        "Smaug the Magnificent",
+        "Smaug, Wicked Worm",
+        "Storm-Kiln Artist",
+        "Strike It Rich",
+        "Treasure Vault",
+        "Unexpected Windfall",
+        "Xorn"
+       ]
+      }
+     ],
+     "copies": [
+      "Fathom Fleet Swordjack"
+     ]
     }
    ],
    "nom": "Smaug / Prosper",
    "dossier": "06-smaug-prosper",
    "compagnon": null,
-   "actif": "v0.1",
+   "actif": "v0.2",
    "proxies": {
     "Smaug the Impenetrable": [
      "miniatures/smaug-v07.webp?v=7499d230"
@@ -24899,7 +25313,7 @@
      ]
     ],
     "rang": 5,
-    "version": "v0.1",
+    "version": "v0.2",
     "score": 3.53,
     "part": 32.8,
     "indiceDuel": 56.2
@@ -24936,7 +25350,7 @@
      ]
     ],
     "rang": 1,
-    "version": "v0.1",
+    "version": "v0.2",
     "score": 4.03,
     "part": 49.9,
     "indiceDuel": 73.1

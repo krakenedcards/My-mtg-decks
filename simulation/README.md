@@ -65,3 +65,7 @@ Way of the Mentor remplace Loyal Warhound : une loyauté sur chaque planeswalker
 ### Otharri et Zirda · v0.1 · 16 décembre 2026
 
 Nouveau projet 15, Boros Rebelles avec Zirda en compagnon (une seule configuration, comme Whtz/Yorion). Profil : vitesse 3,5 (8 mana rocks, équipements bon marché, Otharri à 5 avec célérité), régularité 3,5 (deux couleurs, pioche limitée), moteur 3,5 (jetons d'Otharri, expérience et prolifération), interaction 3 (8 sorts de gestion), résilience 4 (Otharri revient du cimetière sans taxe, protections), finition 4,5 (largeur, Mondrak, Jazal, Mirror Entity, combat supplémentaire). Forte dépendance au combat, aux artefacts (équipements) et aux jetons. Bonus multijoueur 0,1. Estimation heuristique : 14,8 % à quatre (duel 39,6). Le passage à 28 configurations change toutes les cases. Aucune série Forge pour l'instant.
+
+### Smaug et Prosper · v0.2 · 16 décembre 2026
+
+Smaug the Magnificent et Smaug, Wicked Worm remplacent Hoarding Ogre et Crime Novelist : un Trésor par entretien et des blessures à l'attaque, puis une pioche à chaque sort payé avec un Trésor. Notes inchangées ; la série Forge antérieure ne mesure pas cette révision.
