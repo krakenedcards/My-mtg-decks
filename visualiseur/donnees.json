@@ -5423,13 +5423,13 @@
      "miniatures/rashmi-fma-v04.webp?v=66f92285"
     ],
     "Forest": [
-     "miniatures/foret-jaipur-v01.webp?v=68d56e4e"
+     "miniatures/forest-01-fma-v01.webp?v=380360fb"
     ],
     "Island": [
-     "miniatures/ile-jaipur-v01.webp?v=31a234ce"
+     "miniatures/island-01-fma-v01.webp?v=abcfe72e"
     ],
     "Mountain": [
-     "miniatures/montagne-jaipur-v01.webp?v=97570bef"
+     "miniatures/mountain-01-fma-v01.webp?v=72e6c62f"
     ],
     "Ornithopter": [
      "miniatures/ornithoptere-fma-v01.webp?v=bd5af282"
@@ -5565,6 +5565,189 @@
     ],
     "Sarinth Steelseeker": [
      "miniatures/sarinth-steelseeker-fma-v01.webp?v=77b2e8dd"
+    ],
+    "Nature's Claim": [
+     "miniatures/nature-s-claim-fma-v01.webp?v=94f05eda"
+    ],
+    "Beast Within": [
+     "miniatures/beast-within-fma-v01.webp?v=581cdbe4"
+    ],
+    "Chaos Warp": [
+     "miniatures/chaos-warp-fma-v01.webp?v=356a76af"
+    ],
+    "Abrade": [
+     "miniatures/abrade-fma-v01.webp?v=ba848ca9"
+    ],
+    "Reality Shift": [
+     "miniatures/reality-shift-fma-v01.webp?v=9467bfbc"
+    ],
+    "Counterspell": [
+     "miniatures/counterspell-fma-v01.webp?v=83eb5575"
+    ],
+    "Metallic Rebuke": [
+     "miniatures/metallic-rebuke-fma-v01.webp?v=bef4abe7"
+    ],
+    "Heroic Intervention": [
+     "miniatures/heroic-intervention-fma-v01.webp?v=44635fde"
+    ],
+    "Galvanic Discharge": [
+     "miniatures/galvanic-discharge-fma-v01.webp?v=aafabe92"
+    ],
+    "Haywire Mite": [
+     "miniatures/haywire-mite-fma-v01.webp?v=f6f2dc7b"
+    ],
+    "Tamiyo's Safekeeping": [
+     "miniatures/tamiyo-s-safekeeping-fma-v01.webp?v=148cd911"
+    ],
+    "Reckless Fireweaver": [
+     "miniatures/reckless-fireweaver-fma-v01.webp?v=fd4a2c88"
+    ],
+    "Ingenious Artillerist": [
+     "miniatures/ingenious-artillerist-fma-v01.webp?v=0b128e53"
+    ],
+    "Cyberdrive Awakener": [
+     "miniatures/cyberdrive-awakener-fma-v01.webp?v=7364625e"
+    ],
+    "Rise and Shine": [
+     "miniatures/rise-and-shine-fma-v01.webp?v=a7caf13b"
+    ],
+    "Kappa Cannoneer": [
+     "miniatures/kappa-cannoneer-fma-v01.webp?v=e5464c51"
+    ],
+    "Hedron Detonator": [
+     "miniatures/hedron-detonator-fma-v01.webp?v=7f7acb7e"
+    ],
+    "Panorama/Forest/2": [
+     "miniatures/forest-02-fma-v01.webp?v=96c76c3f"
+    ],
+    "Panorama/Forest/3": [
+     "miniatures/forest-03-fma-v01.webp?v=a5ef680d"
+    ],
+    "Panorama/Forest/4": [
+     "miniatures/forest-04-fma-v01.webp?v=70d891ae"
+    ],
+    "Panorama/Forest/5": [
+     "miniatures/forest-05-fma-v01.webp?v=429d457a"
+    ],
+    "Panorama/Forest/6": [
+     "miniatures/forest-06-fma-v01.webp?v=76213d61"
+    ],
+    "Panorama/Island/2": [
+     "miniatures/island-02-fma-v01.webp?v=17bf042b"
+    ],
+    "Panorama/Island/3": [
+     "miniatures/island-03-fma-v01.webp?v=63ce11f2"
+    ],
+    "Panorama/Island/4": [
+     "miniatures/island-04-fma-v01.webp?v=2597f195"
+    ],
+    "Panorama/Island/5": [
+     "miniatures/island-05-fma-v01.webp?v=f5b1fa18"
+    ],
+    "Panorama/Island/6": [
+     "miniatures/island-06-fma-v01.webp?v=1c82a3fc"
+    ],
+    "Panorama/Island/7": [
+     "miniatures/island-07-fma-v01.webp?v=3df7b9cd"
+    ],
+    "Panorama/Mountain/2": [
+     "miniatures/mountain-02-fma-v01.webp?v=bc91f8fd"
+    ],
+    "Panorama/Mountain/3": [
+     "miniatures/mountain-03-fma-v01.webp?v=5446d30e"
+    ],
+    "Panorama/Mountain/4": [
+     "miniatures/mountain-04-fma-v01.webp?v=d0133822"
+    ],
+    "Panorama/Mountain/5": [
+     "miniatures/mountain-05-fma-v01.webp?v=615ecd65"
+    ],
+    "Command Tower": [
+     "miniatures/command-tower-fma-v01.webp?v=72b7360d"
+    ],
+    "Exotic Orchard": [
+     "miniatures/exotic-orchard-fma-v01.webp?v=1131d074"
+    ],
+    "Path of Ancestry": [
+     "miniatures/path-of-ancestry-fma-v01.webp?v=0900b5c8"
+    ],
+    "Spire of Industry": [
+     "miniatures/spire-of-industry-fma-v01.webp?v=45f54211"
+    ],
+    "Training Center": [
+     "miniatures/training-center-fma-v01.webp?v=7befe0fe"
+    ],
+    "Rejuvenating Springs": [
+     "miniatures/rejuvenating-springs-fma-v01.webp?v=ce777c98"
+    ],
+    "Spire Garden": [
+     "miniatures/spire-garden-fma-v01.webp?v=df4f72e7"
+    ],
+    "Yavimaya Coast": [
+     "miniatures/yavimaya-coast-fma-v01.webp?v=c2cb099a"
+    ],
+    "Shivan Reef": [
+     "miniatures/shivan-reef-fma-v01.webp?v=0064de67"
+    ],
+    "Karplusan Forest": [
+     "miniatures/karplusan-forest-fma-v01.webp?v=27e79da9"
+    ],
+    "Seat of the Synod": [
+     "miniatures/seat-of-the-synod-fma-v01.webp?v=4dca49c4"
+    ],
+    "Tree of Tales": [
+     "miniatures/tree-of-tales-fma-v01.webp?v=16318d5d"
+    ],
+    "Great Furnace": [
+     "miniatures/great-furnace-fma-v01.webp?v=c945a6ff"
+    ],
+    "Darksteel Citadel": [
+     "miniatures/darksteel-citadel-fma-v01.webp?v=d4015cf2"
+    ],
+    "Treasure Vault": [
+     "miniatures/treasure-vault-fma-v01.webp?v=bc2dfd6e"
+    ],
+    "Silverbluff Bridge": [
+     "miniatures/silverbluff-bridge-fma-v01.webp?v=84bf0264"
+    ],
+    "Tanglepool Bridge": [
+     "miniatures/tanglepool-bridge-fma-v01.webp?v=a6427c20"
+    ],
+    "Slagwoods Bridge": [
+     "miniatures/slagwoods-bridge-fma-v01.webp?v=6cf57047"
+    ],
+    "Breeding Pool": [
+     "miniatures/breeding-pool-fma-v01.webp?v=d15f97f0"
+    ],
+    "Jeton/g_3_3_beast": [
+     "miniatures/jeton-g-3-3-beast-fma-v01.webp?v=d6f34c9b"
+    ],
+    "Jeton/c_4_4_a_construct": [
+     "miniatures/jeton-c-4-4-a-construct-fma-v01.webp?v=4b963fef"
+    ],
+    "Jeton/c_1_1_a_thopter_flying": [
+     "miniatures/jeton-c-1-1-a-thopter-flying-fma-v01.webp?v=c5d3eacd"
+    ],
+    "Jeton/w_2_2_samurai_vigilance": [
+     "miniatures/jeton-w-2-2-samurai-vigilance-fma-v01.webp?v=819b12e4"
+    ],
+    "Jeton/c_1_1_a_servo": [
+     "miniatures/jeton-c-1-1-a-servo-fma-v01.webp?v=72be73b2"
+    ],
+    "Jeton/c_1_1_a_soldier": [
+     "miniatures/jeton-c-1-1-a-soldier-fma-v01.webp?v=d0c582f9"
+    ],
+    "Jeton/c_a_clue_draw": [
+     "miniatures/jeton-c-a-clue-draw-fma-v01.webp?v=4288c955"
+    ],
+    "Jeton/c_a_food_sac": [
+     "miniatures/jeton-c-a-food-sac-fma-v01.webp?v=e9933c49"
+    ],
+    "Jeton/c_a_treasure_sac": [
+     "miniatures/jeton-c-a-treasure-sac-fma-v01.webp?v=3127ba0f"
+    ],
+    "Copie": [
+     "miniatures/copie-fma-v01.webp?v=f465736c"
     ]
    },
    "impression": {
@@ -5582,20 +5765,20 @@
     ],
     "Forest": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/foret-jaipur-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/foret-jaipur-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-01-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-01-fma-v01.svg"
      }
     ],
     "Island": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/ile-jaipur-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-01-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-01-fma-v01.svg"
      }
     ],
     "Mountain": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/montagne-jaipur-v01.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/montagne-jaipur-v01.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/mountain-01-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mountain-01-fma-v01.svg"
      }
     ],
     "Ornithopter": [
@@ -5866,6 +6049,372 @@
      {
       "png": "../cartes/02-saheeli-rashmi/apercus/sarinth-steelseeker-fma-v01.png",
       "svg": "../cartes/02-saheeli-rashmi/cartes/sarinth-steelseeker-fma-v01.svg"
+     }
+    ],
+    "Nature's Claim": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/nature-s-claim-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/nature-s-claim-fma-v01.svg"
+     }
+    ],
+    "Beast Within": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/beast-within-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/beast-within-fma-v01.svg"
+     }
+    ],
+    "Chaos Warp": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/chaos-warp-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/chaos-warp-fma-v01.svg"
+     }
+    ],
+    "Abrade": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/abrade-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/abrade-fma-v01.svg"
+     }
+    ],
+    "Reality Shift": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/reality-shift-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/reality-shift-fma-v01.svg"
+     }
+    ],
+    "Counterspell": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/counterspell-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/counterspell-fma-v01.svg"
+     }
+    ],
+    "Metallic Rebuke": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/metallic-rebuke-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/metallic-rebuke-fma-v01.svg"
+     }
+    ],
+    "Heroic Intervention": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/heroic-intervention-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/heroic-intervention-fma-v01.svg"
+     }
+    ],
+    "Galvanic Discharge": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/galvanic-discharge-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/galvanic-discharge-fma-v01.svg"
+     }
+    ],
+    "Haywire Mite": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/haywire-mite-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/haywire-mite-fma-v01.svg"
+     }
+    ],
+    "Tamiyo's Safekeeping": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/tamiyo-s-safekeeping-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/tamiyo-s-safekeeping-fma-v01.svg"
+     }
+    ],
+    "Reckless Fireweaver": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/reckless-fireweaver-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/reckless-fireweaver-fma-v01.svg"
+     }
+    ],
+    "Ingenious Artillerist": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/ingenious-artillerist-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ingenious-artillerist-fma-v01.svg"
+     }
+    ],
+    "Cyberdrive Awakener": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/cyberdrive-awakener-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/cyberdrive-awakener-fma-v01.svg"
+     }
+    ],
+    "Rise and Shine": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/rise-and-shine-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/rise-and-shine-fma-v01.svg"
+     }
+    ],
+    "Kappa Cannoneer": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/kappa-cannoneer-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/kappa-cannoneer-fma-v01.svg"
+     }
+    ],
+    "Hedron Detonator": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/hedron-detonator-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/hedron-detonator-fma-v01.svg"
+     }
+    ],
+    "Panorama/Forest/2": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-02-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-02-fma-v01.svg"
+     }
+    ],
+    "Panorama/Forest/3": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-03-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-03-fma-v01.svg"
+     }
+    ],
+    "Panorama/Forest/4": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-04-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-04-fma-v01.svg"
+     }
+    ],
+    "Panorama/Forest/5": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-05-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-05-fma-v01.svg"
+     }
+    ],
+    "Panorama/Forest/6": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forest-06-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forest-06-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/2": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-02-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-02-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/3": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-03-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-03-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/4": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-04-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-04-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/5": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-05-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-05-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/6": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-06-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-06-fma-v01.svg"
+     }
+    ],
+    "Panorama/Island/7": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/island-07-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/island-07-fma-v01.svg"
+     }
+    ],
+    "Panorama/Mountain/2": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/mountain-02-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mountain-02-fma-v01.svg"
+     }
+    ],
+    "Panorama/Mountain/3": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/mountain-03-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mountain-03-fma-v01.svg"
+     }
+    ],
+    "Panorama/Mountain/4": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/mountain-04-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mountain-04-fma-v01.svg"
+     }
+    ],
+    "Panorama/Mountain/5": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/mountain-05-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/mountain-05-fma-v01.svg"
+     }
+    ],
+    "Command Tower": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/command-tower-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/command-tower-fma-v01.svg"
+     }
+    ],
+    "Exotic Orchard": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/exotic-orchard-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/exotic-orchard-fma-v01.svg"
+     }
+    ],
+    "Path of Ancestry": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/path-of-ancestry-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/path-of-ancestry-fma-v01.svg"
+     }
+    ],
+    "Spire of Industry": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/spire-of-industry-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/spire-of-industry-fma-v01.svg"
+     }
+    ],
+    "Training Center": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/training-center-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/training-center-fma-v01.svg"
+     }
+    ],
+    "Rejuvenating Springs": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/rejuvenating-springs-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/rejuvenating-springs-fma-v01.svg"
+     }
+    ],
+    "Spire Garden": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/spire-garden-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/spire-garden-fma-v01.svg"
+     }
+    ],
+    "Yavimaya Coast": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/yavimaya-coast-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/yavimaya-coast-fma-v01.svg"
+     }
+    ],
+    "Shivan Reef": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/shivan-reef-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/shivan-reef-fma-v01.svg"
+     }
+    ],
+    "Karplusan Forest": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/karplusan-forest-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/karplusan-forest-fma-v01.svg"
+     }
+    ],
+    "Seat of the Synod": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/seat-of-the-synod-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/seat-of-the-synod-fma-v01.svg"
+     }
+    ],
+    "Tree of Tales": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/tree-of-tales-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/tree-of-tales-fma-v01.svg"
+     }
+    ],
+    "Great Furnace": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/great-furnace-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/great-furnace-fma-v01.svg"
+     }
+    ],
+    "Darksteel Citadel": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/darksteel-citadel-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/darksteel-citadel-fma-v01.svg"
+     }
+    ],
+    "Treasure Vault": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/treasure-vault-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/treasure-vault-fma-v01.svg"
+     }
+    ],
+    "Silverbluff Bridge": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/silverbluff-bridge-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/silverbluff-bridge-fma-v01.svg"
+     }
+    ],
+    "Tanglepool Bridge": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/tanglepool-bridge-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/tanglepool-bridge-fma-v01.svg"
+     }
+    ],
+    "Slagwoods Bridge": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/slagwoods-bridge-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/slagwoods-bridge-fma-v01.svg"
+     }
+    ],
+    "Breeding Pool": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/breeding-pool-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/breeding-pool-fma-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_beast": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-g-3-3-beast-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-g-3-3-beast-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_4_4_a_construct": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-4-4-a-construct-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-4-4-a-construct-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_thopter_flying": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-thopter-flying-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-thopter-flying-fma-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_samurai_vigilance": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-w-2-2-samurai-vigilance-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-w-2-2-samurai-vigilance-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_servo": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-servo-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-servo-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_soldier": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-soldier-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-soldier-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_a_clue_draw": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-clue-draw-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-clue-draw-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_a_food_sac": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-food-sac-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-food-sac-fma-v01.svg"
+     }
+    ],
+    "Jeton/c_a_treasure_sac": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-treasure-sac-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-treasure-sac-fma-v01.svg"
+     }
+    ],
+    "Copie": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/copie-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/copie-fma-v01.svg"
      }
     ]
    }
@@ -6244,12 +6793,6 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
-       "sources": [
-        "Triplicate Titan"
-       ]
-      },
-      {
        "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
@@ -6257,6 +6800,12 @@
       },
       {
        "id": "c_3_3_a_golem_vigilance",
+       "sources": [
+        "Triplicate Titan"
+       ]
+      },
+      {
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6275,13 +6824,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6676,12 +7225,6 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
-       "sources": [
-        "Triplicate Titan"
-       ]
-      },
-      {
        "id": "c_3_3_a_golem_flying",
        "sources": [
         "Triplicate Titan"
@@ -6689,6 +7232,12 @@
       },
       {
        "id": "c_3_3_a_golem_vigilance",
+       "sources": [
+        "Triplicate Titan"
+       ]
+      },
+      {
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6707,13 +7256,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -7140,13 +7689,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
