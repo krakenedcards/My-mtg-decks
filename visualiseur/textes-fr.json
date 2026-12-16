@@ -1299,6 +1299,11 @@
 "texte": "Ce sort ne peut pas être contrecarré.\nContrecarrez le sort non-créature ciblé.",
 "type": "Éphémère"
 },
+"Dragon's Hoard": {
+"nom": "Butin du dragon",
+"texte": "À chaque fois qu'un dragon arrive sur le champ de bataille sous votre contrôle, mettez un marqueur « or » sur le Butin du dragon.\n{T}, retirez un marqueur « or » du Butin du dragon : Piochez une carte.\n{T} : Ajoutez un mana de la couleur de votre choix.",
+"type": "Artefact"
+},
 "Dragonskull Summit": {
 "nom": "Sommet du Crânedragon",
 "texte": "Le Sommet du Crânedragon arrive sur le champ de bataille engagé à moins que vous ne contrôliez un marais ou une montagne.\n{T} : Ajoutez {B} ou {R} à votre réserve.",
@@ -1745,6 +1750,11 @@
 "nom": "Lande fétide",
 "texte": "{T} : Ajoutez {1} à votre réserve.\n{W/B}, {T} : Ajoutez {W}{W}, {W}{B} ou {B}{B} à votre réserve.",
 "type": "Terrain"
+},
+"Fiery Confluence": {
+"nom": "Confluence ardente",
+"texte": "Choisissez trois. Vous pouvez choisir le même mode plus d'une fois.• La Confluence ardente inflige 1 blessure à chaque créature.• La Confluence ardente inflige 2 blessures à chaque adversaire.• Détruisez l'artefact ciblé.",
+"type": "Rituel"
 },
 "Filigree Vector": {
 "nom": "Vecteur de filigrane",
@@ -3544,6 +3554,11 @@
 "texte": "Les rats que vous contrôlez ont la menace.\n{1}{B}, {T} : Créez un jeton de créature 1/1 noire Rat.\n{2}{B}{B}, {T}, sacrifiez trois rats : Acquérez le contrôle d'une créature ciblée.",
 "type": "Créature : humain et psychagogue"
 },
+"Pirate's Pillage": {
+"nom": "Pillage de pirate",
+"texte": "En tant que coût supplémentaire pour lancer ce sort, défaussez-vous d'une carte.\nPiochez deux cartes et créez deux jetons Trésor. (Ce sont des artefacts avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix. »)",
+"type": "Rituel"
+},
 "Pitiless Plunderer": {
 "nom": "Saccageur impitoyable",
 "texte": "À chaque fois qu'une autre créature que vous contrôlez meurt, créez un jeton d'artefact incolore Trésor avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix à votre réserve ».",
@@ -3713,6 +3728,11 @@
 "nom": "Batterie lapin",
 "texte": "Célérité\nLa créature équipée gagne +1/+1 et a la célérité.\nReconfiguration {R} ({R} : Attachez à une créature ciblée que vous contrôlez ; ou détachez d'une créature. N'utilisez la reconfiguration que lorsque vous pourriez lancer un rituel. Tant que ce permanent est attaché, ce n'est pas une créature.)",
 "type": "Créature-artefact : équipement et lapin"
+},
+"Rain of Riches": {
+"nom": "Pluie de richesses",
+"texte": "Quand la Pluie de richesses arrive sur le champ de bataille, créez deux jetons Trésor.\nLes jetons sont incités pour le reste de la partie.",
+"type": "Enchantement"
 },
 "Rakdos Signet": {
 "nom": "Cachet de Rakdos",
@@ -4435,6 +4455,11 @@
 "nom": "Compagnon fougueux",
 "texte": "Quand le Compagnon fougueux arrive sur le champ de bataille, piochez une carte.",
 "type": "Créature-enchantement : chien"
+},
+"Spiteful Banditry": {
+"nom": "Banditisme malveillant",
+"texte": "Quand le Banditisme malveillant arrive sur le champ de bataille, il inflige X blessures à chaque créature.\nÀ chaque fois qu'au moins une créature que vos adversaires contrôlent meurt, vous créez un jeton Trésor. Cette capacité ne se déclenche qu'une seule fois par tour.",
+"type": "Enchantement"
 },
 "Splendid Reclamation": {
 "nom": "Splendide restauration",
