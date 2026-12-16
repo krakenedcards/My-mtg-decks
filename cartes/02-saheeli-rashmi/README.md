@@ -24,6 +24,23 @@ Sept artefacts à zéro mana et trois réducteurs de coût. Chaque SVG référen
 | [Inspecteur de la fonderie](apercus/inspecteur-fonderie-fma-v01.png) | [Pinako Rockbell](illustrations/inspecteur-fonderie-fma-v01-illustration.jpg) | [v01](cartes/inspecteur-fonderie-fma-v01.svg) |
 | [Mechanaute enthousiaste](apercus/mechanaute-fma-v01.png) | [Paninya](illustrations/mechanaute-fma-v01-illustration.jpg) | [v01](cartes/mechanaute-fma-v01.svg) |
 
+## FMA · artefacts de mana validés
+
+Dix artefacts de mana. Chaque SVG référence son illustration dans le dossier voisin.
+
+| Aperçu | Correspondance FMA | Carte |
+|---|---|---|
+| [Anneau solaire](apercus/anneau-solaire-fma-v01.png) | [Bague de Cornello](illustrations/anneau-solaire-fma-v01-illustration.jpg) | [v01](cartes/anneau-solaire-fma-v01.svg) |
+| [Cachet d'ésotérisme](apercus/cachet-esoterisme-fma-v01.png) | [Écusson de l’armée d’Amestris](illustrations/cachet-esoterisme-fma-v01-illustration.jpg) | [v01](cartes/cachet-esoterisme-fma-v01.svg) |
+| [Cachet de Simic](apercus/cachet-simic-fma-v01.png) | [Cercle d’alkahestrie de Xing](illustrations/cachet-simic-fma-v01-illustration.jpg) | [v01](cartes/cachet-simic-fma-v01.svg) |
+| [Cachet d'Izzet](apercus/cachet-izzet-fma-v01.png) | [Gant d’ignition de Roy Mustang](illustrations/cachet-izzet-fma-v01-illustration.jpg) | [v01](cartes/cachet-izzet-fma-v01.svg) |
+| [Cachet de Gruul](apercus/cachet-gruul-fma-v01.png) | [Gantelets d’Armstrong](illustrations/cachet-gruul-fma-v01-illustration.jpg) | [v01](cartes/cachet-gruul-fma-v01.svg) |
+| [Talisman de curiosité](apercus/talisman-curiosite-fma-v01.png) | [Croix de Flamel d’Izumi](illustrations/talisman-curiosite-fma-v01-illustration.jpg) | [v01](cartes/talisman-curiosite-fma-v01.svg) |
+| [Talisman de créativité](apercus/talisman-creativite-fma-v01.png) | [Secret de l’alchimie de flamme](illustrations/talisman-creativite-fma-v01-illustration.jpg) | [v01](cartes/talisman-creativite-fma-v01.svg) |
+| [Talisman d'impulsion](apercus/talisman-impulsion-fma-v01.png) | [Bras automail de Lan Fan](illustrations/talisman-impulsion-fma-v01-illustration.jpg) | [v01](cartes/talisman-impulsion-fma-v01.svg) |
+| [Transformateur solaire](apercus/transformateur-solaire-fma-v01.png) | [Statue du dieu-soleil Léto](illustrations/transformateur-solaire-fma-v01-illustration.jpg) | [v01](cartes/transformateur-solaire-fma-v01.svg) |
+| [Ornithoptère de paradis](apercus/ornithoptere-paradis-fma-v01.png) | [Faucon mécanique de Rush Valley](illustrations/ornithoptere-paradis-fma-v01-illustration.jpg) | [v01](cartes/ornithoptere-paradis-fma-v01.svg) |
+
 ## Archives des propositions précédentes
 
 # Holi à Avishkar — proposition v01

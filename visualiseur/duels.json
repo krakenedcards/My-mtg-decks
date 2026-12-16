@@ -1739,6 +1739,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Arcane Signet",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Arcane Signet"
+   ],
+   "fichiers": [
+    "cachet-esoterisme-fma-v01"
+   ],
+   "empreinte": "46b241943ce07303",
+   "images": [
+    "miniatures/cachet-esoterisme-fma-v01.webp?v=46b24194"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/cachet-esoterisme-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Enthusiastic Mechanaut",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1829,6 +1847,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Gruul Signet",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Gruul Signet"
+   ],
+   "fichiers": [
+    "cachet-gruul-fma-v01"
+   ],
+   "empreinte": "abf91a668822d6d0",
+   "images": [
+    "miniatures/cachet-gruul-fma-v01.webp?v=abf91a66"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/cachet-gruul-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Island",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1844,6 +1880,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/ile-jaipur-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Izzet Signet",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Izzet Signet"
+   ],
+   "fichiers": [
+    "cachet-izzet-fma-v01"
+   ],
+   "empreinte": "6f41d63416b51832",
+   "images": [
+    "miniatures/cachet-izzet-fma-v01.webp?v=6f41d634"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/cachet-izzet-fma-v01.png"
    ]
   },
   {
@@ -1919,6 +1973,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Ornithopter of Paradise",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Ornithopter of Paradise"
+   ],
+   "fichiers": [
+    "ornithoptere-paradis-fma-v01"
+   ],
+   "empreinte": "9cda4f5d89dc329e",
+   "images": [
+    "miniatures/ornithoptere-paradis-fma-v01.webp?v=9cda4f5d"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/ornithoptere-paradis-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Rashmi and Ragavan",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1952,6 +2024,114 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v04.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Simic Signet",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Simic Signet"
+   ],
+   "fichiers": [
+    "cachet-simic-fma-v01"
+   ],
+   "empreinte": "26c7c0e041a799a9",
+   "images": [
+    "miniatures/cachet-simic-fma-v01.webp?v=26c7c0e0"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/cachet-simic-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Sol Ring",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Sol Ring"
+   ],
+   "fichiers": [
+    "anneau-solaire-fma-v01"
+   ],
+   "empreinte": "f14d64cbd66e60f2",
+   "images": [
+    "miniatures/anneau-solaire-fma-v01.webp?v=f14d64cb"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/anneau-solaire-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Solar Transformer",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Solar Transformer"
+   ],
+   "fichiers": [
+    "transformateur-solaire-fma-v01"
+   ],
+   "empreinte": "1fbcd17bfc8897b8",
+   "images": [
+    "miniatures/transformateur-solaire-fma-v01.webp?v=1fbcd17b"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/transformateur-solaire-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Talisman of Creativity",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Talisman of Creativity"
+   ],
+   "fichiers": [
+    "talisman-creativite-fma-v01"
+   ],
+   "empreinte": "414be5bdc4d1c924",
+   "images": [
+    "miniatures/talisman-creativite-fma-v01.webp?v=414be5bd"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/talisman-creativite-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Talisman of Curiosity",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Talisman of Curiosity"
+   ],
+   "fichiers": [
+    "talisman-curiosite-fma-v01"
+   ],
+   "empreinte": "da181919f1827481",
+   "images": [
+    "miniatures/talisman-curiosite-fma-v01.webp?v=da181919"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/talisman-curiosite-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Talisman of Impulse",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Talisman of Impulse"
+   ],
+   "fichiers": [
+    "talisman-impulsion-fma-v01"
+   ],
+   "empreinte": "fc07839aa5692224",
+   "images": [
+    "miniatures/talisman-impulsion-fma-v01.webp?v=fc07839a"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/talisman-impulsion-fma-v01.png"
    ]
   },
   {

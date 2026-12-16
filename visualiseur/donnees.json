@@ -5460,6 +5460,36 @@
     ],
     "Enthusiastic Mechanaut": [
      "miniatures/mechanaute-fma-v01.webp?v=95bf71c0"
+    ],
+    "Sol Ring": [
+     "miniatures/anneau-solaire-fma-v01.webp?v=f14d64cb"
+    ],
+    "Arcane Signet": [
+     "miniatures/cachet-esoterisme-fma-v01.webp?v=46b24194"
+    ],
+    "Simic Signet": [
+     "miniatures/cachet-simic-fma-v01.webp?v=26c7c0e0"
+    ],
+    "Izzet Signet": [
+     "miniatures/cachet-izzet-fma-v01.webp?v=6f41d634"
+    ],
+    "Gruul Signet": [
+     "miniatures/cachet-gruul-fma-v01.webp?v=abf91a66"
+    ],
+    "Talisman of Curiosity": [
+     "miniatures/talisman-curiosite-fma-v01.webp?v=da181919"
+    ],
+    "Talisman of Creativity": [
+     "miniatures/talisman-creativite-fma-v01.webp?v=414be5bd"
+    ],
+    "Talisman of Impulse": [
+     "miniatures/talisman-impulsion-fma-v01.webp?v=fc07839a"
+    ],
+    "Solar Transformer": [
+     "miniatures/transformateur-solaire-fma-v01.webp?v=1fbcd17b"
+    ],
+    "Ornithopter of Paradise": [
+     "miniatures/ornithoptere-paradis-fma-v01.webp?v=9cda4f5d"
     ]
    },
    "impression": {
@@ -5551,6 +5581,66 @@
      {
       "png": "../cartes/02-saheeli-rashmi/apercus/mechanaute-fma-v01.png",
       "svg": "../cartes/02-saheeli-rashmi/cartes/mechanaute-fma-v01.svg"
+     }
+    ],
+    "Sol Ring": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/anneau-solaire-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/anneau-solaire-fma-v01.svg"
+     }
+    ],
+    "Arcane Signet": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/cachet-esoterisme-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/cachet-esoterisme-fma-v01.svg"
+     }
+    ],
+    "Simic Signet": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/cachet-simic-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/cachet-simic-fma-v01.svg"
+     }
+    ],
+    "Izzet Signet": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/cachet-izzet-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/cachet-izzet-fma-v01.svg"
+     }
+    ],
+    "Gruul Signet": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/cachet-gruul-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/cachet-gruul-fma-v01.svg"
+     }
+    ],
+    "Talisman of Curiosity": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/talisman-curiosite-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/talisman-curiosite-fma-v01.svg"
+     }
+    ],
+    "Talisman of Creativity": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/talisman-creativite-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/talisman-creativite-fma-v01.svg"
+     }
+    ],
+    "Talisman of Impulse": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/talisman-impulsion-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/talisman-impulsion-fma-v01.svg"
+     }
+    ],
+    "Solar Transformer": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/transformateur-solaire-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/transformateur-solaire-fma-v01.svg"
+     }
+    ],
+    "Ornithopter of Paradise": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/ornithoptere-paradis-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ornithoptere-paradis-fma-v01.svg"
      }
     ]
    }

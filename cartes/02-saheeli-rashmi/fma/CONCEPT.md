@@ -13,6 +13,8 @@ Direction artistique en cours pour les proxies de la [liste v0.2](../../../decks
 
 Les sept artefacts à zéro mana et les trois cartes de réduction des coûts sont validés en v01 et actifs dans le visualiseur.
 
+Les dix artefacts de mana sont validés en v01 et actifs dans le visualiseur.
+
 Le reste du tableau n'est pas encore validé : toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
 ## Style
