@@ -73,6 +73,77 @@ Dix artefacts de mana. Chaque SVG référence son illustration dans le dossier v
 | [Soudeur gobelin](apercus/goblin-welder-fma-v01.png) | [Dominic Lecourte](illustrations/goblin-welder-fma-v01-illustration.jpg) | [v01](cartes/goblin-welder-fma-v01.svg) |
 | [Chercheur d'acier de Sarinth](apercus/sarinth-steelseeker-fma-v01.png) | [Buccaneer](illustrations/sarinth-steelseeker-fma-v01-illustration.jpg) | [v01](cartes/sarinth-steelseeker-fma-v01.svg) |
 
+## FMA · série finale validée
+
+Les 111 visuels sont validés pour la v0.2. Choisir un des deux commandants pour les 99 cartes communes. Les neuf jetons et le marqueur Copie sont à part. Les terrains de base se placent de gauche à droite par numéro. La clé Oracle désigne le premier panneau et les clés Panorama les suivants.
+
+| Aperçu | Correspondance FMA | Carte |
+|---|---|---|
+| [Revendication par la nature ](apercus/nature-s-claim-fma-v01.png) | [L'automail brisé](illustrations/nature-s-claim-fma-v01-illustration.jpg) | [v01](cartes/nature-s-claim-fma-v01.svg) |
+| [Réveiller la bête ](apercus/beast-within-fma-v01.png) | [Darius, chimère gorille](illustrations/beast-within-fma-v01-illustration.jpg) | [v01](cartes/beast-within-fma-v01.svg) |
+| [Distorsion chaotique ](apercus/chaos-warp-fma-v01.png) | [Gluttony et la fausse Porte](illustrations/chaos-warp-fma-v01-illustration.jpg) | [v01](cartes/chaos-warp-fma-v01.svg) |
+| [Fissuration ](apercus/abrade-fma-v01.png) | [L'Ultime lance de Lust](illustrations/abrade-fma-v01-illustration.jpg) | [v01](cartes/abrade-fma-v01.svg) |
+| [Bouleversement de réalité ](apercus/reality-shift-fma-v01.png) | [Transmutation humaine ratée](illustrations/reality-shift-fma-v01-illustration.jpg) | [v01](cartes/reality-shift-fma-v01.svg) |
+| [Contresort ](apercus/counterspell-fma-v01.png) | [Déconstruction d'Ed](illustrations/counterspell-fma-v01-illustration.jpg) | [v01](cartes/counterspell-fma-v01.svg) |
+| [Blâme métallique ](apercus/metallic-rebuke-fma-v01.png) | [Lame d'automail](illustrations/metallic-rebuke-fma-v01-illustration.jpg) | [v01](cartes/metallic-rebuke-fma-v01.svg) |
+| [Intervention héroïque ](apercus/heroic-intervention-fma-v01.png) | [Hohenheim et ses âmes](illustrations/heroic-intervention-fma-v01-illustration.jpg) | [v01](cartes/heroic-intervention-fma-v01.svg) |
+| [Décharge galvanique ](apercus/galvanic-discharge-fma-v01.png) | [Pride](illustrations/galvanic-discharge-fma-v01-illustration.jpg) | [v01](cartes/galvanic-discharge-fma-v01.svg) |
+| [Puce détraquée ](apercus/haywire-mite-fma-v01.png) | [La clé à molette de Winry](illustrations/haywire-mite-fma-v01-illustration.jpg) | [v01](cartes/haywire-mite-fma-v01.svg) |
+| [Sauvegarde de Tamiyo ](apercus/tamiyo-s-safekeeping-fma-v01.png) | [Bouclier ultime de Greed](illustrations/tamiyo-s-safekeeping-fma-v01-illustration.jpg) | [v01](cartes/tamiyo-s-safekeeping-fma-v01.svg) |
+| [Tissefeu téméraire ](apercus/reckless-fireweaver-fma-v01.png) | [Zolf J. Kimblee](illustrations/reckless-fireweaver-fma-v01-illustration.jpg) | [v01](cartes/reckless-fireweaver-fma-v01.svg) |
+| [Artilleur ingénieux ](apercus/ingenious-artillerist-fma-v01.png) | [Riza Hawkeye](illustrations/ingenious-artillerist-fma-v01-illustration.jpg) | [v01](cartes/ingenious-artillerist-fma-v01.svg) |
+| [Éveilleur à cyberréacteur ](apercus/cyberdrive-awakener-fma-v01.png) | [Soldats-mannequins](illustrations/cyberdrive-awakener-fma-v01-illustration.jpg) | [v01](cartes/cyberdrive-awakener-fma-v01.svg) |
+| [Debout là-dedans ](apercus/rise-and-shine-fma-v01.png) | [Le Jour promis](illustrations/rise-and-shine-fma-v01-illustration.jpg) | [v01](cartes/rise-and-shine-fma-v01.svg) |
+| [Canonnier kappa ](apercus/kappa-cannoneer-fma-v01.png) | [Alphonse Elric](illustrations/kappa-cannoneer-fma-v01-illustration.jpg) | [v01](cartes/kappa-cannoneer-fma-v01.svg) |
+| [Détonateur d'hèdrons ](apercus/hedron-detonator-fma-v01.png) | [Canons de Briggs](illustrations/hedron-detonator-fma-v01-illustration.jpg) | [v01](cartes/hedron-detonator-fma-v01.svg) |
+| [Forêt 1](apercus/forest-01-fma-v01.png) | [Resembool](illustrations/forest-01-fma-v01-illustration.jpg) | [v01](cartes/forest-01-fma-v01.svg) |
+| [Forêt 2](apercus/forest-02-fma-v01.png) | [Resembool](illustrations/forest-02-fma-v01-illustration.jpg) | [v01](cartes/forest-02-fma-v01.svg) |
+| [Forêt 3](apercus/forest-03-fma-v01.png) | [Resembool](illustrations/forest-03-fma-v01-illustration.jpg) | [v01](cartes/forest-03-fma-v01.svg) |
+| [Forêt 4](apercus/forest-04-fma-v01.png) | [Resembool](illustrations/forest-04-fma-v01-illustration.jpg) | [v01](cartes/forest-04-fma-v01.svg) |
+| [Forêt 5](apercus/forest-05-fma-v01.png) | [Resembool](illustrations/forest-05-fma-v01-illustration.jpg) | [v01](cartes/forest-05-fma-v01.svg) |
+| [Forêt 6](apercus/forest-06-fma-v01.png) | [Resembool](illustrations/forest-06-fma-v01-illustration.jpg) | [v01](cartes/forest-06-fma-v01.svg) |
+| [Île 1](apercus/island-01-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-01-fma-v01-illustration.jpg) | [v01](cartes/island-01-fma-v01.svg) |
+| [Île 2](apercus/island-02-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-02-fma-v01-illustration.jpg) | [v01](cartes/island-02-fma-v01.svg) |
+| [Île 3](apercus/island-03-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-03-fma-v01-illustration.jpg) | [v01](cartes/island-03-fma-v01.svg) |
+| [Île 4](apercus/island-04-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-04-fma-v01-illustration.jpg) | [v01](cartes/island-04-fma-v01.svg) |
+| [Île 5](apercus/island-05-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-05-fma-v01-illustration.jpg) | [v01](cartes/island-05-fma-v01.svg) |
+| [Île 6](apercus/island-06-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-06-fma-v01-illustration.jpg) | [v01](cartes/island-06-fma-v01.svg) |
+| [Île 7](apercus/island-07-fma-v01.png) | [Île de Yock, près de Dublith](illustrations/island-07-fma-v01-illustration.jpg) | [v01](cartes/island-07-fma-v01.svg) |
+| [Montagne 1](apercus/mountain-01-fma-v01.png) | [Montagnes de Briggs](illustrations/mountain-01-fma-v01-illustration.jpg) | [v01](cartes/mountain-01-fma-v01.svg) |
+| [Montagne 2](apercus/mountain-02-fma-v01.png) | [Montagnes de Briggs](illustrations/mountain-02-fma-v01-illustration.jpg) | [v01](cartes/mountain-02-fma-v01.svg) |
+| [Montagne 3](apercus/mountain-03-fma-v01.png) | [Montagnes de Briggs](illustrations/mountain-03-fma-v01-illustration.jpg) | [v01](cartes/mountain-03-fma-v01.svg) |
+| [Montagne 4](apercus/mountain-04-fma-v01.png) | [Montagnes de Briggs](illustrations/mountain-04-fma-v01-illustration.jpg) | [v01](cartes/mountain-04-fma-v01.svg) |
+| [Montagne 5](apercus/mountain-05-fma-v01.png) | [Montagnes de Briggs](illustrations/mountain-05-fma-v01-illustration.jpg) | [v01](cartes/mountain-05-fma-v01.svg) |
+| [Tour de commandement ](apercus/command-tower-fma-v01.png) | [Quartier général de Central](illustrations/command-tower-fma-v01-illustration.jpg) | [v01](cartes/command-tower-fma-v01.svg) |
+| [Verger exotique ](apercus/exotic-orchard-fma-v01.png) | [Xing](illustrations/exotic-orchard-fma-v01-illustration.jpg) | [v01](cartes/exotic-orchard-fma-v01.svg) |
+| [Voie de l'Ascendance ](apercus/path-of-ancestry-fma-v01.png) | [Ruines de Xerxes](illustrations/path-of-ancestry-fma-v01-illustration.jpg) | [v01](cartes/path-of-ancestry-fma-v01.svg) |
+| [Tour de l'industrie ](apercus/spire-of-industry-fma-v01.png) | [Rush Valley](illustrations/spire-of-industry-fma-v01-illustration.jpg) | [v01](cartes/spire-of-industry-fma-v01.svg) |
+| [Centre d'entraînement ](apercus/training-center-fma-v01.png) | [Boucherie Curtis à Dublith](illustrations/training-center-fma-v01-illustration.jpg) | [v01](cartes/training-center-fma-v01.svg) |
+| [Sources rajeunisseuses ](apercus/rejuvenating-springs-fma-v01.png) | [Oasis de Lior](illustrations/rejuvenating-springs-fma-v01-illustration.jpg) | [v01](cartes/rejuvenating-springs-fma-v01.svg) |
+| [Jardin des cimes ](apercus/spire-garden-fma-v01.png) | [Quartier de l'Est](illustrations/spire-garden-fma-v01-illustration.jpg) | [v01](cartes/spire-garden-fma-v01.svg) |
+| [Côte de la Yavimaya ](apercus/yavimaya-coast-fma-v01.png) | [Rives du lac de Dublith](illustrations/yavimaya-coast-fma-v01-illustration.jpg) | [v01](cartes/yavimaya-coast-fma-v01.svg) |
+| [Brisants shivâns ](apercus/shivan-reef-fma-v01.png) | [Ruines brûlées d'Ishval](illustrations/shivan-reef-fma-v01-illustration.jpg) | [v01](cartes/shivan-reef-fma-v01.svg) |
+| [Forêt de Karpluse ](apercus/karplusan-forest-fma-v01.png) | [Forêts au pied de Briggs](illustrations/karplusan-forest-fma-v01-illustration.jpg) | [v01](cartes/karplusan-forest-fma-v01.svg) |
+| [Siège du Synode ](apercus/seat-of-the-synod-fma-v01.png) | [Bibliothèque nationale de Central](illustrations/seat-of-the-synod-fma-v01-illustration.jpg) | [v01](cartes/seat-of-the-synod-fma-v01.svg) |
+| [Arbre des Récits ](apercus/tree-of-tales-fma-v01.png) | [Le grand arbre de Resembool](illustrations/tree-of-tales-fma-v01-illustration.jpg) | [v01](cartes/tree-of-tales-fma-v01.svg) |
+| [Grand Fourneau ](apercus/great-furnace-fma-v01.png) | [Fonderie de Central](illustrations/great-furnace-fma-v01-illustration.jpg) | [v01](cartes/great-furnace-fma-v01.svg) |
+| [Citadelle de sombracier ](apercus/darksteel-citadel-fma-v01.png) | [Forteresse de Briggs](illustrations/darksteel-citadel-fma-v01-illustration.jpg) | [v01](cartes/darksteel-citadel-fma-v01.svg) |
+| [Salle au trésor ](apercus/treasure-vault-fma-v01.png) | [Mine d'or de Youswell](illustrations/treasure-vault-fma-v01-illustration.jpg) | [v01](cartes/treasure-vault-fma-v01.svg) |
+| [Pont d'Argefalaise ](apercus/silverbluff-bridge-fma-v01.png) | [Ponts de Central](illustrations/silverbluff-bridge-fma-v01-illustration.jpg) | [v01](cartes/silverbluff-bridge-fma-v01.svg) |
+| [Pont de Chevêtremare ](apercus/tanglepool-bridge-fma-v01.png) | [Rails du train de l'Est](illustrations/tanglepool-bridge-fma-v01-illustration.jpg) | [v01](cartes/tanglepool-bridge-fma-v01.svg) |
+| [Pont de Boiscories ](apercus/slagwoods-bridge-fma-v01.png) | [Pont de la mine de Youswell](illustrations/slagwoods-bridge-fma-v01-illustration.jpg) | [v01](cartes/slagwoods-bridge-fma-v01.svg) |
+| [Bassin d'élevage ](apercus/breeding-pool-fma-v01.png) | [Lac d'eau rouge de Xenotime](illustrations/breeding-pool-fma-v01-illustration.jpg) | [v01](cartes/breeding-pool-fma-v01.svg) |
+| [Bête ](apercus/jeton-g-3-3-beast-fma-v01.png) | [Chimère d’Amestris](illustrations/jeton-g-3-3-beast-fma-v01-illustration.jpg) | [v01](cartes/jeton-g-3-3-beast-fma-v01.svg) |
+| [Construction ](apercus/jeton-c-4-4-a-construct-fma-v01.png) | [Gardien de Rush Valley](illustrations/jeton-c-4-4-a-construct-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-4-4-a-construct-fma-v01.svg) |
+| [Mécanoptère ](apercus/jeton-c-1-1-a-thopter-flying-fma-v01.png) | [Oiseau mécanique](illustrations/jeton-c-1-1-a-thopter-flying-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-thopter-flying-fma-v01.svg) |
+| [Samouraï ](apercus/jeton-w-2-2-samurai-vigilance-fma-v01.png) | [Samouraï de Xing](illustrations/jeton-w-2-2-samurai-vigilance-fma-v01-illustration.jpg) | [v01](cartes/jeton-w-2-2-samurai-vigilance-fma-v01.svg) |
+| [Servo ](apercus/jeton-c-1-1-a-servo-fma-v01.png) | [Automate de poche](illustrations/jeton-c-1-1-a-servo-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-servo-fma-v01.svg) |
+| [Soldat ](apercus/jeton-c-1-1-a-soldier-fma-v01.png) | [Soldat de Central](illustrations/jeton-c-1-1-a-soldier-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-soldier-fma-v01.svg) |
+| [Indice ](apercus/jeton-c-a-clue-draw-fma-v01.png) | [Dossier de Hughes](illustrations/jeton-c-a-clue-draw-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-clue-draw-fma-v01.svg) |
+| [Nourriture ](apercus/jeton-c-a-food-sac-fma-v01.png) | [Tarte des Rockbell](illustrations/jeton-c-a-food-sac-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-food-sac-fma-v01.svg) |
+| [Trésor ](apercus/jeton-c-a-treasure-sac-fma-v01.png) | [Butin de Xiao-Mei](illustrations/jeton-c-a-treasure-sac-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-treasure-sac-fma-v01.svg) |
+| [Copie ](apercus/copie-fma-v01.png) | [Transmutation](illustrations/copie-fma-v01-illustration.jpg) | [v01](cartes/copie-fma-v01.svg) |
+
 ## Archives des propositions précédentes
 
 # Holi à Avishkar — proposition v01

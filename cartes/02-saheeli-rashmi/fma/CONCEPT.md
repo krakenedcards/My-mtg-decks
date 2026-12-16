@@ -1,6 +1,6 @@
 # Saheeli/Rashmi façon Fullmetal Alchemist — concept
 
-Direction artistique en cours pour les proxies de la [liste v0.2](../../../decks/02-saheeli-rashmi/v0.2.md). La liste ne change pas : seules les illustrations changent. Chaque artefact est le fruit d'une transmutation, et l'énergie de Saheeli devient l'éclair bleu de la réaction alchimique.
+Direction artistique validée pour les proxies de la [liste v0.2](../../../decks/02-saheeli-rashmi/v0.2.md). La liste ne change pas : seules les illustrations changent. Chaque artefact est le fruit d'une transmutation, et l'énergie de Saheeli devient l'éclair bleu de la réaction alchimique.
 
 ## État
 
@@ -17,7 +17,7 @@ Les dix artefacts de mana sont validés en v01 et actifs dans le visualiseur.
 
 Les séries Production de jetons et indices, Énergie et copies, Pioche et récupération sont validées et actives en v01 (25 cartes).
 
-Le reste du tableau n'est pas encore validé : toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
+David a validé les 64 derniers visuels, dont les 18 panneaux des trois panoramas. Le [catalogue final](../README.md) fait foi pour les correspondances retenues. Toute nouvelle variante nécessite son accord avant activation.
 
 ## Style
 

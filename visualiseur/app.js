@@ -52,7 +52,8 @@ function resume(c) {
   };
 }
 
-function trouver(nom) { return cache[cle(nom)]; }
+function nomOracle(nom) { return nom?.startsWith('Panorama/') ? nom.split('/')[1] : nom; }
+function trouver(nom) { return cache[cle(nomOracle(nom))]; }
 
 async function charger(noms, progression) {
   const manquants = [...new Set(noms.filter(n => !trouver(n)))];
@@ -342,6 +343,16 @@ function deck() {
   // Carte propre à une configuration (Plaine ou Marais) : rangée avec les terrains de base.
   // Si toutes les configurations partagent le même proxy, une seule carte « Plaine / Marais ».
   const sections = v.sections.map(sec => ({ ...sec, cartes: [...sec.cartes] }));
+  // Un exemplaire par panneau, sans modifier la liste ni les statistiques.
+  for (const sec of sections) {
+    sec.cartes = sec.cartes.flatMap(c => {
+      if (c.n < 2 || !p.proxies?.['Panorama/' + c.nom + '/2']) return [c];
+      return Array.from({ length: c.n }, (_, i) => {
+        const cle = 'Panorama/' + c.nom + '/' + (i + 1);
+        return { ...c, n: 1, nom: p.proxies[cle] ? cle : c.nom, libelle: nomFr(c.nom) + ' ' + (i + 1) };
+      });
+    });
+  }
   etat.impression = { p, v, sections };
   const tousAjouts = v.configurations.flatMap(c => c.ajouts);
   if (tousAjouts.length) {
@@ -413,7 +424,7 @@ function deck() {
   ${jetons.length ? `<section class="jetons"><h2>Jetons <small>${jetons.length}</small></h2>
     <p class="discret">Jetons créés par au moins une carte de la liste. ${jetonsProxy ? `${jetonsProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
     <a href="${DEPOT}/blob/main/cartes/${esc(p.dossier)}/JETONS.md" target="_blank" rel="noopener">Fiche des jetons à illustrer</a></p>
-    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}</div>
+    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}${p.proxies?.Copie ? carteHtml(p, 'Copie', 1, false, 'Marqueur de copie') : ''}</div>
     ${v.copies?.length ? `<p class="discret">Copies-jetons de cartes (proxy de la carte copiée) : ${esc(v.copies.map(nomFr).join(', '))}.</p>` : ''}</section>` : ''}
   </div>`;
   filtrer();
@@ -443,12 +454,13 @@ function majFiche() {
   $('#fiche-img').src = image(p || {}, fiche.nom, fiche.face, fiche.officielle);
   $('#fiche-img').alt = nomFr(fiche.nom);
   $('#fiche-nom').textContent = nomFr(fiche.nom);
-  $('#fiche-en').textContent = c.fr ? fiche.nom : '';
+  $('#fiche-en').textContent = c.fr ? nomOracle(fiche.nom) : '';
   $('#fiche-type').textContent = c.frType || c.type || '';
   $('#fiche-retourner').hidden = faces < 2;
   fiche.nombreFaces = faces;
   document.getElementById("fiche-retourner").textContent = fiche.nom === 'Swamp' && !fiche.officielle ? 'Illustration suivante' : 'Retourner';
-  $('#fiche-source').hidden = !prox;
+  $('#fiche-source').hidden = !prox || fiche.nom === 'Copie';
+  $('#fiche-lien').hidden = fiche.nom === 'Copie';
   $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
   $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
 }
@@ -537,6 +549,7 @@ async function lancerApercu() {
   ].map(c => ({ ...c, libelle: c.libelle || nomFr(c.nom) }));
   // Jetons : un exemplaire de chaque jeton qui a un proxy (les autres ne sont pas listés comme manquants).
   if ($('#export-jetons').checked) {
+    if (p.impression.Copie) cartes.push({ nom: 'Copie', n: 1, libelle: 'Marqueur de copie' });
     for (const j of v.jetons || []) {
       const d = defJeton(j.id);
       if (p.impression[CLE_JETON(j.id)]) cartes.push({ nom: CLE_JETON(j.id), n: 1, libelle: `Jeton ${d.nom_fr}${d.pt ? ' ' + d.pt : ''}` });
