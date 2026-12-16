@@ -41,6 +41,38 @@ Dix artefacts de mana. Chaque SVG référence son illustration dans le dossier v
 | [Transformateur solaire](apercus/transformateur-solaire-fma-v01.png) | [Statue du dieu-soleil Léto](illustrations/transformateur-solaire-fma-v01-illustration.jpg) | [v01](cartes/transformateur-solaire-fma-v01.svg) |
 | [Ornithoptère de paradis](apercus/ornithoptere-paradis-fma-v01.png) | [Faucon mécanique de Rush Valley](illustrations/ornithoptere-paradis-fma-v01-illustration.jpg) | [v01](cartes/ornithoptere-paradis-fma-v01.svg) |
 
+## FMA · jetons et indices, énergie et copies, pioche et récupération
+
+25 visuels validés. Dragon chatoyant est la traduction retenue pour le proxy de Shimmer Dragon.
+
+| Aperçu | Correspondance FMA | Carte |
+|---|---|---|
+| [Fabricateur de l'académie](apercus/academy-manufactor-fma-v01.png) | [Laboratoire n° 5](illustrations/academy-manufactor-fma-v01-illustration.jpg) | [v01](cartes/academy-manufactor-fma-v01.svg) |
+| [Sai, maître mécanoptériste](apercus/sai-master-thopterist-fma-v01.png) | [Izumi Curtis](illustrations/sai-master-thopterist-fma-v01-illustration.jpg) | [v01](cartes/sai-master-thopterist-fma-v01.svg) |
+| [Saheeli, sublime artificière](apercus/saheeli-sublime-artificer-fma-v01.png) | [Alex Louis Armstrong](illustrations/saheeli-sublime-artificer-fma-v01-illustration.jpg) | [v01](cartes/saheeli-sublime-artificer-fma-v01.svg) |
+| [Réseau de mécanoptères espions](apercus/thopter-spy-network-fma-v01.png) | [Maes Hughes](illustrations/thopter-spy-network-fma-v01-illustration.jpg) | [v01](cartes/thopter-spy-network-fma-v01.svg) |
+| [Fonderie de modernisation](apercus/retrofitter-foundry-fma-v01.png) | [Ateliers de Rush Valley](illustrations/retrofitter-foundry-fma-v01-illustration.jpg) | [v01](cartes/retrofitter-foundry-fma-v01.svg) |
+| [Iconoclaste de la Troisième Voie](apercus/third-path-iconoclast-fma-v01.png) | [Scar](illustrations/third-path-iconoclast-fma-v01-illustration.jpg) | [v01](cartes/third-path-iconoclast-fma-v01.svg) |
+| [Approvisionneuse infatigable](apercus/tireless-provisioner-fma-v01.png) | [Ling Yao](illustrations/tireless-provisioner-fma-v01-illustration.jpg) | [v01](cartes/tireless-provisioner-fma-v01.svg) |
+| [Oie d'or](apercus/gilded-goose-fma-v01.png) | [Den, le chien des Rockbell](illustrations/gilded-goose-fma-v01-illustration.jpg) | [v01](cartes/gilded-goose-fma-v01.svg) |
+| [Peregrin Touque](apercus/peregrin-took-fma-v01.png) | [Yoki](illustrations/peregrin-took-fma-v01-illustration.jpg) | [v01](cartes/peregrin-took-fma-v01.svg) |
+| [Gadgeteuse légiste](apercus/forensic-gadgeteer-fma-v01.png) | [Sheska](illustrations/forensic-gadgeteer-fma-v01-illustration.jpg) | [v01](cartes/forensic-gadgeteer-fma-v01.svg) |
+| [Virtuose des voltigeurs](apercus/whirler-virtuoso-fma-v01.png) | [Roy Mustang](illustrations/whirler-virtuoso-fma-v01-illustration.jpg) | [v01](cartes/whirler-virtuoso-fma-v01.svg) |
+| [Module de décoction](apercus/decoction-module-fma-v01.png) | [Alambic de l'atelier Elric](illustrations/decoction-module-fma-v01-illustration.jpg) | [v01](cartes/decoction-module-fma-v01.svg) |
+| [Amulette instable](apercus/unstable-amulet-fma-v01.png) | [Tatouage ouroboros](illustrations/unstable-amulet-fma-v01-illustration.jpg) | [v01](cartes/unstable-amulet-fma-v01.svg) |
+| [Génératorium d'Izzet](apercus/izzet-generatorium-fma-v01.png) | [Cercle de transmutation national](illustrations/izzet-generatorium-fma-v01-illustration.jpg) | [v01](cartes/izzet-generatorium-fma-v01.svg) |
+| [Réplicateur ésotérique](apercus/esoteric-duplicator-fma-v01.png) | [Envy](illustrations/esoteric-duplicator-fma-v01-illustration.jpg) | [v01](cartes/esoteric-duplicator-fma-v01.svg) |
+| [Djoïra, capitaine de l'Aquilon](apercus/jhoira-weatherlight-captain-fma-v01.png) | [Olivier Mira Armstrong](illustrations/jhoira-weatherlight-captain-fma-v01-illustration.jpg) | [v01](cartes/jhoira-weatherlight-captain-fma-v01.svg) |
+| [Adjuration des pensées](apercus/thoughtcast-fma-v01.png) | [La Porte de la Vérité](illustrations/thoughtcast-fma-v01-illustration.jpg) | [v01](cartes/thoughtcast-fma-v01.svg) |
+| [Surveillant de pensées](apercus/thought-monitor-fma-v01.png) | [L'homoncule dans la fiole](illustrations/thought-monitor-fma-v01-illustration.jpg) | [v01](cartes/thought-monitor-fma-v01.svg) |
+| [Dragon chatoyant](apercus/shimmer-dragon-fma-v01.png) | [Dragon de Xing](illustrations/shimmer-dragon-fma-v01-illustration.jpg) | [v01](cartes/shimmer-dragon-fma-v01.svg) |
+| [Emry, guetteuse du loch](apercus/emry-lurker-of-the-loch-fma-v01.png) | [Jerso, chimère grenouille](illustrations/emry-lurker-of-the-loch-fma-v01-illustration.jpg) | [v01](cartes/emry-lurker-of-the-loch-fma-v01.svg) |
+| [Charrieur de ferraille](apercus/scrap-trawler-fma-v01.png) | [Barry le Découpeur](illustrations/scrap-trawler-fma-v01-illustration.jpg) | [v01](cartes/scrap-trawler-fma-v01.svg) |
+| [Source de sanie](apercus/ichor-wellspring-fma-v01.png) | [Eau rouge de Xenotime](illustrations/ichor-wellspring-fma-v01-illustration.jpg) | [v01](cartes/ichor-wellspring-fma-v01.svg) |
+| [Synthétiseur expérimental](apercus/experimental-synthesizer-fma-v01.png) | [Laboratoire de Shou Tucker](illustrations/experimental-synthesizer-fma-v01-illustration.jpg) | [v01](cartes/experimental-synthesizer-fma-v01.svg) |
+| [Soudeur gobelin](apercus/goblin-welder-fma-v01.png) | [Dominic Lecourte](illustrations/goblin-welder-fma-v01-illustration.jpg) | [v01](cartes/goblin-welder-fma-v01.svg) |
+| [Chercheur d'acier de Sarinth](apercus/sarinth-steelseeker-fma-v01.png) | [Buccaneer](illustrations/sarinth-steelseeker-fma-v01-illustration.jpg) | [v01](cartes/sarinth-steelseeker-fma-v01.svg) |
+
 ## Archives des propositions précédentes
 
 # Holi à Avishkar — proposition v01

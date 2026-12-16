@@ -15,6 +15,8 @@ Les sept artefacts à zéro mana et les trois cartes de réduction des coûts so
 
 Les dix artefacts de mana sont validés en v01 et actifs dans le visualiseur.
 
+Les séries Production de jetons et indices, Énergie et copies, Pioche et récupération sont validées et actives en v01 (25 cartes).
+
 Le reste du tableau n'est pas encore validé : toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
 ## Style

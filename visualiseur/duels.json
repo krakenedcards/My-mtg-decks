@@ -1739,6 +1739,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Academy Manufactor",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Academy Manufactor"
+   ],
+   "fichiers": [
+    "academy-manufactor-fma-v01"
+   ],
+   "empreinte": "b920977698257b93",
+   "images": [
+    "miniatures/academy-manufactor-fma-v01.webp?v=b9209776"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/academy-manufactor-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Arcane Signet",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1757,6 +1775,42 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Decoction Module",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Decoction Module"
+   ],
+   "fichiers": [
+    "decoction-module-fma-v01"
+   ],
+   "empreinte": "5dd601d924d5b9f8",
+   "images": [
+    "miniatures/decoction-module-fma-v01.webp?v=5dd601d9"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/decoction-module-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Emry, Lurker of the Loch",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Emry, Lurker of the Loch"
+   ],
+   "fichiers": [
+    "emry-lurker-of-the-loch-fma-v01"
+   ],
+   "empreinte": "c696fb5340ce9d78",
+   "images": [
+    "miniatures/emry-lurker-of-the-loch-fma-v01.webp?v=c696fb53"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/emry-lurker-of-the-loch-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Enthusiastic Mechanaut",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1772,6 +1826,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/mechanaute-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Esoteric Duplicator",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Esoteric Duplicator"
+   ],
+   "fichiers": [
+    "esoteric-duplicator-fma-v01"
+   ],
+   "empreinte": "d6c77c634dee8afd",
+   "images": [
+    "miniatures/esoteric-duplicator-fma-v01.webp?v=d6c77c63"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/esoteric-duplicator-fma-v01.png"
    ]
   },
   {
@@ -1811,6 +1883,42 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Experimental Synthesizer",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Experimental Synthesizer"
+   ],
+   "fichiers": [
+    "experimental-synthesizer-fma-v01"
+   ],
+   "empreinte": "8072737584f8ae49",
+   "images": [
+    "miniatures/experimental-synthesizer-fma-v01.webp?v=80727375"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/experimental-synthesizer-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Forensic Gadgeteer",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Forensic Gadgeteer"
+   ],
+   "fichiers": [
+    "forensic-gadgeteer-fma-v01"
+   ],
+   "empreinte": "90b51717425b40b4",
+   "images": [
+    "miniatures/forensic-gadgeteer-fma-v01.webp?v=90b51717"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/forensic-gadgeteer-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Forest",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1847,6 +1955,42 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Gilded Goose",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Gilded Goose"
+   ],
+   "fichiers": [
+    "gilded-goose-fma-v01"
+   ],
+   "empreinte": "6934e3efbea5b97f",
+   "images": [
+    "miniatures/gilded-goose-fma-v01.webp?v=6934e3ef"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/gilded-goose-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Goblin Welder",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Goblin Welder"
+   ],
+   "fichiers": [
+    "goblin-welder-fma-v01"
+   ],
+   "empreinte": "e833a00cf2cee362",
+   "images": [
+    "miniatures/goblin-welder-fma-v01.webp?v=e833a00c"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/goblin-welder-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Gruul Signet",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1862,6 +2006,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/cachet-gruul-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Ichor Wellspring",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Ichor Wellspring"
+   ],
+   "fichiers": [
+    "ichor-wellspring-fma-v01"
+   ],
+   "empreinte": "f2e511b5678a8638",
+   "images": [
+    "miniatures/ichor-wellspring-fma-v01.webp?v=f2e511b5"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/ichor-wellspring-fma-v01.png"
    ]
   },
   {
@@ -1883,6 +2045,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Izzet Generatorium",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Izzet Generatorium"
+   ],
+   "fichiers": [
+    "izzet-generatorium-fma-v01"
+   ],
+   "empreinte": "dd74cad679fe02b5",
+   "images": [
+    "miniatures/izzet-generatorium-fma-v01.webp?v=dd74cad6"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/izzet-generatorium-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Izzet Signet",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -1898,6 +2078,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/cachet-izzet-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Jhoira, Weatherlight Captain",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Jhoira, Weatherlight Captain"
+   ],
+   "fichiers": [
+    "jhoira-weatherlight-captain-fma-v01"
+   ],
+   "empreinte": "df0d289e71366231",
+   "images": [
+    "miniatures/jhoira-weatherlight-captain-fma-v01.webp?v=df0d289e"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/jhoira-weatherlight-captain-fma-v01.png"
    ]
   },
   {
@@ -1991,6 +2189,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Peregrin Took",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Peregrin Took"
+   ],
+   "fichiers": [
+    "peregrin-took-fma-v01"
+   ],
+   "empreinte": "97522f368883b49d",
+   "images": [
+    "miniatures/peregrin-took-fma-v01.webp?v=97522f36"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/peregrin-took-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Rashmi and Ragavan",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -2009,6 +2225,24 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Retrofitter Foundry",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Retrofitter Foundry"
+   ],
+   "fichiers": [
+    "retrofitter-foundry-fma-v01"
+   ],
+   "empreinte": "ab8e599e3532a23d",
+   "images": [
+    "miniatures/retrofitter-foundry-fma-v01.webp?v=ab8e599e"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/retrofitter-foundry-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Saheeli, Radiant Creator",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -2024,6 +2258,96 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v04.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Saheeli, Sublime Artificer",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Saheeli, Sublime Artificer"
+   ],
+   "fichiers": [
+    "saheeli-sublime-artificer-fma-v01"
+   ],
+   "empreinte": "e3c3bc645f843d23",
+   "images": [
+    "miniatures/saheeli-sublime-artificer-fma-v01.webp?v=e3c3bc64"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/saheeli-sublime-artificer-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Sai, Master Thopterist",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Sai, Master Thopterist"
+   ],
+   "fichiers": [
+    "sai-master-thopterist-fma-v01"
+   ],
+   "empreinte": "d95999342b183d20",
+   "images": [
+    "miniatures/sai-master-thopterist-fma-v01.webp?v=d9599934"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/sai-master-thopterist-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Sarinth Steelseeker",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Sarinth Steelseeker"
+   ],
+   "fichiers": [
+    "sarinth-steelseeker-fma-v01"
+   ],
+   "empreinte": "77b2e8dd4edb51d3",
+   "images": [
+    "miniatures/sarinth-steelseeker-fma-v01.webp?v=77b2e8dd"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/sarinth-steelseeker-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Scrap Trawler",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Scrap Trawler"
+   ],
+   "fichiers": [
+    "scrap-trawler-fma-v01"
+   ],
+   "empreinte": "d09479320753c177",
+   "images": [
+    "miniatures/scrap-trawler-fma-v01.webp?v=d0947932"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/scrap-trawler-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Shimmer Dragon",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Shimmer Dragon"
+   ],
+   "fichiers": [
+    "shimmer-dragon-fma-v01"
+   ],
+   "empreinte": "3274bc2a77f07544",
+   "images": [
+    "miniatures/shimmer-dragon-fma-v01.webp?v=3274bc2a"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/shimmer-dragon-fma-v01.png"
    ]
   },
   {
@@ -2135,6 +2459,96 @@
    ]
   },
   {
+   "id": "02-saheeli-rashmi|Third Path Iconoclast",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Third Path Iconoclast"
+   ],
+   "fichiers": [
+    "third-path-iconoclast-fma-v01"
+   ],
+   "empreinte": "3493f77c5dd078f2",
+   "images": [
+    "miniatures/third-path-iconoclast-fma-v01.webp?v=3493f77c"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/third-path-iconoclast-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Thopter Spy Network",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Thopter Spy Network"
+   ],
+   "fichiers": [
+    "thopter-spy-network-fma-v01"
+   ],
+   "empreinte": "6c8e6d719019233b",
+   "images": [
+    "miniatures/thopter-spy-network-fma-v01.webp?v=6c8e6d71"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/thopter-spy-network-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Thought Monitor",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Thought Monitor"
+   ],
+   "fichiers": [
+    "thought-monitor-fma-v01"
+   ],
+   "empreinte": "642a3b88268fd35e",
+   "images": [
+    "miniatures/thought-monitor-fma-v01.webp?v=642a3b88"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/thought-monitor-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Thoughtcast",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Thoughtcast"
+   ],
+   "fichiers": [
+    "thoughtcast-fma-v01"
+   ],
+   "empreinte": "6517c068eb3a416c",
+   "images": [
+    "miniatures/thoughtcast-fma-v01.webp?v=6517c068"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/thoughtcast-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Tireless Provisioner",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Tireless Provisioner"
+   ],
+   "fichiers": [
+    "tireless-provisioner-fma-v01"
+   ],
+   "empreinte": "7863a62d58f0a914",
+   "images": [
+    "miniatures/tireless-provisioner-fma-v01.webp?v=7863a62d"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/tireless-provisioner-fma-v01.png"
+   ]
+  },
+  {
    "id": "02-saheeli-rashmi|Tormod's Crypt",
    "projet": "02-saheeli-rashmi",
    "deck": "Saheeli / Rashmi et Ragavan",
@@ -2150,6 +2564,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/crypte-de-tormod-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Unstable Amulet",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Unstable Amulet"
+   ],
+   "fichiers": [
+    "unstable-amulet-fma-v01"
+   ],
+   "empreinte": "7dd5b2bcfe0e6f37",
+   "images": [
+    "miniatures/unstable-amulet-fma-v01.webp?v=7dd5b2bc"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/unstable-amulet-fma-v01.png"
    ]
   },
   {
@@ -2186,6 +2618,24 @@
    ],
    "grandes": [
     "../cartes/02-saheeli-rashmi/apercus/jarre-a-souder-fma-v01.png"
+   ]
+  },
+  {
+   "id": "02-saheeli-rashmi|Whirler Virtuoso",
+   "projet": "02-saheeli-rashmi",
+   "deck": "Saheeli / Rashmi et Ragavan",
+   "cartes": [
+    "Whirler Virtuoso"
+   ],
+   "fichiers": [
+    "whirler-virtuoso-fma-v01"
+   ],
+   "empreinte": "193e6ecc6b99b64b",
+   "images": [
+    "miniatures/whirler-virtuoso-fma-v01.webp?v=193e6ecc"
+   ],
+   "grandes": [
+    "../cartes/02-saheeli-rashmi/apercus/whirler-virtuoso-fma-v01.png"
    ]
   },
   {

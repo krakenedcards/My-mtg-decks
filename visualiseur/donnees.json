@@ -5490,6 +5490,81 @@
     ],
     "Ornithopter of Paradise": [
      "miniatures/ornithoptere-paradis-fma-v01.webp?v=9cda4f5d"
+    ],
+    "Academy Manufactor": [
+     "miniatures/academy-manufactor-fma-v01.webp?v=b9209776"
+    ],
+    "Sai, Master Thopterist": [
+     "miniatures/sai-master-thopterist-fma-v01.webp?v=d9599934"
+    ],
+    "Saheeli, Sublime Artificer": [
+     "miniatures/saheeli-sublime-artificer-fma-v01.webp?v=e3c3bc64"
+    ],
+    "Thopter Spy Network": [
+     "miniatures/thopter-spy-network-fma-v01.webp?v=6c8e6d71"
+    ],
+    "Retrofitter Foundry": [
+     "miniatures/retrofitter-foundry-fma-v01.webp?v=ab8e599e"
+    ],
+    "Third Path Iconoclast": [
+     "miniatures/third-path-iconoclast-fma-v01.webp?v=3493f77c"
+    ],
+    "Tireless Provisioner": [
+     "miniatures/tireless-provisioner-fma-v01.webp?v=7863a62d"
+    ],
+    "Gilded Goose": [
+     "miniatures/gilded-goose-fma-v01.webp?v=6934e3ef"
+    ],
+    "Peregrin Took": [
+     "miniatures/peregrin-took-fma-v01.webp?v=97522f36"
+    ],
+    "Forensic Gadgeteer": [
+     "miniatures/forensic-gadgeteer-fma-v01.webp?v=90b51717"
+    ],
+    "Whirler Virtuoso": [
+     "miniatures/whirler-virtuoso-fma-v01.webp?v=193e6ecc"
+    ],
+    "Decoction Module": [
+     "miniatures/decoction-module-fma-v01.webp?v=5dd601d9"
+    ],
+    "Unstable Amulet": [
+     "miniatures/unstable-amulet-fma-v01.webp?v=7dd5b2bc"
+    ],
+    "Izzet Generatorium": [
+     "miniatures/izzet-generatorium-fma-v01.webp?v=dd74cad6"
+    ],
+    "Esoteric Duplicator": [
+     "miniatures/esoteric-duplicator-fma-v01.webp?v=d6c77c63"
+    ],
+    "Jhoira, Weatherlight Captain": [
+     "miniatures/jhoira-weatherlight-captain-fma-v01.webp?v=df0d289e"
+    ],
+    "Thoughtcast": [
+     "miniatures/thoughtcast-fma-v01.webp?v=6517c068"
+    ],
+    "Thought Monitor": [
+     "miniatures/thought-monitor-fma-v01.webp?v=642a3b88"
+    ],
+    "Shimmer Dragon": [
+     "miniatures/shimmer-dragon-fma-v01.webp?v=3274bc2a"
+    ],
+    "Emry, Lurker of the Loch": [
+     "miniatures/emry-lurker-of-the-loch-fma-v01.webp?v=c696fb53"
+    ],
+    "Scrap Trawler": [
+     "miniatures/scrap-trawler-fma-v01.webp?v=d0947932"
+    ],
+    "Ichor Wellspring": [
+     "miniatures/ichor-wellspring-fma-v01.webp?v=f2e511b5"
+    ],
+    "Experimental Synthesizer": [
+     "miniatures/experimental-synthesizer-fma-v01.webp?v=80727375"
+    ],
+    "Goblin Welder": [
+     "miniatures/goblin-welder-fma-v01.webp?v=e833a00c"
+    ],
+    "Sarinth Steelseeker": [
+     "miniatures/sarinth-steelseeker-fma-v01.webp?v=77b2e8dd"
     ]
    },
    "impression": {
@@ -5641,6 +5716,156 @@
      {
       "png": "../cartes/02-saheeli-rashmi/apercus/ornithoptere-paradis-fma-v01.png",
       "svg": "../cartes/02-saheeli-rashmi/cartes/ornithoptere-paradis-fma-v01.svg"
+     }
+    ],
+    "Academy Manufactor": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/academy-manufactor-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/academy-manufactor-fma-v01.svg"
+     }
+    ],
+    "Sai, Master Thopterist": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/sai-master-thopterist-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/sai-master-thopterist-fma-v01.svg"
+     }
+    ],
+    "Saheeli, Sublime Artificer": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-sublime-artificer-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-sublime-artificer-fma-v01.svg"
+     }
+    ],
+    "Thopter Spy Network": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/thopter-spy-network-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/thopter-spy-network-fma-v01.svg"
+     }
+    ],
+    "Retrofitter Foundry": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/retrofitter-foundry-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/retrofitter-foundry-fma-v01.svg"
+     }
+    ],
+    "Third Path Iconoclast": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/third-path-iconoclast-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/third-path-iconoclast-fma-v01.svg"
+     }
+    ],
+    "Tireless Provisioner": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/tireless-provisioner-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/tireless-provisioner-fma-v01.svg"
+     }
+    ],
+    "Gilded Goose": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/gilded-goose-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/gilded-goose-fma-v01.svg"
+     }
+    ],
+    "Peregrin Took": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/peregrin-took-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/peregrin-took-fma-v01.svg"
+     }
+    ],
+    "Forensic Gadgeteer": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/forensic-gadgeteer-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/forensic-gadgeteer-fma-v01.svg"
+     }
+    ],
+    "Whirler Virtuoso": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/whirler-virtuoso-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/whirler-virtuoso-fma-v01.svg"
+     }
+    ],
+    "Decoction Module": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/decoction-module-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/decoction-module-fma-v01.svg"
+     }
+    ],
+    "Unstable Amulet": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/unstable-amulet-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/unstable-amulet-fma-v01.svg"
+     }
+    ],
+    "Izzet Generatorium": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/izzet-generatorium-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/izzet-generatorium-fma-v01.svg"
+     }
+    ],
+    "Esoteric Duplicator": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/esoteric-duplicator-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/esoteric-duplicator-fma-v01.svg"
+     }
+    ],
+    "Jhoira, Weatherlight Captain": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/jhoira-weatherlight-captain-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/jhoira-weatherlight-captain-fma-v01.svg"
+     }
+    ],
+    "Thoughtcast": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/thoughtcast-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/thoughtcast-fma-v01.svg"
+     }
+    ],
+    "Thought Monitor": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/thought-monitor-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/thought-monitor-fma-v01.svg"
+     }
+    ],
+    "Shimmer Dragon": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/shimmer-dragon-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/shimmer-dragon-fma-v01.svg"
+     }
+    ],
+    "Emry, Lurker of the Loch": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/emry-lurker-of-the-loch-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/emry-lurker-of-the-loch-fma-v01.svg"
+     }
+    ],
+    "Scrap Trawler": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/scrap-trawler-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/scrap-trawler-fma-v01.svg"
+     }
+    ],
+    "Ichor Wellspring": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/ichor-wellspring-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/ichor-wellspring-fma-v01.svg"
+     }
+    ],
+    "Experimental Synthesizer": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/experimental-synthesizer-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/experimental-synthesizer-fma-v01.svg"
+     }
+    ],
+    "Goblin Welder": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/goblin-welder-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/goblin-welder-fma-v01.svg"
+     }
+    ],
+    "Sarinth Steelseeker": [
+     {
+      "png": "../cartes/02-saheeli-rashmi/apercus/sarinth-steelseeker-fma-v01.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/sarinth-steelseeker-fma-v01.svg"
      }
     ]
    }
