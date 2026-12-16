@@ -69,3 +69,7 @@ Nouveau projet 15, Boros Rebelles avec Zirda en compagnon (une seule configurati
 ### Smaug et Prosper · v0.2 · 16 décembre 2026
 
 Smaug the Magnificent et Smaug, Wicked Worm remplacent Hoarding Ogre et Crime Novelist : un Trésor par entretien et des blessures à l'attaque, puis une pioche à chaque sort payé avec un Trésor. Notes inchangées ; la série Forge antérieure ne mesure pas cette révision.
+
+### Smaug et Prosper · v0.3 · 16 décembre 2026
+
+Sept échanges autour des Trésors : Crime Novelist revient à la place de Worn Powerstone ; Dragon's Hoard remplace Sol Ring ; Fiery Confluence, Spiteful Banditry, Rain of Riches, Academy Manufactor et Pirate's Pillage remplacent Sweltering Suns, Chain Reaction, Tectonic Giant, Mind Stone et Sign in Blood. Vitesse possiblement un peu plus faible sans Sol Ring, régularité et résilience en hausse : non chiffrées, notes inchangées.
