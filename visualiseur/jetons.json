@@ -861,9 +861,9 @@
   "r_2_2_rebel": {
    "id": "r_2_2_rebel",
    "nom": "Rebel",
-   "nom_fr": "Rebel",
+   "nom_fr": "Rebelle",
    "type": "Creature Rebel",
-   "type_fr": "Créature-jeton : rebel",
+   "type_fr": "Créature-jeton : rebelle",
    "couleurs": [
     "R"
    ],
