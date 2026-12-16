@@ -451,6 +451,55 @@ function activerLoyaute(uid, i, x = 0) {
     feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /rest on the bottom/.test(cap.texte) ? 'bibDessous' : 'bib', `${nom} ${cap.signe}${cap.brut}`, cap.aff);
   }
 }
+// ---------- Marqueurs du joueur : énergie et expérience ----------
+// Montrés comme des jetons sur le plateau (à côté des emblèmes) ; touche un jeton pour l'ajuster.
+function gagnerEnergie(n) {
+  if (n <= 0) return 0;
+  const bonus = partie.zones.champ.filter(u => /If you would get one or more \{E\}[^.]*, you get that many plus one \{E\} instead/.test(texteDe(partie.cartes[u]))).length;
+  partie.energie = (partie.energie || 0) + n + bonus;
+  return n + bonus;
+}
+function gagnerExperience(n = 1) { partie.experience = (partie.experience || 0) + n; return n; }
+function payerEnergie(n, qui) {
+  if ((partie.energie || 0) < n) { toast(`${qui} : il faut ${n} énergie (tu en as ${partie.energie || 0}).`); return false; }
+  partie.energie -= n;
+  partie.energiePayee = (partie.energiePayeeTour === partie.tour ? partie.energiePayee || 0 : 0) + n;
+  partie.energiePayeeTour = partie.tour;
+  return true;
+}
+function prolifererJoueur() {
+  let n = 0;
+  if (partie.energie > 0) { partie.energie++; n++; }
+  if (partie.experience > 0) { partie.experience++; n++; }
+  return n;
+}
+// Le deck utilise-t-il ce marqueur ? (pour montrer le jeton même à 0)
+function deckUtilise(re) {
+  partie._utilise = partie._utilise || {};
+  if (!(re.source in partie._utilise)) partie._utilise[re.source] = Object.values(partie.cartes).some(c => !c.jeton && re.test(faceDe(c).texte || ''));
+  return partie._utilise[re.source];
+}
+const RE_ENERGIE = /\{E\}|energy counter/, RE_EXP = /experience counter/;
+function jetonsJoueur() {
+  const l = [];
+  if (partie.energie || deckUtilise(RE_ENERGIE)) l.push(`<button class="jeton-joueur energie" data-a="marq:energie" aria-label="Énergie"><span>⚡</span><b>${partie.energie || 0}</b><small>Énergie</small></button>`);
+  if (partie.experience || deckUtilise(RE_EXP)) l.push(`<button class="jeton-joueur experience" data-a="marq:experience" aria-label="Expérience"><span>★</span><b>${partie.experience || 0}</b><small>Expérience</small></button>`);
+  if (partie.monarque) l.push(`<button class="jeton-joueur monarque" data-a="marq:monarque" aria-label="Monarque"><span>👑</span><b></b><small>Monarque</small></button>`);
+  return l.join('');
+}
+function feuilleMarqueur(k) {
+  const noms = { energie: 'Énergie', experience: 'Expérience', monarque: 'Monarque' };
+  if (k === 'monarque') return ouvrir(`<h2>Monarque</h2><p class="sous">Tu pioches une carte à chaque fin de tour.</p><div class="boutons"><button data-a="retirer">Ne plus être le monarque</button><button class="principal" data-a="ok">Fermer</button></div>`, a => { if (a === 'retirer') { memoriser(); partie.monarque = false; fermer(); fin(); } if (a === 'ok') fermer(); });
+  let v = partie[k] || 0;
+  ouvrir(`<h2>${noms[k]}</h2><p class="sous">Marqueurs ${k === 'energie' ? "d'énergie" : "d'expérience"} que tu possèdes.</p>
+    <div class="compteur"><button data-a="-">−</button><b id="valx">${v}</b><button data-a="+">+</button></div>
+    <div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`, a => {
+    if (a === '-') v = Math.max(0, v - 1);
+    if (a === '+') v++;
+    if (a === 'ok') { fermer(); if (v !== (partie[k] || 0)) { memoriser(); journal(`${noms[k]} : ${partie[k] || 0} → ${v}.`); partie[k] = v; } return fin(); }
+    $('#valx').textContent = v;
+  });
+}
 // ---------- Emblèmes ----------
 // Créés par les capacités de loyauté (« You get an emblem with "…" »). Affichés sous le mana ;
 // « Creatures you control get +N/+N » s'applique à la force et à l'endurance, « Whenever you cast
@@ -517,6 +566,7 @@ function proliferer() {
     const c = partie.cartes[u];
     for (const k of ['p1', 'loy', 'autre']) if (c.m?.[k] > 0) { c.m[k]++; n++; }
   }
+  n += prolifererJoueur();
   journal(`Prolifération : ${n} marqueur${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''}.`);
   fin();
 }
@@ -550,7 +600,7 @@ function copieSaheeli() {
       if (!a.startsWith('t:')) return;
       fermer(); memoriser();
       const x = partie.cartes[a.slice(2)];
-      partie.energie -= 3;
+      payerEnergie(3, court(s.nom));
       const u = nouvelleCarte(x.nom, { copie: true, jeton: x.jeton, face: x.face });
       entrer(u);
       Object.assign(partie.cartes[u], { proto: [5, 5], typePlus: (estCreature(x) ? '' : ' Artifact Creature').replace(/^$/, est(x, 'Artifact') ? '' : ' Artifact'), malade: false, finTour: 'sac' });
@@ -732,7 +782,7 @@ function demanderX(titre, cout, sup, cb, exclure = null) {
 function capacitesActivees(c) {
   if (c.cache) return [];
   const lignes = sansRappel(texteDe(c)).split('\n').map(l => l.trim());
-  const re = /^((?:\{[^}]+\}|,|\s|Pay [^,:]+|Sacrifice [^,:]+|Tap (?:an|two|three) untapped [^,:]+|Discard [^,:]+|Exile [^,:]+ from your graveyard|Remove [^,:]+)+): (.+)$/;
+  const re = /^((?:\{[^}]+\}|,|\s|Pay (?:\{E\})+|Pay [^,:]+|Sacrifice [^,:]+|Tap (?:an|two|three) untapped [^,:]+|Discard [^,:]+|Exile [^,:]+ from your graveyard|Remove [^,:]+)+): (.+)$/;
   // Lignes françaises dans le même ordre, si elles correspondent une à une.
   const tousEn = lignes.filter(l => re.test(l));
   const fr = texteAffiche(c).split('\n').map(l => l.trim()).filter(l => /^(\{|Payez|Sacrifiez|Engagez|Défaussez|Exilez|Retirez)[^:]* : /.test(l));
@@ -743,12 +793,13 @@ function capacitesActivees(c) {
     const cout = m[1].trim(), effet = m[2];
     if (/^Add /.test(effet) || (!/\{/.test(cout) && !/Sacrifice|Pay|Tap|Discard|Exile|Remove/.test(cout))) return;
     if (/Put a loyalty counter on each planeswalker/.test(effet)) return; // chats : bouton dédié
+    const energie = (cout.match(/\{E\}/g) || []).length;
     const r = analyseRecherche(effet);
     if (r && r.terrain && !/\{(\d+|[WUBRGCX])\}/.test(cout) && estTerrain(c)) return; // fetchlands : bouton « Chercher »
     const aff = fr.length === tousEn.length ? fr[k].replace(/^[^:]+ : /, '') : effet;
     res.push({
       cout, effet, aff, coutAff: cout.replace(/\{T\}/g, '{T}'),
-      mana: (cout.match(/\{(?!T\})[^}]+\}/g) || []).join(''),
+      mana: (cout.match(/\{(?![TE]\})[^}]+\}/g) || []).join(''), energie,
       tap: /\{T\}/.test(cout),
       sacSoi: new RegExp(`Sacrifice (this|it\\b|${escRe(nomCarte)}|${escRe(nomCarte.split(',')[0])})`).test(cout),
       vie: +((cout.match(/Pay (\d+) life/) || [])[1] || 0),
@@ -764,10 +815,12 @@ function activerCapacite(uid, i, x = null) {
   const cap = capacitesActivees(c)[i];
   if (!cap) return;
   const nom = c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom);
+  if (cap.energie && (partie.energie || 0) < cap.energie) return toast(`${nom} : il faut ${cap.energie} énergie (tu en as ${partie.energie || 0}).`);
   if (/\{X\}/.test(cap.mana) && x === null) return demanderX(nom, cap.mana, 0, x2 => activerCapacite(uid, i, x2), cap.tap ? uid : null);
   let sup = (x || 0) * lireCout(cap.mana).x;
-  if (est(c, 'Artifact') && cap.mana) {
-    const n = partie.zones.champ.filter(u => /Activated abilities of artifacts you control cost \{1\} less to activate/.test(texteDe(partie.cartes[u]))).length;
+  if (cap.mana) {
+    // Gadgeteuse légiste ({1} de moins pour les artefacts), Zirda ({2} de moins pour toutes) ; jamais sous un mana.
+    const n = partie.zones.champ.reduce((a, u) => { const t = texteDe(partie.cartes[u]); return a + (est(c, 'Artifact') && /Activated abilities of artifacts you control cost \{1\} less to activate/.test(t) ? 1 : 0) + (/Abilities you activate that aren't mana abilities cost \{2\} less to activate/.test(t) ? 2 : 0); }, 0);
     const total = valeurCout(cap.mana.replace(/\{X\}/g, '')) + sup;
     const red = Math.min(n, Math.max(0, total - 1));
     if (red) { sup -= red; journal(`${court(c.nom)} : capacité réduite de {${red}}.`); }
@@ -776,6 +829,7 @@ function activerCapacite(uid, i, x = null) {
     const c2 = partie.cartes[uid];
     if (cap.tap) c2.engage = true;
     if (cap.vie) partie.vie -= cap.vie;
+    if (cap.energie) { payerEnergie(cap.energie, nom); journal(`${nom} : ${cap.energie} énergie payée (reste ${partie.energie}).`); }
     if (cap.vieCouleurs) partie.vie -= Math.max(1, partie.identite.length);
     if (cap.sacSoi && zoneDe(uid) === 'champ') quitterChamp(uid, 'cim');
     journal(`${nom} : ${cap.aff}`);
@@ -995,6 +1049,7 @@ function meuler(n, nom) {
 function prolifererSans() {
   let n = 0;
   for (const u of partie.zones.champ) { const c = partie.cartes[u]; for (const k of ['p1', 'loy', 'autre']) if (c.m?.[k] > 0) { c.m[k]++; n++; } }
+  n += prolifererJoueur();
   journal(`Prolifération : ${n} marqueur${n > 1 ? 's' : ''} ajouté${n > 1 ? 's' : ''}.`);
 }
 function devotion(col) {
@@ -1047,7 +1102,7 @@ function declencheurLancement(p, c, f) {
     if (/first spell/.test(desc)) { if (partie.sortsTour !== 1) continue; }
     else if (!sortCorrespond(desc, c, f)) continue;
     const fx = [];
-    if ((m = effet.match(/^you get ((?:\{E\})+)/))) { const e = m[1].length / 3; partie.energie = (partie.energie || 0) + e; fx.push(`+${e} énergie`); }
+    if ((m = effet.match(/^you get ((?:\{E\})+)/))) { const e = gagnerEnergie(m[1].length / 3); fx.push(`+${e} énergie`); }
     else if ((m = effet.match(/^you gain (\d+) life\.?$/))) { gagnerVie(+m[1], np); fx.push(`+${m[1]} PV`); }
     else if (/^investigate/.test(effet)) { const j = jetonsDuDeck().find(j => /clue/.test(j.id)); if (j) { creerJeton(j.id, 1); fx.push('1 Indice'); } else tout = false; }
     else if (/^create /.test(effet) && !/you may/.test(effet.split('.')[0])) { const js = jetonsDuTexte(p, effet); if (js.length) { creerJeton(js[0].id, js[0].n); fx.push(`${js[0].n} ${defJeton(js[0].id).nom_fr}`); } else tout = false; }
@@ -1106,7 +1161,8 @@ function effets(c, l, opts = {}) {
     fx.push(`devient une créature ${c.animePT.join('/')} jusqu'à la fin du tour`);
   }
   if (/you become the monarch/.test(l)) { partie.monarque = true; fx.push('tu deviens le monarque (pioche en fin de tour)'); }
-  if ((m = l.match(/you get ((?:\{E\})+)/))) { const e = m[1].length / 3; partie.energie = (partie.energie || 0) + e; fx.push(`+${e} énergie`); }
+  if ((m = l.match(/you get ((?:\{E\})+)/))) { const e = gagnerEnergie(m[1].length / 3); fx.push(`+${e} énergie`); }
+  if (/you get an experience counter/.test(l)) { gagnerExperience(1); fx.push(`+1 expérience (${partie.experience})`); }
   if (/[Ee]xile the top card of your library\. (?:Until end of turn, )?[Yy]ou may play (?:that card|it)(?: this turn)?/.test(l)) { exilerDessus(nom); fx.push('carte du dessus exilée'); }
   if ((m = l.match(/return a land you control to its owner's hand/))) { setTimeout(() => feuilleRenvoiTerrain(c.uid), 0); fx.push('renvoie un terrain en main'); }
   if ((m = l.match(/[Ff]abricate (\d+)/) || (opts.ligne || '').match(/^[Ff]abricate (\d+)/))) {
@@ -1196,7 +1252,8 @@ function observer(c) {
       else if (/^put a \w+ counter on (this|it)/.test(e)) { x.m.autre = (x.m.autre || 0) + 1; journal(`${nx} : +1 marqueur (${x.m.autre}).`); }
       else if (/^draw a card/.test(e) && !/\bif\b/.test(e)) { piocher(1); journal(`${nx} : pioche 1.`); }
       else if (/^proliferate/.test(e)) prolifererSans();
-      else if ((k = e.match(/^you get ((?:\{E\})+)/))) partie.energie = (partie.energie || 0) + k[1].length / 3;
+      else if ((k = e.match(/^you get ((?:\{E\})+)/))) gagnerEnergie(k[1].length / 3);
+      else if (/^you get an experience counter/.test(e)) gagnerExperience(1);
       else if (/^create /.test(e) && !/you may/.test(e)) { const js = jetonsDuTexte(x, e); if (js.length) creerJeton(js[0].id, js[0].n); else rappels.push(x); }
       else rappels.push(x);
     }
@@ -1223,7 +1280,7 @@ function atterrissageAuto(x) {
     return true;
   }
   if (/^mill a card\.?$/.test(e)) { meuler(1, nx); return true; }
-  if (/^you get an experience counter/.test(e)) { partie.experience = (partie.experience || 0) + 1; journal(`${nx} : +1 expérience (${partie.experience}).`); return true; }
+  if (/^you get an experience counter\.?$/.test(e)) { gagnerExperience(1); journal(`${nx} : +1 expérience (${partie.experience}).`); return true; }
   if ((k = e.match(/^you may put a \+1\/\+1 counter on each (\w+) creature you control/))) {
     const t = k[1]; let n = 0;
     for (const u of partie.zones.champ) { const c = partie.cartes[u]; if (estCreature(c) && (typeDe(c).includes(t) || (c.jeton && (defJeton(c.jeton).type || defJeton(c.jeton).nom || '').includes(t)))) { c.m.p1 = (c.m.p1 || 0) + 1; n++; } }
@@ -1487,11 +1544,35 @@ function feuilleAttaque() {
       journal(`Attaque avec ${att.map(c => c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom)).join(', ')} : ${deg} dégâts (adversaire à ${partie.adv}).`);
       // Lien de vie : un gain de vie par créature (chacun déclenche « à chaque fois que vous gagnez des points de vie »).
       for (const c of att) if (aLeMot(c, 'Lifelink') && force(c) > 0) gagnerVie(force(c) * (aLeMot(c, 'Double strike') ? 2 : 1), `lien de vie de ${c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom)}`);
-      const declenche = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /Whenever (a creature you control|one or more creatures you control|this creature|[^,]{0,40}) attacks/.test(texteDe(c)));
+      const traites = new Set(att.filter(c => attaqueAuto(c)).map(c => c.uid));
+      const declenche = partie.zones.champ.map(u => partie.cartes[u]).filter(c => !traites.has(c.uid) && /Whenever (a creature you control|one or more creatures you control|this creature|you attack|.{0,40}?) attacks?/.test(texteDe(c)));
       if (declenche.length) rappel('Attaque', declenche);
       fin();
     }
   });
+}
+// « Whenever ~ attacks, you get an experience counter. Then create a 2/2 … token that's tapped and attacking for each experience counter you have » (Otharri).
+function attaqueAuto(c) {
+  const l = sansRappel(texteDe(c)).split('\n').find(x => /^Whenever .{0,60}? attacks, you get an experience counter/.test(x));
+  if (!l) return false;
+  gagnerExperience(1);
+  const nom = court(c.nom);
+  let txt = `${nom} : +1 expérience (${partie.experience})`;
+  if (/create [^.]*tokens? that's tapped and attacking for each experience counter you have/.test(l)) {
+    const js = jetonsDuTexte(c, l.split('Then ')[1] || l);
+    const n = partie.experience;
+    if (js.length && n) {
+      creerJeton(js[0].id, n);
+      const pt = parseInt((defJeton(js[0].id).pt || '0').split('/')[0], 10) || 0;
+      const nouveaux = partie.zones.champ.slice(-n).map(u => partie.cartes[u]);
+      nouveaux.forEach(x => { x.engage = true; });
+      partie.adv -= pt * n;
+      txt += `, ${n} ${defJeton(js[0].id).nom_fr} ${defJeton(js[0].id).pt} engagés et attaquants (+${pt * n} dégâts, adversaire à ${partie.adv})`;
+    } else if (n) { toast(`${nom} : crée ${n} jetons attaquants (jeton introuvable, à créer toi-même).`); }
+  }
+  journal(txt + '.');
+  toast(txt + '.', [], 8000);
+  return true;
 }
 function verifierVictoire() {
   if (partie.fini || !partie.garde) return;
@@ -1649,7 +1730,8 @@ function rendre() {
         </div>
       </div>
       <div class="mana"><span>Mana dispo</span><b>${m.total}</b>${m.couleurs.map(c => `<span class="pip ${c}">${c}</span>`).join('')}
-        <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}${partie.energie ? ` · ⚡${partie.energie}` : ''}${partie.monarque ? ' · 👑' : ''}${partie.experience ? ` · ${partie.experience} exp.` : ''}</span></div>
+        <span class="discret" style="margin-left:auto">${terrainsMax() > 1 ? `Terrains ${partie.terrains}/${terrainsMax()}` : `Terrain ${partie.terrains ? 'joué' : 'à jouer'}`}${partie.degatsCmd ? ` · ${partie.degatsCmd} blessures cmd` : ''}</span></div>
+      ${jetonsJoueur() ? `<div class="jetons-joueur">${jetonsJoueur()}</div>` : ''}
       ${emblemes().length ? `<div class="emblemes">${emblemes().map((e, i) => `<button class="embleme" data-a="emb:${i}"><b>✦</b> <i>${esc(e.source)}</i> <span>${esc(e.aff)}</span></button>`).join('')}</div>` : ''}
       ${rang('Créatures', creatures)}${rang('Autres permanents', autres)}${rang('Terrains', terrains)}
       ${champ.length ? '' : '<p class="discret" style="text-align:center;margin-top:24px">Touche une carte de ta main pour la jouer.<br>Le mana est payé automatiquement.</p>'}
@@ -2185,6 +2267,7 @@ document.addEventListener('click', e => {
   if (a === 'annuler') return annuler();
   if (a === 'vies') return feuilleVies();
   if (a.startsWith('emb:')) return feuilleEmbleme(+a.slice(4));
+  if (a.startsWith('marq:')) return feuilleMarqueur(a.slice(5));
   if (a === 'bib' || a === 'biblio') return feuilleBiblio();
   if (a === 'cim' || a === 'exil') return feuilleZone(a);
   if (a === 'jetons') return feuilleJetons();

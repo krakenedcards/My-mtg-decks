@@ -58,7 +58,7 @@ SOUS_TYPES_FR = {
     'Mercenary': 'mercenaire', 'Kithkin': 'sangami', 'Pest': 'parasite', 'Fractal': 'fractale',
     'Thopter': 'mécanoptère', 'Construct': 'construction', 'Spirit': 'esprit', 'Elemental': 'élémental',
     'Ape': 'grand singe', 'Drake': 'drakôn', 'Shapeshifter': 'changeforme', 'Ox': 'bovidé', 'Frog': 'grenouille',
-    'Goblin': 'gobelin', 'Rat': 'rat', 'Snake': 'serpent', 'Plant': 'plante', 'Bear': 'ours', 'Giant': 'géant',
+    'Goblin': 'gobelin', 'Rebel': 'rebelle', 'Rat': 'rat', 'Snake': 'serpent', 'Plant': 'plante', 'Bear': 'ours', 'Giant': 'géant',
     'Hero': 'héros', 'Spider': 'araignée', 'Fish': 'poisson', 'Otter': 'loutre', 'Wall': 'mur', 'Goat': 'chèvre', 'Rabbit': 'lapin',
 }
 # Noms propres de jetons non-créatures et textes français des jetons à capacités.
