@@ -1,10 +1,10 @@
 # Consignes pour ChatGPT : illustrations comic Black Panther / Everforger (v01)
 
-À copier-coller dans ChatGPT, avec la [maquette du cadre v02](../essais/maquette-cadre-comic-v02.jpg) (cadre Magic habillé en comic, la v01 est abandonnée). La consigne d'image est en anglais et ne contient **aucun nom protégé** : c'est ce qui évite le blocage.
+À copier-coller dans ChatGPT, avec la [maquette du cadre v03](../essais/maquette-cadre-comic-v03.jpg) (modèle Multiversal Incursion, les v01 et v02 sont écartées). La consigne d'image est en anglais et ne contient **aucun nom protégé** : c'est ce qui évite le blocage.
 
 ## Règles pour l'agent
 
-1. Le générateur ne fait que l'**illustration**, sans texte, sans cadre, sans nom de carte. Le cadre comic (cartouches, texte français, coût) est ajouté ensuite dans le SVG, sur le modèle de [maquette-cadre-v02.html](maquette-cadre-v02.html).
+1. Le générateur ne fait que l'**illustration**, sans texte, sans cadre, sans nom de carte. Le cadre comic (cartouches, texte français, coût) est ajouté ensuite dans le SVG, sur le modèle de [maquette-cadre-v03.html](maquette-cadre-v03.html).
 2. Dans la consigne d'image, **ne jamais écrire** : Black Panther, T'Challa, Wakanda, Marvel, Shuri, Okoye, Dora Milaje, Killmonger, Klaue, vibranium, ni le nom d'un acteur. Utiliser le vocabulaire ci-dessous.
 3. Ne pas décrire la combinaison noire intégrale à oreilles pointues ni les colliers de griffes. Montrer le roi **démasqué**, ou dans l'armure originale décrite ci-dessous.
 4. Si la génération est refusée : retirer le mot qui pose problème, ne pas réessayer la même phrase. Rapporter le refus et la phrase.
@@ -30,7 +30,7 @@
 > Comic book illustration in the style of a 1980s–90s American superhero comic: bold black ink lines, flat colors, Ben-Day halftone dots, dramatic lighting. Palette: violet star-metal glow, royal gold, sunset orange, jungle green. No text, no letters, no speech balloons, no frame, no border. Original characters only.
 > Scene: **[consigne de la carte, traduite du tableau de CONCEPT.md]**.
 
-Pour un commandant, demander **trois cases** sur une seule image (une grande en haut, deux petites en bas, séparées par des gouttières blanches en biais), comme sur [Everforger v01](../illustrations/everforger-v01.png).
+Pour un commandant, demander **trois cases** sur une seule image verticale (une grande à gauche, deux petites empilées à droite, gouttières blanches), comme sur le modèle Multiversal Incursion. Pour les autres cartes, une grande case et une ou deux petites à droite.
 
 ## Premier lot proposé
 
