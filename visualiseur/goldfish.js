@@ -127,7 +127,9 @@ const sansRappel = t => t.replace(/\(([^)]*)\)/g, (m, x) => /^\{T\}: Add/.test(x
 function faceDe(carte) { const i = info(carte.nom); return i?.faces?.[carte.face || 0] || i?.faces?.[0] || { type: '', cout: '', texte: '' }; }
 function typeDe(carte) {
   if (carte.jeton) { const d = defJeton(carte.jeton); return (d.type || d.type_fr || '') + ' Token' + (/Créature/.test(d.type_fr) ? ' Creature' : '') + (/[Aa]rtefact/.test(d.type_fr) ? ' Artifact' : ''); }
-  const t = faceDe(carte).type;
+  if (carte.cache) return 'Creature';
+  let t = faceDe(carte).type;
+  if (carte.anime && carte.anime === partie?.tour && !/Creature/.test(t)) t += ' Creature';
   const s = seuilStation(carte);
   return s && (carte.m?.autre || 0) >= s && !/Creature/.test(t) ? t + ' Creature' : t;
 }
@@ -139,6 +141,7 @@ function seuilStation(carte) {
   return m ? +m[1] : 0;
 }
 function texteDe(carte) {
+  if (carte.cache) return '';
   if (carte.jeton) return defJeton(carte.jeton).texte || '';
   return faceDe(carte).texte || '';
 }
@@ -165,10 +168,15 @@ function capacitesMana(carte, identite) {
   const texte = sansRappel(texteDe(carte));
   const res = [];
   for (const ligne of texte.split('\n')) {
-    const m = ligne.match(/^\{T\}(, Pay \d+ life|, Sacrifice [^:]+)?: Add ([^.]+)\./);
+    // Terrains filtres ({W/B}, {T}: Add {W}{W}…) et Skycloud Expanse ({1}, {T}: Add {W}{U}) : simplifiés en un mana de l'une des deux couleurs.
+    const filtre = ligne.match(/^\{([WUBRG])\/([WUBRG])\}, \{T\}: Add/) || ligne.match(/^\{1\}, \{T\}: Add \{([WUBRG])\}\{([WUBRG])\}\.?$/);
+    if (filtre) { res.push({ n: 1, c: filtre[1] + filtre[2], sac: false, vie: 0 }); continue; }
+    const m = ligne.match(/^\{T\}(, Pay (\d+) life|, Sacrifice [^:]+)?: Add ([^.]+)\.(.*)$/);
     if (!m) continue;
     const sac = /Sacrifice/.test(m[1] || '');
-    const quoi = m[2];
+    const quoi = m[3];
+    const vie = (m[2] ? +m[2] : 0) + (/deals 1 damage to you/.test(m[4] || '') ? 1 : 0);
+    const av = res.length;
     if (/land you control could produce/.test(quoi)) {
       res.push({ n: 1, c: 'L', sac });
     } else if (/any color|any type/.test(quoi)) {
@@ -183,6 +191,7 @@ function capacitesMana(carte, identite) {
       // {B}{R} : deux couleurs différentes → simplifié en deux manas au choix parmi elles.
       res.push({ n: sy.length, c: [...new Set(sy)].join(''), sac });
     }
+    for (let k = av; k < res.length; k++) res[k].vie = vie;
   }
   if (!res.length && estTerrain(carte) && !carte.jeton) {
     const prod = info(carte.nom)?.produit || [];
@@ -195,7 +204,10 @@ function source(carte, identite) {
   const caps = capacitesMana(carte, identite);
   if (!caps.length) return null;
   const seul = /Spend this mana only to cast (a|an) planeswalker spell/.test(texteDe(carte)) ? 'Planeswalker' : null;
-  return { uid: carte.uid, n: Math.max(...caps.map(c => c.n)), c: [...new Set(caps.flatMap(c => [...c.c]))].join(''), sac: caps.every(c => c.sac), seul };
+  // peine : PV perdus quand la source est utilisée (terrains douloureux, « Pay 1 life ») ;
+  // si la source a aussi une capacité gratuite (souvent {C}), on ne paie que pour une couleur.
+  const peine = Math.max(0, ...caps.map(c => c.vie || 0));
+  return { uid: carte.uid, n: Math.max(...caps.map(c => c.n)), c: [...new Set(caps.flatMap(c => [...c.c]))].join(''), sac: caps.every(c => c.sac), seul, peine, peineSiCouleur: peine > 0 && caps.some(c => !c.vie) };
 }
 // Terrains jouables par tour : 1 + « You may play an additional land » (Exploration, Dryade, Burgeoning…).
 function terrainsMax() {
@@ -257,13 +269,19 @@ const valeurCout = c => { const l = lireCout(c); return l.generique + l.pips.len
 // Paiement automatique : affecte les sources aux symboles colorés (recherche en profondeur),
 // puis le générique avec les sources restantes. Préfère les sources mono-couleur, garde les
 // Trésors (sacrifiés) pour la fin et utilise d'abord le reste d'une source déjà engagée.
-function payer(cout, sup = 0, pour = null) {
+function payer(cout, sup = 0, pour = null, extra = {}) {
   const l = lireCout(cout);
   l.generique += sup;
   const sources = sourcesDispo(pour);
   const unites = [];
-  for (const s of sources) for (let k = 0; k < s.n; k++) unites.push({ uid: s.uid, c: s.c, sac: s.sac, k });
-  const poids = u => (u.sac ? 100 : 0) + u.c.length * 2 + (u.c === 'C' ? -1 : 0);
+  for (const s of sources) for (let k = 0; k < s.n; k++) unites.push({ uid: s.uid, c: s.c, sac: s.sac, k, peine: s.peine || 0, peineSiCouleur: s.peineSiCouleur });
+  // Convocation, Improvisation, Fouille : créatures, artefacts dégagés ou cartes du cimetière en renfort.
+  const pris0 = new Set(sources.map(s => s.uid));
+  const champ = partie.zones.champ.map(u => partie.cartes[u]).filter(x => !x.engage && !pris0.has(x.uid));
+  if (extra.convoke) for (const x of champ.filter(estCreature)) unites.push({ uid: x.uid, c: couleursDe(x), k: 0, renfort: true });
+  if (extra.improvise) for (const x of champ.filter(x => est(x, 'Artifact') && !(extra.convoke && estCreature(x)))) unites.push({ uid: x.uid, c: '', k: 0, renfort: true });
+  if (extra.delve) for (const u of partie.zones.cim) if (u !== extra.delve) unites.push({ uid: u, c: '', k: 0, renfort: true, fouille: true });
+  const poids = u => (u.sac ? 100 : 0) + (u.renfort ? 60 : 0) + (u.fouille ? 10 : 0) + (u.peine ? 3 : 0) + u.c.length * 2 + (u.c === 'C' ? -1 : 0);
   unites.sort((a, b) => poids(a) - poids(b));
   let vie = 0;
   const pips = [];
@@ -290,6 +308,7 @@ function payer(cout, sup = 0, pour = null) {
     return { ok: false, raison: manque.length ? `il manque ${[...new Set(manque)].map(c => '{' + c + '}').join(' ')}` : 'couleurs insuffisantes' };
   }
   const engages = () => new Set([...pris].map(j => unites[j].uid));
+  const pourPips = new Set(pris);
   let reste = l.generique;
   while (reste > 0) {
     const deja = engages();
@@ -302,8 +321,11 @@ function payer(cout, sup = 0, pour = null) {
     if (best < 0) return { ok: false, raison: `il manque ${reste} mana` };
     pris.add(best); reste--;
   }
-  const uids = [...engages()];
-  return { ok: true, uids, vie, sac: uids.filter(u => sources.find(s => s.uid === u)?.sac) };
+  for (const j of pris) { const u = unites[j]; if (u.peine && (!u.peineSiCouleur || (pourPips.has(j) && u.c !== 'C'))) vie += u.peine; }
+  const tous = [...engages()];
+  const exil = tous.filter(u => partie.zones.cim.includes(u));
+  const uids = tous.filter(u => !exil.includes(u));
+  return { ok: true, uids, vie, exil, sac: uids.filter(u => sources.find(s => s.uid === u)?.sac) };
 }
 function maxX(cout, sup = 0, pour = null) {
   let x = 0;
@@ -314,6 +336,14 @@ function maxX(cout, sup = 0, pour = null) {
 // Terrain qui arrive engagé ? Gère les « unless » courants (fastlands, slowlands, checklands, shocklands, bondlands).
 function arriveEngage(carte) {
   const t = sansRappel(texteDe(carte));
+  const autres0 = partie.zones.champ.map(u => partie.cartes[u]).filter(c => c.uid !== carte.uid && estTerrain(c));
+  let k;
+  if ((k = t.match(/you may pay (\d+) life\. If you don't, it enters tapped/))) return { engage: false, vie: +k[1] };
+  if ((k = t.match(/you may reveal an? ([A-Z][a-z]+)(?: or an? ([A-Z][a-z]+))? card from your hand\. If you don't, [^.]* enters tapped/))) {
+    const ty = [k[1], k[2]].filter(Boolean);
+    return { engage: !partie.zones.main.some(u => u !== carte.uid && ty.some(x => typeDe(partie.cartes[u]).includes(x))) };
+  }
+  if (/If you control two or more other lands, [^.]* enters tapped/.test(t)) return { engage: autres0.length >= 2 };
   const m = t.match(/(?:This land|This artifact|This creature|[^.\n]*?) enters (?:the battlefield )?tapped([^.\n]*)\./);
   if (!m) return { engage: false };
   const suite = m[1] || '';
@@ -322,6 +352,8 @@ function arriveEngage(carte) {
   if (/two or fewer other lands/.test(suite)) return { engage: autres.length > 2 };
   if (/two or more other lands/.test(suite)) return { engage: autres.length < 2 };
   if (/pay 2 life/.test(suite)) return { engage: false, vie: 2 };
+  if ((k = suite.match(/(two|three|four) or more other (Plains|Island|Swamp|Mountain|Forest)/))) return { engage: autres.filter(c => typeDe(c).includes(k[2])).length < NOMBRES[k[1]] };
+  if ((k = suite.match(/(two|three) or more basic lands/))) return { engage: autres.filter(c => typeDe(c).includes('Basic')).length < NOMBRES[k[1]] };
   if (/two or more opponents/.test(suite)) return { engage: false };
   if (/basic land/.test(suite)) return { engage: !autres.some(c => typeDe(c).includes('Basic')) };
   const types = [...suite.matchAll(/\b(Plains|Island|Swamp|Mountain|Forest)\b/g)].map(x => x[1]);
@@ -595,11 +627,14 @@ function entrer(uid, opts = {}) {
   c.engage = !!opts.engage;
   c.m = c.m || {};
   const f = faceDe(c);
+  delete c.jetonsAuto;
   if (!c.jeton && f.loy != null && !c.m.loy) c.m.loy = +f.loy || 0;
+  const mc = !c.jeton && texteDe(c).match(/enters with (a|an|one|two|three|four|five|six) (\+1\/\+1|[a-z]+) counters? on it/);
+  if (mc) { const n = NOMBRES[mc[1]] || 1; if (mc[2] === '+1/+1') c.m.p1 = (c.m.p1 || 0) + n; else c.m.autre = (c.m.autre || 0) + n; }
   if (estTerrain(c) && !opts.engage) {
     const a = arriveEngage(c);
     if (a.engage) c.engage = true;
-    if (a.vie) { if (reglages.auto) { partie.vie -= a.vie; journal(`${court(c.nom)} : 2 points de vie payés pour l'avoir dégagé.`); } }
+    if (a.vie) { if (reglages.auto) { partie.vie -= a.vie; journal(`${court(c.nom)} : ${a.vie} points de vie payés pour l'avoir dégagé.`); } }
     if (a.doute) toast(`${court(c.nom)} arrive dégagé (condition à vérifier).`);
   }
   // Déclencheurs d'arrivée des autres permanents.
@@ -616,13 +651,311 @@ function entrer(uid, opts = {}) {
     const r = analyseRecherche(etb);
     if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
   }
-  if (estTerrain(c) && /When this land enters/.test(texteDe(c))) {
-    const r = analyseRecherche(texteDe(c));
-    if (r) { toast(`${court(c.nom)} : sacrifier et chercher un terrain ?`, [['Chercher', () => activerRecherche(uid, true)]]); }
-    else rappel('Arrivée', [c]);
+  if (estTerrain(c) && !c.jeton) {
+    for (const l of texteDe(c).split('\n').filter(l => /^When [^,]*? enters/.test(l))) {
+      if (/enters untapped/.test(l) && c.engage) continue;
+      const r = analyseRecherche(l);
+      if (r) toast(`${court(c.nom)} : sacrifier et chercher un terrain ?`, [['Chercher', () => activerRecherche(uid, true)]]);
+      else if (!arriveeAuto(c, l)) rappel('Arrivée', [c]);
+    }
   }
   // Jetons proposés seulement si la carte les crée en arrivant (sinon : boutons « Créer » de sa fiche, capacités de loyauté).
   if (!c.jetonsAuto && !est(c, 'Planeswalker') && (texteDe(c).split('\n').some(l => /enters/.test(l) && /[Cc]reate/.test(l)))) proposerJetons(c);
+}
+// ---------- Capacités activées, options des sorts ----------
+const RC = '(\\{[^}\\s]+\\}(?:\\{[^}\\s]+\\})*)'; // suite de symboles de coût
+const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function couleursDe(x) {
+  if (x.jeton) return (defJeton(x.jeton).couleurs || []).join('');
+  return [...new Set(lireCout(faceDe(x).cout).pips.flatMap(p => [...p.c]))].filter(k => COULEURS.includes(k)).join('');
+}
+function appliquerPaiement(r) {
+  for (const u of r.uids) if (partie.cartes[u]) partie.cartes[u].engage = true;
+  for (const u of r.sac) quitterChamp(u, 'cim');
+  for (const u of r.exil || []) { retirer(u); partie.zones.exil.push(u); }
+  if (r.vie) partie.vie -= r.vie;
+}
+// Paie un coût (en excluant éventuellement la carte qui s'engage elle-même), puis fait l'action.
+function payerPuis(titre, cout, sup, faire, { exclure = null } = {}) {
+  memoriser();
+  const ex = exclure && partie.cartes[exclure], av = ex?.engage;
+  if (ex) ex.engage = true;
+  const r = payer(cout, sup);
+  if (ex) ex.engage = av;
+  if (!r.ok) {
+    pile.pop();
+    toast(`${titre} : impossible de payer ${cout || ''} (${r.raison}).`, [['Quand même', () => { memoriser(); faire(); fin(); }]]);
+    return;
+  }
+  appliquerPaiement(r);
+  if (cout || sup) journal(`${titre} : ${[cout, sup > 0 ? `{${sup}}` : ''].filter(Boolean).join(' + ')} payé${r.vie ? `, ${r.vie} PV` : ''}.`);
+  faire();
+  fin();
+}
+function demanderX(titre, cout, sup, cb, exclure = null) {
+  const ex = exclure && partie.cartes[exclure], av = ex?.engage;
+  if (ex) ex.engage = true;
+  const lx = Math.max(1, lireCout(cout).x);
+  const max = Math.floor(maxX(cout, sup) / lx);
+  if (ex) ex.engage = av;
+  let x = max;
+  ouvrir(`<h2>${esc(titre)}</h2><p class="sous">Valeur de X (au plus ${max} avec le mana disponible)</p>
+    <div class="compteur"><button data-a="-">−</button><b id="valx">${x}</b><button data-a="+">+</button></div>
+    <div class="boutons"><button class="principal" data-a="ok">Valider X = <span id="valx2">${x}</span></button></div>`, a => {
+    if (a === '-') x = Math.max(0, x - 1);
+    if (a === '+') x++;
+    if (a === 'ok') { fermer(); cb(x); return; }
+    $('#valx').textContent = x; $('#valx2').textContent = x;
+  });
+}
+// Capacités activées hors mana et loyauté : « coût : effet » (terrains utilitaires, artefacts, créatures…).
+function capacitesActivees(c) {
+  if (c.cache) return [];
+  const lignes = sansRappel(texteDe(c)).split('\n').map(l => l.trim());
+  const re = /^((?:\{[^}]+\}|,|\s|Pay [^,:]+|Sacrifice [^,:]+|Tap (?:an|two|three) untapped [^,:]+|Discard [^,:]+|Exile [^,:]+ from your graveyard|Remove [^,:]+)+): (.+)$/;
+  // Lignes françaises dans le même ordre, si elles correspondent une à une.
+  const tousEn = lignes.filter(l => re.test(l));
+  const fr = texteAffiche(c).split('\n').map(l => l.trim()).filter(l => /^(\{|Payez|Sacrifiez|Engagez|Défaussez|Exilez|Retirez)[^:]* : /.test(l));
+  const nomCarte = faceDe(c).nom || c.nom;
+  const res = [];
+  tousEn.forEach((l, k) => {
+    const m = l.match(re);
+    const cout = m[1].trim(), effet = m[2];
+    if (/^Add /.test(effet) || (!/\{/.test(cout) && !/Sacrifice|Pay|Tap|Discard|Exile|Remove/.test(cout))) return;
+    if (/Put a loyalty counter on each planeswalker/.test(effet)) return; // chats : bouton dédié
+    const r = analyseRecherche(effet);
+    if (r && r.terrain && !/\{(\d+|[WUBRGCX])\}/.test(cout) && estTerrain(c)) return; // fetchlands : bouton « Chercher »
+    const aff = fr.length === tousEn.length ? fr[k].replace(/^[^:]+ : /, '') : effet;
+    res.push({
+      cout, effet, aff, coutAff: cout.replace(/\{T\}/g, '{T}'),
+      mana: (cout.match(/\{(?!T\})[^}]+\}/g) || []).join(''),
+      tap: /\{T\}/.test(cout),
+      sacSoi: new RegExp(`Sacrifice (this|it\\b|${escRe(nomCarte)}|${escRe(nomCarte.split(',')[0])})`).test(cout),
+      vie: +((cout.match(/Pay (\d+) life/) || [])[1] || 0),
+      vieCouleurs: /Pay life equal to the number of colors/.test(cout),
+      autre: (cout.match(/(Sacrifice (?:a|an|another|two|three|five) [^,]+|Tap (?:an|two|three) untapped [^,]+|Discard [^,]+|Exile [^,]+|Remove [^,]+)/) || [])[1] || '',
+      sorcier: /Activate only as a sorcery/.test(effet),
+    });
+  });
+  return res;
+}
+function activerCapacite(uid, i, x = null) {
+  const c = partie.cartes[uid];
+  const cap = capacitesActivees(c)[i];
+  if (!cap) return;
+  const nom = c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom);
+  if (/\{X\}/.test(cap.mana) && x === null) return demanderX(nom, cap.mana, 0, x2 => activerCapacite(uid, i, x2), cap.tap ? uid : null);
+  const sup = (x || 0) * lireCout(cap.mana).x;
+  payerPuis(x !== null ? `${nom} (X = ${x})` : nom, cap.mana.replace(/\{X\}/g, ''), sup, () => {
+    const c2 = partie.cartes[uid];
+    if (cap.tap) c2.engage = true;
+    if (cap.vie) partie.vie -= cap.vie;
+    if (cap.vieCouleurs) partie.vie -= Math.max(1, partie.identite.length);
+    if (cap.sacSoi && zoneDe(uid) === 'champ') quitterChamp(uid, 'cim');
+    journal(`${nom} : ${cap.aff}`);
+    if (cap.autre) toast(`${nom} : coût à régler toi-même : ${cap.autre}.`, [], 7000);
+    const { fx, reste } = effets(c2, sansRappel(cap.effet), { x, capacite: true });
+    if (fx.length) journal(`${nom} : ${fx.join(', ')}.`);
+    if (reste) toast(`${nom} : ${cap.aff}`, [], 9000);
+    else toast(`${nom} : ${fx.join(', ')}.`, [], 5000);
+  }, { exclure: uid });
+}
+// Modes « Choose one — • … » (sorts modaux, arrivées modales).
+function modesDe(c, entete = null, face = c.face || 0) {
+  const f = info(c.nom)?.faces?.[face] || faceDe(c);
+  const lignes = (f.texte || '').split('\n');
+  const k = entete ? lignes.findIndex(l => l === entete) : lignes.findIndex(l => /[Cc]hoose (one|two|three|one or both|one or more|any number)[^—]*—\s*$/.test(l));
+  if (k < 0) return null;
+  const modes = [];
+  for (let n = k + 1; n < lignes.length && /^[•●]/.test(lignes[n]); n++) modes.push(lignes[n].replace(/^[•●]\s*/, ''));
+  if (modes.length < 2) return null;
+  const h = lignes[k];
+  const max = /one or more|any number/i.test(h) ? modes.length : /one or both|two/i.test(h) ? 2 : /three/i.test(h) ? 3 : 1;
+  const min = /two(?! or)/i.test(h) && !/one or both/i.test(h) ? 2 : /any number/i.test(h) ? 0 : 1;
+  const frL = texteAffiche(c, face).split('\n').filter(l => /^[•●]/.test(l.trim())).map(l => l.trim().replace(/^[•●]\s*/, ''));
+  const t = sansRappel(f.texte || '');
+  return {
+    modes, fr: frL.length === modes.length ? frL : modes, min, max,
+    escalade: (t.match(new RegExp('^Escalate ' + RC, 'm')) || [])[1] || '',
+    enlacement: (t.match(new RegExp('^Entwine ' + RC, 'm')) || [])[1] || '',
+  };
+}
+function feuilleModes(c, md, { titre, bouton = 'Lancer', cout = '' } = {}, cb) {
+  const sel = new Set(md.min === md.modes.length ? md.modes.map((_, k) => k) : []);
+  const coutTotal = () => (md.escalade && sel.size > 1 ? ` + ${md.escalade.repeat(sel.size - 1)}` : '');
+  const corps = () => `<h2>${esc(titre || court(c.nom))}</h2><p class="sous">Choisis ${md.max === 1 ? 'un mode' : md.max >= md.modes.length ? 'un ou plusieurs modes' : `jusqu'à ${md.max} modes`}${md.min > 1 ? ` (au moins ${md.min})` : ''}.</p>
+    <div class="colonne">${md.fr.map((t, k) => `<button class="${sel.has(k) ? 'principal' : ''}" data-a="m:${k}">${sel.has(k) ? '✓ ' : ''}${esc(t)}</button>`).join('')}</div>
+    <div class="boutons">${md.enlacement ? `<button data-a="tous">Tous les modes (enlacement ${esc(md.enlacement)})</button>` : ''}<button class="principal" data-a="ok" ${sel.size < Math.max(1, md.min) ? 'disabled' : ''}>${esc(bouton)}${esc(cout)}${esc(coutTotal())}</button></div>`;
+  ouvrir(corps(), a => {
+    if (a.startsWith('m:')) {
+      const k = +a.slice(2);
+      if (sel.has(k)) sel.delete(k);
+      else { if (md.max === 1) sel.clear(); if (sel.size < md.max) sel.add(k); }
+      $('#feuille-corps').innerHTML = corps();
+      return;
+    }
+    if (a === 'tous') { fermer(); return cb(md.modes.map((_, k) => k), md.enlacement); }
+    if (a === 'ok') { fermer(); return cb([...sel].sort(), md.escalade && sel.size > 1 ? md.escalade.repeat(sel.size - 1) : ''); }
+  });
+}
+function resoudreModes(c, md, sel, x = null) {
+  const nom = court(c.nom);
+  const restes = [];
+  for (const k of sel) {
+    const { fx, reste } = effets(c, sansRappel(md.modes[k]), { x, capacite: true });
+    journal(`${nom} — ${md.fr[k]}${fx.length ? ` (${fx.join(', ')})` : ''}`);
+    if (reste) restes.push(md.fr[k]);
+  }
+  if (restes.length) toast(`${nom} : ${restes.join(' • ')}`, [], 10000);
+}
+// Options de lancement selon la zone : coûts alternatifs et supplémentaires, recyclage, canalisation…
+const MOTS_FR = { Kicker: 'kicker', Multikicker: 'kicker multiple', Buyback: 'rachat', Overload: 'surcharge', Evoke: 'évocation', Spectacle: 'spectacle', Warp: 'distorsion', Prototype: 'prototype', Flashback: 'flashback', Unearth: 'exhumation', Escape: 'évasion', Encore: 'rappel', Cycling: 'recyclage', Channel: 'canalisation', Ninjutsu: 'ninjutsu', Morph: 'mue', Disguise: 'déguisement', Suspend: 'suspension' };
+function optionsSort(c, z) {
+  if (c.jeton) return [];
+  const f = faceDe(c), t = sansRappel(f.texte || ''), o = [];
+  const mot = (k) => t.match(new RegExp(`^${k} ${RC}\\s*$`, 'm'));
+  let m;
+  if (z === 'main' || z === 'cmd') {
+    if ((m = mot('Kicker'))) o.push({ label: `Lancer avec kicker ${m[1]}`, jouer: { coutPlus: m[1], kicke: 1 } });
+    if ((m = mot('Multikicker'))) o.push({ label: `Lancer avec kicker multiple ${m[1]}…`, multi: m[1], quoi: 'kicker' });
+    if ((m = t.match(new RegExp(`This spell costs ${RC} more to cast for each target beyond the first`)))) o.push({ label: `Lancer avec des cibles en plus (${m[1]} chacune)…`, multi: m[1], quoi: 'cible en plus' });
+    if ((m = mot('Buyback'))) o.push({ label: `Lancer avec rachat ${m[1]}`, jouer: { coutPlus: m[1], apres: 'main' } });
+    if ((m = mot('Overload'))) o.push({ label: `Lancer en surcharge ${m[1]}`, jouer: { coutAlt: m[1], note: 'surcharge' } });
+    if ((m = mot('Evoke'))) o.push({ label: `Lancer par évocation ${m[1]}`, jouer: { coutAlt: m[1], apres: 'evoke' } });
+    if ((m = mot('Spectacle'))) o.push({ label: `Lancer avec spectacle ${m[1]}`, jouer: { coutAlt: m[1], note: 'spectacle' } });
+    if ((m = mot('Warp'))) o.push({ label: `Lancer en distorsion ${m[1]}`, jouer: { coutAlt: m[1], apres: 'warp' } });
+    if ((m = t.match(new RegExp(`^Prototype ${RC} — (\\d+)\\/(\\d+)`, 'm')))) o.push({ label: `Lancer en prototype ${m[1]} (${m[2]}/${m[3]})`, jouer: { coutAlt: m[1], proto: [+m[2], +m[3]] } });
+    const i = info(c.nom);
+    if (i?.layout === 'split' && /\bFuse\b/.test(t + (i.faces?.[1]?.texte || ''))) o.push({ label: `Lancer les deux moitiés (fusion) ${i.faces[0].cout}${i.faces[1].cout}`, jouer: { coutAlt: i.faces[0].cout + i.faces[1].cout, fusion: true } });
+  }
+  if (z === 'main') {
+    for (const k of t.matchAll(new RegExp(`^((?:Basic )?[A-Za-z]*[Cc]ycling) ${RC}`, 'gm'))) {
+      const base = k[1].replace(/[Cc]ycling$/, '').trim();
+      const type = !base ? null : base === 'Basic land' ? 'Basic land' : base;
+      const FR = { 'Basic land': 'de terrain de base', Plains: 'de Plaine', Island: "d'Île", Swamp: 'de Marais', Mountain: 'de Montagne', Forest: 'de Forêt', Halfling: 'de Halfelin', Wizard: 'de Sorcier' };
+      o.push({ label: `Recyclage ${type ? (FR[type] || type) + ' ' : ''}${k[2]}`, special: 'recyclage', cout: k[2], type });
+    }
+    if ((m = t.match(new RegExp(`^Channel — ${RC}, Discard [^:]+: (.+)$`, 'm')))) o.push({ label: `Canalisation ${m[1]}`, special: 'canalisation', cout: m[1], effet: m[2] });
+    if ((m = mot('Ninjutsu'))) o.push({ label: `Ninjutsu ${m[1]}`, special: 'ninjutsu', cout: m[1] });
+    if ((m = t.match(new RegExp(`^(Morph|Disguise) ${RC}`, 'm')))) o.push({ label: `Lancer face cachée {3} (${MOTS_FR[m[1]]} ${m[2]})`, special: 'cache', cout: '{3}', retour: m[2] });
+    if ((m = t.match(new RegExp(`^Suspend (\\d+)—${RC}`, 'm')))) o.push({ label: `Suspendre (${m[1]} tours) ${m[2]}`, special: 'suspension', cout: m[2], n: +m[1] });
+  }
+  if (z === 'cim') {
+    if ((m = mot('Flashback'))) o.push({ label: `Flashback ${m[1]}`, jouer: { coutAlt: m[1], apres: 'exil' } });
+    if ((m = t.match(new RegExp(`^Escape—${RC}, Exile (\\w+) other cards? from your graveyard`, 'm')))) o.push({ label: `Évasion ${m[1]} (exiler ${NOMBRES[m[2]] || m[2]} cartes)`, jouer: { coutAlt: m[1], evasion: NOMBRES[m[2]] || +m[2] || 0 } });
+    if ((m = mot('Unearth'))) o.push({ label: `Exhumation ${m[1]}`, special: 'exhumation', cout: m[1] });
+    if ((m = mot('Encore'))) o.push({ label: `Rappel ${m[1]}`, special: 'rappel', cout: m[1] });
+  }
+  if (z === 'champ' && c.cache && c.retourCache) o.push({ label: `Retourner face visible ${c.retourCache}`, special: 'retourner', cout: c.retourCache });
+  return o;
+}
+function lancerOption(uid, k) {
+  const c = partie.cartes[uid];
+  const o = optionsSort(c, zoneDe(uid))[k];
+  if (!o) return;
+  const nom = court(c.nom);
+  if (o.jouer) return lancer(uid, o.jouer);
+  if (o.multi) {
+    let n = 1;
+    return ouvrir(`<h2>${esc(nom)}</h2><p class="sous">Combien de fois (${esc(o.quoi)}, ${esc(o.multi)} chacun) ?</p><div class="compteur"><button data-a="-">−</button><b id="valx">${n}</b><button data-a="+">+</button></div><div class="boutons"><button class="principal" data-a="ok">Lancer</button></div>`, a => {
+      if (a === '-') n = Math.max(0, n - 1); if (a === '+') n++;
+      if (a === 'ok') { fermer(); return lancer(uid, { coutPlus: o.multi.repeat(n), kicke: n, note: n ? `${o.quoi} ×${n}` : '' }); }
+      $('#valx').textContent = n;
+    });
+  }
+  switch (o.special) {
+    case 'recyclage': return payerPuis(`${nom} (recyclage)`, o.cout, 0, () => {
+      deplacer(uid, 'cim');
+      if (!o.type) { piocher(1); return; }
+      const types = (o.type.match(/Plains|Island|Swamp|Mountain|Forest/g) || []);
+      const basique = /Basic/.test(o.type), terrain = /land|Plains|Island|Swamp|Mountain|Forest/.test(o.type);
+      setTimeout(() => feuilleBibliotheque(`Recyclage : ${o.type}`, x => terrain ? correspond(x, { terrain: true, basique, types }) : typeDe(x).includes(o.type)), 0);
+    });
+    case 'canalisation': {
+      const red = /costs \{1\} less to activate for each legendary creature you control/.test(o.effet) ? partie.zones.champ.filter(u => estCreature(partie.cartes[u]) && est(partie.cartes[u], 'Legendary')).length : 0;
+      return payerPuis(`${nom} (canalisation)`, o.cout, -red, () => {
+        deplacer(uid, 'cim');
+        const { fx, reste } = effets(c, o.effet.replace(/This ability costs.*$/, ''), { capacite: true });
+        toast(`${nom} : ${reste ? o.effet.replace(/This ability costs.*$/, '') : fx.join(', ')}`, [], 9000);
+      });
+    }
+    case 'ninjutsu': {
+      const att = partie.zones.champ.map(u => partie.cartes[u]).filter(x => estCreature(x) && x.engage);
+      if (!att.length) return toast('Ninjutsu : aucune créature engagée (attaquante) à renvoyer.');
+      return ouvrir(`<h2>Ninjutsu : ${esc(nom)}</h2><p class="sous">Choisis la créature attaquante non bloquée à renvoyer en main.</p><div class="grille-cartes">${att.map(x => `<div data-a="t:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`, a => {
+        if (!a.startsWith('t:')) return;
+        fermer();
+        payerPuis(`${nom} (ninjutsu)`, o.cout, 0, () => {
+          deplacer(a.slice(2), 'main');
+          entrer(uid, { engage: true });
+          partie.cartes[uid].malade = false;
+          const fo = force(partie.cartes[uid]);
+          toast(`${nom} arrive engagé et attaquant.`, [[`Infliger ${fo} au poisson`, () => { memoriser(); partie.adv -= fo; journal(`${nom} inflige ${fo} au poisson.`); fin(); }, true]], 12000);
+        });
+      });
+    }
+    case 'cache': return payerPuis(`${nom} (face cachée)`, o.cout, 0, () => {
+      c.cache = true; c.retourCache = o.retour;
+      entrer(uid);
+      journal(`${nom} lancé face cachée (2/2).`);
+    });
+    case 'retourner': return payerPuis(`${nom} (retourné)`, o.cout, 0, () => {
+      delete c.cache; delete c.retourCache;
+      journal(`${nom} retourné face visible.`);
+      const etb = texteDe(c).split('\n').find(l => /When [^,]* is turned face up/.test(l));
+      if (etb) toast(`${nom} : ${etb}`, [], 9000);
+    });
+    case 'suspension': return payerPuis(`${nom} (suspension)`, o.cout, 0, () => {
+      deplacer(uid, 'exil'); c.temps = o.n;
+      journal(`${nom} suspendu avec ${o.n} marqueurs de temps.`);
+    });
+    case 'exhumation': return payerPuis(`${nom} (exhumation)`, o.cout, 0, () => {
+      entrer(uid); c.malade = false; c.finTour = 'exil';
+      journal(`${nom} exhumé : célérité, exilé en fin de tour.`);
+    });
+    case 'rappel': return payerPuis(`${nom} (rappel)`, o.cout, 0, () => {
+      deplacer(uid, 'exil');
+      const u = nouvelleCarte(c.nom, { copie: true });
+      entrer(u);
+      partie.cartes[u].malade = false; partie.cartes[u].finTour = 'sac';
+      journal(`${nom} : copie créée avec célérité, sacrifiée en fin de tour.`);
+    });
+  }
+}
+// Réductions de coût : « X spells you cast cost {1} less », affinité, « costs {1} less for each … ».
+function reductionCout(c, f) {
+  let red = 0;
+  const type = f.type || '', t = sansRappel(f.texte || '');
+  const pips = new Set(lireCout(f.cout).pips.flatMap(p => [...p.c]));
+  const NC = { white: 'W', blue: 'U', black: 'B', red: 'R', green: 'G' };
+  const champ = partie.zones.champ.map(u => partie.cartes[u]);
+  for (const p of champ) {
+    for (const m of sansRappel(texteDe(p)).matchAll(/(?:^|\n|\. )([A-Z][A-Za-z ,]*?) spells you cast cost \{(\d+)\} less to cast/g)) {
+      const mots = m[1].split(/,\s*(?:and\s+|or\s+)?|\s+and\s+|\s+or\s+/).map(w => w.trim().toLowerCase()).filter(Boolean);
+      const ok = mots.some(w => NC[w] ? pips.has(NC[w]) : w === 'colorless' ? ![...pips].some(x => COULEURS.includes(x)) : w === 'historic' ? /Artifact|Legendary|Saga/.test(type) : w === 'noncreature' ? !/Creature/.test(type) : type.toLowerCase().includes(w));
+      if (ok) red += +m[2];
+    }
+  }
+  const n = quoi => champ.filter(x => quoi(x)).length;
+  if (/Affinity for artifacts/.test(t)) red += n(x => est(x, 'Artifact'));
+  let m;
+  if ((m = t.match(/This spell costs \{(\d+)\} less to cast for each (.+?)\./))) {
+    const q = m[2];
+    const k = /creature on the battlefield/.test(q) ? n(estCreature) : /artifact you control/.test(q) ? n(x => est(x, 'Artifact')) : /legendary creature you control/.test(q) ? n(x => estCreature(x) && est(x, 'Legendary')) : /creature you control/.test(q) ? n(estCreature) : /land you control/.test(q) ? n(estTerrain) : 0;
+    red += +m[1] * k;
+  }
+  if (/This spell costs \{X\} less to cast, where X is the total mana value of noncreature artifacts you control/.test(t)) red += champ.filter(x => est(x, 'Artifact') && !estCreature(x) && !x.jeton).reduce((a, x) => a + valeurCout(faceDe(x).cout), 0);
+  return red;
+}
+// Lancement avec modes éventuels, puis jouer().
+function lancer(uid, opts = {}) {
+  const c = partie.cartes[uid];
+  const f = info(c.nom)?.faces?.[opts.face || 0] || faceDe(c);
+  if (!opts.modes && !estPermanentType(f.type) && !opts.gratuitModes) {
+    const md = modesDe(c, null, opts.face || 0);
+    if (md) return feuilleModes(c, md, { titre: court(c.nom), cout: ` ${opts.coutAlt ?? f.cout}${opts.coutPlus || ''}` }, (sel, plus) => jouer(uid, { ...opts, modes: sel, coutPlus: (opts.coutPlus || '') + (plus || '') }));
+  }
+  return jouer(uid, opts);
 }
 // ---------- Effets d'arrivée automatisés ----------
 // Lignes « When … enters, … » de la carte elle-même. Les effets reconnus s'appliquent seuls ;
@@ -651,48 +984,117 @@ function exilerDessus(nom) {
 }
 function arriveeAuto(c, ligne, opts = {}) {
   if (/^(?:[^—]*— )?Whenever (another|a|an|one or more) /.test(ligne)) return false; // déclencheur d'une autre arrivée
-  const l = sansRappel(ligne);
   const nom = court(c.nom);
+  // « When … enters, choose one — » : feuille des modes.
+  if (/choose (one|two|one or both|one or more) —\s*$/i.test(ligne)) {
+    const md = modesDe(c, ligne);
+    if (md) { setTimeout(() => feuilleModes(c, md, { titre: `${nom} arrive`, bouton: 'Appliquer' }, sel => { memoriser(); resoudreModes(c, md, sel); fin(); }), 0); return true; }
+  }
+  const l = sansRappel(ligne);
+  const { fx, reste } = effets(c, l, { ligne, arrivee: true });
+  if (!fx.length) return false;
+  journal(`${nom} arrive : ${fx.join(', ')}.`);
+  if (!reste) toast(`${nom} : ${fx.join(', ')}.`, [], 6000);
+  return !reste;
+}
+// Applique les effets reconnus d'un texte (arrivée, capacité activée, mode, sort). Renvoie
+// { fx : effets appliqués, reste : il reste une décision (cible, « you may », choix…) }.
+function effets(c, l, opts = {}) {
+  l = l.replace(/"[^"]*"/g, '""'); // capacités données entre guillemets : pas pour maintenant
+  const nom = c.jeton ? defJeton(c.jeton).nom_fr : court(c.nom);
   const fx = [];
-  const nb = s => NOMBRES[s] ?? (parseInt(s, 10) || 1);
+  const nb = s => s === 'X' ? (opts.x || 0) : NOMBRES[s.toLowerCase?.() ?? s] ?? (parseInt(s, 10) || 1);
   let m;
-  if ((m = l.match(/you gain (\d+) life/)) && !/you may|for each/.test(l)) { gagnerVie(+m[1], nom); fx.push(`+${m[1]} PV`); }
-  if ((m = l.match(/draw (a|two|three) cards?/)) && !/you may discard|if you do|for each|[Ss]cry \d+, then draw/.test(l) && !/\bif\b/.test(l.split('draw')[0])) { piocher(nb(m[1])); fx.push(`pioche ${nb(m[1])}`); }
+  if ((m = l.match(/[Yy]ou gain (\d+) life/)) && !/you may|for each/.test(l)) { gagnerVie(+m[1], nom); fx.push(`+${m[1]} PV`); }
+  const conds = [...l.matchAll(/[Dd]raw a card if you control an? (\w+)/g)];
+  if (conds.length) {
+    const n = conds.filter(k => partie.zones.champ.some(u => typeDe(partie.cartes[u]).toLowerCase().includes(k[1]))).length;
+    if (n) piocher(n);
+    fx.push(`pioche ${n}`);
+  } else if ((m = l.match(/[Dd]raw (a|two|three|X) cards?/)) && !/you may discard|if you do|for each|[Ss]cry \d+, then draw|[Ww]henever|at the beginning of/.test(l) && !/\bif\b/i.test(l.split(/[Dd]raw/)[0])) {
+    piocher(nb(m[1])); fx.push(`pioche ${nb(m[1])}`);
+    if (/then you lose life equal to the number of cards in your hand/.test(l)) { partie.vie -= partie.zones.main.length; fx.push(`−${partie.zones.main.length} PV`); }
+  }
   if ((m = l.match(/[Ee]ach player loses (\d+) life/))) { partie.vie -= +m[1]; partie.adv -= +m[1]; fx.push(`chacun perd ${m[1]} PV`); }
   if (/each opponent loses X life, where X is your devotion to black/.test(l)) { const d = devotion('B'); partie.adv -= d; gagnerVie(d, nom); fx.push(`dévotion ${d} : poisson −${d}, toi +${d}`); }
-  if ((m = l.match(/(?:^|[,.] |, then |enters, )mill (\w+) cards?/))) { meuler(nb(m[1]), nom); fx.push(`meule ${nb(m[1])}`); }
+  if ((m = l.match(/(?:^|[,.] |, then |enters, )[Mm]ill (\w+) cards?/))) { meuler(nb(m[1]), nom); fx.push(`meule ${nb(m[1])}`); }
   if (/return all land cards from your graveyard to the battlefield tapped/.test(l)) {
     const ts = partie.zones.cim.filter(u => estTerrain(partie.cartes[u]));
     for (const u of ts) entrer(u, { engage: true });
     fx.push(`${ts.length} terrain${ts.length > 1 ? 's' : ''} du cimetière en jeu`);
   }
-  if (/proliferate/.test(l)) { prolifererSans(); fx.push('prolifération'); }
+  if (/[Pp]roliferate/.test(l)) { prolifererSans(); fx.push('prolifération'); }
   if (/untap all creatures you control/.test(l)) { partie.zones.champ.forEach(u => { if (estCreature(partie.cartes[u])) partie.cartes[u].engage = false; }); fx.push('créatures dégagées'); }
+  if ((m = l.match(/[Pp]ut a \+1\/\+1 counter on each ((?:[A-Za-z]+ )*?)creature you control/))) {
+    const mots = m[1].trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    partie.zones.champ.forEach(u => { const x = partie.cartes[u]; const t = (typeDe(x) + ' ' + (x.jeton ? defJeton(x.jeton).nom : '')).toLowerCase(); if (estCreature(x) && mots.every(w => t.includes(w))) { x.m = x.m || {}; x.m.p1 = (x.m.p1 || 0) + 1; n++; } });
+    fx.push(`+1/+1 sur ${n} créature${n > 1 ? 's' : ''}`);
+  }
+  if (new RegExp(`^[Uu]ntap (?:${escRe(faceDe(c).nom || c.nom)}|this [a-z]+)\\.?$`).test(l.trim())) { c.engage = false; fx.push('dégagé'); }
+  if ((m = l.match(/^[Pp]ut (X|a|an|one|two|three) ([+\-\d\/]+|[a-z]+) counters? on (this|it\b|[A-Z])/))) {
+    const n = nb(m[1]); c.m = c.m || {};
+    if (m[2] === '+1/+1') c.m.p1 = (c.m.p1 || 0) + n; else c.m.autre = (c.m.autre || 0) + n;
+    fx.push(`+${n} marqueur${n > 1 ? 's' : ''}`);
+  }
+  const nomC = faceDe(c).nom || c.nom;
+  if ((m = l.match(new RegExp(`(?:${escRe(nomC)}|${escRe(nomC.split(',')[0])}|[Tt]his [a-z]+) becomes an? (\\d+|X)\\/(\\d+|X) [^.]*creature`))) && /until end of turn/i.test(l) && zoneDe(c.uid) === 'champ') {
+    c.anime = partie.tour; c.animePT = [nb(m[1]), nb(m[2])];
+    fx.push(`devient une créature ${c.animePT.join('/')} jusqu'à la fin du tour`);
+  }
   if (/you become the monarch/.test(l)) { partie.monarque = true; fx.push('tu deviens le monarque (pioche en fin de tour)'); }
   if ((m = l.match(/you get ((?:\{E\})+)/))) { const e = m[1].length / 3; partie.energie = (partie.energie || 0) + e; fx.push(`+${e} énergie`); }
-  if (/exile the top card of your library\. Until end of turn, you may play that card/.test(l)) { exilerDessus(nom); fx.push('carte du dessus exilée'); }
-  if ((m = l.match(/[Ff]abricate (\d+)/) || ligne.match(/^[Ff]abricate (\d+)/))) {
+  if (/[Ee]xile the top card of your library\. (?:Until end of turn, )?[Yy]ou may play (?:that card|it)(?: this turn)?/.test(l)) { exilerDessus(nom); fx.push('carte du dessus exilée'); }
+  if ((m = l.match(/return a land you control to its owner's hand/))) { setTimeout(() => feuilleRenvoiTerrain(c.uid), 0); fx.push('renvoie un terrain en main'); }
+  if ((m = l.match(/[Ff]abricate (\d+)/) || (opts.ligne || '').match(/^[Ff]abricate (\d+)/))) {
     const k = +m[1];
     toast(`${nom} — Fabrication ${k} :`, [[`${k} marqueur${k > 1 ? 's' : ''} +1/+1`, () => { memoriser(); c.m.p1 = (c.m.p1 || 0) + k; fin(); }, true], [`${k} Servo${k > 1 ? 's' : ''}`, () => { const j = jetonsDuDeck().find(j => /servo/.test(j.id)); if (!j) return toast('Jeton Servo introuvable.'); memoriser(); creerJeton(j.id, k); fin(); }, true]], 12000);
     c.jetonsAuto = true; fx.push('fabrication');
   }
-  // Jetons créés sans condition : créés directement (« for each land you control » compté).
-  if (!c.jetonsAuto && /[Cc]reate/.test(l) && !/you may|opponent creates|if you cast|for each (?!land you control)|[Ff]or each|equal to the number of opponents|attached to target/.test(l.replace('for each land you control', ''))) {
+  // Jetons créés sans condition : créés directement (« for each land you control » compté, X choisi).
+  if ((!c.jetonsAuto || opts.capacite) && /[Cc]reate/.test(l) && !/you may|opponent creates|if you cast|[Ff]or each|equal to the number of opponents|attached to target/.test(l.replace('for each land you control', ''))) {
     const js = jetonsDuTexte(c, l);
     if (js.length) {
       let n = js[0].n;
+      if (/[Cc]reate X /.test(l)) n = opts.x || 0;
       if (/for each land you control/.test(l)) n = partie.zones.champ.filter(u => estTerrain(partie.cartes[u])).length;
-      creerJeton(js[0].id, n); c.jetonsAuto = true; fx.push(`${n} jeton${n > 1 ? 's' : ''} ${defJeton(js[0].id).nom_fr}`);
+      if (n) creerJeton(js[0].id, n);
+      c.jetonsAuto = true; fx.push(`${n} jeton${n > 1 ? 's' : ''} ${defJeton(js[0].id).nom_fr}`);
     }
   }
-  // « Look at the top N » / « scry N » : la feuille s'ouvre après le rendu.
+  if (!opts.arrivee && !opts.sansRecherche) {
+    const r = analyseRecherche(l);
+    if (r && r.terrain && r.champ) { chercherAuto(r, nom); fx.push('recherche de terrain'); }
+    else if (r) { setTimeout(() => feuilleRecherche(r, nom), 0); fx.push('recherche'); }
+  }
+  // « Look at the top N » / « scry N » / « surveil N » : la feuille s'ouvre après le rendu.
   if ((m = l.match(/[Ll]ook at the top (\w+) cards of your library/))) { const k = nb(m[1]); setTimeout(() => feuilleDessus(Math.min(k, partie.zones.bib.length), 'voir', /on the bottom/.test(l) ? 'bibDessous' : 'bib', nom, texteAffiche(c)), 0); fx.push(`regarde ${k}`); }
   else if ((m = l.match(/[Ss]cry (\d+)/))) { const k = +m[1]; setTimeout(() => feuilleDessus(Math.min(k, partie.zones.bib.length), 'regard'), 0); fx.push(`regard ${k}`); }
-  if (!fx.length) return false;
-  journal(`${nom} arrive : ${fx.join(', ')}.`);
-  const reste = /target|you may|choose|then draw|[Ii]f an opponent|distribute|discard|airbend|earthbend|search/.test(l.replace(/you may play that card/, ''));
-  if (!reste) toast(`${nom} : ${fx.join(', ')}.`, [], 6000);
-  return !reste;
+  else if ((m = l.match(/[Ss]urveil (\d+)/))) { const k = +m[1]; setTimeout(() => feuilleDessus(Math.min(k, partie.zones.bib.length), 'surveil'), 0); fx.push(`surveillance ${k}`); }
+  const reste = /target|you may|choose|then draw|[Ii]f an opponent|distribute|discard|airbend|earthbend|[Ss]earch(?![^.]*basic land)/.test(l.replace(/you may play that card/, ''));
+  return { fx, reste: reste || !fx.length };
+}
+// Recherche de terrain(s) mis sur le champ : choisis automatiquement (couleur la plus utile).
+function chercherAuto(r, source) {
+  for (let k = 0; k < r.nombre; k++) {
+    const candidats = partie.zones.bib.map(u => partie.cartes[u]).filter(x => correspond(x, r));
+    if (!candidats.length) { journal(`${source} : aucun terrain correspondant.`); break; }
+    poserRecherche(meilleurTerrain(candidats).uid, r, source);
+  }
+  melanger(partie.zones.bib);
+}
+// Bounce lands (Orzhov Basilica…) : choisir le terrain à renvoyer en main.
+function feuilleRenvoiTerrain(uid) {
+  const terres = partie.zones.champ.map(u => partie.cartes[u]).filter(estTerrain);
+  ouvrir(`<h2>Renvoyer un terrain en main</h2><p class="sous">${esc(court(partie.cartes[uid].nom))} : choisis le terrain à reprendre (souvent un terrain de base déjà engagé).</p>
+    <div class="grille-cartes">${terres.map(x => `<div data-a="t:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`, a => {
+    if (!a.startsWith('t:')) return;
+    fermer(); memoriser();
+    const u = a.slice(2);
+    deplacer(u, 'main');
+    journal(`${court(partie.cartes[u].nom)} renvoyé en main.`);
+    fin();
+  });
 }
 // Permanents qui réagissent à l'arrivée d'un autre (« Whenever another creature you control enters… »).
 let profondeurArrivee = 0;
@@ -740,7 +1142,12 @@ function observer(c) {
 }
 // Atterrissage : effets simples appliqués seuls ; renvoie false s'il faut un rappel.
 function atterrissageAuto(x) {
-  const ligne = sansRappel(texteDe(x).split('\n').find(l => /Landfall|Whenever a land (you control )?enters/.test(l)) || '');
+  const brute = texteDe(x).split('\n').find(l => /Landfall|Whenever a land (you control )?enters/.test(l)) || '';
+  if (/choose one —\s*$/.test(brute)) {
+    const md = modesDe(x, brute);
+    if (md) { setTimeout(() => feuilleModes(x, md, { titre: `Atterrissage : ${court(x.nom)}`, bouton: 'Appliquer' }, sel => { memoriser(); resoudreModes(x, md, sel); fin(); }), 0); return true; }
+  }
+  const ligne = sansRappel(brute);
   const e = (ligne.split(/enters, /)[1] || '').trim();
   const nx = x.jeton ? defJeton(x.jeton).nom_fr : court(x.nom);
   let k;
@@ -790,6 +1197,7 @@ function quitterChamp(uid, vers, opts = {}) {
   const c = partie.cartes[uid];
   retirer(uid);
   c.engage = false; c.m = {}; c.mod = 0; c.face = 0;
+  for (const k of ['proto', 'anime', 'animePT', 'cache', 'retourCache', 'finTour', 'kicke', 'jetonsAuto']) delete c[k];
   if (c.jeton || c.copie) { delete partie.cartes[uid]; return 'disparu'; }
   if (c.estCmd && ['cim', 'exil', 'main', 'bib', 'bibDessous'].includes(vers) && reglages.auto && !opts.forcer) {
     partie.zones.cmd.push(uid);
@@ -819,7 +1227,8 @@ function deplacer(uid, vers, opts = {}) {
 }
 
 // Jouer une carte depuis la main, la zone de commandement ou une autre zone.
-function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
+function jouer(uid, opts = {}) {
+  const { gratuit = false, face = 0, x = null } = opts;
   const c = partie.cartes[uid];
   const de = zoneDe(uid);
   const f = info(c.nom)?.faces?.[face] || faceDe(c);
@@ -839,25 +1248,36 @@ function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
     return;
   }
   const taxe = de === 'cmd' ? 2 * partie.lancesCmd : 0;
-  const cout = f.cout || '';
+  const cout = (opts.coutAlt ?? f.cout ?? '') + (opts.coutPlus || '');
   const aX = lireCout(cout).x > 0;
   if (aX && x === null && !gratuit) {
     pile.pop();
-    return choisirX(uid, face, cout, taxe);
+    return choisirX(uid, face, cout, taxe, opts);
   }
+  const red = reductionCout(c, f);
+  const txt = f.texte || '';
+  const extra = { convoke: /\bConvoke\b/.test(txt), improvise: /\bImprovise\b/.test(txt), delve: /\bDelve\b/.test(txt) ? uid : null };
   if (!gratuit) {
-    const r = payer(cout, taxe + (x || 0) * lireCout(cout).x, f.type);
+    const r = payer(cout.replace(/\{X\}/g, ''), taxe + (x || 0) * lireCout(cout).x - red, f.type, extra);
     if (!r.ok) {
       pile.pop();
-      toast(`Impossible de payer ${court(c.nom)} : ${r.raison}.`, [['Jouer quand même', () => jouer(uid, { gratuit: true, face, x })]]);
+      toast(`Impossible de payer ${court(c.nom)} : ${r.raison}.`, [['Jouer quand même', () => jouer(uid, { ...opts, gratuit: true })]]);
       return;
     }
-    for (const u of r.uids) partie.cartes[u].engage = true;
-    for (const u of r.sac) quitterChamp(u, 'cim');
-    if (r.vie) partie.vie -= r.vie;
+    appliquerPaiement(r);
+    if (red) journal(`${court(c.nom)} : coût réduit de {${red}}.`);
+    if (r.exil?.length) journal(`${court(c.nom)} : ${r.exil.length} carte${r.exil.length > 1 ? 's' : ''} du cimetière exilée${r.exil.length > 1 ? 's' : ''} (fouille).`);
     const noms = r.uids.map(u => court(partie.cartes[u]?.nom || 'Trésor'));
     journal(`${court(c.nom)} lancé${x !== null ? ` (X = ${x})` : ''}${taxe ? ` avec ${taxe} de taxe` : ''} : ${noms.length ? 'engagé ' + noms.join(', ') : 'gratuit'}${r.sac.length ? ` (${r.sac.length} sacrifié${r.sac.length > 1 ? 's' : ''})` : ''}${r.vie ? `, ${r.vie} PV payés` : ''}.`);
   } else journal(`${court(c.nom)} lancé sans payer.`);
+  const notes = [opts.kicke && !opts.note ? 'kicker payé' : '', opts.note || '', opts.apres === 'evoke' ? 'évocation' : '', opts.apres === 'warp' ? 'distorsion' : '', opts.apres === 'exil' ? 'flashback' : '', opts.apres === 'main' ? 'rachat' : '', opts.proto ? 'prototype' : '', opts.fusion ? 'fusion' : '', opts.evasion ? 'évasion' : ''].filter(Boolean);
+  if (notes.length) journal(`${court(c.nom)} : ${notes.join(', ')}.`);
+  if (opts.evasion) {
+    const autres = partie.zones.cim.filter(u => u !== uid).slice(0, opts.evasion);
+    for (const u of autres) { retirer(u); partie.zones.exil.push(u); }
+    journal(`Évasion : ${autres.length} carte${autres.length > 1 ? 's' : ''} du cimetière exilée${autres.length > 1 ? 's' : ''}.`);
+  }
+  if (opts.kicke) c.kicke = opts.kicke;
   if (de === 'cmd') { partie.lancesCmd++; if (partie.stats.cmdTour === null) partie.stats.cmdTour = partie.tour; }
   for (const e of emblemes()) {
     const d = e.texte.match(/Whenever you cast a spell, this emblem deals (\d+) damage/);
@@ -866,25 +1286,49 @@ function jouer(uid, { gratuit = false, face = 0, x = null } = {}) {
   c.face = face;
   // Déclencheurs « Whenever you cast »
   const surLancement = partie.zones.champ.map(u => partie.cartes[u]).filter(p => /Whenever you cast|Whenever a player casts|Whenever you (cast|copy)/.test(texteDe(p)));
-  if (surLancement.length) rappel('Lancement', surLancement);
+  const restants = surLancement.filter(p => {
+    const m = texteDe(p).match(/Whenever you cast an? (?:(\w+) )?spell, you gain (\d+) life\.?$/m);
+    if (!m || (m[1] && !f.type.toLowerCase().includes(m[1].toLowerCase()))) return !m;
+    gagnerVie(+m[2], court(p.nom));
+    return texteDe(p).split('\n').filter(l => /Whenever you cast/.test(l)).length > 1;
+  });
+  if (restants.length) rappel('Lancement', restants);
   if (c.aventure && de === 'exil') delete c.aventure;
   if (info(c.nom)?.layout === 'adventure' && face === 1) {
     retirer(uid); partie.zones.exil.push(uid); c.aventure = true; c.face = 0;
     journal(`${court(c.nom)} : aventure résolue, carte en exil (lançable plus tard).`);
     rappel('Sort', [c], 1);
   } else if (estPermanentType(f.type)) {
+    if (opts.proto) c.proto = opts.proto;
     entrer(uid);
+    if (opts.kicke) c.kicke = opts.kicke;
+    if (opts.apres === 'evoke') { quitterChamp(uid, 'cim'); journal(`${court(c.nom)} : évoqué, sacrifié après son arrivée.`); }
+    if (opts.apres === 'warp') c.finTour = 'warp';
+    if (opts.kicke) toast(`${court(c.nom)} : kicker payé${opts.kicke > 1 ? ` ×${opts.kicke}` : ''}, pense aux effets « if it was kicked ».`, [], 7000);
   } else {
     retirer(uid);
-    partie.zones.cim.push(uid);
-    rappel('Sort', [c], face);
-    proposerJetons(c);
-    const r = analyseRecherche(f.texte);
-    if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
+    partie.zones[opts.apres === 'exil' ? 'exil' : opts.apres === 'main' ? 'main' : 'cim'].push(uid);
+    delete c.jetonsAuto;
+    const md = modesDe(c, null, face);
+    if (md && opts.modes) resoudreModes(c, md, opts.modes, x);
+    else if (md) rappel('Sort', [c], face);
+    else {
+      const textes = opts.fusion ? (info(c.nom)?.faces || []).map(x2 => x2.texte) : [f.texte || ''];
+      let tout = true;
+      for (const t of textes) {
+        const { fx, reste } = effets(c, sansRappel(t).split('\n').filter(l => !/^(Kicker|Multikicker|Buyback|Overload|Flashback|Escape|Fuse|Convoke|Delve|Improvise|Affinity|Cycling|Spectacle|Strive|Entwine|Escalate)\b/.test(l)).join('\n'), { x, sansRecherche: true });
+        if (fx.length) journal(`${court(c.nom)} : ${fx.join(', ')}.`);
+        if (reste) tout = false;
+      }
+      if (!tout || opts.kicke || opts.note) rappel(opts.note === 'surcharge' ? 'Sort (surcharge : « each » au lieu de « target »)' : opts.kicke ? 'Sort (kicker payé)' : 'Sort', [c], face);
+      if (!c.jetonsAuto) proposerJetons(c);
+      const r = analyseRecherche(f.texte);
+      if (r) toast(`${court(c.nom)} : chercher dans la bibliothèque ?`, [['Chercher', () => feuilleRecherche(r, court(c.nom))]]);
+    }
   }
   fin();
 }
-function choisirX(uid, face, cout, taxe) {
+function choisirX(uid, face, cout, taxe, opts = {}) {
   const c = partie.cartes[uid];
   const max = maxX(cout, taxe);
   let x = max;
@@ -893,7 +1337,7 @@ function choisirX(uid, face, cout, taxe) {
     <div class="boutons"><button class="principal" data-a="ok">Lancer avec X = <span id="valx2">${x}</span></button></div>`, (a) => {
     if (a === '-') x = Math.max(0, x - 1);
     if (a === '+') x++;
-    if (a === 'ok') { fermer(); jouer(uid, { face, x }); return; }
+    if (a === 'ok') { fermer(); jouer(uid, { ...opts, face, x }); return; }
     $('#valx').textContent = x; $('#valx2').textContent = x;
   });
 }
@@ -906,6 +1350,14 @@ function tourSuivant() {
     const fins = partie.zones.champ.map(u => partie.cartes[u]).filter(c => /At the beginning of (your|each) end step|at the beginning of the next end step/i.test(texteDe(c)));
     if (fins.length) rappel('Fin de tour (précédent)', fins);
     if (partie.monarque) { piocher(1, true); journal('Monarque : pioche 1 carte en fin de tour.'); }
+    for (const u of [...partie.zones.champ]) {
+      const c = partie.cartes[u];
+      if (!c?.finTour) continue;
+      const quoi = c.finTour;
+      if (quoi === 'sac') { quitterChamp(u, 'cim'); journal(`${court(c.nom)} : sacrifié en fin de tour.`); }
+      else if (quoi === 'exil') { quitterChamp(u, 'exil'); journal(`${court(c.nom)} : exilé en fin de tour.`); }
+      else if (quoi === 'warp') { quitterChamp(u, 'exil'); c.warpExil = true; journal(`${court(c.nom)} : distorsion terminée, exilé (relançable plus tard).`); }
+    }
     partie.stats.terrainsTour[partie.tour] = partie.zones.champ.filter(u => estTerrain(partie.cartes[u])).length;
   }
   partie.tour++;
@@ -916,6 +1368,13 @@ function tourSuivant() {
   journal(`— Tour ${partie.tour} — dégagement${partie.tour > 1 || reglages.piocheT1 ? ', pioche' : ''}.`);
   if (entretien.length) rappel('Début de tour', entretien);
   chatsLoyaute();
+  for (const u of [...partie.zones.exil]) {
+    const c = partie.cartes[u];
+    if (!c.temps) continue;
+    c.temps--;
+    journal(`${court(c.nom)} : un marqueur de temps retiré (${c.temps}).`);
+    if (!c.temps) toast(`${court(c.nom)} : dernier marqueur de temps retiré, lance-le sans payer.`, [['Lancer', () => { jouer(u, { gratuit: true }); const x = partie.cartes[u]; if (x && zoneDe(u) === 'champ') { x.malade = false; fin(); } }, true]], 15000);
+  }
   for (const e of emblemes()) if (/At the beginning of/.test(e.texte)) toast(`Emblème (${e.source}) : ${e.aff}`, [], 9000);
   partie.stats.manaTour[partie.tour] = resumeMana().total;
   fin();
@@ -925,12 +1384,18 @@ function tourSuivant() {
 function force(c) {
   let f = 0;
   if (c.jeton) f = parseInt((defJeton(c.jeton).pt || '0').split('/')[0], 10) || 0;
+  else if (c.cache) f = 2;
+  else if (c.proto) f = c.proto[0];
+  else if (c.anime === partie.tour && c.animePT) f = c.animePT[0];
   else f = parseInt(faceDe(c).f, 10) || 0;
   return f + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.mod || 0) + bonusEmblemes(c)[0];
 }
 function endurance(c) {
   let e = 0;
   if (c.jeton) e = parseInt((defJeton(c.jeton).pt || '0/0').split('/')[1], 10) || 0;
+  else if (c.cache) e = 2;
+  else if (c.proto) e = c.proto[1];
+  else if (c.anime === partie.tour && c.animePT) e = c.animePT[1];
   else e = parseInt(faceDe(c).e, 10) || 0;
   return e + (c.m?.p1 || 0) - (c.m?.m1 || 0) + (c.modE || 0) + bonusEmblemes(c)[1];
 }
@@ -1049,6 +1514,7 @@ function carteHtml(c, face, extra = '') {
   if (c.m?.m1) b.push(`<span class="badge">−${c.m.m1}</span>`);
   if (c.m?.loy != null && (c.m.loy || est(c, 'Planeswalker'))) b.push(`<span class="badge loy">${c.m.loy}</span>`);
   if (c.m?.autre) b.push(`<span class="badge">●${c.m.autre}</span>`);
+  if (c.cache) b.push('<span class="badge">face cachée</span>');
   if (partie && zoneDe(c.uid) === 'champ' && estCreature(c)) b.push(`<span class="badge pt">${force(c)}/${endurance(c)}</span>`);
   if (partie && zoneDe(c.uid) === 'champ' && c.malade && estCreature(c) && !aLeMot(c, 'Haste')) b.push('<span class="badge zz">zZ</span>');
   if (partie && zoneDe(c.uid) === 'champ' && est(c, 'Planeswalker') && c.pwTour !== partie.tour && capacitesLoyaute(c).length) extra += ' vu';
@@ -1215,6 +1681,7 @@ function feuilleCarte(uid) {
     const cout = f.cout || '';
     const r = terrain ? null : payer(cout, z === 'cmd' ? 2 * partie.lancesCmd : 0, f.type);
     a.push(['jouer', terrain ? 'Jouer le terrain' : `Lancer ${cout ? esc(cout) : ''}${r && !r.ok ? ' (mana insuffisant)' : ''}`, 'principal']);
+    optionsSort(c, z).forEach((o, k) => a.push([`opt:${k}`, esc(o.label)]));
     if (faces.length > 1 && ['modal_dfc', 'adventure', 'split'].includes(i.layout)) a.push(['jouer1', `${/Land/.test(faces[1].type) ? 'Jouer' : 'Lancer'} ${esc(faces[1].nom)} ${esc(faces[1].cout || '')}`]);
     a.push(['gratuit', 'Jouer sans payer'], ['cim', 'Défausser'], ['exil', 'Exiler'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque'], ['champEngage', 'Mettre sur le champ engagé']);
   } else if (z === 'champ') {
@@ -1226,8 +1693,10 @@ function feuilleCarte(uid) {
     }
     if (/(^|\n)\{T\}: Put a loyalty counter on each planeswalker you control/.test(texteDe(c)) && !c.engage && peutAgir(c)) a.push(['loyauteChacun', 'Engager : +1 loyauté à chaque planeswalker', caps.length ? '' : 'principal']);
     else if (/(^|\n)\{T\}: Put a loyalty counter/.test(texteDe(c)) && !c.engage) a.push(['info', 'Mal d\'invocation : +1 loyauté utilisable au prochain tour']);
+    capacitesActivees(c).forEach((k, n) => a.push([`cap:${n}`, `<b>${esc(k.coutAff)}</b> · ${esc(k.aff.length > 70 ? k.aff.slice(0, 68) + '…' : k.aff)}`, (k.tap && c.engage) || (k.tap && !peutAgir(c) && estCreature(c)) ? '" disabled data-x="' : '']));
+    optionsSort(c, z).forEach((o, k) => a.push([`opt:${k}`, esc(o.label), 'principal']));
     if (seuilStation(c)) a.push(['station', `Stationner (${c.m?.autre || 0}/${seuilStation(c)} charges)`, 'principal']);
-    if (/[Pp]roliferate/.test(texteDe(c))) a.push(['proliferer', 'Proliférer']);
+    if (/[Pp]roliferate/.test(texteDe(c)) && !capacitesActivees(c).some(k => /[Pp]roliferate/.test(k.effet))) a.push(['proliferer', 'Proliférer']);
     a.push(['engager', c.engage ? 'Dégager' : 'Engager', a.length ? '' : 'principal']);
     const r = analyseRecherche(texteDe(c));
     if (r && r.terrain) a.push(['recherche', estTerrain(c) && /Sacrifice/.test(texteDe(c)) ? 'Sacrifier : chercher un terrain' : 'Chercher (capacité)']);
@@ -1242,13 +1711,19 @@ function feuilleCarte(uid) {
   } else if (z === 'cmd' || z === 'compagnon') {
     if (c.compagnon) a.push(['compagnonMain', 'Mettre en main (payer {3})', 'principal']);
     else a.push(['jouer', `Lancer ${esc(f.cout || '')}${partie.lancesCmd ? ` + taxe ${2 * partie.lancesCmd}` : ''}`, 'principal'], ['gratuit', 'Lancer sans payer']);
+    if (!c.compagnon) optionsSort(c, z).forEach((o, k) => a.push([`opt:${k}`, esc(o.label)]));
   } else {
     if (c.aventure && z === 'exil') a.push(['jouer', `Lancer ${esc(f.cout)} (depuis l'aventure)`, 'principal']);
+    if (c.warpExil && z === 'exil') a.push(['jouer', `Lancer ${esc(f.cout)} (après distorsion)`, 'principal']);
+    if (c.temps && z === 'exil') a.push(['info', `Suspendu : ${c.temps} marqueur${c.temps > 1 ? 's' : ''} de temps`]);
+    optionsSort(c, z).forEach((o, k) => a.push([`opt:${k}`, esc(o.label), 'principal']));
     a.push(['main', 'En main'], ['champ', 'Sur le champ de bataille'], ['jouer', 'Lancer (payer)'], ['bib', 'Dessus de la bibliothèque'], ['bibDessous', 'Dessous de la bibliothèque']);
     if (z !== 'cim') a.push(['cim', 'Au cimetière']);
     if (z !== 'exil') a.push(['exil', 'Exiler']);
   }
-  const nTete = Math.max(1, a.filter(([k]) => k.startsWith('loyaute:') || k === 'info').length);
+  const enTete = k => k.startsWith('loyaute:') || k === 'info' || k.startsWith('cap:');
+  a.splice(0, a.length, ...a.filter(([k]) => enTete(k)), ...a.filter(([k]) => !enTete(k)));
+  const nTete = Math.max(1, a.filter(([k]) => enTete(k)).length);
   ouvrir(`<div class="apercu">${carteHtml(c)}<div><h2>${esc(nom)}</h2>
       <p class="sous">${esc(typeAffiche(c))}</p>
       <div class="colonne">${a.slice(0, nTete).map(([k, t, cl]) => `<button class="${cl || ''}" data-a="${k}">${t}</button>`).join('')}</div></div></div>
@@ -1258,8 +1733,10 @@ function feuilleCarte(uid) {
 function actionCarte(uid, act) {
   const c = partie.cartes[uid];
   fermer();
-  if (act === 'jouer') return jouer(uid);
-  if (act === 'jouer1') return jouer(uid, { face: 1 });
+  if (act === 'jouer') return lancer(uid);
+  if (act === 'jouer1') return lancer(uid, { face: 1 });
+  if (act.startsWith('cap:')) return activerCapacite(uid, +act.slice(4));
+  if (act.startsWith('opt:')) return lancerOption(uid, +act.slice(4));
   if (act === 'gratuit') return jouer(uid, { gratuit: true });
   if (act === 'info') return;
   if (act.startsWith('loyaute:')) {
@@ -1319,6 +1796,8 @@ function activerRecherche(uid, sacrifierAvant = false) {
   if (!r) return;
   memoriser();
   if (/Pay 1 life/.test(texteDe(c))) partie.vie -= 1;
+  const gainHideout = texteDe(c).match(/then shuffle and you gain (\d+) life/);
+  if (gainHideout) gagnerVie(+gainHideout[1], court(c.nom));
   if (estTerrain(c) && (/Sacrifice/.test(texteDe(c)) || sacrifierAvant)) deplacer(uid, 'cim');
   else c.engage = true;
   const candidats = partie.zones.bib.map(u => partie.cartes[u]).filter(x => correspond(x, r));
