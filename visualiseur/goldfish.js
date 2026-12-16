@@ -595,7 +595,8 @@ function copieSaheeli() {
   const s = partie.zones.champ.map(u => partie.cartes[u]).find(c => /you may pay \{E\}\{E\}\{E\}\. When you do, create a token that's a copy of target permanent you control, except it's a 5\/5/.test(texteDe(c)));
   if (!s || (partie.energie || 0) < 3) return;
   toast(`${court(s.nom)} : ${partie.energie} énergie, copier un permanent en 5/5 ?`, [['Copier', () => {
-    const cibles = partie.zones.champ.map(u => partie.cartes[u]).filter(x => !estTerrain(x) || estCreature(x));
+    const cibles = partie.zones.champ.map(u => partie.cartes[u]).filter(x => !estTerrain(x) || estCreature(x))
+      .sort((a, b) => (estCreature(b) - estCreature(a)) || (valeurCout(faceDe(b).cout) - valeurCout(faceDe(a).cout)));
     ouvrir(`<h2>Copie de ${esc(court(s.nom))}</h2><p class="sous">{E}{E}{E} : copie 5/5 artefact avec célérité, sacrifiée en fin de tour.</p><div class="grille-cartes">${cibles.map(x => `<div data-a="t:${x.uid}">${carteHtml(x)}</div>`).join('')}</div>`, a => {
       if (!a.startsWith('t:')) return;
       fermer(); memoriser();
@@ -1288,6 +1289,16 @@ function atterrissageAuto(x) {
     return true;
   }
   if (/^investigate/.test(e)) { const j = jetonsDuDeck().find(j => /clue/.test(j.id)); if (j) { creerJeton(j.id, 1); return true; } return false; }
+  if ((k = e.match(/^create an? (\w+) token or an? (\w+) token/))) {
+    // Approvisionneuse infatigable : Nourriture ou Trésor au choix (Trésor proposé en premier).
+    const js = jetonsDuDeck();
+    const trouve = mot => js.find(j => defJeton(j.id).nom.toLowerCase() === mot.toLowerCase());
+    const choix = [k[2], k[1]].map(trouve).filter(Boolean);
+    if (choix.length) {
+      toast(`${nx} : quel jeton ?`, choix.map(j => [`+ ${defJeton(j.id).nom_fr}`, () => { memoriser(); creerJeton(j.id, 1); fin(); }, true]), 12000);
+      return true;
+    }
+  }
   if (/^create a [^.]*token\.?$/.test(e)) { const js = jetonsDuTexte(x, e); if (js.length) { creerJeton(js[0].id, js[0].n); return true; } }
   if (/^exile the top card of your library\. You may play that card/.test(e)) { exilerDessus(nx); return true; }
   return false;
