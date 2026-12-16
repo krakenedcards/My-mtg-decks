@@ -164,6 +164,18 @@
    "texte_fr": "",
    "creature": true
   },
+  "c_1_1_a_phyrexian_mite_toxic_noblock": {
+   "id": "c_1_1_a_phyrexian_mite_toxic_noblock",
+   "nom": "Phyrexian Mite",
+   "nom_fr": "Phyrexian et Mite",
+   "type": "Artifact Creature Phyrexian Mite",
+   "type_fr": "Créature-artefact-jeton : phyrexian et mite",
+   "couleurs": [],
+   "pt": "1/1",
+   "texte": "Toxic 1\nThis creature can't block.",
+   "texte_fr": null,
+   "creature": true
+  },
   "c_1_1_a_servo": {
    "id": "c_1_1_a_servo",
    "nom": "Servo",
@@ -846,6 +858,20 @@
    "texte_fr": "À chaque fois que cette créature attaque, créez un jeton Trésor.",
    "creature": true
   },
+  "r_2_2_rebel": {
+   "id": "r_2_2_rebel",
+   "nom": "Rebel",
+   "nom_fr": "Rebel",
+   "type": "Creature Rebel",
+   "type_fr": "Créature-jeton : rebel",
+   "couleurs": [
+    "R"
+   ],
+   "pt": "2/2",
+   "texte": "",
+   "texte_fr": "",
+   "creature": true
+  },
   "rg_5_5_elemental": {
    "id": "rg_5_5_elemental",
    "nom": "Elemental",
@@ -872,6 +898,21 @@
    "texte": "Enchant creature\nEnchanted creature gets +1/+1.\nWhen this token is put into a graveyard, each opponent loses 1 life.",
    "texte_fr": "Enchanter : créature\nLa créature enchantée gagne +1/+1.\nQuand ce jeton est mis dans un cimetière, chaque adversaire perd 1 point de vie.",
    "creature": false
+  },
+  "rw_1_1_soldier_haste": {
+   "id": "rw_1_1_soldier_haste",
+   "nom": "Soldier",
+   "nom_fr": "Soldat",
+   "type": "Creature Soldier",
+   "type_fr": "Créature-jeton : soldat",
+   "couleurs": [
+    "R",
+    "W"
+   ],
+   "pt": "1/1",
+   "texte": "Haste",
+   "texte_fr": "Célérité",
+   "creature": true
   },
   "rw_3_2_spirit": {
    "id": "rw_3_2_spirit",
@@ -3003,7 +3044,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3017,7 +3058,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3180,7 +3221,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3194,7 +3235,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -8960,6 +9001,245 @@
        "Academy Manufactor": "Fabricateur de l'académie",
        "Nuka-Cola Vending Machine": "Distributeur de Nuka-Cola",
        "Tireless Provisioner": "Approvisionneuse infatigable"
+      }
+     }
+    ]
+   }
+  },
+  "15-otharri-zirda": {
+   "v0.1": {
+    "chemin": "decks/15-otharri-zirda/v0.1.md",
+    "actif": true,
+    "copies": [],
+    "inconnus": [],
+    "jetons": [
+     {
+      "id": "w_2_2_knight_ally",
+      "sources": [
+       "Gideon, Ally of Zendikar"
+      ],
+      "extraits": {
+       "Gideon, Ally of Zendikar": [
+        "0 : Mettez sur le champ de bataille un jeton de créature 2/2 blanche Chevalier et Allié."
+       ]
+      },
+      "sources_fr": {
+       "Gideon, Ally of Zendikar": "Gideon, allié de Zendikar"
+      }
+     },
+     {
+      "id": "c_0_0_a_construct_total_artifacts",
+      "sources": [
+       "Karn, Scion of Urza"
+      ],
+      "extraits": {
+       "Karn, Scion of Urza": [
+        "-2 : Créez un jeton de créature-artefact 0/0 incolore Construction avec « Cette créature gagne +1/+1 pour chaque artefact que vous contrôlez."
+       ]
+      },
+      "sources_fr": {
+       "Karn, Scion of Urza": "Karn, scion d'Urza"
+      }
+     },
+     {
+      "id": "w_1_1_spirit_flying",
+      "sources": [
+       "Hanged Executioner"
+      ],
+      "extraits": {
+       "Hanged Executioner": [
+        "Quand l'Exécuteur pendu arrive sur le champ de bataille, créez un jeton de créature 1/1 blanche Esprit avec le vol."
+       ]
+      },
+      "sources_fr": {
+       "Hanged Executioner": "Exécuteur pendu"
+      }
+     },
+     {
+      "id": "w_1_1_human",
+      "sources": [
+       "Castle Ardenvale"
+      ],
+      "extraits": {
+       "Castle Ardenvale": [
+        "{2}{W}{W}, {T} : Créez un jeton de créature 1/1 blanche Humain."
+       ]
+      },
+      "sources_fr": {
+       "Castle Ardenvale": "Château Ardenval"
+      }
+     },
+     {
+      "id": "c_1_1_a_phyrexian_mite_toxic_noblock",
+      "sources": [
+       "Mite Overseer"
+      ],
+      "extraits": {
+       "Mite Overseer": [
+        "{3}{W/P} : Créez un jeton de créature-artefact 1/1 incolore Phyrexian et Puce avec toxique 1 et « Cette créature ne peut pas bloquer »."
+       ]
+      },
+      "sources_fr": {
+       "Mite Overseer": "Brigadier puce"
+      }
+     },
+     {
+      "id": "r_2_2_rebel",
+      "sources": [
+       "Barbed Batterfist",
+       "Bladehold War-Whip",
+       "Glimmer Lens",
+       "Goldwarden's Helm",
+       "Hexgold Halberd",
+       "Hexgold Hoverwings",
+       "Hexplate Wallbreaker",
+       "Kemba's Banner",
+       "Otharri, Suns' Glory",
+       "Vulshok Splitter"
+      ],
+      "extraits": {
+       "Barbed Batterfist": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Bladehold War-Whip": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Glimmer Lens": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Goldwarden's Helm": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Hexgold Halberd": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Hexgold Hoverwings": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Hexplate Wallbreaker": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Kemba's Banner": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ],
+       "Otharri, Suns' Glory": [
+        "Puis créez un jeton de créature 2/2 rouge Rebelle, engagé et attaquant, pour chaque marqueur « expérience »"
+       ],
+       "Vulshok Splitter": [
+        "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)"
+       ]
+      },
+      "sources_fr": {
+       "Barbed Batterfist": "Poing de frappe barbelé",
+       "Bladehold War-Whip": "Fouet de guerre de Fortcoutel",
+       "Glimmer Lens": "Lentille de lueur",
+       "Goldwarden's Helm": "Heaume de gardoré",
+       "Hexgold Halberd": "Hallebarde d'hexor",
+       "Hexgold Hoverwings": "Planaile d'hexor",
+       "Hexplate Wallbreaker": "Brisemur d'hexaplaques",
+       "Kemba's Banner": "Bannière de Kemba",
+       "Otharri, Suns' Glory": "Otharri, gloire des soleils",
+       "Vulshok Splitter": "Fendeuse vulshoke"
+      }
+     },
+     {
+      "id": "c_1_1_a_servo",
+      "sources": [
+       "Sram's Expertise"
+      ],
+      "extraits": {
+       "Sram's Expertise": [
+        "Créez trois jetons de créature-artefact 1/1 incolore Servo."
+       ]
+      },
+      "sources_fr": {
+       "Sram's Expertise": "Expertise de Sram"
+      }
+     },
+     {
+      "id": "w_1_1_soldier",
+      "sources": [
+       "Elspeth, Sun's Champion",
+       "Heroic Reinforcements",
+       "Martial Coup",
+       "Prava of the Steel Legion"
+      ],
+      "extraits": {
+       "Elspeth, Sun's Champion": [
+        "+1 : Mettez sur le champ de bataille trois jetons de créature 1/1 blanche Soldat."
+       ],
+       "Heroic Reinforcements": [
+        "Créez deux jetons de créature 1/1 blanche Soldat."
+       ],
+       "Martial Coup": [
+        "Créez X jetons de créature 1/1 blanche Soldat."
+       ],
+       "Prava of the Steel Legion": [
+        "{3}{W} : Créez un jeton de créature 1/1 blanche Soldat."
+       ]
+      },
+      "sources_fr": {
+       "Elspeth, Sun's Champion": "Elspeth, championne du Soleil",
+       "Heroic Reinforcements": "Renforts héroïques",
+       "Martial Coup": "Coup d'état militaire",
+       "Prava of the Steel Legion": "Prava de la Légion d'acier"
+      }
+     },
+     {
+      "id": "rw_1_1_soldier_haste",
+      "sources": [
+       "Sunhome Guildmage"
+      ],
+      "extraits": {
+       "Sunhome Guildmage": [
+        "{2}{R}{W} : Créez un jeton de créature 1/1 rouge et blanche Soldat avec la célérité."
+       ]
+      },
+      "sources_fr": {
+       "Sunhome Guildmage": "Ghildmage de Solcastel"
+      }
+     },
+     {
+      "id": "g_3_3_elephant",
+      "sources": [
+       "Generous Gift"
+      ],
+      "extraits": {
+       "Generous Gift": [
+        "Son contrôleur crée un jeton de créature 3/3 verte Éléphant."
+       ]
+      },
+      "sources_fr": {
+       "Generous Gift": "Cadeau généreux"
+      }
+     },
+     {
+      "id": "c_a_clue_draw",
+      "sources": [
+       "Fateful Absence"
+      ],
+      "extraits": {},
+      "sources_fr": {
+       "Fateful Absence": "Absence fatidique"
+      }
+     },
+     {
+      "id": "c_a_treasure_sac",
+      "sources": [
+       "Big Score",
+       "Unexpected Windfall"
+      ],
+      "extraits": {
+       "Big Score": [
+        "Piochez deux cartes et créez deux jetons Trésor."
+       ],
+       "Unexpected Windfall": [
+        "Piochez deux cartes et créez deux jetons Trésor."
+       ]
+      },
+      "sources_fr": {
+       "Big Score": "Le pactole",
+       "Unexpected Windfall": "Aubaine inattendue"
       }
      }
     ]

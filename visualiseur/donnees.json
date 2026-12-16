@@ -5417,7 +5417,7 @@
    "actif": "v0.2",
    "proxies": {
     "Saheeli, Radiant Creator": [
-     "miniatures/saheeli-fma-v04.webp?v=88abb024"
+     "miniatures/saheeli-fma-v05.webp?v=4413ba3d"
     ],
     "Rashmi and Ragavan": [
      "miniatures/rashmi-fma-v04.webp?v=66f92285"
@@ -5753,8 +5753,8 @@
    "impression": {
     "Saheeli, Radiant Creator": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v04.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-fma-v04.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v05.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-fma-v05.svg"
      }
     ],
     "Rashmi and Ragavan": [
@@ -6799,13 +6799,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7231,13 +7231,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -23012,7 +23012,95 @@
        ]
       }
      ],
-     "presentation": "100 cartes, dont 1 commandant et 99 cartes, plus 1 compagnon hors deck. Boros (rouge-blanc). Commandant : Otharri, Suns' Glory. Compagnon : Zirda, the Dawnwaker. Ajouté à la demande du joueur le 16 décembre 2026 pour être testé. 36 terrains. Zéro Game Changer (liste commanderfox.com, 16/12/2026). Sans Sol Ring, sans tuteur (ni Stoneforge Mystic, ni chercheurs de Rebelles comme Lin Sivvi). Oracle de chaque carte et condition de compagnon contrôlés sur les fichiers de cartes de Forge 2.0.16. Liste non testée.\n## Plan de jeu\n\n- La Résistance mirrodine : les neuf équipements « Pour Mirrodin ! » créent chacun un Rebelle 2/2 et s'y attachent.\n- Otharri (vol, lien de vie, célérité) gagne un marqueur d'expérience à chaque attaque, puis crée un Rebelle 2/2 attaquant par marqueur. S'il meurt, il revient du cimetière en engageant un Rebelle, sans taxe de commandant.\n- La prolifération augmente l'expérience (et la loyauté des planeswalkers) : Karn's Bastion, Sword of Truth and Justice, Contagion Clasp, Throne of Geth, Filigree Vector, Staff of Compleation, Glistening Sphere, Volt Charge.\n- Mondrak double les jetons ; Hexplate Wallbreaker donne un combat supplémentaire (Otharri se déclenche deux fois) ; Jazal Goldmane, Mirror Entity, Kemba's Banner, Heroic Reinforcements et Martial Coup finissent la partie.\n\n## Compagnon : condition de Zirda\n\nChaque permanent du deck a une capacité activée : capacités de mana des terrains et des mana rocks, équipement, reconfiguration, pilotage, loyauté, ou capacité « coût : effet ». Les éphémères et rituels ne sont pas concernés. Zirda réduit de {2} les capacités qui ne sont pas des capacités de mana (minimum un mana) : le retour d'Otharri coûte {R}{W} et la plupart des équipements s'équipent pour {1}.\n\n## Historique\n\n- v0.1 (16 décembre 2026) : première liste, choisie par le joueur parmi les pistes Hunter x Hunter, General Tazri et commandants à marqueurs d'expérience.\n\n## Points à surveiller\n\n- Peu de vrais Rebelles hors jetons : équipements « Pour Mirrodin ! », Mirror Entity et Mutavault (tous types), Ballista Squad, Whipcorder.\n- Zirda exclut beaucoup de classiques Boros sans capacité activée (Adeline, Hero of Bladehold, Anointed Procession, Intangible Virtue…). Vérifier toute future entrée.\n- Mondrak + Otharri + combat supplémentaire peut monter vite : surveiller le Bracket 3 en partie.\n- Pas encore sur Foilwick, pas encore simulé avec Forge.\n\n## Compagnon\n\n```text\n1 Zirda, the Dawnwaker\n```"
+     "presentation": "100 cartes, dont 1 commandant et 99 cartes, plus 1 compagnon hors deck. Boros (rouge-blanc). Commandant : Otharri, Suns' Glory. Compagnon : Zirda, the Dawnwaker. Ajouté à la demande du joueur le 16 décembre 2026 pour être testé. 36 terrains. Zéro Game Changer (liste commanderfox.com, 16/12/2026). Sans Sol Ring, sans tuteur (ni Stoneforge Mystic, ni chercheurs de Rebelles comme Lin Sivvi). Oracle de chaque carte et condition de compagnon contrôlés sur les fichiers de cartes de Forge 2.0.16. Liste non testée.\n## Plan de jeu\n\n- La Résistance mirrodine : les neuf équipements « Pour Mirrodin ! » créent chacun un Rebelle 2/2 et s'y attachent.\n- Otharri (vol, lien de vie, célérité) gagne un marqueur d'expérience à chaque attaque, puis crée un Rebelle 2/2 attaquant par marqueur. S'il meurt, il revient du cimetière en engageant un Rebelle, sans taxe de commandant.\n- La prolifération augmente l'expérience (et la loyauté des planeswalkers) : Karn's Bastion, Sword of Truth and Justice, Contagion Clasp, Throne of Geth, Filigree Vector, Staff of Compleation, Glistening Sphere, Volt Charge.\n- Mondrak double les jetons ; Hexplate Wallbreaker donne un combat supplémentaire (Otharri se déclenche deux fois) ; Jazal Goldmane, Mirror Entity, Kemba's Banner, Heroic Reinforcements et Martial Coup finissent la partie.\n\n## Compagnon : condition de Zirda\n\nChaque permanent du deck a une capacité activée : capacités de mana des terrains et des mana rocks, équipement, reconfiguration, pilotage, loyauté, ou capacité « coût : effet ». Les éphémères et rituels ne sont pas concernés. Zirda réduit de {2} les capacités qui ne sont pas des capacités de mana (minimum un mana) : le retour d'Otharri coûte {R}{W} et la plupart des équipements s'équipent pour {1}.\n\n## Historique\n\n- v0.1 (16 décembre 2026) : première liste, choisie par le joueur parmi les pistes Hunter x Hunter, General Tazri et commandants à marqueurs d'expérience.\n\n## Points à surveiller\n\n- Peu de vrais Rebelles hors jetons : équipements « Pour Mirrodin ! », Mirror Entity et Mutavault (tous types), Ballista Squad, Whipcorder.\n- Zirda exclut beaucoup de classiques Boros sans capacité activée (Adeline, Hero of Bladehold, Anointed Procession, Intangible Virtue…). Vérifier toute future entrée.\n- Mondrak + Otharri + combat supplémentaire peut monter vite : surveiller le Bracket 3 en partie.\n- Pas encore sur Foilwick, pas encore simulé avec Forge.\n\n## Compagnon\n\n```text\n1 Zirda, the Dawnwaker\n```",
+     "jetons": [
+      {
+       "id": "w_2_2_knight_ally",
+       "sources": [
+        "Gideon, Ally of Zendikar"
+       ]
+      },
+      {
+       "id": "c_0_0_a_construct_total_artifacts",
+       "sources": [
+        "Karn, Scion of Urza"
+       ]
+      },
+      {
+       "id": "w_1_1_spirit_flying",
+       "sources": [
+        "Hanged Executioner"
+       ]
+      },
+      {
+       "id": "w_1_1_human",
+       "sources": [
+        "Castle Ardenvale"
+       ]
+      },
+      {
+       "id": "c_1_1_a_phyrexian_mite_toxic_noblock",
+       "sources": [
+        "Mite Overseer"
+       ]
+      },
+      {
+       "id": "r_2_2_rebel",
+       "sources": [
+        "Barbed Batterfist",
+        "Bladehold War-Whip",
+        "Glimmer Lens",
+        "Goldwarden's Helm",
+        "Hexgold Halberd",
+        "Hexgold Hoverwings",
+        "Hexplate Wallbreaker",
+        "Kemba's Banner",
+        "Otharri, Suns' Glory",
+        "Vulshok Splitter"
+       ]
+      },
+      {
+       "id": "c_1_1_a_servo",
+       "sources": [
+        "Sram's Expertise"
+       ]
+      },
+      {
+       "id": "w_1_1_soldier",
+       "sources": [
+        "Elspeth, Sun's Champion",
+        "Heroic Reinforcements",
+        "Martial Coup",
+        "Prava of the Steel Legion"
+       ]
+      },
+      {
+       "id": "rw_1_1_soldier_haste",
+       "sources": [
+        "Sunhome Guildmage"
+       ]
+      },
+      {
+       "id": "g_3_3_elephant",
+       "sources": [
+        "Generous Gift"
+       ]
+      },
+      {
+       "id": "c_a_clue_draw",
+       "sources": [
+        "Fateful Absence"
+       ]
+      },
+      {
+       "id": "c_a_treasure_sac",
+       "sources": [
+        "Big Score",
+        "Unexpected Windfall"
+       ]
+      }
+     ],
+     "copies": []
     }
    ],
    "nom": "Otharri / Zirda",
@@ -23160,6 +23248,16 @@
    "texte": "",
    "texte_fr": "",
    "type": "Artifact Creature Myr"
+  },
+  "c_1_1_a_phyrexian_mite_toxic_noblock": {
+   "nom": "Phyrexian Mite",
+   "nom_fr": "Phyrexian et Mite",
+   "type_fr": "Créature-artefact-jeton : phyrexian et mite",
+   "couleurs": [],
+   "pt": "1/1",
+   "texte": "Toxic 1\nThis creature can't block.",
+   "texte_fr": null,
+   "type": "Artifact Creature Phyrexian Mite"
   },
   "c_1_1_a_servo": {
    "nom": "Servo",
@@ -23739,6 +23837,18 @@
    "texte_fr": "À chaque fois que cette créature attaque, créez un jeton Trésor.",
    "type": "Creature Goblin Shaman"
   },
+  "r_2_2_rebel": {
+   "nom": "Rebel",
+   "nom_fr": "Rebel",
+   "type_fr": "Créature-jeton : rebel",
+   "couleurs": [
+    "R"
+   ],
+   "pt": "2/2",
+   "texte": "",
+   "texte_fr": "",
+   "type": "Creature Rebel"
+  },
   "rg_5_5_elemental": {
    "nom": "Elemental",
    "nom_fr": "Élémental",
@@ -23761,6 +23871,19 @@
    "texte": "Enchant creature\nEnchanted creature gets +1/+1.\nWhen this token is put into a graveyard, each opponent loses 1 life.",
    "texte_fr": "Enchanter : créature\nLa créature enchantée gagne +1/+1.\nQuand ce jeton est mis dans un cimetière, chaque adversaire perd 1 point de vie.",
    "type": "Enchantment Aura Role"
+  },
+  "rw_1_1_soldier_haste": {
+   "nom": "Soldier",
+   "nom_fr": "Soldat",
+   "type_fr": "Créature-jeton : soldat",
+   "couleurs": [
+    "R",
+    "W"
+   ],
+   "pt": "1/1",
+   "texte": "Haste",
+   "texte_fr": "Célérité",
+   "type": "Creature Soldier"
   },
   "rw_3_2_spirit": {
    "nom": "Spirit",

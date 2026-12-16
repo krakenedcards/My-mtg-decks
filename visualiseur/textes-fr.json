@@ -141,6 +141,11 @@
 "texte": "+1 : Vous gagnez un nombre de points de vie égal au nombre de créatures que vous contrôlez plus le nombre de planeswalkers que vous contrôlez.\n-2 : Créez un jeton de créature 2/2 blanche Chat et Soldat appelé Frère de bande d'Ajani avec « À chaque fois que vous gagnez des points de vie, mettez un marqueur +1/+1 sur le Frère de bande d'Ajani. »\n0 : Si vous avez au moins 15 points de vie de plus que votre total de points de vie de départ, exilez Ajani, force de la bande et chaque artefact et créature que vos adversaires contrôlent.",
 "type": "Planeswalker légendaire : Ajani"
 },
+"Akiri, Fearless Voyager": {
+"nom": "Akiri, pérégrine intrépide",
+"texte": "À chaque fois que vous attaquez un joueur avec au moins une créature équipée, piochez une carte.\n{W} : Vous pouvez détacher un équipement d'une créature que vous contrôlez. Si vous faites ainsi, engagez cette créature et elle acquiert l'indestructible jusqu'à la fin du tour.",
+"type": "Créature légendaire : kor et guerrier"
+},
 "Akroan Skyguard": {
 "nom": "Gardeciel akroen",
 "texte": "Vol\nHéroïque — À chaque fois que vous lancez un sort qui cible le Gardeciel akroen, mettez un marqueur +1/+1 sur le Gardeciel akroen.",
@@ -401,6 +406,11 @@
 "texte": "Vol, contact mortelQuand le Sinistre strix arrive sur le champ de bataille, piochez une carte.",
 "type": "Créature-artefact : oiseau"
 },
+"Ballista Squad": {
+"nom": "Escouade de balistes",
+"texte": "{X}{W}, {T} : L'Escouade de balistes inflige X blessures à la créature attaquante ou bloqueuse ciblée.",
+"type": "Créature : humain et rebelle"
+},
 "Bandage": {
 "nom": "Bandage",
 "texte": "Prévenez, ce tour-ci, la prochaine 1 blessure qui devrait être infligée à une cible, créature ou joueur.\nPiochez une carte.",
@@ -415,6 +425,11 @@
 "nom": "Baral, directeur de conformité",
 "texte": "Les sorts d'éphémère et de rituel que vous lancez coûtent {1} de moins à lancer.\nÀ chaque fois qu'un sort ou une capacité que vous contrôlez contrecarre un sort, vous pouvez piocher une carte. Si vous faites ainsi, défaussez-vous d'une carte.",
 "type": "Créature légendaire : humain et sorcier"
+},
+"Barbed Batterfist": {
+"nom": "Poing de frappe barbelé",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée gagne +1/-1.\nÉquipement {1} ({1} : Attachez à une créature ciblée que vous contrôlez. N'attachez l'équipement que lorsque vous pourriez lancer un rituel.),",
+"type": "Artefact : équipement"
 },
 "Bartolomé del Presidio": {
 "nom": "Bartolomé del Presidio",
@@ -526,6 +541,11 @@
 "texte": "Les Falaises de Coupenoire arrivent sur le champ de bataille engagées à moins que vous ne contrôliez deux autres terrains ou moins.\n{T} : Ajoutez {B} ou {R}.,",
 "type": "Terrain"
 },
+"Bladehold War-Whip": {
+"nom": "Fouet de guerre de Fortcoutel",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLes capacités d'équipement que vous activez d'autres équipements coûtent {1} de moins à activer.\nLa créature équipée a la double initiative.\nÉquipement {3}{R}{W},",
+"type": "Artefact : équipement"
+},
 "Blasphemous Act": {
 "nom": "Acte blasphématoire",
 "texte": "Ce sort coûte {1} de moins à lancer pour chaque créature sur le champ de bataille.\nL'Acte blasphématoire inflige 13 blessures à chaque créature.",
@@ -635,6 +655,11 @@
 "nom": "Remue-méninges",
 "texte": "Piochez trois cartes et mettez ensuite deux cartes de votre main au-dessus de votre bibliothèque dans l'ordre de votre choix.",
 "type": "cphémère"
+},
+"Brass Squire": {
+"nom": "Écuyer d'airain",
+"texte": "{T} : Attachez l'équipement ciblé que vous contrôlez à la créature ciblée que vous contrôlez.",
+"type": "Créature-artefact : myr"
 },
 "Breeding Pool": {
 "nom": "Bassin d'élevage",
@@ -755,6 +780,11 @@
 "Castle Ardenvale": {
 "nom": "Château Ardenval",
 "texte": "Le Château Ardenval arrive sur le champ de bataille engagé à moins que vous ne contrôliez une plaine.\n{T} : Ajoutez {W}.\n{2}{W}{W}, {T} : Créez un jeton de créature 1/1 blanche Humain.",
+"type": "Terrain"
+},
+"Castle Embereth": {
+"nom": "Château Braisereth",
+"texte": "Le Château Braisereth arrive sur le champ de bataille engagé à moins que vous ne contrôliez une montagne.\n{T} : Ajoutez {R}.\n{1}{R}{R}, {T} : Les créatures que vous contrôlez gagnent +1/+0 jusqu'à la fin du tour.",
 "type": "Terrain"
 },
 "Castle Garenbrig": {
@@ -906,6 +936,11 @@
 "nom": "Blason",
 "texte": "Chaque créature gagne +1/+1 pour chaque autre créature en jeu qui partage un type de créature avec elle. (Par exemple, s'il y a trois gobelins en jeu, chacun d'eux gagne +2/+2.)",
 "type": "Artefact"
+},
+"Codsworth, Handy Helper": {
+"nom": "Codsworth, assistant multitâche",
+"texte": "Les commandants que vous contrôlez ont parade {2}.\n{T} : Ajoutez {W}{W}. Ne dépensez ce mana que pour lancer des sorts d'aura et/ou d'équipement.\n{T} : Attachez une cible, équipement ou aura que vous contrôlez, à une créature ciblée que vous contrôlez. N'activez que lorsque vous pourriez lancer un rituel.",
+"type": "Créature-artefact légendaire — robot"
 },
 "Coercive Impetus": {
 "nom": "Impulsion coercitive",
@@ -1168,6 +1203,11 @@
 "texte": "La créature ciblée gagne -1/-1 jusqu'à la fin du tour pour chaque marais que vous contrôlez.",
 "type": "Éphémère"
 },
+"Deflecting Swat": {
+"nom": "Claque déflectrice",
+"texte": "Si vous contrôlez un commandant, vous pouvez lancer ce sort sans payer son coût de mana.\nVous pouvez choisir de nouvelles cibles pour le sort ciblé ou la capacité ciblée.",
+"type": "Éphémère"
+},
 "Demand Answers": {
 "nom": "Exiger des réponses",
 "texte": "En tant que coût supplémentaire pour lancer ce sort, sacrifiez un artefact ou défaussez-vous d'une carte.\nPiochez deux cartes.",
@@ -1410,6 +1450,11 @@
 "texte": "Le Recouvreur elfe gagne +2/+2 tant qu'il y a au moins trois cartes de terrain dans votre cimetière.\n{2}, {T}, sacrifiez un terrain : Cherchez dans votre bibliothèque une carte de terrain, mettez-la sur le champ de bataille engagée et mélangez ensuite votre bibliothèque.",
 "type": "Créature : elfe et guerrier"
 },
+"Embercleave": {
+"nom": "Taillebraise",
+"texte": "Flash\nCe sort coûte {1} de moins à lancer pour chaque créature attaquante que vous contrôlez.\nQuand le Taillebraise arrive sur le champ de bataille, attachez-le à une créature ciblée que vous contrôlez.\nLa créature équipée gagne +1/+1 et a la double initiative et le piétinement.\nÉquipement {3}",
+"type": "Artefact légendaire : équipement"
+},
 "Emerald Medallion": {
 "nom": "Médaillon d'émeraude",
 "texte": "Les sorts verts que vous lancez coûtent {1} de moins à lancer.",
@@ -1494,6 +1539,11 @@
 "nom": "Réplicateur ésotérique",
 "texte": "À chaque fois que vous sacrifiez le Réplicateur ésotérique ou un autre artefact, vous pouvez payer {2}. Si vous faites ainsi, au début de la prochaine étape de fin, créez un jeton qui est une copie de cet artefact.\n{2}, sacrifiez le Réplicateur ésotérique : Piochez une carte.",
 "type": "Artefact — indice"
+},
+"Esquire of the King": {
+"nom": "Écuyer du roi",
+"texte": "{4}{W}, {T} : Les créatures que vous contrôlez gagnent +1/+1 jusqu'à la fin du tour. Cette capacité coûte {2} de moins à activer si vous contrôlez une créature légendaire.",
+"type": "Créature : humain et soldat"
 },
 "Essence Flux": {
 "nom": "Flux d'essence",
@@ -1695,6 +1745,11 @@
 "nom": "Lande fétide",
 "texte": "{T} : Ajoutez {1} à votre réserve.\n{W/B}, {T} : Ajoutez {W}{W}, {W}{B} ou {B}{B} à votre réserve.",
 "type": "Terrain"
+},
+"Filigree Vector": {
+"nom": "Vecteur de filigrane",
+"texte": "Quand le Vecteur de filigrane arrive sur le champ de bataille, choisissez n'importe quel nombre de créatures ciblées. Mettez un marqueur +1/+1 sur chacune d'elles. Choisissez n'importe quel nombre d'artefacts ciblés. Mettez un marqueur « charge » sur chacun d'eux.\n{1}, {T}, sacrifiez un autre artefact : Proliférez.",
+"type": "Créature-artefact : phyrexian et construction"
 },
 "Final Iteration": {
 "nom": "Itération finale",
@@ -1912,6 +1967,11 @@
 "texte": "La Forteresse glaciaire arrive sur le champ de bataille engagée à moins que vous ne contrôliez une plaine ou une île.\n{T} : Ajoutez {W} ou {U} à votre réserve.",
 "type": "Terrain"
 },
+"Glimmer Lens": {
+"nom": "Lentille de lueur",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nÀ chaque fois que la créature équipée et au moins une autre créature attaquent, piochez une carte.\nÉquipement {1}{W}",
+"type": "Artefact : équipement"
+},
 "Glistening Sphere": {
 "nom": "Sphère luisante",
 "texte": "La Sphère luisante arrive sur le champ de bataille engagée.\nQuand la Sphère luisante arrive sur le champ de bataille, proliférez.\n{T} : Ajoutez un mana de la couleur de votre choix.\nCorrompu — {T} : Ajoutez trois manas d'une seule couleur de votre choix. N'activez que si un adversaire a au moins trois marqueurs « poison ».",
@@ -1956,6 +2016,11 @@
 "nom": "Dragon d'Orpont",
 "texte": "Vol, célérité\nÀ chaque fois que le Dragon d'Orpont attaque ou devient la cible d'un sort, créez un jeton Trésor.\nLes trésors que vous contrôlez ont « {T}, sacrifiez cet artefact : Ajoutez deux manas d'une seule couleur de votre choix. »",
 "type": "Créature : dragon"
+},
+"Goldwarden's Helm": {
+"nom": "Heaume de gardoré",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée gagne +0/+1.\nÉquipement {1}{W} ({1}{W} : Attachez à une créature ciblée que vous contrôlez. N'attachez l'équipement que lorsque vous pourriez lancer un rituel.),",
+"type": "Artefact : équipement"
 },
 "Gonti, Lord of Luxury": {
 "nom": "Gonti, seigneur de l'opulence",
@@ -2052,6 +2117,11 @@
 "texte": "Le Marcheur porte-hangars arrive sur le champ de bataille avec X marqueurs +1/+1 sur lui.Quand le Marcheur porte-hangars meurt, mettez sur le champ de bataille un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol pour chaque marqueur +1/+1 sur le Marcheur porte-hangars.{1}, {T} : Mettez un marqueur +1/+1 sur le Marcheur porte-hangars.",
 "type": "Créature-artefact : construction"
 },
+"Hanged Executioner": {
+"nom": "Exécuteur pendu",
+"texte": "Vol\nQuand l'Exécuteur pendu arrive sur le champ de bataille, créez un jeton de créature 1/1 blanche Esprit avec le vol.\n{3}{W}, exilez l'Exécuteur pendu : Exilez une créature ciblée.",
+"type": "Créature : esprit"
+},
 "Hardened Scales": {
 "nom": "Écailles renforcées",
 "texte": "Si au moins un marqueur +1/+1 devait être mis sur une créature que vous contrôlez, autant de marqueurs +1/+1 plus un sont mis sur elle à la place.",
@@ -2147,11 +2217,31 @@
 "texte": "Les permanents que vous contrôlez acquièrent la défense talismanique et l'indestructible jusqu'à la fin du tour.",
 "type": "Éphémère"
 },
+"Heroic Reinforcements": {
+"nom": "Renforts héroïques",
+"texte": "Créez deux jetons de créature 1/1 blanche Soldat. Jusqu'à la fin du tour, les créatures que vous contrôlez gagnent +1/+1 et acquièrent la célérité.",
+"type": "Rituel"
+},
 "Heroic Stanza": {
 "manuel": true,
 "nom": "Strophe héroïque",
 "texte": "Mettez un marqueur +1/+1 sur la créature ciblée.",
 "type": "Rituel"
+},
+"Hexgold Halberd": {
+"nom": "Hallebarde d'hexor",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nTant que c'est votre tour, la créature équipée a l'initiative et le piétinement.\nÉquipement {2}{R},",
+"type": "Artefact : équipement"
+},
+"Hexgold Hoverwings": {
+"nom": "Planaile d'hexor",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée a le vol.\nLes créatures que vous contrôlez qui sont équipées gagnent +1/+0.\nÉquipement {2}{W},",
+"type": "Artefact : équipement"
+},
+"Hexplate Wallbreaker": {
+"nom": "Brisemur d'hexaplaques",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée gagne +2/+2.\nÀ chaque fois que la créature équipée attaque, si c'est la première phase de combat du tour, dégagez chaque créature attaquante. Cette phase est suivie d'une phase de combat supplémentaire.\nÉquipement {3}{R}",
+"type": "Artefact : équipement"
 },
 "Hidden Strings": {
 "nom": "Fils cachés",
@@ -2344,6 +2434,11 @@
 "texte": "Au début de votre étape de fin, si vous ne contrôlez pas de créature avec la décomposition, créez un jeton de créature 2/2 noire Zombie avec la décomposition.",
 "type": "Créature légendaire : humain et sorcier"
 },
+"Jazal Goldmane": {
+"nom": "Jazal Crinièredor",
+"texte": "Initiative\n{3}{W}{W} : Les créatures attaquantes que vous contrôlez gagnent +X/+X jusqu'à la fin du tour, X étant le nombre de créatures attaquantes.",
+"type": "Créature légendaire : chat et guerrier"
+},
 "Jhoira's Familiar": {
 "nom": "Familier de Djoïra",
 "texte": "Vol\nLes sorts historiques que vous lancez coûtent {1} de moins à lancer. (Les artefacts, les légendaires et les sagas sont historiques.)",
@@ -2438,6 +2533,11 @@
 "nom": "Guide kelpie",
 "texte": "{T} : Dégagez un autre permanent ciblé que vous contrôlez.\n{T} : Engagez un permanent ciblé. N'activez que si vous contrôlez au moins huit terrains.",
 "type": "Créature : bête"
+},
+"Kemba's Banner": {
+"nom": "Bannière de Kemba",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée gagne +1/+1 pour chaque créature que vous contrôlez.\nÉquipement {2}{W}",
+"type": "Artefact : équipement"
 },
 "Killian's Confidence": {
 "nom": "Assurance de Killian",
@@ -2544,6 +2644,11 @@
 "texte": "La créature équipée a la célérité et le linceul. (Elle ne peut pas être la cible de sorts ou de capacités.)\nÉquipement {0}",
 "type": "Artefact : équipement"
 },
+"Lightning Helix": {
+"nom": "Hélice d'éclairs",
+"texte": "L'Hélice d'éclairs inflige 3 blessures à n'importe quelle cible et vous gagnez 3 points de vie.",
+"type": "Éphémère"
+},
 "Linvala, Shield of Sea Gate": {
 "nom": "Linvala, bouclier de Porte des Mers",
 "texte": "Vol\nAu début du combat pendant votre tour, si vous avez un groupe complet, choisissez un permanent non-terrain ciblé qu'un adversaire contrôle. Jusqu'à votre prochain tour, il ne peut ni attaquer ni bloquer et ses capacités activées ne peuvent pas être activées.\nSacrifiez Linvala : Choisissez la défense talismanique ou l'indestructible. Les créatures que vous contrôlez acquièrent cette capacité jusqu'à la fin du tour.",
@@ -2558,6 +2663,11 @@
 "nom": "Torque de liquimétal",
 "texte": "{T} : Ajoutez {C}.\n{T} : Un permanent non-terrain ciblé devient un artefact en plus de ses autres types jusqu'à la fin du tour.",
 "type": "Artefact"
+},
+"Lizard Blades": {
+"nom": "Lames lézard",
+"texte": "Double initiative\nLa créature équipée a la double initiative.\nReconfiguration {2}",
+"type": "Créature-artefact : équipement et lézard"
 },
 "Llanowar Elves": {
 "nom": "Elfes de Llanowar",
@@ -2731,6 +2841,11 @@
 "texte": "Tous les rats ont la peur.\n{T}, Sacrifiez un rat : Mettez en jeu X jetons de créature 1/1 noire Rat, X étant le nombre de rats que vous contrôlez.",
 "type": "Créature légendaire : rat et gredin"
 },
+"Martial Coup": {
+"nom": "Coup d'état militaire",
+"texte": "Créez X jetons de créature 1/1 blanche Soldat. Si X est supérieur ou égal à 5, détruisez toutes les autres créatures.",
+"type": "Rituel"
+},
 "Martial Impetus": {
 "nom": "Impetus martial",
 "texte": "Enchanter : créature\nLa créature enchantée gagne +1/+1 et est incitée. (Elle attaque à chaque combat si possible et attaque un joueur autre que vous si possible.)\nÀ chaque fois que la créature enchantée attaque, chaque autre créature qui attaque un de vos adversaires gagne +1/+1 jusqu'à la fin du tour.",
@@ -2878,6 +2993,11 @@
 "texte": "La force et l'endurance de l'Éclaireur de Grand'Peur sont chacune égales au nombre de terrains que vous contrôlez.",
 "type": "Créature : elfe et rôdeur"
 },
+"Mirror Entity": {
+"nom": "Entité miroir",
+"texte": "Changelin (Cette carte a tous les types de créature à tout moment.)\n{X} : Les créatures que vous contrôlez deviennent X/X et acquièrent tous les types de créature jusqu'à la fin du tour.",
+"type": "Créature : changeforme"
+},
 "Mirrorworks": {
 "nom": "Chantier de miroirs",
 "texte": "À chaque fois qu'un autre artefact non-jeton arrive sur le champ de bataille sous votre contrôle, vous pouvez payer {2}. Si vous faites ainsi, créez un jeton qui est une copie de cet artefact.",
@@ -2902,6 +3022,11 @@
 "nom": "Forêt pluviale embrumée",
 "texte": "{T}, payez 1 point de vie, sacrifiez la Forêt pluviale embrumée : Cherchez dans votre bibliothèque une carte de forêt ou d'île et mettez-la sur le champ de bataille. Mélangez ensuite votre bibliothèque.",
 "type": "Terrain"
+},
+"Mite Overseer": {
+"nom": "Brigadier puce",
+"texte": "Initiative\nTant que c'est votre tour, les jetons de créature que vous contrôlez gagnent +1/+0 et ont l'initiative.\n{3}{W/P} : Créez un jeton de créature-artefact 1/1 incolore Phyrexian et Puce avec toxique 1 et « Cette créature ne peut pas bloquer ». (Les joueurs qui subissent des blessures de combat de ce jeton gagnent aussi un marqueur « poison ». {W/P} peut être payé au choix avec {W} ou 2 points de vie.),",
+"type": "Créature : phyrexian et soldat"
 },
 "Mnemonic Betrayal": {
 "nom": "Trahison mnémonique",
@@ -2988,6 +3113,11 @@
 "texte": "À chaque fois que vous lancez un sort d'éphémère ou de rituel, créez un jeton de créature 1/1 bleue Oiseau et Illusion avec le vol.",
 "type": "Créature : humain et sorcier"
 },
+"Mutavault": {
+"nom": "Mutecaveau",
+"texte": "{T} : Ajoutez {1} à votre réserve.\n{1} : Le Mutecaveau devient une créature 2/2 avec tous les types de créature jusqu'à la fin du tour. C'est toujours un terrain.",
+"type": "Terrain"
+},
 "Mutilate": {
 "nom": "Mutilation",
 "texte": "Toutes les créatures gagnent -1/-1 jusqu'à la fin du tour pour chaque marais que vous contrôlez.",
@@ -3052,6 +3182,11 @@
 "nom": "Sapience naturaliste",
 "texte": "Cherchez dans votre bibliothèque une carte de forêt, mettez-la sur le champ de bataille, puis mélangez.",
 "type": "Rituel"
+},
+"Needle Spires": {
+"nom": "Cimes aiguilles",
+"texte": "Les Cimes aiguilles arrivent sur le champ de bataille engagées.\n{T} : Ajoutez {R} ou {W} à votre réserve.\n{2}{R}{W} : Les Cimes aiguilles deviennent une créature 2/1 rouge et blanche Élémental avec la double initiative jusqu'à la fin du tour. C'est toujours un terrain.",
+"type": "Terrain"
 },
 "Needleverge Pathway": {
 "nom": "Passage de Bordepic",
@@ -3259,6 +3394,11 @@
 "texte": "{T} : Ajoutez {U}.\nTransfert — {3}{U}, défaussez-vous d'Otawara, cité aérienne : Renvoyez une cible, artefact, créature, enchantement ou planeswalker, dans la main de son propriétaire. Cette capacité coûte {1} de moins à activer pour chaque créature légendaire que vous contrôlez.",
 "type": "Terrain légendaire"
 },
+"Otharri, Suns' Glory": {
+"nom": "Otharri, gloire des soleils",
+"texte": "Vol, lien de vie, célérité\nÀ chaque fois qu'Otharri, gloire des soleils attaque, vous gagnez un marqueur « expérience ». Puis créez un jeton de créature 2/2 rouge Rebelle, engagé et attaquant, pour chaque marqueur « expérience » que vous avez.\n{2}{R}{W}, engagez un rebelle dégagé que vous contrôlez : Renvoyez sur le champ de bataille, engagé, Otharri depuis votre cimetière.",
+"type": "Créature légendaire : phénix"
+},
 "Otherworldly Journey": {
 "nom": "Parcours fantasmagorique",
 "texte": "Retirez la créature ciblée de la partie. À la fin du tour, renvoyez en jeu cette créature sous le contrôle de son propriétaire avec sur elle un marqueur +1/+1.",
@@ -3419,6 +3559,11 @@
 "texte": "Exilez un artefact ciblé ou une créature ciblée, puis renvoyez-la sur le champ de bataille sous le contrôle de son propriétaire avec, sur elle, un marqueur +1/+1.",
 "type": "Éphémère"
 },
+"Plateau": {
+"nom": "Plateau",
+"texte": "({T}: Ajoutez {R} ou {W}.)",
+"type": "Terrain: montagne et plaine"
+},
 "Ponder": {
 "nom": "Contemplation",
 "texte": "Regardez les trois cartes du dessus de votre bibliothèque, puis remettez-les dessus dans l'ordre de votre choix. Vous pouvez mélanger votre bibliothèque.\nPiochez une carte.",
@@ -3453,6 +3598,11 @@
 "nom": "Prairie ruisselante",
 "texte": "({T} : Ajoutez {W} ou {U} à votre réserve.)La Prairie ruisselante arrive sur le champ de bataille engagée à moins que vous ne contrôliez au moins deux terrains de base.",
 "type": "Terrain : plaine et île"
+},
+"Prava of the Steel Legion": {
+"nom": "Prava de la Légion d'acier",
+"texte": "Tant que c'est votre tour, les jetons de créature que vous contrôlez gagnent +1/+4.\n{3}{W} : Créez un jeton de créature 1/1 blanche Soldat.\nPartenariat (Vous pouvez avoir deux commandants si les deux ont le partenariat.)",
+"type": "Créature légendaire : chat et soldat"
 },
 "Predators' Hour": {
 "nom": "Heure du prédateur",
@@ -3558,6 +3708,11 @@
 "nom": "Quintorius, maître docte",
 "texte": "Vigilance\nAu début de votre étape de fin, exilez une carte non-créature, non-terrain ciblée depuis votre cimetière. Créez un jeton de créature 3/2 rouge et blanche Esprit.\n{1}{R}{W}, {T}, sacrifiez un esprit : Choisissez une carte ciblée exilée par Quintorius. Vous pouvez lancer cette carte ce tour-ci sans payer son coût de mana. Si ce sort devait être mis dans un cimetière, mettez-le au-dessous de la bibliothèque de son propriétaire à la place.",
 "type": "Créature légendaire : éléphant et clerc"
+},
+"Rabbit Battery": {
+"nom": "Batterie lapin",
+"texte": "Célérité\nLa créature équipée gagne +1/+1 et a la célérité.\nReconfiguration {R} ({R} : Attachez à une créature ciblée que vous contrôlez ; ou détachez d'une créature. N'utilisez la reconfiguration que lorsque vous pourriez lancer un rituel. Tant que ce permanent est attaché, ce n'est pas une créature.)",
+"type": "Créature-artefact : équipement et lapin"
 },
 "Rakdos Signet": {
 "nom": "Cachet de Rakdos",
@@ -4156,6 +4311,11 @@
 "texte": "Vol, indestructible, célérité\nÀ chaque fois que Smaug subit des blessures non-combat, créez autant de jetons Trésor.",
 "type": "Créature légendaire : dragon"
 },
+"Smuggler's Copter": {
+"nom": "Coptère de contrebandier",
+"texte": "Vol\nÀ chaque fois que le Coptère de contrebandier attaque ou bloque, vous pouvez piocher une carte. Si vous faites ainsi, défaussez-vous d'une carte.\nPilotage 1 (Engagez n'importe quel nombre de créatures que vous contrôlez dont la force totale est supérieure ou égale à 1 : Ce véhicule devient une créature-artefact jusqu'à la fin du tour.)",
+"type": "Artefact : véhicule"
+},
 "Snakeskin Veil": {
 "nom": "Voile en peau de serpent",
 "texte": "Mettez un marqueur +1/+1 sur une créature ciblée que vous contrôlez. Elle acquiert la défense talismanique jusqu'à la fin du tour.",
@@ -4301,6 +4461,11 @@
 "texte": "Au début de votre entretien, vous pouvez renvoyer Skwi, nabab gobelin depuis votre cimetière dans votre main.",
 "type": "Créature légendaire : gobelin"
 },
+"Sram's Expertise": {
+"nom": "Expertise de Sram",
+"texte": "Créez trois jetons de créature-artefact 1/1 incolore Servo.\nVous pouvez lancer une carte avec un coût converti de mana inférieur ou égal à 3 depuis votre main sans payer son coût de mana.",
+"type": "Rituel"
+},
 "Sram, Senior Edificer": {
 "nom": "Sram, chef édificateur",
 "texte": "À chaque fois que vous lancez un sort d'aura, d'équipement ou de véhicule, piochez une carte.",
@@ -4440,6 +4605,11 @@
 "nom": "Col du crépuscule",
 "texte": "Le Col du crépuscule arrive sur le champ de bataille engagé à moins que vous ne contrôliez au moins deux autres terrains.\n{T} : Ajoutez {R} ou {W}.",
 "type": "Terrain"
+},
+"Sunhome Guildmage": {
+"nom": "Ghildmage de Solcastel",
+"texte": "{1}{R}{W} : Les créatures que vous contrôlez gagnent +1/+0 jusqu'à la fin du tour.\n{2}{R}{W} : Créez un jeton de créature 1/1 rouge et blanche Soldat avec la célérité.",
+"type": "Créature : humain et sorcier"
 },
 "Sunken Ruins": {
 "nom": "Ruines englouties",
@@ -5272,6 +5442,11 @@
 "texte": "Ce sort ne peut pas être contrecarré.\nLes Retombées volcaniques infligent 2 blessures à chaque créature et à chaque joueur.",
 "type": "Éphémère"
 },
+"Volt Charge": {
+"nom": "Charge à voltage",
+"texte": "La Charge à voltage inflige 3 blessures à une cible, créature ou joueur. Proliférez. (Vous choisissez n'importe quel nombre de permanents et/ou de joueurs avec des marqueurs sur eux, puis vous leur donnez à chacun un autre marqueur d'une sorte déjà présente.)",
+"type": "Éphémère"
+},
 "Voracious Vermin": {
 "nom": "Vermine vorace",
 "texte": "Quand la Vermine vorace arrive sur le champ de bataille, créez un jeton de créature 1/1 noire Rat avec « Cette créature ne peut pas bloquer. »\nÀ chaque fois qu'une autre créature que vous contrôlez meurt, mettez un marqueur +1/+1 sur la Vermine vorace.",
@@ -5286,6 +5461,11 @@
 "nom": "Vœu de malice",
 "texte": "Enchanter : créatureLa créature enchantée gagne +2/+2, a l'intimidation et elle ne peut pas vous attaquer ou attaquer un planeswalker que vous contrôlez. (Une créature avec l'intimidation ne peut pas être bloquée excepté par des créatures-artefacts et/ou des créatures qui partagent une couleur avec elle.)",
 "type": "Enchantement : aura"
+},
+"Vulshok Splitter": {
+"nom": "Fendeuse vulshoke",
+"texte": "Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.)\nLa créature équipée gagne +2/+0.\nÉquipement {2}{R} ({2}{R} : Attachez à une créature ciblée que vous contrôlez. N'attachez l'équipement que lorsque vous pourriez lancer un rituel.)",
+"type": "Artefact : équipement"
 },
 "Walking Atlas": {
 "nom": "Atlas ambulant",
@@ -5383,6 +5563,11 @@
 "nom": "Abbaye du Val d'Orient",
 "texte": "{T} : Ajoutez {C} à votre réserve.\n{5}, {T}, payez 1 point de vie : Mettez sur le champ de bataille un jeton de créature 1/1 blanche et noire Humain et Clerc.\n{5}, {T}, sacrifiez cinq créatures : Transformez l'Abbaye du Val d'Orient, puis dégagez-la.",
 "type": "Terrain"
+},
+"Whipcorder": {
+"nom": "Lanceur de bolas",
+"texte": "{W}, {T} : Engagez la créature ciblée.\nMue {W} (Vous pouvez jouer cette carte face cachée comme une créature 2/2 pour {3}. Retournez-la quand vous le désirez pour son coût de mue.)",
+"type": "Créature : soldat et rebelle"
 },
 "Whirler Virtuoso": {
 "nom": "Virtuose des voltigeurs",
@@ -5526,6 +5711,11 @@
 "nom": "Zimone, analyste de l'infini",
 "texte": "Le premier sort que vous lancez avec {X} dans son coût de mana à chaque tour coûte {1} de moins à lancer pour chaque marqueur +1/+1 sur Zimone.\nÀ chaque fois que vous lancez votre premier sort avec {X} dans son coût de mana à chaque tour, mettez deux marqueurs +1/+1 sur Zimone.",
 "type": ""
+},
+"Zirda, the Dawnwaker": {
+"nom": "Zirda, éveilleur de l'aube",
+"texte": "Compagnon — Chaque carte de permanent dans votre deck de départ a une capacité activée. (Si cette carte est le compagnon de votre choix, vous pouvez la lancer une fois depuis l'extérieur de la partie.)\nLes capacités que vous activez qui ne sont pas des capacités de mana coûtent {2} de moins à activer. Cet effet ne peut pas réduire le mana de ce coût à moins de un mana.\n{1}, {T} : La créature ciblée ne peut pas bloquer ce tour-ci.",
+"type": "Créature légendaire : élémental et renard"
 },
 "Zulaport Cutthroat": {
 "nom": "Surineur de Zulaport",
