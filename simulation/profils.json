@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "model": "heuristique-v1",
-  "date": "2026-12-13",
+  "date": "2026-12-16",
   "sources": [
     {
       "path": "decks/01-toph-coquefoyer/v0.9.md",
@@ -58,6 +58,10 @@
     {
       "path": "decks/14-cabbage-peregrin/v0.1.md",
       "blob": "8053b6ace6f6390724968159b9a182f50a32c798"
+    },
+    {
+      "path": "decks/15-otharri-zirda/v0.1.md",
+      "blob": "7b1c21509d8c7cc816e427b91048e1f2c61411eb"
     }
   ],
   "dims": [
@@ -841,6 +845,34 @@
       ],
       "multiplayer": 0.1,
       "note": "Chaque création de jetons ajoute une Nourriture ; trois Nourritures sacrifiées piochent une carte. Plus proactif, moins politique."
+    },
+    {
+      "project": 15,
+      "name": "Otharri + Zirda",
+      "scores": [
+        3.5,
+        3.5,
+        3.5,
+        3,
+        4,
+        4.5
+      ],
+      "counters": [
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      "dependence": [
+        3,
+        3,
+        1,
+        3,
+        0
+      ],
+      "multiplayer": 0.1,
+      "note": "Rebelles Boros : équipements « Pour Mirrodin ! », expérience d'Otharri gonflée par la prolifération, doublement de jetons et combat supplémentaire ; Otharri revient du cimetière sans taxe. Zirda compagnon réduit les équipements et capacités. Pioche limitée."
     }
   ]
 }

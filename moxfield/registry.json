@@ -511,5 +511,24 @@
     "sourceBlob": "8053b6ace6f6390724968159b9a182f50a32c798",
     "githubHash": "9ee424359a3c026976cbae459d698c2ad56aa0412f55f636eca1cb20040a20ac",
     "proposal": false
+  },
+  {
+    "moxfieldId": null,
+    "url": null,
+    "syncedVersion": null,
+    "syncedHash": null,
+    "syncedAt": null,
+    "status": "unknown",
+    "differences": [],
+    "error": null,
+    "key": "15a",
+    "project": "15-otharri-zirda",
+    "commander": "Otharri, Suns' Glory",
+    "companion": "Zirda, the Dawnwaker",
+    "path": "decks/15-otharri-zirda/v0.1.md",
+    "version": "v0.1",
+    "sourceBlob": "7b1c21509d8c7cc816e427b91048e1f2c61411eb",
+    "githubHash": "8f4246a91254763c60d1011b67461f4b95f4bd8f3f66e1d8afcfe2d98ea70430",
+    "proposal": false
   }
 ]

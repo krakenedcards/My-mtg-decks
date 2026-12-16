@@ -11,8 +11,9 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REG = HERE / 'registry.json'
 BASICS = {'Plains', 'Island', 'Swamp', 'Mountain', 'Forest', 'Wastes'}
-PROJECTS = 14
-CONFIGS = 27  # deux configurations par projet, sauf Whtz (compagnon)
+PROJECTS = 15
+CONFIGS = 28  # deux configurations par projet, sauf ceux avec compagnon
+COMPANIONS = {10: 'Yorion, Sky Nomad', 15: 'Zirda, the Dawnwaker'}
 
 
 def require(ok, message):
@@ -66,8 +67,8 @@ def sources():
         while groups and groups[0].total() < 98:
             core.update(groups.pop(0))
         companion = None
-        if i == 10:
-            companion = 'Yorion, Sky Nomad'
+        if i in COMPANIONS:
+            companion = COMPANIONS[i]
             require(groups.pop() == Counter([companion]), path)
         variants = []
         if i == 1:
@@ -82,11 +83,11 @@ def sources():
                 full = expand(full, core)
                 require(full == core + Counter([name]), f'{path} {full-core} {core-full}')
                 variants.append((name, core))
-            if len(groups) == 1 and i != 10:
+            if len(groups) == 1 and i not in COMPANIONS:
                 alt = re.search(r'Alternative : (.*?) \(remplacer uniquement le commandant\)', text)
                 require(alt, path)
                 variants.append((alt[1], core))
-        require(len(variants) == (1 if i == 10 else 2), path)
+        require(len(variants) == (1 if i in COMPANIONS else 2), path)
         for letter, (name, cards) in zip('ab', variants):
             require(cards.total() == (199 if i == 10 else 99), path)
             full = cards + Counter([name])
