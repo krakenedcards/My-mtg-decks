@@ -95,10 +95,10 @@ def main():
         actuelles[m[1]] = dict(version=m[2], blob=s['blob'], chemin=s['path'])
     with open(SIM / 'duel.csv', encoding='utf-8') as f:
         noms = next(csv.reader(f, delimiter=';'))[1:]
-    # Les configurations suivent l'ordre des projets : a puis b, Whtz seul (10a).
+    # Les configurations suivent l'ordre des projets : a puis b ; projets avec compagnon seuls (10a Whtz, 15a Otharri).
     cles = []
     for projet in sorted(actuelles):
-        cles += [projet + 'a'] if projet == '10' else [projet + 'a', projet + 'b']
+        cles += [projet + 'a'] if projet in ('10', '15') else [projet + 'a', projet + 'b']
     assert len(cles) == len(noms) == len(profils['profiles']), 'ordre des configurations inattendu'
     donnees = dict(
         configurations=[dict(cle=k, nom=noms[i], projet=k[:2], **{'version': actuelles[k[:2]]['version'],
