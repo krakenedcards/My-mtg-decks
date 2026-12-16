@@ -202,11 +202,11 @@
     "project": "06-smaug-prosper",
     "commander": "Smaug the Impenetrable",
     "companion": null,
-    "path": "decks/06-smaug-prosper/v0.1.md",
-    "version": "v0.1",
-    "sourceBlob": "3637467a38f673f1f0882f500ffd7815bf152f6f",
-    "githubHash": "793644b95eed743120c95f2a4d0a1cde1b2e140b98a1c17e5735d82593b60f0d",
-    "proposal": true
+    "path": "decks/06-smaug-prosper/v0.2.md",
+    "version": "v0.2",
+    "sourceBlob": "b4e24befc750b64720b86ee7d1a41541ad466cb0",
+    "githubHash": "653b0c709f0c98786e517d66a36b2e4da04377fc4eb7eec007caf5667cebcedc",
+    "proposal": false
   },
   {
     "moxfieldId": null,
@@ -221,11 +221,11 @@
     "project": "06-smaug-prosper",
     "commander": "Prosper, Tome-Bound",
     "companion": null,
-    "path": "decks/06-smaug-prosper/v0.1.md",
-    "version": "v0.1",
-    "sourceBlob": "3637467a38f673f1f0882f500ffd7815bf152f6f",
-    "githubHash": "59aa5aac3ce8cdfbd24a35d52dfa783a4a50d5ee72ed85bb3059edacf91ef87d",
-    "proposal": true
+    "path": "decks/06-smaug-prosper/v0.2.md",
+    "version": "v0.2",
+    "sourceBlob": "b4e24befc750b64720b86ee7d1a41541ad466cb0",
+    "githubHash": "f92b41f6e481f8dc210a417b70a5e2b08a9b91533280983fab329524ff1875e3",
+    "proposal": false
   },
   {
     "moxfieldId": null,

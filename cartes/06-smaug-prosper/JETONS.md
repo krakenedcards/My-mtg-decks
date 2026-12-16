@@ -1,6 +1,6 @@
 # Jetons à illustrer — 06-smaug-prosper
 
-Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.1](../../decks/06-smaug-prosper/v0.1.md). Ne pas modifier à la main : relancer le script après un changement de liste.
+Fichier généré par `visualiseur/jetons.py` pour la liste active [v0.2](../../decks/06-smaug-prosper/v0.2.md). Ne pas modifier à la main : relancer le script après un changement de liste.
 
 Un jeton est associé au deck dès qu’au moins une carte de la liste peut le créer. Suivre la direction artistique du [README de ce dossier](README.md), comme pour les cartes du deck.
 
@@ -10,7 +10,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 |---|---|---|---|---|---|
 | Gobelin | 1/1 | rouge | — | 1 | à faire |
 | Servo | 1/1 | incolore | — | 1 | à faire |
-| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 18 | à faire |
+| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 19 | à faire |
 
 ## Gobelin — 1/1
 
@@ -35,13 +35,12 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix.
-- Créé par : Le pactole (Big Score), Capitaine Lanneray Tempeste (Captain Lannery Storm), Dispute mortelle (Deadly Dispute), Dragon d'Orpont (Goldspan Dragon), Employée sinistre (Grim Hireling), Ogresse entasseuse (Hoarding Ogre), Bricolage inspiré (Inspired Tinkering), Mahadi, maître du bazar errant (Mahadi, Emporium Master), Casseuse de figure professionnelle (Professional Face-Breaker), Prosper, lié au grimoire (Prosper, Tome-Bound), Jouissance des richesses (Revel in Riches), S'emparer du butin (Seize the Spoils), Smaug the Impenetrable, Artiste au four à tempête (Storm-Kiln Artist), Faire fortune (Strike It Rich), Salle au trésor (Treasure Vault), Aubaine inattendue (Unexpected Windfall), Xorn
+- Créé par : Le pactole (Big Score), Capitaine Lanneray Tempeste (Captain Lannery Storm), Dispute mortelle (Deadly Dispute), Dragon d'Orpont (Goldspan Dragon), Employée sinistre (Grim Hireling), Bricolage inspiré (Inspired Tinkering), Mahadi, maître du bazar errant (Mahadi, Emporium Master), Casseuse de figure professionnelle (Professional Face-Breaker), Prosper, lié au grimoire (Prosper, Tome-Bound), Jouissance des richesses (Revel in Riches), S'emparer du butin (Seize the Spoils), Smaug the Impenetrable, Smaug the Magnificent, Smaug, Wicked Worm, Artiste au four à tempête (Storm-Kiln Artist), Faire fortune (Strike It Rich), Salle au trésor (Treasure Vault), Aubaine inattendue (Unexpected Windfall), Xorn
   - Le pactole : « Piochez deux cartes et créez deux jetons Trésor. »
   - Capitaine Lanneray Tempeste : « À chaque fois que la Capitaine Lanneray Tempeste attaque, créez un jeton d'artefact incolore Trésor avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix à votre réserve ». À chaque fois que vous sacrifiez un trésor, la Capitaine Lanneray Tempeste gagne +1/+0 jusqu'à la fin du tour. »
   - Dispute mortelle : « Piochez deux cartes et créez un jeton Trésor. »
   - Dragon d'Orpont : « À chaque fois que le Dragon d'Orpont attaque ou devient la cible d'un sort, créez un jeton Trésor. Les trésors que vous contrôlez ont « {T}, sacrifiez cet artefact : Ajoutez deux manas d'une seule couleur de votre choix. »
   - Employée sinistre : « À chaque fois qu'au moins une créature que vous contrôlez inflige des blessures de combat à un joueur, créez deux jetons Trésor. {B}, sacrifiez X trésors : Une créature ciblée gagne -X/-X jusqu'à la fin du tour. »
-  - Ogresse entasseuse : « 1—9 VERT Créez un jeton Trésor. 10—19 VERT Créez deux jetons Trésor. 20 VERT Créez trois jetons Trésor. »
   - Bricolage inspiré : « Créez trois jetons Trésor. »
   - Mahadi, maître du bazar errant : « Au début de votre étape de fin, créez un jeton Trésor pour chaque créature qui est morte ce tour-ci. »
   - Casseuse de figure professionnelle : « À chaque fois qu'au moins une créature que vous contrôlez inflige des blessures de combat à un joueur, créez un jeton Trésor. Sacrifiez un trésor : Exilez la carte du dessus de votre bibliothèque. »

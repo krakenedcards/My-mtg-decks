@@ -3030,7 +3030,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3058,7 +3058,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3102,7 +3102,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3112,7 +3112,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3207,7 +3207,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3235,7 +3235,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3279,7 +3279,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3289,7 +3289,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3442,7 +3442,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3452,7 +3452,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3977,7 +3977,7 @@
   "06-smaug-prosper": {
    "v0.1": {
     "chemin": "decks/06-smaug-prosper/v0.1.md",
-    "actif": true,
+    "actif": false,
     "copies": [
      "Fathom Fleet Swordjack"
     ],
@@ -4100,6 +4100,141 @@
        "Goldspan Dragon": "Dragon d'Orpont",
        "Grim Hireling": "Employée sinistre",
        "Hoarding Ogre": "Ogresse entasseuse",
+       "Inspired Tinkering": "Bricolage inspiré",
+       "Mahadi, Emporium Master": "Mahadi, maître du bazar errant",
+       "Professional Face-Breaker": "Casseuse de figure professionnelle",
+       "Prosper, Tome-Bound": "Prosper, lié au grimoire",
+       "Revel in Riches": "Jouissance des richesses",
+       "Seize the Spoils": "S'emparer du butin",
+       "Storm-Kiln Artist": "Artiste au four à tempête",
+       "Strike It Rich": "Faire fortune",
+       "Treasure Vault": "Salle au trésor",
+       "Unexpected Windfall": "Aubaine inattendue",
+       "Xorn": "Xorn"
+      }
+     }
+    ]
+   },
+   "v0.2": {
+    "chemin": "decks/06-smaug-prosper/v0.2.md",
+    "actif": true,
+    "copies": [
+     "Fathom Fleet Swordjack"
+    ],
+    "inconnus": [],
+    "jetons": [
+     {
+      "id": "r_1_1_goblin",
+      "sources": [
+       "Den of the Bugbear"
+      ],
+      "extraits": {
+       "Den of the Bugbear": [
+        "{3}{R} : Jusqu'à la fin du tour, la Tanière du gobelours devient une créature 3/2 rouge Gobelin avec « À chaque fois que cette créature attaque, créez un jeton de créature 1/1 rouge Gobelin qui est engagé et attaquant »."
+       ]
+      },
+      "sources_fr": {
+       "Den of the Bugbear": "Tanière du gobelours"
+      }
+     },
+     {
+      "id": "c_1_1_a_servo",
+      "sources": [
+       "Marionette Master"
+      ],
+      "extraits": {
+       "Marionette Master": [
+        "Fabrication 3 (Quand cette créature arrive sur le champ de bataille, mettez trois marqueurs +1/+1 sur elle ou créez trois jetons de créature-artefact 1/1 incolore Servo.)"
+       ]
+      },
+      "sources_fr": {
+       "Marionette Master": "Maîtresse des marionnettes"
+      }
+     },
+     {
+      "id": "c_a_treasure_sac",
+      "sources": [
+       "Big Score",
+       "Captain Lannery Storm",
+       "Deadly Dispute",
+       "Goldspan Dragon",
+       "Grim Hireling",
+       "Inspired Tinkering",
+       "Mahadi, Emporium Master",
+       "Professional Face-Breaker",
+       "Prosper, Tome-Bound",
+       "Revel in Riches",
+       "Seize the Spoils",
+       "Smaug the Impenetrable",
+       "Smaug the Magnificent",
+       "Smaug, Wicked Worm",
+       "Storm-Kiln Artist",
+       "Strike It Rich",
+       "Treasure Vault",
+       "Unexpected Windfall",
+       "Xorn"
+      ],
+      "extraits": {
+       "Big Score": [
+        "Piochez deux cartes et créez deux jetons Trésor."
+       ],
+       "Captain Lannery Storm": [
+        "À chaque fois que la Capitaine Lanneray Tempeste attaque, créez un jeton d'artefact incolore Trésor avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix à votre réserve ».",
+        "À chaque fois que vous sacrifiez un trésor, la Capitaine Lanneray Tempeste gagne +1/+0 jusqu'à la fin du tour."
+       ],
+       "Deadly Dispute": [
+        "Piochez deux cartes et créez un jeton Trésor."
+       ],
+       "Goldspan Dragon": [
+        "À chaque fois que le Dragon d'Orpont attaque ou devient la cible d'un sort, créez un jeton Trésor.",
+        "Les trésors que vous contrôlez ont « {T}, sacrifiez cet artefact : Ajoutez deux manas d'une seule couleur de votre choix."
+       ],
+       "Grim Hireling": [
+        "À chaque fois qu'au moins une créature que vous contrôlez inflige des blessures de combat à un joueur, créez deux jetons Trésor.",
+        "{B}, sacrifiez X trésors : Une créature ciblée gagne -X/-X jusqu'à la fin du tour."
+       ],
+       "Inspired Tinkering": [
+        "Créez trois jetons Trésor."
+       ],
+       "Mahadi, Emporium Master": [
+        "Au début de votre étape de fin, créez un jeton Trésor pour chaque créature qui est morte ce tour-ci."
+       ],
+       "Professional Face-Breaker": [
+        "À chaque fois qu'au moins une créature que vous contrôlez inflige des blessures de combat à un joueur, créez un jeton Trésor.",
+        "Sacrifiez un trésor : Exilez la carte du dessus de votre bibliothèque."
+       ],
+       "Prosper, Tome-Bound": [
+        "Faveur de pacte — À chaque fois que vous jouez une carte depuis l'exil, créez un jeton Trésor."
+       ],
+       "Revel in Riches": [
+        "À chaque fois qu'une créature qu'un adversaire contrôle meurt, créez un jeton d'artefact incolore Trésor avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix à votre réserve ».",
+        "Au début de votre entretien, si vous contrôlez au moins dix trésors, vous gagnez la partie."
+       ],
+       "Seize the Spoils": [
+        "Piochez deux cartes et créez un jeton Trésor."
+       ],
+       "Storm-Kiln Artist": [
+        "Sorcellerie — À chaque fois que vous lancez ou copiez un sort d'éphémère ou de rituel, créez un jeton Trésor."
+       ],
+       "Strike It Rich": [
+        "Créez un jeton Trésor."
+       ],
+       "Treasure Vault": [
+        "{X}{X}, {T}, sacrifiez la Salle au trésor : Créez X jetons Trésor."
+       ],
+       "Unexpected Windfall": [
+        "Piochez deux cartes et créez deux jetons Trésor."
+       ],
+       "Xorn": [
+        "Si vous deviez créer au moins un jeton Trésor, à la place créez ces jetons plus un jeton Trésor supplémentaire."
+       ]
+      },
+      "sources_fr": {
+       "Big Score": "Le pactole",
+       "Captain Lannery Storm": "Capitaine Lanneray Tempeste",
+       "Deadly Dispute": "Dispute mortelle",
+       "Goldspan Dragon": "Dragon d'Orpont",
+       "Grim Hireling": "Employée sinistre",
        "Inspired Tinkering": "Bricolage inspiré",
        "Mahadi, Emporium Master": "Mahadi, maître du bazar errant",
        "Professional Face-Breaker": "Casseuse de figure professionnelle",
