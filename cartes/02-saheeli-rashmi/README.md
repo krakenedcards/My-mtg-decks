@@ -1,3 +1,14 @@
+# Fullmetal Alchemist · Saheeli et Rashmi
+
+Le diptyque FMA v04 est validé pour la [liste v0.2](../../decks/02-saheeli-rashmi/v0.2.md). Placer Saheeli à gauche et Rashmi à droite. Les deux scènes partagent le pavage de la rue. Le golem fissuré reprend l’armure d’Alphonse. [Correspondances et direction artistique](fma/CONCEPT.md).
+
+| Commandant | Illustration | SVG autonome | Aperçu |
+|---|---|---|---|
+| Saheeli, Radiant Creator | [Edward et Alphonse Elric](illustrations/saheeli-fma-v04-illustration.jpg) | [v04](cartes/saheeli-fma-v04.svg) | [PNG](apercus/saheeli-fma-v04.png) |
+| Rashmi and Ragavan | [Mei Chang et Xiao-Mei](illustrations/rashmi-fma-v04-illustration.jpg) | [v04](cartes/rashmi-fma-v04.svg) | [PNG](apercus/rashmi-fma-v04.png) |
+
+## Archives des propositions précédentes
+
 # Holi à Avishkar — proposition v01
 
 [Liste v0.2](../../decks/02-saheeli-rashmi/v0.2.md). Une fête, deux points de vue. Les deux colibris mécaniques de Saheeli évoquent sa copie d’artefact. L’un traverse la scène de Rashmi et Ragavan, qui brandit une pièce de Trésor.

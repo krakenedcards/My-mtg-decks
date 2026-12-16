@@ -5417,10 +5417,10 @@
    "actif": "v0.2",
    "proxies": {
     "Saheeli, Radiant Creator": [
-     "miniatures/saheeli-jaipur-v02.webp?v=09ba0d83"
+     "miniatures/saheeli-fma-v04.webp?v=88abb024"
     ],
     "Rashmi and Ragavan": [
-     "miniatures/rashmi-jaipur-v02.webp?v=893467d3"
+     "miniatures/rashmi-fma-v04.webp?v=66f92285"
     ],
     "Forest": [
      "miniatures/foret-jaipur-v01.webp?v=68d56e4e"
@@ -5435,14 +5435,14 @@
    "impression": {
     "Saheeli, Radiant Creator": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-jaipur-v02.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-jaipur-v02.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/saheeli-fma-v04.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/saheeli-fma-v04.svg"
      }
     ],
     "Rashmi and Ragavan": [
      {
-      "png": "../cartes/02-saheeli-rashmi/apercus/rashmi-jaipur-v02.png",
-      "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-jaipur-v02.svg"
+      "png": "../cartes/02-saheeli-rashmi/apercus/rashmi-fma-v04.png",
+      "svg": "../cartes/02-saheeli-rashmi/cartes/rashmi-fma-v04.svg"
      }
     ],
     "Forest": [

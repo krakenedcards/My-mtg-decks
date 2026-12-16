@@ -9,6 +9,8 @@ Direction artistique en cours pour les proxies de la [liste v0.2](../../../decks
 | 14/12/2026 | Concept proposé, commandants choisis par David : Ed pour Saheeli, Mei Chang et Xiao-Mei pour Rashmi et Ragavan. |
 | 15/12/2026 | [Maquette v01](../essais/maquette-fma-v01.jpg) (ChatGPT, [consignes v01](consignes-commandants-v01.md)) : « presque ». À corriger : retirer le cercle autour des personnages, ne plus mélanger les effets, ajouter Alphonse avec Ed. [Consignes v02](consignes-commandants-v02.md). |
 
+**Diptyque v04 validé par David** — [Saheeli](../apercus/saheeli-fma-v04.png) à gauche et [Rashmi](../apercus/rashmi-fma-v04.png) à droite. Pour ces deux cartes, la continuité de la rue et des transmutations au sol est validée. Les cartouches restent dégagés.
+
 Le reste du tableau n'est pas encore validé : toute ligne peut changer. Rien n'entre dans le visualiseur avant l'accord de David.
 
 ## Style
