@@ -13,7 +13,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 | Esprit | 1/1 | blanc | Vol | 1 | à faire |
 | Humain | 1/1 | blanc | — | 1 | à faire |
 | Phyrexian et Mite | 1/1 | incolore | Toxic 1 · This creature can't block. | 1 | à faire |
-| Rebel | 2/2 | rouge | — | 10 | à faire |
+| Rebelle | 2/2 | rouge | — | 10 | à faire |
 | Servo | 1/1 | incolore | — | 1 | à faire |
 | Soldat | 1/1 | blanc | — | 4 | à faire |
 | Soldat | 1/1 | rouge, blanc | Célérité | 1 | à faire |
@@ -66,10 +66,10 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Créé par : Brigadier puce (Mite Overseer)
   - Brigadier puce : « {3}{W/P} : Créez un jeton de créature-artefact 1/1 incolore Phyrexian et Puce avec toxique 1 et « Cette créature ne peut pas bloquer ». »
 
-## Rebel — 2/2
+## Rebelle — 2/2
 
 - Clé : `Jeton/r_2_2_rebel`
-- Ligne de type : Créature-jeton : rebel (anglais : Token Creature Rebel)
+- Ligne de type : Créature-jeton : rebelle (anglais : Token Creature Rebel)
 - Couleur : rouge
 - Créé par : Poing de frappe barbelé (Barbed Batterfist), Fouet de guerre de Fortcoutel (Bladehold War-Whip), Lentille de lueur (Glimmer Lens), Heaume de gardoré (Goldwarden's Helm), Hallebarde d'hexor (Hexgold Halberd), Planaile d'hexor (Hexgold Hoverwings), Brisemur d'hexaplaques (Hexplate Wallbreaker), Bannière de Kemba (Kemba's Banner), Otharri, gloire des soleils (Otharri, Suns' Glory), Fendeuse vulshoke (Vulshok Splitter)
   - Poing de frappe barbelé : « Pour Mirrodin (Quand cet équipement arrive sur le champ de bataille, créez un jeton de créature 2/2 rouge Rebelle, puis attachez-lui cet équipement.) »
