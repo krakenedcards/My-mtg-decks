@@ -1,10 +1,10 @@
 # Fullmetal Alchemist · Saheeli et Rashmi
 
-Le diptyque FMA v04 est validé pour la [liste v0.2](../../decks/02-saheeli-rashmi/v0.2.md). Placer Saheeli à gauche et Rashmi à droite. Les deux scènes partagent le pavage de la rue. Le golem fissuré reprend l’armure d’Alphonse. [Correspondances et direction artistique](fma/CONCEPT.md).
+Le diptyque FMA (Saheeli v05 et Rashmi v04) est validé pour la [liste v0.2](../../decks/02-saheeli-rashmi/v0.2.md). Placer Saheeli à gauche et Rashmi à droite. Les deux scènes partagent le pavage de la rue. Le golem fissuré reprend l’armure d’Alphonse. [Correspondances et direction artistique](fma/CONCEPT.md).
 
 | Commandant | Illustration | SVG autonome | Aperçu |
 |---|---|---|---|
-| Saheeli, Radiant Creator | [Edward et Alphonse Elric](illustrations/saheeli-fma-v04-illustration.jpg) | [v04](cartes/saheeli-fma-v04.svg) | [PNG](apercus/saheeli-fma-v04.png) |
+| Saheeli, Radiant Creator | [Edward et Alphonse Elric](illustrations/saheeli-fma-v04-illustration.jpg) | [v05](cartes/saheeli-fma-v05.svg) | [PNG](apercus/saheeli-fma-v05.png) |
 | Rashmi and Ragavan | [Mei Chang et Xiao-Mei](illustrations/rashmi-fma-v04-illustration.jpg) | [v04](cartes/rashmi-fma-v04.svg) | [PNG](apercus/rashmi-fma-v04.png) |
 
 ## FMA · première série validée

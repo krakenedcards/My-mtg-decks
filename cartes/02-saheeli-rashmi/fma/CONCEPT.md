@@ -11,6 +11,8 @@ Direction artistique validée pour les proxies de la [liste v0.2](../../../decks
 
 **Diptyque v04 validé par David** — [Saheeli](../apercus/saheeli-fma-v04.png) à gauche et [Rashmi](../apercus/rashmi-fma-v04.png) à droite. Pour ces deux cartes, la continuité de la rue et des transmutations au sol est validée. Les cartouches restent dégagés.
 
+[Saheeli v05](../apercus/saheeli-fma-v05.png) reprend le visuel v04 et ajoute le crédit de Hiromu Arakawa au bandeau inférieur.
+
 Les sept artefacts à zéro mana et les trois cartes de réduction des coûts sont validés en v01 et actifs dans le visualiseur.
 
 Les dix artefacts de mana sont validés en v01 et actifs dans le visualiseur.
