@@ -3854,6 +3854,9 @@
     ],
     "Jeton/c_a_clue_draw": [
      "miniatures/jeton-toph-c-a-clue-draw-v01.webp?v=81389727"
+    ],
+    "Expérience": [
+     "miniatures/experience-v01.webp?v=31d72ab6"
     ]
    },
    "impression": {
@@ -4449,6 +4452,12 @@
      {
       "png": "../cartes/01-toph-coquefoyer/apercus/jeton-toph-c-a-clue-draw-v01.png",
       "svg": "../cartes/01-toph-coquefoyer/cartes/jeton-toph-c-a-clue-draw-v01.svg"
+     }
+    ],
+    "Expérience": [
+     {
+      "png": "../cartes/01-toph-coquefoyer/apercus/experience-v01.png",
+      "svg": "../cartes/01-toph-coquefoyer/cartes/experience-v01.svg"
      }
     ]
    }

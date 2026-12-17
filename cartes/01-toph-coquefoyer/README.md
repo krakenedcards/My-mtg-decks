@@ -273,3 +273,7 @@ Les visuels v01 de Lumra et des dix modèles de jetons sont validés. Le point v
 | [Élémental X/X](apercus/jeton-toph-g-x-x-elemental-v01.png) | [v01](cartes/jeton-toph-g-x-x-elemental-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
 | [Élémental 5/3](apercus/jeton-toph-g-5-3-elemental-v01.png) | [v01](cartes/jeton-toph-g-5-3-elemental-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
 | [Indice](apercus/jeton-toph-c-a-clue-draw-v01.png) | [v01](cartes/jeton-toph-c-a-clue-draw-v01.svg) | [Illustration](illustrations/toph-jetons-2-v01.png) |
+
+## Marqueur Expérience · v01
+
+[Marqueur validé](apercus/experience-v01.png) pour Toph, maître de la Terre. La taupe-blaireau montre à son petit comment soulever une pierre. Le marqueur représente l’expérience du joueur et reste en dehors de la liste. [SVG autonome](cartes/experience-v01.svg) · [Illustration](illustrations/experience-v01.png)

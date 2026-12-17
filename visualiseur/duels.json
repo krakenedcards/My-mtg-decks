@@ -457,6 +457,24 @@
    ]
   },
   {
+   "id": "01-toph-coquefoyer|Expérience",
+   "projet": "01-toph-coquefoyer",
+   "deck": "Toph / Coquefoyer",
+   "cartes": [
+    "Expérience"
+   ],
+   "fichiers": [
+    "experience-v01"
+   ],
+   "empreinte": "31d72ab64f029fb4",
+   "images": [
+    "miniatures/experience-v01.webp?v=31d72ab6"
+   ],
+   "grandes": [
+    "../cartes/01-toph-coquefoyer/apercus/experience-v01.png"
+   ]
+  },
+  {
    "id": "01-toph-coquefoyer|Fabled Passage",
    "projet": "01-toph-coquefoyer",
    "deck": "Toph / Coquefoyer",

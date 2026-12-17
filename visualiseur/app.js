@@ -424,7 +424,7 @@ function deck() {
   ${jetons.length ? `<section class="jetons"><h2>Jetons <small>${jetons.length}</small></h2>
     <p class="discret">Jetons créés par au moins une carte de la liste. ${jetonsProxy ? `${jetonsProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
     <a href="${DEPOT}/blob/main/cartes/${esc(p.dossier)}/JETONS.md" target="_blank" rel="noopener">Fiche des jetons à illustrer</a></p>
-    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}${p.proxies?.Copie ? carteHtml(p, 'Copie', 1, false, 'Marqueur de copie') : ''}${p.proxies?.['Énergie'] ? carteHtml(p, 'Énergie', 1, false, 'Marqueur énergie') : ''}</div>
+    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}${p.proxies?.Copie ? carteHtml(p, 'Copie', 1, false, 'Marqueur de copie') : ''}${p.proxies?.['Énergie'] ? carteHtml(p, 'Énergie', 1, false, 'Marqueur énergie') : ''}${p.proxies?.['Expérience'] ? carteHtml(p, 'Expérience', 1, false, 'Marqueur expérience') : ''}</div>
     ${v.copies?.length ? `<p class="discret">Copies-jetons de cartes (proxy de la carte copiée) : ${esc(v.copies.map(nomFr).join(', '))}.</p>` : ''}</section>` : ''}
   </div>`;
   filtrer();
@@ -459,8 +459,8 @@ function majFiche() {
   $('#fiche-retourner').hidden = faces < 2;
   fiche.nombreFaces = faces;
   document.getElementById("fiche-retourner").textContent = fiche.nom === 'Swamp' && !fiche.officielle ? 'Illustration suivante' : 'Retourner';
-  $('#fiche-source').hidden = !prox || ['Copie', 'Énergie'].includes(fiche.nom);
-  $('#fiche-lien').hidden = ['Copie', 'Énergie'].includes(fiche.nom);
+  $('#fiche-source').hidden = !prox || ['Copie', 'Énergie', 'Expérience'].includes(fiche.nom);
+  $('#fiche-lien').hidden = ['Copie', 'Énergie', 'Expérience'].includes(fiche.nom);
   $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
   $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
 }
@@ -550,6 +550,7 @@ async function lancerApercu() {
   // Jetons : un exemplaire de chaque jeton qui a un proxy (les autres ne sont pas listés comme manquants).
   if ($('#export-jetons').checked) {
     if (p.impression['Énergie']) cartes.push({ nom: 'Énergie', n: 1, libelle: 'Marqueur énergie' });
+    if (p.impression['Expérience']) cartes.push({ nom: 'Expérience', n: 1, libelle: 'Marqueur expérience' });
     if (p.impression.Copie) cartes.push({ nom: 'Copie', n: 1, libelle: 'Marqueur de copie' });
     for (const j of v.jetons || []) {
       const d = defJeton(j.id);
