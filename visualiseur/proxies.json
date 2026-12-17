@@ -214,16 +214,17 @@
       "Tanglepool Bridge": "tanglepool-bridge-fma-v01",
       "Slagwoods Bridge": "slagwoods-bridge-fma-v01",
       "Breeding Pool": "breeding-pool-fma-v01",
-      "Jeton/g_3_3_beast": "jeton-g-3-3-beast-fma-v01",
-      "Jeton/c_4_4_a_construct": "jeton-c-4-4-a-construct-fma-v01",
-      "Jeton/c_1_1_a_thopter_flying": "jeton-c-1-1-a-thopter-flying-fma-v01",
-      "Jeton/w_2_2_samurai_vigilance": "jeton-w-2-2-samurai-vigilance-fma-v01",
-      "Jeton/c_1_1_a_servo": "jeton-c-1-1-a-servo-fma-v01",
-      "Jeton/c_1_1_a_soldier": "jeton-c-1-1-a-soldier-fma-v01",
-      "Jeton/c_a_clue_draw": "jeton-c-a-clue-draw-fma-v01",
-      "Jeton/c_a_food_sac": "jeton-c-a-food-sac-fma-v01",
-      "Jeton/c_a_treasure_sac": "jeton-c-a-treasure-sac-fma-v01",
-      "Copie": "copie-fma-v01"
+      "Jeton/g_3_3_beast": "jeton-g-3-3-beast-fma-v02",
+      "Jeton/c_4_4_a_construct": "jeton-c-4-4-a-construct-fma-v02",
+      "Jeton/c_1_1_a_thopter_flying": "jeton-c-1-1-a-thopter-flying-fma-v02",
+      "Jeton/w_2_2_samurai_vigilance": "jeton-w-2-2-samurai-vigilance-fma-v02",
+      "Jeton/c_1_1_a_servo": "jeton-c-1-1-a-servo-fma-v02",
+      "Jeton/c_1_1_a_soldier": "jeton-c-1-1-a-soldier-fma-v02",
+      "Jeton/c_a_clue_draw": "jeton-c-a-clue-draw-fma-v02",
+      "Jeton/c_a_food_sac": "jeton-c-a-food-sac-fma-v02",
+      "Jeton/c_a_treasure_sac": "jeton-c-a-treasure-sac-fma-v02",
+      "Copie": "copie-fma-v02",
+      "Énergie": "energie-fma-v02"
     }
   },
   "03-black-panther-everforger": {

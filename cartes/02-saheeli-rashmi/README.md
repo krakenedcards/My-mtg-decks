@@ -75,7 +75,7 @@ Dix artefacts de mana. Chaque SVG référence son illustration dans le dossier v
 
 ## FMA · série finale validée
 
-Les 111 visuels sont validés pour la v0.2. Choisir un des deux commandants pour les 99 cartes communes. Les neuf jetons et le marqueur Copie sont à part. Les terrains de base se placent de gauche à droite par numéro. La clé Oracle désigne le premier panneau et les clés Panorama les suivants.
+Les 112 visuels sont validés pour la v0.2. Choisir un des deux commandants pour les 99 cartes communes. Les neuf jetons et les marqueurs Copie et Énergie sont à part. Les terrains de base se placent de gauche à droite par numéro. La clé Oracle désigne le premier panneau et les clés Panorama les suivants.
 
 | Aperçu | Correspondance FMA | Carte |
 |---|---|---|
@@ -133,16 +133,17 @@ Les 111 visuels sont validés pour la v0.2. Choisir un des deux commandants pour
 | [Pont de Chevêtremare ](apercus/tanglepool-bridge-fma-v01.png) | [Rails du train de l'Est](illustrations/tanglepool-bridge-fma-v01-illustration.jpg) | [v01](cartes/tanglepool-bridge-fma-v01.svg) |
 | [Pont de Boiscories ](apercus/slagwoods-bridge-fma-v01.png) | [Pont de la mine de Youswell](illustrations/slagwoods-bridge-fma-v01-illustration.jpg) | [v01](cartes/slagwoods-bridge-fma-v01.svg) |
 | [Bassin d'élevage ](apercus/breeding-pool-fma-v01.png) | [Lac d'eau rouge de Xenotime](illustrations/breeding-pool-fma-v01-illustration.jpg) | [v01](cartes/breeding-pool-fma-v01.svg) |
-| [Bête ](apercus/jeton-g-3-3-beast-fma-v01.png) | [Chimère d’Amestris](illustrations/jeton-g-3-3-beast-fma-v01-illustration.jpg) | [v01](cartes/jeton-g-3-3-beast-fma-v01.svg) |
-| [Construction ](apercus/jeton-c-4-4-a-construct-fma-v01.png) | [Gardien de Rush Valley](illustrations/jeton-c-4-4-a-construct-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-4-4-a-construct-fma-v01.svg) |
-| [Mécanoptère ](apercus/jeton-c-1-1-a-thopter-flying-fma-v01.png) | [Oiseau mécanique](illustrations/jeton-c-1-1-a-thopter-flying-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-thopter-flying-fma-v01.svg) |
-| [Samouraï ](apercus/jeton-w-2-2-samurai-vigilance-fma-v01.png) | [Samouraï de Xing](illustrations/jeton-w-2-2-samurai-vigilance-fma-v01-illustration.jpg) | [v01](cartes/jeton-w-2-2-samurai-vigilance-fma-v01.svg) |
-| [Servo ](apercus/jeton-c-1-1-a-servo-fma-v01.png) | [Automate de poche](illustrations/jeton-c-1-1-a-servo-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-servo-fma-v01.svg) |
-| [Soldat ](apercus/jeton-c-1-1-a-soldier-fma-v01.png) | [Soldat de Central](illustrations/jeton-c-1-1-a-soldier-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-1-1-a-soldier-fma-v01.svg) |
-| [Indice ](apercus/jeton-c-a-clue-draw-fma-v01.png) | [Dossier de Hughes](illustrations/jeton-c-a-clue-draw-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-clue-draw-fma-v01.svg) |
-| [Nourriture ](apercus/jeton-c-a-food-sac-fma-v01.png) | [Tarte des Rockbell](illustrations/jeton-c-a-food-sac-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-food-sac-fma-v01.svg) |
-| [Trésor ](apercus/jeton-c-a-treasure-sac-fma-v01.png) | [Butin de Xiao-Mei](illustrations/jeton-c-a-treasure-sac-fma-v01-illustration.jpg) | [v01](cartes/jeton-c-a-treasure-sac-fma-v01.svg) |
-| [Copie ](apercus/copie-fma-v01.png) | [Transmutation](illustrations/copie-fma-v01-illustration.jpg) | [v01](cartes/copie-fma-v01.svg) |
+| [Bête ](apercus/jeton-g-3-3-beast-fma-v02.png) | [Chimère d’Amestris](illustrations/jeton-g-3-3-beast-fma-v01-illustration.jpg) | [v02](cartes/jeton-g-3-3-beast-fma-v02.svg) |
+| [Construction ](apercus/jeton-c-4-4-a-construct-fma-v02.png) | [Gardien de Rush Valley](illustrations/jeton-c-4-4-a-construct-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-4-4-a-construct-fma-v02.svg) |
+| [Mécanoptère ](apercus/jeton-c-1-1-a-thopter-flying-fma-v02.png) | [Oiseau mécanique](illustrations/jeton-c-1-1-a-thopter-flying-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-1-1-a-thopter-flying-fma-v02.svg) |
+| [Samouraï ](apercus/jeton-w-2-2-samurai-vigilance-fma-v02.png) | [Samouraï de Xing](illustrations/jeton-w-2-2-samurai-vigilance-fma-v01-illustration.jpg) | [v02](cartes/jeton-w-2-2-samurai-vigilance-fma-v02.svg) |
+| [Servo ](apercus/jeton-c-1-1-a-servo-fma-v02.png) | [Automate de poche](illustrations/jeton-c-1-1-a-servo-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-1-1-a-servo-fma-v02.svg) |
+| [Soldat ](apercus/jeton-c-1-1-a-soldier-fma-v02.png) | [Soldat de Central](illustrations/jeton-c-1-1-a-soldier-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-1-1-a-soldier-fma-v02.svg) |
+| [Indice ](apercus/jeton-c-a-clue-draw-fma-v02.png) | [Dossier de Hughes](illustrations/jeton-c-a-clue-draw-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-a-clue-draw-fma-v02.svg) |
+| [Nourriture ](apercus/jeton-c-a-food-sac-fma-v02.png) | [Tarte des Rockbell](illustrations/jeton-c-a-food-sac-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-a-food-sac-fma-v02.svg) |
+| [Trésor ](apercus/jeton-c-a-treasure-sac-fma-v02.png) | [Butin de Xiao-Mei](illustrations/jeton-c-a-treasure-sac-fma-v01-illustration.jpg) | [v02](cartes/jeton-c-a-treasure-sac-fma-v02.svg) |
+| [Copie ](apercus/copie-fma-v02.png) | [Transmutation](illustrations/copie-fma-v01-illustration.jpg) | [v02](cartes/copie-fma-v02.svg) |
+| [Énergie](apercus/energie-fma-v02.png) | [Avatar de Hiromu Arakawa](illustrations/energie-fma-v02-illustration.jpg) | [v02](cartes/energie-fma-v02.svg) |
 
 ## Archives des propositions précédentes
 
