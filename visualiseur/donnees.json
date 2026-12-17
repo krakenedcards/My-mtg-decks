@@ -438,6 +438,14 @@
      ],
      "copies": [
       "Scute Swarm"
+     ],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
      ]
     },
     {
@@ -871,7 +879,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.4",
@@ -1316,7 +1332,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.5",
@@ -1761,7 +1785,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.6",
@@ -2206,7 +2238,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.7",
@@ -2651,7 +2691,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.8",
@@ -3102,7 +3150,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     },
     {
      "version": "v0.9",
@@ -3553,7 +3609,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Toph, Earthbending Master"
+       ]
+      }
+     ]
     }
    ],
    "nom": "Toph / Coquefoyer",
@@ -4943,6 +5007,19 @@
      "copies": [
       "Esoteric Duplicator",
       "Saheeli, Radiant Creator"
+     ],
+     "marqueurs": [
+      {
+       "id": "Énergie",
+       "sources": [
+        "Aether Chaser",
+        "Aether Swooper",
+        "Decoction Module",
+        "Era of Innovation",
+        "Saheeli, Radiant Creator",
+        "Whirler Virtuoso"
+       ]
+      }
      ]
     },
     {
@@ -5417,6 +5494,20 @@
      "copies": [
       "Esoteric Duplicator",
       "Saheeli, Radiant Creator"
+     ],
+     "marqueurs": [
+      {
+       "id": "Énergie",
+       "sources": [
+        "Decoction Module",
+        "Galvanic Discharge",
+        "Izzet Generatorium",
+        "Saheeli, Radiant Creator",
+        "Solar Transformer",
+        "Unstable Amulet",
+        "Whirler Virtuoso"
+       ]
+      }
      ]
     }
    ],
@@ -6811,7 +6902,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6823,7 +6914,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6842,13 +6933,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -6876,7 +6967,8 @@
      "copies": [
       "Mirrorworks",
       "Phyrexian Triniform"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -7243,7 +7335,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7255,7 +7347,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7274,13 +7366,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -7307,7 +7399,8 @@
      ],
      "copies": [
       "Mirrorworks"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.3",
@@ -7707,13 +7800,13 @@
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+       "id": "c_3_3_a_phyrexian_wurm_lifelink",
        "sources": [
         "Wurmcoil Engine"
        ]
       },
       {
-       "id": "c_3_3_a_phyrexian_wurm_lifelink",
+       "id": "c_3_3_a_phyrexian_wurm_deathtouch",
        "sources": [
         "Wurmcoil Engine"
        ]
@@ -7740,7 +7833,8 @@
      ],
      "copies": [
       "Mirrorworks"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Black Panther / The Everforger",
@@ -8329,7 +8423,8 @@
       "Caretaker's Talent",
       "Kambal, Profiteering Mayor",
       "Wedding Ring"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Kambal / Teysa",
@@ -8784,7 +8879,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -9187,7 +9283,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     }
    ],
    "nom": "Killian / Eriette",
@@ -9658,7 +9755,8 @@
      ],
      "copies": [
       "Fathom Fleet Swordjack"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -10072,7 +10170,8 @@
      ],
      "copies": [
       "Fathom Fleet Swordjack"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.3",
@@ -10502,7 +10601,8 @@
      ],
      "copies": [
       "Fathom Fleet Swordjack"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Smaug / Prosper",
@@ -10949,7 +11049,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -11347,7 +11448,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     }
    ],
    "nom": "Azula / Tasha",
@@ -11829,7 +11931,8 @@
       "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
       "Feldon of the Third Path",
       "Hofri Ghostforge"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -12255,7 +12358,8 @@
       "Feldon of the Third Path",
       "Hofri Ghostforge",
       "Lorehold Archivist"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Quintorius / Kayla",
@@ -12712,7 +12816,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -13120,7 +13225,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     }
    ],
    "nom": "Abrise / Breena",
@@ -13927,7 +14033,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -14691,7 +14798,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.3",
@@ -15459,7 +15567,8 @@
      "copies": [
       "Angel of Indemnity",
       "Battle Angels of Tyr"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.4",
@@ -16242,6 +16351,15 @@
      "copies": [
       "Angel of Indemnity",
       "Battle Angels of Tyr"
+     ],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Aang, Airbending Master",
+        "Katara, Waterbending Master"
+       ]
+      }
      ]
     },
     {
@@ -17035,6 +17153,15 @@
      "copies": [
       "Angel of Indemnity",
       "Battle Angels of Tyr"
+     ],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Aang, Airbending Master",
+        "Katara, Waterbending Master"
+       ]
+      }
      ]
     }
    ],
@@ -17499,7 +17626,8 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -17895,7 +18023,8 @@
      "copies": [
       "Blue Sun's Twilight",
       "Doppelgang"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Zimone / Tolabow",
@@ -18428,7 +18557,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -18906,7 +19036,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.3",
@@ -19384,7 +19515,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.4",
@@ -19862,7 +19994,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.5",
@@ -20340,7 +20473,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.6",
@@ -20824,7 +20958,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.7",
@@ -21309,7 +21444,8 @@
      ],
      "copies": [
       "Caretaker's Talent"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Worzel / Nils",
@@ -22576,7 +22712,8 @@
      ],
      "copies": [
       "Pack Rat"
-     ]
+     ],
+     "marqueurs": []
     },
     {
      "version": "v0.2",
@@ -22953,7 +23090,8 @@
      ],
      "copies": [
       "Pack Rat"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Olinda / Seigneur Grouilleur",
@@ -23472,7 +23610,8 @@
      ],
      "copies": [
       "Second Harvest"
-     ]
+     ],
+     "marqueurs": []
     }
    ],
    "nom": "Cabbage Merchant / Peregrin",
@@ -23962,7 +24101,15 @@
        ]
       }
      ],
-     "copies": []
+     "copies": [],
+     "marqueurs": [
+      {
+       "id": "Expérience",
+       "sources": [
+        "Otharri, Suns' Glory"
+       ]
+      }
+     ]
     }
    ],
    "nom": "Otharri / Zirda",

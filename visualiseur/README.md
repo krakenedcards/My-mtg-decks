@@ -34,6 +34,8 @@ Les copies-jetons (Myriad, Mirrorworks, Pack Rat…) sont listées à part : ell
 
 Un proxy de jeton s'enregistre comme une carte, avec la clé `Jeton/<identifiant>` : `"Jeton/c_a_treasure_sac": "jeton-tresor-v01"` dans la rubrique du projet de `proxies.json`. Dans l'onglet Cartes, la rubrique « Jetons » montre le proxy s'il existe, sinon l'image officielle d'un jeton équivalent sur Scryfall, sinon une fiche texte. L'onglet Statistiques compte les jetons avec proxy, et l'export impression ajoute un exemplaire de chaque jeton qui a un proxy (case à cocher). L'action GitHub relance le recensement à chaque envoi, avant `generer.py`.
 
+Les marqueurs du joueur (énergie, expérience) sont recensés de la même façon : une carte en fait partie dès que son texte Oracle parle de {E}, de marqueur d'énergie ou de marqueur d'expérience. Ils sont listés dans `jetons.json` (`marqueurs` de chaque version) et dans la rubrique « Marqueurs de joueur » de `JETONS.md`. Leur proxy s'enregistre avec le nom du marqueur comme clé, sans « Jeton/ » : `"Énergie": "energie-fma-v02"`, `"Expérience": "experience-v01"`. Le visualiseur les montre avec les jetons (fiche « Proxy à illustrer » tant qu'il n'y a pas d'image), l'export impression en ajoute un exemplaire, et le goldfish affiche le proxy dans la pastille du compteur.
+
 ## Images et données
 
 Les images, coûts et types viennent de [Scryfall](https://scryfall.com), chargés par le navigateur puis gardés en cache 30 jours. L'impression française la plus récente est utilisée quand elle existe, sinon l'image anglaise. Le proxy personnel passe avant les deux ; la fiche d'une carte permet de voir l'image officielle.

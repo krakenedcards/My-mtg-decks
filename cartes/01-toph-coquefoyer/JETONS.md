@@ -111,3 +111,19 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Proxy : `jeton-toph-c-a-clue-draw-v01`
 - Créé par : Traqueuse infatigable (Tireless Tracker)
   - Traqueuse infatigable : « (Mettez sur le champ de bataille un jeton d'artefact incolore Indice avec « {2}, sacrifiez cet artefact : Piochez une carte. À chaque fois que vous sacrifiez un indice, mettez un marqueur +1/+1 sur la Traqueuse infatigable. »
+
+## Marqueurs de joueur
+
+Le joueur possède ces marqueurs (ils ne sont pas sur un permanent). Un proxy par deck suffit, avec le nombre écrit à côté ou des dés. Clé dans `visualiseur/proxies.json` : le nom du marqueur, sans « Jeton/ » (par exemple `"Énergie": "energie-v01"`).
+
+| Marqueur | Clé | Cartes qui l’utilisent | Proxy |
+|---|---|---|---|
+| Expérience | `Expérience` | 1 | oui |
+
+### Expérience
+
+- Clé : `Expérience`
+- Rôle : Marqueur expérience. Le joueur le reçoit et ne le perd pas ; seules les cartes qui comptent l’expérience l’utilisent.
+- Illustration : symbole du marqueur bien lisible (éclair pour l’énergie, étoile ou insigne pour l’expérience), dans la direction artistique du deck ; pas de ligne de type ni de force/endurance.
+- Proxy : `experience-v01`
+- Utilisé par : Toph, Earthbending Master

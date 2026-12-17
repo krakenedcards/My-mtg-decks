@@ -294,6 +294,7 @@ def main():
                 if info:
                     v['jetons'] = [dict(id=j['id'], sources=j['sources']) for j in info['jetons']]
                     v['copies'] = info['copies']
+                    v['marqueurs'] = info.get('marqueurs', [])
 
     sortie = dict(projets=list(projets.values()), jetons=definitions, simulation=lire_simulation(registre))
     (ICI / 'donnees.json').write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + '\n')

@@ -480,10 +480,14 @@ function deckUtilise(re) {
   return partie._utilise[re.source];
 }
 const RE_ENERGIE = /\{E\}|energy counter/, RE_EXP = /experience counter/;
+// Proxy du marqueur dans le deck (clé « Énergie » ou « Expérience » de proxies.json), sinon le symbole.
+const CLE_MARQUEUR = { energie: 'Énergie', experience: 'Expérience' };
+function imageMarqueur(k) { return projet(partie?.projet || choix.projet)?.proxies?.[CLE_MARQUEUR[k]]?.[0] || ''; }
+function symboleMarqueur(k, sym) { const src = imageMarqueur(k); return src ? `<img class="proxy-marqueur" alt="" src="${esc(src)}">` : `<span>${sym}</span>`; }
 function jetonsJoueur() {
   const l = [];
-  if (partie.energie || deckUtilise(RE_ENERGIE)) l.push(`<button class="jeton-joueur energie" data-a="marq:energie" aria-label="Énergie"><span>⚡</span><b>${partie.energie || 0}</b><small>Énergie</small></button>`);
-  if (partie.experience || deckUtilise(RE_EXP)) l.push(`<button class="jeton-joueur experience" data-a="marq:experience" aria-label="Expérience"><span>★</span><b>${partie.experience || 0}</b><small>Expérience</small></button>`);
+  if (partie.energie || deckUtilise(RE_ENERGIE)) l.push(`<button class="jeton-joueur energie" data-a="marq:energie" aria-label="Énergie">${symboleMarqueur('energie', '⚡')}<b>${partie.energie || 0}</b><small>Énergie</small></button>`);
+  if (partie.experience || deckUtilise(RE_EXP)) l.push(`<button class="jeton-joueur experience" data-a="marq:experience" aria-label="Expérience">${symboleMarqueur('experience', '★')}<b>${partie.experience || 0}</b><small>Expérience</small></button>`);
   if (partie.monarque) l.push(`<button class="jeton-joueur monarque" data-a="marq:monarque" aria-label="Monarque"><span>👑</span><b></b><small>Monarque</small></button>`);
   return l.join('');
 }
@@ -491,7 +495,9 @@ function feuilleMarqueur(k) {
   const noms = { energie: 'Énergie', experience: 'Expérience', monarque: 'Monarque' };
   if (k === 'monarque') return ouvrir(`<h2>Monarque</h2><p class="sous">Tu pioches une carte à chaque fin de tour.</p><div class="boutons"><button data-a="retirer">Ne plus être le monarque</button><button class="principal" data-a="ok">Fermer</button></div>`, a => { if (a === 'retirer') { memoriser(); partie.monarque = false; fermer(); fin(); } if (a === 'ok') fermer(); });
   let v = partie[k] || 0;
+  const src = imageMarqueur(k);
   ouvrir(`<h2>${noms[k]}</h2><p class="sous">Marqueurs ${k === 'energie' ? "d'énergie" : "d'expérience"} que tu possèdes.</p>
+    ${src ? `<img class="proxy-marqueur-grand" alt="${noms[k]}" src="${esc(src)}">` : ''}
     <div class="compteur"><button data-a="-">−</button><b id="valx">${v}</b><button data-a="+">+</button></div>
     <div class="boutons"><button class="principal" data-a="ok">Valider</button></div>`, a => {
     if (a === '-') v = Math.max(0, v - 1);
