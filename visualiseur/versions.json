@@ -2294,11 +2294,20 @@
       {
        "fichier": "copie-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "f465736cbbddad08",
        "image": "miniatures/copie-fma-v01.webp?v=f465736c",
        "grande": "../cartes/02-saheeli-rashmi/apercus/copie-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/copie-fma-v01.svg"
+      },
+      {
+       "fichier": "copie-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "93e330408dcc1dbd",
+       "image": "miniatures/copie-fma-v02.webp?v=93e33040",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/copie-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/copie-fma-v02.svg"
       }
      ]
     },
@@ -2862,11 +2871,20 @@
       {
        "fichier": "jeton-g-3-3-beast-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "d6f34c9b305c49a4",
        "image": "miniatures/jeton-g-3-3-beast-fma-v01.webp?v=d6f34c9b",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-g-3-3-beast-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-g-3-3-beast-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-g-3-3-beast-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "a199e1dd1a2a21fc",
+       "image": "miniatures/jeton-g-3-3-beast-fma-v02.webp?v=a199e1dd",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-g-3-3-beast-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-g-3-3-beast-fma-v02.svg"
       }
      ]
     },
@@ -2880,11 +2898,20 @@
       {
        "fichier": "jeton-c-4-4-a-construct-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "4b963feff2afdfc6",
        "image": "miniatures/jeton-c-4-4-a-construct-fma-v01.webp?v=4b963fef",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-4-4-a-construct-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-4-4-a-construct-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-4-4-a-construct-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "6fe7d1acaee45552",
+       "image": "miniatures/jeton-c-4-4-a-construct-fma-v02.webp?v=6fe7d1ac",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-4-4-a-construct-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-4-4-a-construct-fma-v02.svg"
       }
      ]
     },
@@ -2898,11 +2925,20 @@
       {
        "fichier": "jeton-c-a-clue-draw-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "4288c9550109c4e1",
        "image": "miniatures/jeton-c-a-clue-draw-fma-v01.webp?v=4288c955",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-clue-draw-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-clue-draw-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-a-clue-draw-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "3975419ee195c1eb",
+       "image": "miniatures/jeton-c-a-clue-draw-fma-v02.webp?v=3975419e",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-clue-draw-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-clue-draw-fma-v02.svg"
       }
      ]
     },
@@ -2916,11 +2952,20 @@
       {
        "fichier": "jeton-c-1-1-a-thopter-flying-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "c5d3eacd9681dc3a",
        "image": "miniatures/jeton-c-1-1-a-thopter-flying-fma-v01.webp?v=c5d3eacd",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-thopter-flying-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-thopter-flying-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-1-1-a-thopter-flying-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "c5d3eacd9681dc3a",
+       "image": "miniatures/jeton-c-1-1-a-thopter-flying-fma-v02.webp?v=c5d3eacd",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-thopter-flying-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-thopter-flying-fma-v02.svg"
       }
      ]
     },
@@ -2934,11 +2979,20 @@
       {
        "fichier": "jeton-c-a-food-sac-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "e9933c496cdb0d50",
        "image": "miniatures/jeton-c-a-food-sac-fma-v01.webp?v=e9933c49",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-food-sac-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-food-sac-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-a-food-sac-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "6d1a1b74be8acfaf",
+       "image": "miniatures/jeton-c-a-food-sac-fma-v02.webp?v=6d1a1b74",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-food-sac-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-food-sac-fma-v02.svg"
       }
      ]
     },
@@ -2952,11 +3006,20 @@
       {
        "fichier": "jeton-w-2-2-samurai-vigilance-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "819b12e4f29c8cb1",
        "image": "miniatures/jeton-w-2-2-samurai-vigilance-fma-v01.webp?v=819b12e4",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-w-2-2-samurai-vigilance-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-w-2-2-samurai-vigilance-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-w-2-2-samurai-vigilance-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "d93faab4e0efe557",
+       "image": "miniatures/jeton-w-2-2-samurai-vigilance-fma-v02.webp?v=d93faab4",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-w-2-2-samurai-vigilance-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-w-2-2-samurai-vigilance-fma-v02.svg"
       }
      ]
     },
@@ -2970,11 +3033,20 @@
       {
        "fichier": "jeton-c-1-1-a-servo-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "72be73b213183ae1",
        "image": "miniatures/jeton-c-1-1-a-servo-fma-v01.webp?v=72be73b2",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-servo-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-servo-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-1-1-a-servo-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "8cd13880947f61e8",
+       "image": "miniatures/jeton-c-1-1-a-servo-fma-v02.webp?v=8cd13880",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-servo-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-servo-fma-v02.svg"
       }
      ]
     },
@@ -2988,11 +3060,20 @@
       {
        "fichier": "jeton-c-1-1-a-soldier-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "d0c582f9b3885c53",
        "image": "miniatures/jeton-c-1-1-a-soldier-fma-v01.webp?v=d0c582f9",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-soldier-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-soldier-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-1-1-a-soldier-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "e0f3d8aeaf0460b2",
+       "image": "miniatures/jeton-c-1-1-a-soldier-fma-v02.webp?v=e0f3d8ae",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-1-1-a-soldier-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-1-1-a-soldier-fma-v02.svg"
       }
      ]
     },
@@ -3006,11 +3087,20 @@
       {
        "fichier": "jeton-c-a-treasure-sac-fma-v01",
        "v": 1,
-       "actuelle": true,
+       "actuelle": false,
        "empreinte": "3127ba0f90f38545",
        "image": "miniatures/jeton-c-a-treasure-sac-fma-v01.webp?v=3127ba0f",
        "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-treasure-sac-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-treasure-sac-fma-v01.svg"
+      },
+      {
+       "fichier": "jeton-c-a-treasure-sac-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "afe71b1809bdc602",
+       "image": "miniatures/jeton-c-a-treasure-sac-fma-v02.webp?v=afe71b18",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/jeton-c-a-treasure-sac-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/jeton-c-a-treasure-sac-fma-v02.svg"
       }
      ]
     },
@@ -4376,6 +4466,24 @@
        "image": "miniatures/yavimaya-coast-fma-v01.webp?v=c2cb099a",
        "grande": "../cartes/02-saheeli-rashmi/apercus/yavimaya-coast-fma-v01.png",
        "svg": "../cartes/02-saheeli-rashmi/cartes/yavimaya-coast-fma-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "02-saheeli-rashmi|energie-fma",
+     "souche": "energie-fma",
+     "cartes": [
+      "Énergie"
+     ],
+     "versions": [
+      {
+       "fichier": "energie-fma-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "7f31b580c1ea4556",
+       "image": "miniatures/energie-fma-v02.webp?v=7f31b580",
+       "grande": "../cartes/02-saheeli-rashmi/apercus/energie-fma-v02.png",
+       "svg": "../cartes/02-saheeli-rashmi/cartes/energie-fma-v02.svg"
       }
      ]
     }

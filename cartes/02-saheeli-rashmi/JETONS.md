@@ -23,7 +23,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_3_3_beast`
 - Ligne de type : Créature-jeton : bête (anglais : Token Creature Beast)
 - Couleur : vert
-- Proxy : `jeton-g-3-3-beast-fma-v01`
+- Proxy : `jeton-g-3-3-beast-fma-v02`
 - Créé par : Réveiller la bête (Beast Within)
   - Réveiller la bête : « Son contrôleur crée un jeton de créature 3/3 verte Bête. »
 
@@ -32,7 +32,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_4_4_a_construct`
 - Ligne de type : Créature-artefact-jeton : construction (anglais : Token Artifact Creature Construct)
 - Couleur : incolore
-- Proxy : `jeton-c-4-4-a-construct-fma-v01`
+- Proxy : `jeton-c-4-4-a-construct-fma-v02`
 - Créé par : Fonderie de modernisation (Retrofitter Foundry)
   - Fonderie de modernisation : « {T}, sacrifiez un mécanoptère : Créez un jeton de créature-artefact 4/4 incolore Construction. »
 
@@ -43,7 +43,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > Vol
-- Proxy : `jeton-c-1-1-a-thopter-flying-fma-v01`
+- Proxy : `jeton-c-1-1-a-thopter-flying-fma-v02`
 - Créé par : Fonderie de modernisation (Retrofitter Foundry), Sai, maître mécanoptériste (Sai, Master Thopterist), Réseau de mécanoptères espions (Thopter Spy Network), Virtuose des voltigeurs (Whirler Virtuoso)
   - Fonderie de modernisation : « {1}, {T}, sacrifiez un servo : Créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol. »
   - Sai, maître mécanoptériste : « À chaque fois que vous lancez un sort d'artefact, créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol. »
@@ -57,7 +57,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc
 - Texte :
   > Vigilance
-- Proxy : `jeton-w-2-2-samurai-vigilance-fma-v01`
+- Proxy : `jeton-w-2-2-samurai-vigilance-fma-v02`
 - Créé par : Synthétiseur expérimental (Experimental Synthesizer)
   - Synthétiseur expérimental : « {2}{R}, sacrifiez le Synthétiseur expérimental : Créez un jeton de créature 2/2 blanche Samouraï avec la vigilance. »
 
@@ -66,7 +66,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_a_servo`
 - Ligne de type : Créature-artefact-jeton : servo (anglais : Token Artifact Creature Servo)
 - Couleur : incolore
-- Proxy : `jeton-c-1-1-a-servo-fma-v01`
+- Proxy : `jeton-c-1-1-a-servo-fma-v02`
 - Créé par : Fonderie de modernisation (Retrofitter Foundry), Saheeli, sublime artificière (Saheeli, Sublime Artificer)
   - Fonderie de modernisation : « {2}, {T} : Créez un jeton de créature-artefact 1/1 incolore Servo. {1}, {T}, sacrifiez un servo : Créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol. »
   - Saheeli, sublime artificière : « À chaque fois que vous lancez un sort non-créature, créez un jeton de créature-artefact 1/1 incolore Servo. »
@@ -76,7 +76,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_a_soldier`
 - Ligne de type : Créature-artefact-jeton : soldat (anglais : Token Artifact Creature Soldier)
 - Couleur : incolore
-- Proxy : `jeton-c-1-1-a-soldier-fma-v01`
+- Proxy : `jeton-c-1-1-a-soldier-fma-v02`
 - Créé par : Iconoclaste de la Troisième Voie (Third Path Iconoclast)
   - Iconoclaste de la Troisième Voie : « À chaque fois que vous lancez un sort non-créature, créez un jeton de créature-artefact 1/1 incolore Soldat. »
 
@@ -87,7 +87,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, sacrifiez cet artefact : Piochez une carte.
-- Proxy : `jeton-c-a-clue-draw-fma-v01`
+- Proxy : `jeton-c-a-clue-draw-fma-v02`
 - Créé par : Fabricateur de l'académie (Academy Manufactor), Gadgeteuse légiste (Forensic Gadgeteer)
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
   - Gadgeteuse légiste : « (Créez un jeton Indice. »
@@ -99,7 +99,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points de vie.
-- Proxy : `jeton-c-a-food-sac-fma-v01`
+- Proxy : `jeton-c-a-food-sac-fma-v02`
 - Créé par : Fabricateur de l'académie (Academy Manufactor), Oie d'or (Gilded Goose), Peregrin Touque (Peregrin Took), Approvisionneuse infatigable (Tireless Provisioner)
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
   - Oie d'or : « Quand l'Oie d'or arrive sur le champ de bataille, créez un jeton Nourriture. {1}{G}, {T} : Créez un jeton Nourriture. {T}, sacrifiez une nourriture : Ajoutez un mana de la couleur de votre choix. »
@@ -113,7 +113,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix.
-- Proxy : `jeton-c-a-treasure-sac-fma-v01`
+- Proxy : `jeton-c-a-treasure-sac-fma-v02`
 - Créé par : Fabricateur de l'académie (Academy Manufactor), Rashmi et Ragavan (Rashmi and Ragavan), Approvisionneuse infatigable (Tireless Provisioner), Salle au trésor (Treasure Vault)
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
   - Rashmi et Ragavan : « À chaque fois que vous lancez votre premier sort pendant chacun de vos tours, exilez la carte du dessus de la bibliothèque d'un adversaire ciblé et créez un jeton Trésor. »
