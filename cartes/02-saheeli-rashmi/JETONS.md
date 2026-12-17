@@ -120,6 +120,22 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
   - Approvisionneuse infatigable : « Toucheterre — À chaque fois qu'un terrain arrive sur le champ de bataille sous votre contrôle, créez un jeton Nourriture ou un jeton Trésor. Trésor est un artefact avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix. »
   - Salle au trésor : « {X}{X}, {T}, sacrifiez la Salle au trésor : Créez X jetons Trésor. »
 
+## Marqueurs de joueur
+
+Le joueur possède ces marqueurs (ils ne sont pas sur un permanent). Un proxy par deck suffit, avec le nombre écrit à côté ou des dés. Clé dans `visualiseur/proxies.json` : le nom du marqueur, sans « Jeton/ » (par exemple `"Énergie": "energie-v01"`).
+
+| Marqueur | Clé | Cartes qui l’utilisent | Proxy |
+|---|---|---|---|
+| Énergie | `Énergie` | 7 | oui |
+
+### Énergie
+
+- Clé : `Énergie`
+- Rôle : Marqueur énergie. Le joueur le reçoit avec {E} et le paie avec {E} ; il reste d’un tour à l’autre.
+- Illustration : symbole du marqueur bien lisible (éclair pour l’énergie, étoile ou insigne pour l’expérience), dans la direction artistique du deck ; pas de ligne de type ni de force/endurance.
+- Proxy : `energie-fma-v02`
+- Utilisé par : Decoction Module, Galvanic Discharge, Izzet Generatorium, Saheeli, Radiant Creator, Solar Transformer, Unstable Amulet, Whirler Virtuoso
+
 ## Copies de cartes
 
 Ces cartes créent des copies-jetons d’autres cartes : utiliser le proxy de la carte copiée (avec un marqueur « copie » si besoin), pas de proxy dédié.

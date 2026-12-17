@@ -31,6 +31,13 @@ DEPOT_FORGE = 'https://github.com/Card-Forge/forge.git'
 MOTS_CLES = {'Afterlife': 'wb_1_1_spirit_flying', 'Fabricate': 'c_1_1_a_servo',
              'Living Weapon': 'b_0_0_phyrexian_germ', 'For Mirrodin': 'r_2_2_rebel',
              'Mobilize': 'r_1_1_warrior'}
+# Marqueurs que le joueur possède (pas des permanents) : une carte proxy par deck, clé sans « Jeton/ ».
+MARQUEURS = {'Énergie': re.compile(r'\{E\}|energy counter'), 'Expérience': re.compile(r'experience counter')}
+TEXTES_MARQUEURS = {
+    'Énergie': 'Marqueur énergie. Le joueur le reçoit avec {E} et le paie avec {E} ; il reste d’un tour à l’autre.',
+    'Expérience': 'Marqueur expérience. Le joueur le reçoit et ne le perd pas ; seules les cartes qui comptent '
+                  'l’expérience l’utilisent.',
+}
 COPIES = re.compile(r'^K:(Myriad|Squad|Encore|Embalm|Eternalize|Offspring)', re.M)
 
 TYPES_FR = {'Creature': 'Créature', 'Artifact': 'Artefact', 'Enchantment': 'Enchantement', 'Land': 'Terrain',
@@ -259,13 +266,17 @@ def main():
             texte = f.read_text()
             chemin = str(f.relative_to(RACINE))
             v = dict(sections=lire_sections(texte), configurations=commandants(texte, defauts))
-            par_jeton, copies, inconnus = {}, [], []
+            par_jeton, copies, inconnus, par_marqueur = {}, [], [], {}
             for nom in liste_noms(v, compagnons.get(num)):
                 t = idx.get(nom.lower()) or idx.get(nom.split(' // ')[0].lower())
                 if not t:
                     introuvables.add(nom)
                     continue
                 ids, copie = sources_jetons(t)
+                oracle = '\n'.join(re.findall(r'^Oracle:(.*)$', t, re.M))
+                for m, motif in MARQUEURS.items():
+                    if motif.search(oracle):
+                        par_marqueur.setdefault(m, []).append(nom)
                 if copie:
                     copies.append(nom)
                 for jid in ids:
@@ -278,6 +289,7 @@ def main():
                     par_jeton.setdefault(jid, []).append(nom)
             projets.setdefault(dossier.name, {})[f.stem] = dict(
                 chemin=chemin, actif=actifs.get(num) == chemin, copies=copies, inconnus=inconnus,
+                marqueurs=[dict(id=m, sources=par_marqueur[m]) for m in MARQUEURS if m in par_marqueur],
                 jetons=[dict(id=j, sources=s) for j, s in sorted(par_jeton.items(), key=lambda x: (not jetons[x[0]]['creature'], jetons[x[0]]['nom_fr']))])
     # Extraits français utiles pour composer le texte des proxies.
     for p in projets.values():
@@ -350,6 +362,23 @@ def ecrire_fiche(dossier, versions, jetons, proxies):
         for s, ex in j['extraits'].items():
             lignes.append(f'  - {j["sources_fr"].get(s, s)} : « {" ".join(ex)} »')
         lignes.append('')
+    if v['marqueurs']:
+        lignes += ['## Marqueurs de joueur', '',
+                   'Le joueur possède ces marqueurs (ils ne sont pas sur un permanent). Un proxy par deck suffit, '
+                   'avec le nombre écrit à côté ou des dés. Clé dans `visualiseur/proxies.json` : le nom du marqueur, '
+                   'sans « Jeton/ » (par exemple `"Énergie": "energie-v01"`).', '',
+                   '| Marqueur | Clé | Cartes qui l’utilisent | Proxy |', '|---|---|---|---|']
+        for m in v['marqueurs']:
+            lignes.append(f'| {m["id"]} | `{m["id"]}` | {len(m["sources"])} | {"oui" if fait.get(m["id"]) else "à faire"} |')
+        lignes.append('')
+        for m in v['marqueurs']:
+            lignes += [f'### {m["id"]}', '', f'- Clé : `{m["id"]}`', f'- Rôle : {TEXTES_MARQUEURS[m["id"]]}',
+                       '- Illustration : symbole du marqueur bien lisible (éclair pour l’énergie, étoile ou insigne pour l’expérience), '
+                       'dans la direction artistique du deck ; pas de ligne de type ni de force/endurance.']
+            if fait.get(m['id']):
+                lignes.append(f'- Proxy : `{fait[m["id"]]}`')
+            lignes.append(f'- Utilisé par : {", ".join(m["sources"])}')
+            lignes.append('')
     if v['copies']:
         lignes += ['## Copies de cartes', '',
                    'Ces cartes créent des copies-jetons d’autres cartes : utiliser le proxy de la carte copiée '

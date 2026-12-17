@@ -139,3 +139,18 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Créé par : Le pactole (Big Score), Aubaine inattendue (Unexpected Windfall)
   - Le pactole : « Piochez deux cartes et créez deux jetons Trésor. »
   - Aubaine inattendue : « Piochez deux cartes et créez deux jetons Trésor. »
+
+## Marqueurs de joueur
+
+Le joueur possède ces marqueurs (ils ne sont pas sur un permanent). Un proxy par deck suffit, avec le nombre écrit à côté ou des dés. Clé dans `visualiseur/proxies.json` : le nom du marqueur, sans « Jeton/ » (par exemple `"Énergie": "energie-v01"`).
+
+| Marqueur | Clé | Cartes qui l’utilisent | Proxy |
+|---|---|---|---|
+| Expérience | `Expérience` | 1 | à faire |
+
+### Expérience
+
+- Clé : `Expérience`
+- Rôle : Marqueur expérience. Le joueur le reçoit et ne le perd pas ; seules les cartes qui comptent l’expérience l’utilisent.
+- Illustration : symbole du marqueur bien lisible (éclair pour l’énergie, étoile ou insigne pour l’expérience), dans la direction artistique du deck ; pas de ligne de type ni de force/endurance.
+- Utilisé par : Otharri, Suns' Glory

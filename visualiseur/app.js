@@ -284,6 +284,22 @@ function jetonHtml(p, j, jetons = []) {
     ${memeAllure ? `<span class="marque-c">${esc(capacites(d) || 'sans capacité')}</span>` : ''}
     ${prox ? '<span class="marque-p">Proxy</span>' : ''}</button>`;
 }
+// Marqueurs du joueur (énergie, expérience) : ceux que les cartes utilisent (jetons.py) et ceux qui ont un proxy.
+// Clé de proxy = nom du marqueur, sans « Jeton/ ».
+const MARQUEURS = { 'Énergie': { sym: '⚡', lib: 'Marqueur énergie' }, 'Expérience': { sym: '★', lib: 'Marqueur expérience' } };
+function marqueursDe(p, v) {
+  const l = (v.marqueurs || []).filter(m => MARQUEURS[m.id]);
+  for (const id of Object.keys(MARQUEURS)) if (p.proxies?.[id] && !l.some(m => m.id === id)) l.push({ id, sources: [] });
+  return l;
+}
+function marqueurHtml(p, m) {
+  const d = MARQUEURS[m.id];
+  if (p.proxies?.[m.id]) return carteHtml(p, m.id, 1, false, d.lib);
+  return `<button class="carte jeton" type="button" data-marqueur="${esc(m.id)}" data-nom="${esc(d.lib + ' ' + m.id + ' ' + m.sources.join(' '))}" title="${esc(d.lib)}">
+    <span class="jeton-texte"><b>${esc(d.lib)}</b><small>Proxy à illustrer</small><span style="font-size:42px">${d.sym}</span><span>Utilisé par ${esc(m.sources.map(nomFr).join(', '))}</span></span>
+    <span class="nom">${esc(d.lib)}</span></button>`;
+}
+
 // Image officielle du jeton sur Scryfall (même type, couleur et force/endurance), en attendant le proxy.
 async function chargerJetons(p, jetons) {
   const manquants = jetons.filter(j => !p.proxies?.[CLE_JETON(j.id)] && !(`jeton2:${j.id}` in cache));
@@ -326,6 +342,8 @@ function deck() {
   const avecProxy = p.proxies ? [...cartes, { nom: cfg.nom, n: 1 }].filter(c => p.proxies[c.nom]).reduce((a, c) => a + c.n, 0) : 0;
   const jetons = v.jetons || [];
   const jetonsProxy = jetons.filter(j => p.proxies?.[CLE_JETON(j.id)]).length;
+  const marqueurs = marqueursDe(p, v);
+  const marqueursProxy = marqueurs.filter(m => p.proxies?.[m.id]).length;
 
   let diff = '<p class="discret">Cette version est la seule de ce deck.</p>';
   const autre = etat.comparer && version(p, etat.comparer);
@@ -399,6 +417,7 @@ function deck() {
       <div><b>${s.moyenne.toFixed(2).replace('.', ',')}</b><span>coût moyen hors terrains</span></div>
       ${p.proxies ? `<div><b>${avecProxy}</b><span>cartes avec proxy français</span></div>` : ''}
       ${jetons.length ? `<div><b>${jetonsProxy}<small>/${jetons.length}</small></b><span>jetons avec proxy</span></div>` : ''}
+      ${marqueurs.length ? `<div><b>${marqueursProxy}<small>/${marqueurs.length}</small></b><span>marqueurs avec proxy</span></div>` : ''}
     </div>
   <div class="stats">
     <div><h3>Courbe de mana</h3><div class="courbe">${s.courbe.map((n, i) => {
@@ -421,10 +440,10 @@ function deck() {
     <div class="grille">${v.configurations.map(c => carteHtml(p, c.nom, 1, false)).join('')}${p.compagnon ? carteHtml(p, p.compagnon, 1, false) : ''}</div></section>
   ${sections.map(sec => `<section><h2>${esc(sec.titre)} <small>${sec.cartes.reduce((a, c) => a + c.n, 0)}</small></h2>
     <div class="grille">${sec.cartes.map(c => carteHtml(p, c.nom, c.n, false, c.libelle)).join('')}</div></section>`).join('')}
-  ${jetons.length ? `<section class="jetons"><h2>Jetons <small>${jetons.length}</small></h2>
-    <p class="discret">Jetons créés par au moins une carte de la liste. ${jetonsProxy ? `${jetonsProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
+  ${jetons.length || marqueurs.length ? `<section class="jetons"><h2>Jetons et marqueurs <small>${jetons.length + marqueurs.length}</small></h2>
+    <p class="discret">Jetons créés par au moins une carte de la liste${marqueurs.length ? ', et marqueurs du joueur (énergie, expérience) que le deck utilise' : ''}. ${jetonsProxy + marqueursProxy ? `${jetonsProxy + marqueursProxy} avec proxy.` : 'Aucun proxy pour l\'instant : image officielle ou description.'}
     <a href="${DEPOT}/blob/main/cartes/${esc(p.dossier)}/JETONS.md" target="_blank" rel="noopener">Fiche des jetons à illustrer</a></p>
-    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}${p.proxies?.Copie ? carteHtml(p, 'Copie', 1, false, 'Marqueur de copie') : ''}${p.proxies?.['Énergie'] ? carteHtml(p, 'Énergie', 1, false, 'Marqueur énergie') : ''}${p.proxies?.['Expérience'] ? carteHtml(p, 'Expérience', 1, false, 'Marqueur expérience') : ''}</div>
+    <div class="grille">${jetons.map(j => jetonHtml(p, j, jetons)).join('')}${p.proxies?.Copie ? carteHtml(p, 'Copie', 1, false, 'Marqueur de copie') : ''}${marqueurs.map(m => marqueurHtml(p, m)).join('')}</div>
     ${v.copies?.length ? `<p class="discret">Copies-jetons de cartes (proxy de la carte copiée) : ${esc(v.copies.map(nomFr).join(', '))}.</p>` : ''}</section>` : ''}
   </div>`;
   filtrer();
@@ -478,7 +497,21 @@ function ouvrirJeton(id) {
   $('#fiche-retourner').hidden = true;
   $('#fiche-source').hidden = true;
   const uri = cache[`jeton2:${id}`]?.uri;
+  $('#fiche-lien').hidden = false;
   $('#fiche-lien').href = uri || `https://scryfall.com/search?q=${encodeURIComponent('t:token t:' + (d.type || '').split(' ').at(-1))}`;
+  $('#fiche').showModal();
+}
+function ouvrirMarqueur(id) {
+  const p = projet(), v = version(p, etat.version), m = marqueursDe(p, v).find(x => x.id === id) || { sources: [] };
+  Object.assign(fiche, { nom: '', face: 0, officielle: false, nombreFaces: 1 });
+  $('#fiche-img').src = '';
+  $('#fiche-img').hidden = true;
+  $('#fiche-nom').textContent = MARQUEURS[id].lib;
+  $('#fiche-en').textContent = 'Pas encore de proxy : voir la fiche des jetons à illustrer du deck.';
+  $('#fiche-type').textContent = m.sources.length ? `Utilisé par : ${m.sources.map(nomFr).join(', ')}` : '';
+  $('#fiche-retourner').hidden = true;
+  $('#fiche-source').hidden = true;
+  $('#fiche-lien').hidden = true;
   $('#fiche').showModal();
 }
 $('#fiche').addEventListener('close', () => { $('#fiche-img').hidden = false; });
@@ -602,8 +635,9 @@ $('#export-lancer').addEventListener('click', async () => {
 
 // ---------- Événements ----------
 $('#vue').addEventListener('click', async e => {
-  const t = e.target.closest('[data-jeton],[data-nom],[data-onglet],[data-copier],[data-export]');
+  const t = e.target.closest('[data-marqueur],[data-jeton],[data-nom],[data-onglet],[data-copier],[data-export]');
   if (!t) return;
+  if (t.dataset.marqueur) return ouvrirMarqueur(t.dataset.marqueur);
   if (t.dataset.jeton) ouvrirJeton(t.dataset.jeton);
   else if (t.dataset.export) ouvrirExport();
   else if (t.dataset.copier) {

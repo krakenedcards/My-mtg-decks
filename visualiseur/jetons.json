@@ -1631,6 +1631,14 @@
      "Scute Swarm"
     ],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -1748,6 +1756,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -1843,6 +1859,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -1960,6 +1984,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2077,6 +2109,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2194,6 +2234,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2311,6 +2359,14 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2442,6 +2498,14 @@
     "actif": true,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Toph, Earthbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2578,6 +2642,19 @@
      "Saheeli, Radiant Creator"
     ],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Énergie",
+      "sources": [
+       "Aether Chaser",
+       "Aether Swooper",
+       "Decoction Module",
+       "Era of Innovation",
+       "Saheeli, Radiant Creator",
+       "Whirler Virtuoso"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2786,6 +2863,20 @@
      "Saheeli, Radiant Creator"
     ],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Énergie",
+      "sources": [
+       "Decoction Module",
+       "Galvanic Discharge",
+       "Izzet Generatorium",
+       "Saheeli, Radiant Creator",
+       "Solar Transformer",
+       "Unstable Amulet",
+       "Whirler Virtuoso"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -2986,6 +3077,7 @@
      "Phyrexian Triniform"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_0_1_goat",
@@ -3030,7 +3122,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3058,7 +3150,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3102,7 +3194,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3112,7 +3204,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3177,6 +3269,7 @@
      "Mirrorworks"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_0_1_goat",
@@ -3207,7 +3300,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3235,7 +3328,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3279,7 +3372,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3289,7 +3382,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3354,6 +3447,7 @@
      "Mirrorworks"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_0_1_goat",
@@ -3442,7 +3536,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
+      "id": "c_3_3_a_phyrexian_wurm_lifelink",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3452,7 +3546,7 @@
       }
      },
      {
-      "id": "c_3_3_a_phyrexian_wurm_lifelink",
+      "id": "c_3_3_a_phyrexian_wurm_deathtouch",
       "sources": [
        "Wurmcoil Engine"
       ],
@@ -3521,6 +3615,7 @@
      "Wedding Ring"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_2_2_ox",
@@ -3892,6 +3987,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_4_4_angel_flying",
@@ -3928,6 +4024,7 @@
     "actif": true,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "wb_2_1_inkling_flying",
@@ -3982,6 +4079,7 @@
      "Fathom Fleet Swordjack"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "r_1_1_goblin",
@@ -4122,6 +4220,7 @@
      "Fathom Fleet Swordjack"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "r_1_1_goblin",
@@ -4257,6 +4356,7 @@
      "Fathom Fleet Swordjack"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "r_1_1_goblin",
@@ -4440,6 +4540,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "b_3_3_demon",
@@ -4490,6 +4591,7 @@
     "actif": true,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "b_3_3_demon",
@@ -4546,6 +4648,7 @@
      "Hofri Ghostforge"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "rw_3_2_spirit",
@@ -4671,6 +4774,7 @@
      "Lorehold Archivist"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "rw_3_2_spirit",
@@ -4793,6 +4897,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_2_2_cat_beast",
@@ -4857,6 +4962,7 @@
     "actif": true,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_2_2_cat_beast",
@@ -4923,6 +5029,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_4_4_angel_warrior_flying_vigilance",
@@ -5170,6 +5277,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_4_4_angel_flying_vigilance",
@@ -5386,6 +5494,7 @@
      "Battle Angels of Tyr"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_4_4_angel_flying_vigilance",
@@ -5604,6 +5713,15 @@
      "Battle Angels of Tyr"
     ],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Aang, Airbending Master",
+       "Katara, Waterbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "w_1_1_ally",
@@ -5841,6 +5959,15 @@
      "Battle Angels of Tyr"
     ],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Aang, Airbending Master",
+       "Katara, Waterbending Master"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "w_1_1_ally",
@@ -6091,6 +6218,7 @@
     "actif": false,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -6262,6 +6390,7 @@
      "Doppelgang"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "g_3_3_beast",
@@ -6394,6 +6523,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -6740,6 +6870,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -7074,6 +7205,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -7402,6 +7534,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -7730,6 +7863,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -8058,6 +8192,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -8388,6 +8523,7 @@
      "Caretaker's Talent"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_3_3_angel_flying",
@@ -8721,6 +8857,7 @@
      "Pack Rat"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "w_1_1_dog",
@@ -8855,6 +8992,7 @@
      "Pack Rat"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "r_1_1_mercenary_tappump",
@@ -8987,6 +9125,7 @@
      "Second Harvest"
     ],
     "inconnus": [],
+    "marqueurs": [],
     "jetons": [
      {
       "id": "g_1_2_spider_reach",
@@ -9330,6 +9469,14 @@
     "actif": true,
     "copies": [],
     "inconnus": [],
+    "marqueurs": [
+     {
+      "id": "Expérience",
+      "sources": [
+       "Otharri, Suns' Glory"
+      ]
+     }
+    ],
     "jetons": [
      {
       "id": "w_2_2_knight_ally",
