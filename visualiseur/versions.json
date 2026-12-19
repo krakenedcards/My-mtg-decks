@@ -4644,6 +4644,1194 @@
    "deck": "Kambal / Teysa",
    "cartes": [
     {
+     "cle": "04-kambal-teysa|acte-anguished-unmaking",
+     "souche": "acte-anguished-unmaking",
+     "cartes": [
+      "Anguished Unmaking"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-anguished-unmaking-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "27393fc7a13d441a",
+       "image": "miniatures/acte-anguished-unmaking-v01.webp?v=27393fc7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-anguished-unmaking-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-anguished-unmaking-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-anointed-procession",
+     "souche": "acte-anointed-procession",
+     "cartes": [
+      "Anointed Procession"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-anointed-procession-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9058ab66540ccb14",
+       "image": "miniatures/acte-anointed-procession-v01.webp?v=9058ab66",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-anointed-procession-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-anointed-procession-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-arcane-signet",
+     "souche": "acte-arcane-signet",
+     "cartes": [
+      "Arcane Signet"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-arcane-signet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1f320a3bbc49760c",
+       "image": "miniatures/acte-arcane-signet-v01.webp?v=1f320a3b",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-arcane-signet-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-arcane-signet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-ashnod-s-altar",
+     "souche": "acte-ashnod-s-altar",
+     "cartes": [
+      "Ashnod's Altar"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-ashnod-s-altar-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ec6d448be671c89d",
+       "image": "miniatures/acte-ashnod-s-altar-v01.webp?v=ec6d448b",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-ashnod-s-altar-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-ashnod-s-altar-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-austere-command",
+     "souche": "acte-austere-command",
+     "cartes": [
+      "Austere Command"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-austere-command-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b32f744a1590f7ed",
+       "image": "miniatures/acte-austere-command-v01.webp?v=b32f744a",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-austere-command-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-austere-command-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-bartolom-del-presidio",
+     "souche": "acte-bartolom-del-presidio",
+     "cartes": [
+      "Bartolomé del Presidio"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-bartolom-del-presidio-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "79fa2adbb1fcce9a",
+       "image": "miniatures/acte-bartolom-del-presidio-v01.webp?v=79fa2adb",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-bartolom-del-presidio-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-bartolom-del-presidio-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-bastion-of-remembrance",
+     "souche": "acte-bastion-of-remembrance",
+     "cartes": [
+      "Bastion of Remembrance"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-bastion-of-remembrance-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1729e70054d9752c",
+       "image": "miniatures/acte-bastion-of-remembrance-v01.webp?v=1729e700",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-bastion-of-remembrance-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-bastion-of-remembrance-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-benevolent-offering",
+     "souche": "acte-benevolent-offering",
+     "cartes": [
+      "Benevolent Offering"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-benevolent-offering-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0e8efa518c28edac",
+       "image": "miniatures/acte-benevolent-offering-v01.webp?v=0e8efa51",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-benevolent-offering-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-benevolent-offering-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-bennie-bracks-zoologist",
+     "souche": "acte-bennie-bracks-zoologist",
+     "cartes": [
+      "Bennie Bracks, Zoologist"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-bennie-bracks-zoologist-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0500a456b7f735b9",
+       "image": "miniatures/acte-bennie-bracks-zoologist-v01.webp?v=0500a456",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-bennie-bracks-zoologist-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-bennie-bracks-zoologist-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-black-market-connections",
+     "souche": "acte-black-market-connections",
+     "cartes": [
+      "Black Market Connections"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-black-market-connections-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9eb0be926414e3c8",
+       "image": "miniatures/acte-black-market-connections-v01.webp?v=9eb0be92",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-black-market-connections-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-black-market-connections-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-blind-obedience",
+     "souche": "acte-blind-obedience",
+     "cartes": [
+      "Blind Obedience"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-blind-obedience-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "601ec2e0e305df2d",
+       "image": "miniatures/acte-blind-obedience-v01.webp?v=601ec2e0",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-blind-obedience-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-blind-obedience-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-blood-artist",
+     "souche": "acte-blood-artist",
+     "cartes": [
+      "Blood Artist"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-blood-artist-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "bc8205e5aa9caae3",
+       "image": "miniatures/acte-blood-artist-v01.webp?v=bc8205e5",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-blood-artist-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-blood-artist-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-bojuka-bog",
+     "souche": "acte-bojuka-bog",
+     "cartes": [
+      "Bojuka Bog"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-bojuka-bog-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fba7eae7bb41bff9",
+       "image": "miniatures/acte-bojuka-bog-v01.webp?v=fba7eae7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-bojuka-bog-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-bojuka-bog-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-bovine-intervention",
+     "souche": "acte-bovine-intervention",
+     "cartes": [
+      "Bovine Intervention"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-bovine-intervention-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "063d472db314fac0",
+       "image": "miniatures/acte-bovine-intervention-v01.webp?v=063d472d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-bovine-intervention-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-bovine-intervention-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-brightclimb-pathway",
+     "souche": "acte-brightclimb-pathway",
+     "cartes": [
+      "Brightclimb Pathway // Grimclimb Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-brightclimb-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "922ee87e1cacb049",
+       "image": "miniatures/acte-brightclimb-pathway-v01.webp?v=922ee87e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-brightclimb-pathway-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-brightclimb-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-grimclimb-pathway",
+     "souche": "acte-grimclimb-pathway",
+     "cartes": [
+      "Brightclimb Pathway // Grimclimb Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-grimclimb-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6e7d0d9d1d1b34ea",
+       "image": "miniatures/acte-grimclimb-pathway-v01.webp?v=6e7d0d9d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-grimclimb-pathway-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-grimclimb-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-caretaker-s-talent",
+     "souche": "acte-caretaker-s-talent",
+     "cartes": [
+      "Caretaker's Talent"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-caretaker-s-talent-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7154c5dbce692426",
+       "image": "miniatures/acte-caretaker-s-talent-v01.webp?v=7154c5db",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-caretaker-s-talent-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-caretaker-s-talent-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-carrion-feeder",
+     "souche": "acte-carrion-feeder",
+     "cartes": [
+      "Carrion Feeder"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-carrion-feeder-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8dc90af0f9f69f3e",
+       "image": "miniatures/acte-carrion-feeder-v01.webp?v=8dc90af0",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-carrion-feeder-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-carrion-feeder-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-caves-of-koilos",
+     "souche": "acte-caves-of-koilos",
+     "cartes": [
+      "Caves of Koilos"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-caves-of-koilos-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "74747ffb3d45af47",
+       "image": "miniatures/acte-caves-of-koilos-v01.webp?v=74747ffb",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-caves-of-koilos-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-caves-of-koilos-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-charismatic-conqueror",
+     "souche": "acte-charismatic-conqueror",
+     "cartes": [
+      "Charismatic Conqueror"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-charismatic-conqueror-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7fc5bc6e1ba7a28e",
+       "image": "miniatures/acte-charismatic-conqueror-v01.webp?v=7fc5bc6e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-charismatic-conqueror-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-charismatic-conqueror-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-clackbridge-troll",
+     "souche": "acte-clackbridge-troll",
+     "cartes": [
+      "Clackbridge Troll"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-clackbridge-troll-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5f8448a4b3c6b8a6",
+       "image": "miniatures/acte-clackbridge-troll-v01.webp?v=5f8448a4",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-clackbridge-troll-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-clackbridge-troll-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-combat-calligrapher",
+     "souche": "acte-combat-calligrapher",
+     "cartes": [
+      "Combat Calligrapher"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-combat-calligrapher-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f851d116dbaca413",
+       "image": "miniatures/acte-combat-calligrapher-v01.webp?v=f851d116",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-combat-calligrapher-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-combat-calligrapher-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-command-tower",
+     "souche": "acte-command-tower",
+     "cartes": [
+      "Command Tower"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-command-tower-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "11fb1611c840678a",
+       "image": "miniatures/acte-command-tower-v01.webp?v=11fb1611",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-command-tower-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-command-tower-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-copie",
+     "souche": "acte-copie",
+     "cartes": [
+      "Copie"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-copie-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7ae471fe20682574",
+       "image": "miniatures/acte-copie-v01.webp?v=7ae471fe",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-copie-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-copie-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-corpse-knight",
+     "souche": "acte-corpse-knight",
+     "cartes": [
+      "Corpse Knight"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-corpse-knight-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aae5277e003b9521",
+       "image": "miniatures/acte-corpse-knight-v01.webp?v=aae5277e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-corpse-knight-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-corpse-knight-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-cruel-celebrant",
+     "souche": "acte-cruel-celebrant",
+     "cartes": [
+      "Cruel Celebrant"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-cruel-celebrant-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3aec9fd2a0097c41",
+       "image": "miniatures/acte-cruel-celebrant-v01.webp?v=3aec9fd2",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-cruel-celebrant-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-cruel-celebrant-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-damn",
+     "souche": "acte-damn",
+     "cartes": [
+      "Damn"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-damn-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c1d4730cf14154db",
+       "image": "miniatures/acte-damn-v01.webp?v=c1d4730c",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-damn-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-damn-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-deadly-dispute",
+     "souche": "acte-deadly-dispute",
+     "cartes": [
+      "Deadly Dispute"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-deadly-dispute-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f8fc668930891f88",
+       "image": "miniatures/acte-deadly-dispute-v01.webp?v=f8fc6689",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-deadly-dispute-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-deadly-dispute-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-elas-il-kor-sadistic-pilgrim",
+     "souche": "acte-elas-il-kor-sadistic-pilgrim",
+     "cartes": [
+      "Elas il-Kor, Sadistic Pilgrim"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-elas-il-kor-sadistic-pilgrim-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "55f50456261ff075",
+       "image": "miniatures/acte-elas-il-kor-sadistic-pilgrim-v01.webp?v=55f50456",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-elas-il-kor-sadistic-pilgrim-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-elas-il-kor-sadistic-pilgrim-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-exotic-orchard",
+     "souche": "acte-exotic-orchard",
+     "cartes": [
+      "Exotic Orchard"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-exotic-orchard-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1bd19244f09b2802",
+       "image": "miniatures/acte-exotic-orchard-v01.webp?v=1bd19244",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-exotic-orchard-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-exotic-orchard-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-fetid-heath",
+     "souche": "acte-fetid-heath",
+     "cartes": [
+      "Fetid Heath"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-fetid-heath-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d3160de89e4fd057",
+       "image": "miniatures/acte-fetid-heath-v01.webp?v=d3160de8",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-fetid-heath-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-fetid-heath-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-forbidden-orchard",
+     "souche": "acte-forbidden-orchard",
+     "cartes": [
+      "Forbidden Orchard"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-forbidden-orchard-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7b6b8dbd11301896",
+       "image": "miniatures/acte-forbidden-orchard-v01.webp?v=7b6b8dbd",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-forbidden-orchard-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-forbidden-orchard-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-generous-gift",
+     "souche": "acte-generous-gift",
+     "cartes": [
+      "Generous Gift"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-generous-gift-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "34e29bedbbe8b95a",
+       "image": "miniatures/acte-generous-gift-v01.webp?v=34e29bed",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-generous-gift-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-generous-gift-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-get-lost",
+     "souche": "acte-get-lost",
+     "cartes": [
+      "Get Lost"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-get-lost-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "668415fb4bdff4b4",
+       "image": "miniatures/acte-get-lost-v01.webp?v=668415fb",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-get-lost-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-get-lost-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-godless-shrine",
+     "souche": "acte-godless-shrine",
+     "cartes": [
+      "Godless Shrine"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-godless-shrine-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3bce6de16c09ac8f",
+       "image": "miniatures/acte-godless-shrine-v01.webp?v=3bce6de1",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-godless-shrine-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-godless-shrine-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-gray-merchant-of-asphodel",
+     "souche": "acte-gray-merchant-of-asphodel",
+     "cartes": [
+      "Gray Merchant of Asphodel"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-gray-merchant-of-asphodel-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e1c2b9cf0cfbccdd",
+       "image": "miniatures/acte-gray-merchant-of-asphodel-v01.webp?v=e1c2b9cf",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-gray-merchant-of-asphodel-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-gray-merchant-of-asphodel-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-high-market",
+     "souche": "acte-high-market",
+     "cartes": [
+      "High Market"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-high-market-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0c9e3ee5d6e99413",
+       "image": "miniatures/acte-high-market-v01.webp?v=0c9e3ee5",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-high-market-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-high-market-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-hunted-bonebrute",
+     "souche": "acte-hunted-bonebrute",
+     "cartes": [
+      "Hunted Bonebrute"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-hunted-bonebrute-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3276442e7bfbac43",
+       "image": "miniatures/acte-hunted-bonebrute-v01.webp?v=3276442e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-hunted-bonebrute-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-hunted-bonebrute-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-hunted-horror",
+     "souche": "acte-hunted-horror",
+     "cartes": [
+      "Hunted Horror"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-hunted-horror-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "98139cd063701c6e",
+       "image": "miniatures/acte-hunted-horror-v01.webp?v=98139cd0",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-hunted-horror-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-hunted-horror-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-idol-of-oblivion",
+     "souche": "acte-idol-of-oblivion",
+     "cartes": [
+      "Idol of Oblivion"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-idol-of-oblivion-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ed6989c851eac02f",
+       "image": "miniatures/acte-idol-of-oblivion-v01.webp?v=ed6989c8",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-idol-of-oblivion-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-idol-of-oblivion-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-inkshield",
+     "souche": "acte-inkshield",
+     "cartes": [
+      "Inkshield"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-inkshield-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2d3d8b2760197ac5",
+       "image": "miniatures/acte-inkshield-v01.webp?v=2d3d8b27",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-inkshield-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-inkshield-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-isolated-chapel",
+     "souche": "acte-isolated-chapel",
+     "cartes": [
+      "Isolated Chapel"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-isolated-chapel-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7e0b5af33879f4cf",
+       "image": "miniatures/acte-isolated-chapel-v01.webp?v=7e0b5af3",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-isolated-chapel-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-isolated-chapel-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jadar-ghoulcaller-of-nephalia",
+     "souche": "acte-jadar-ghoulcaller-of-nephalia",
+     "cartes": [
+      "Jadar, Ghoulcaller of Nephalia"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jadar-ghoulcaller-of-nephalia-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "76bdf25fba820c04",
+       "image": "miniatures/acte-jadar-ghoulcaller-of-nephalia-v01.webp?v=76bdf25f",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jadar-ghoulcaller-of-nephalia-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jadar-ghoulcaller-of-nephalia-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-2-2-ox",
+     "souche": "acte-jeton-w-2-2-ox",
+     "cartes": [
+      "Jeton Bovidé 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-2-2-ox-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1ca4c26dc3caa594",
+       "image": "miniatures/acte-jeton-w-2-2-ox-v01.webp?v=1ca4c26d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-2-2-ox-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-2-2-ox-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-a-map-sac-explore",
+     "souche": "acte-jeton-c-a-map-sac-explore",
+     "cartes": [
+      "Jeton Carte"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-a-map-sac-explore-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "46cfb0ee423b5e60",
+       "image": "miniatures/acte-jeton-c-a-map-sac-explore-v01.webp?v=46cfb0ee",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-map-sac-explore-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-map-sac-explore-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-g-3-3-centaur-pro-black",
+     "souche": "acte-jeton-g-3-3-centaur-pro-black",
+     "cartes": [
+      "Jeton Centaure 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-g-3-3-centaur-pro-black-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c8741c72584da2fe",
+       "image": "miniatures/acte-jeton-g-3-3-centaur-pro-black-v01.webp?v=c8741c72",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-g-3-3-centaur-pro-black-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-g-3-3-centaur-pro-black-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-3-2-shapeshifter-changeling",
+     "souche": "acte-jeton-c-3-2-shapeshifter-changeling",
+     "cartes": [
+      "Jeton Changeforme 3/2"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-3-2-shapeshifter-changeling-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e890e1982e7184d1",
+       "image": "miniatures/acte-jeton-c-3-2-shapeshifter-changeling-v01.webp?v=e890e198",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-3-2-shapeshifter-changeling-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-3-2-shapeshifter-changeling-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-dog",
+     "souche": "acte-jeton-w-1-1-dog",
+     "cartes": [
+      "Jeton Chien 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-dog-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "30c6572bca89b948",
+       "image": "miniatures/acte-jeton-w-1-1-dog-v01.webp?v=30c6572b",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-dog-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-dog-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-0-1-goat",
+     "souche": "acte-jeton-w-0-1-goat",
+     "cartes": [
+      "Jeton Chèvre 0/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-0-1-goat-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ad18edcd00148977",
+       "image": "miniatures/acte-jeton-w-0-1-goat-v01.webp?v=ad18edcd",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-0-1-goat-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-0-1-goat-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-10-10-eldrazi",
+     "souche": "acte-jeton-c-10-10-eldrazi",
+     "cartes": [
+      "Jeton Eldrazi 10/10"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-10-10-eldrazi-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "783a51c5aee16602",
+       "image": "miniatures/acte-jeton-c-10-10-eldrazi-v01.webp?v=783a51c5",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-10-10-eldrazi-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-10-10-eldrazi-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-wb-2-1-inkling-flying",
+     "souche": "acte-jeton-wb-2-1-inkling-flying",
+     "cartes": [
+      "Jeton Encrelin 2/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-wb-2-1-inkling-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a9ae49f151bc19d3",
+       "image": "miniatures/acte-jeton-wb-2-1-inkling-flying-v01.webp?v=a9ae49f1",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-2-1-inkling-flying-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-2-1-inkling-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-1-1-spirit",
+     "souche": "acte-jeton-c-1-1-spirit",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-1-1-spirit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9489f7d4109745b3",
+       "image": "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-spirit-flying",
+     "souche": "acte-jeton-w-1-1-spirit-flying",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-spirit-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ff5bdfe758176b74",
+       "image": "miniatures/acte-jeton-w-1-1-spirit-flying-v01.webp?v=ff5bdfe7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-spirit-flying-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-spirit-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-spirit-flying",
+     "souche": "acte-jeton-wb-1-1-spirit-flying",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-wb-1-1-spirit-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1b7a5b72a272a199",
+       "image": "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-human",
+     "souche": "acte-jeton-w-1-1-human",
+     "cartes": [
+      "Jeton Humain 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-human-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d06febf140f2c34d",
+       "image": "miniatures/acte-jeton-w-1-1-human-v01.webp?v=d06febf1",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-human-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-human-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-human-cleric",
+     "souche": "acte-jeton-wb-1-1-human-cleric",
+     "cartes": [
+      "Jeton Humain et Clerc 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-wb-1-1-human-cleric-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "dd3634a7a25f1195",
+       "image": "miniatures/acte-jeton-wb-1-1-human-cleric-v01.webp?v=dd3634a7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-human-cleric-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-human-cleric-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-human-soldier",
+     "souche": "acte-jeton-w-1-1-human-soldier",
+     "cartes": [
+      "Jeton Humain et Soldat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-human-soldier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "317650e0bbe409f4",
+       "image": "miniatures/acte-jeton-w-1-1-human-soldier-v01.webp?v=317650e0",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-human-soldier-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-human-soldier-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-a-clue-draw",
+     "souche": "acte-jeton-c-a-clue-draw",
+     "cartes": [
+      "Jeton Indice"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-a-clue-draw-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "56211e2768e83045",
+       "image": "miniatures/acte-jeton-c-a-clue-draw-v01.webp?v=56211e27",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-clue-draw-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-clue-draw-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-rabbit",
+     "souche": "acte-jeton-w-1-1-rabbit",
+     "cartes": [
+      "Jeton Lapin 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-rabbit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4750eb00a48a0104",
+       "image": "miniatures/acte-jeton-w-1-1-rabbit-v01.webp?v=4750eb00",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-rabbit-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-rabbit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-a-food-sac",
+     "souche": "acte-jeton-c-a-food-sac",
+     "cartes": [
+      "Jeton Nourriture"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-a-food-sac-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1334205973dd91d2",
+       "image": "miniatures/acte-jeton-c-a-food-sac-v01.webp?v=13342059",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-food-sac-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-food-sac-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-b-1-1-snake-deathtouch",
+     "souche": "acte-jeton-b-1-1-snake-deathtouch",
+     "cartes": [
+      "Jeton Serpent 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-b-1-1-snake-deathtouch-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "105c3418462ac79c",
+       "image": "miniatures/acte-jeton-b-1-1-snake-deathtouch-v01.webp?v=105c3418",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-b-1-1-snake-deathtouch-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-b-1-1-snake-deathtouch-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-1-1-a-servo",
+     "souche": "acte-jeton-c-1-1-a-servo",
+     "cartes": [
+      "Jeton Servo 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-1-1-a-servo-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "01e72fbe45e3ca7a",
+       "image": "miniatures/acte-jeton-c-1-1-a-servo-v01.webp?v=01e72fbe",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-a-servo-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-a-servo-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-a-treasure-sac",
+     "souche": "acte-jeton-c-a-treasure-sac",
+     "cartes": [
+      "Jeton Trésor"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-a-treasure-sac-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "536daf5e063512c5",
+       "image": "miniatures/acte-jeton-c-a-treasure-sac-v01.webp?v=536daf5e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-treasure-sac-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-treasure-sac-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-w-1-1-vampire-lifelink",
+     "souche": "acte-jeton-w-1-1-vampire-lifelink",
+     "cartes": [
+      "Jeton Vampire 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-w-1-1-vampire-lifelink-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9a8a2b9e48d1c5d1",
+       "image": "miniatures/acte-jeton-w-1-1-vampire-lifelink-v01.webp?v=9a8a2b9e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-vampire-lifelink-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-vampire-lifelink-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-b-2-2-zombie-decayed",
+     "souche": "acte-jeton-b-2-2-zombie-decayed",
+     "cartes": [
+      "Jeton Zombie 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-b-2-2-zombie-decayed-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1da758430dbc8772",
+       "image": "miniatures/acte-jeton-b-2-2-zombie-decayed-v01.webp?v=1da75843",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-b-2-2-zombie-decayed-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-b-2-2-zombie-decayed-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-g-3-3-elephant",
+     "souche": "acte-jeton-g-3-3-elephant",
+     "cartes": [
+      "Jeton Éléphant 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-g-3-3-elephant-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1e6719f770c76c45",
+       "image": "miniatures/acte-jeton-g-3-3-elephant-v01.webp?v=1e6719f7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-g-3-3-elephant-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-g-3-3-elephant-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "04-kambal-teysa|kambal",
      "souche": "kambal",
      "cartes": [],
@@ -4728,6 +5916,24 @@
      ]
     },
     {
+     "cle": "04-kambal-teysa|acte-lotho-corrupt-shirriff",
+     "souche": "acte-lotho-corrupt-shirriff",
+     "cartes": [
+      "Lotho, Corrupt Shirriff"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-lotho-corrupt-shirriff-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9e21728a89b8896b",
+       "image": "miniatures/acte-lotho-corrupt-shirriff-v01.webp?v=9e21728a",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-lotho-corrupt-shirriff-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-lotho-corrupt-shirriff-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "04-kambal-teysa|duodrone",
      "souche": "duodrone",
      "cartes": [
@@ -4742,6 +5948,186 @@
        "image": "miniatures/duodrone-v01.webp?v=00a56bd0",
        "grande": "../cartes/04-kambal-teysa/apercus/duodrone-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/duodrone-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-marionette-apprentice",
+     "souche": "acte-marionette-apprentice",
+     "cartes": [
+      "Marionette Apprentice"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-marionette-apprentice-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fbc946d946f665a4",
+       "image": "miniatures/acte-marionette-apprentice-v01.webp?v=fbc946d9",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-marionette-apprentice-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-marionette-apprentice-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-mind-stone",
+     "souche": "acte-mind-stone",
+     "cartes": [
+      "Mind Stone"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-mind-stone-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3334c63180f6bbd0",
+       "image": "miniatures/acte-mind-stone-v01.webp?v=3334c631",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-mind-stone-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-mind-stone-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-mirkwood-bats",
+     "souche": "acte-mirkwood-bats",
+     "cartes": [
+      "Mirkwood Bats"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-mirkwood-bats-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "558682f93be6060e",
+       "image": "miniatures/acte-mirkwood-bats-v01.webp?v=558682f9",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-mirkwood-bats-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-mirkwood-bats-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-mondrak-glory-dominus",
+     "souche": "acte-mondrak-glory-dominus",
+     "cartes": [
+      "Mondrak, Glory Dominus"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-mondrak-glory-dominus-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "68b633d263222d1f",
+       "image": "miniatures/acte-mondrak-glory-dominus-v01.webp?v=68b633d2",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-mondrak-glory-dominus-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-mondrak-glory-dominus-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-nadier-s-nightblade",
+     "souche": "acte-nadier-s-nightblade",
+     "cartes": [
+      "Nadier's Nightblade"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-nadier-s-nightblade-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "897fa71d1f49c457",
+       "image": "miniatures/acte-nadier-s-nightblade-v01.webp?v=897fa71d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-nadier-s-nightblade-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-nadier-s-nightblade-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-ophiomancer",
+     "souche": "acte-ophiomancer",
+     "cartes": [
+      "Ophiomancer"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-ophiomancer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a37f58aa5ff07caf",
+       "image": "miniatures/acte-ophiomancer-v01.webp?v=a37f58aa",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-ophiomancer-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-ophiomancer-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-orzhov-basilica",
+     "souche": "acte-orzhov-basilica",
+     "cartes": [
+      "Orzhov Basilica"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-orzhov-basilica-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "33ba431e59c72673",
+       "image": "miniatures/acte-orzhov-basilica-v01.webp?v=33ba431e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-orzhov-basilica-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-orzhov-basilica-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-orzhov-signet",
+     "souche": "acte-orzhov-signet",
+     "cartes": [
+      "Orzhov Signet"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-orzhov-signet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8f5cfc14dc4bab32",
+       "image": "miniatures/acte-orzhov-signet-v01.webp?v=8f5cfc14",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-orzhov-signet-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-orzhov-signet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-path-to-exile",
+     "souche": "acte-path-to-exile",
+     "cartes": [
+      "Path to Exile"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-path-to-exile-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a664bf5b978f9ea0",
+       "image": "miniatures/acte-path-to-exile-v01.webp?v=a664bf5b",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-path-to-exile-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-path-to-exile-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-pitiless-plunderer",
+     "souche": "acte-pitiless-plunderer",
+     "cartes": [
+      "Pitiless Plunderer"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-pitiless-plunderer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "89fd0a118e5564c1",
+       "image": "miniatures/acte-pitiless-plunderer-v01.webp?v=89fd0a11",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-pitiless-plunderer-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-pitiless-plunderer-v01.svg"
       }
      ]
     },
@@ -4782,6 +6168,186 @@
      ]
     },
     {
+     "cle": "04-kambal-teysa|acte-pontiff-of-blight",
+     "souche": "acte-pontiff-of-blight",
+     "cartes": [
+      "Pontiff of Blight"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-pontiff-of-blight-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9fd33bcfcbcf8e3c",
+       "image": "miniatures/acte-pontiff-of-blight-v01.webp?v=9fd33bcf",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-pontiff-of-blight-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-pontiff-of-blight-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-search-the-premises",
+     "souche": "acte-search-the-premises",
+     "cartes": [
+      "Search the Premises"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-search-the-premises-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5b2bd505cd26d063",
+       "image": "miniatures/acte-search-the-premises-v01.webp?v=5b2bd505",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-search-the-premises-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-search-the-premises-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-selfless-spirit",
+     "souche": "acte-selfless-spirit",
+     "cartes": [
+      "Selfless Spirit"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-selfless-spirit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "54e6a6ee3f56f803",
+       "image": "miniatures/acte-selfless-spirit-v01.webp?v=54e6a6ee",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-selfless-spirit-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-selfless-spirit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-shadowy-backstreet",
+     "souche": "acte-shadowy-backstreet",
+     "cartes": [
+      "Shadowy Backstreet"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-shadowy-backstreet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cd742a184063ec15",
+       "image": "miniatures/acte-shadowy-backstreet-v01.webp?v=cd742a18",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-shadowy-backstreet-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-shadowy-backstreet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-shadrix-silverquill",
+     "souche": "acte-shadrix-silverquill",
+     "cartes": [
+      "Shadrix Silverquill"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-shadrix-silverquill-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f45667b2c7687e3e",
+       "image": "miniatures/acte-shadrix-silverquill-v01.webp?v=f45667b2",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-shadrix-silverquill-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-shadrix-silverquill-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-shattered-sanctum",
+     "souche": "acte-shattered-sanctum",
+     "cartes": [
+      "Shattered Sanctum"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-shattered-sanctum-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9ee44351514d8ece",
+       "image": "miniatures/acte-shattered-sanctum-v01.webp?v=9ee44351",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-shattered-sanctum-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-shattered-sanctum-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-skullclamp",
+     "souche": "acte-skullclamp",
+     "cartes": [
+      "Skullclamp"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-skullclamp-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d9a5d6e8f101f443",
+       "image": "miniatures/acte-skullclamp-v01.webp?v=d9a5d6e8",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-skullclamp-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-skullclamp-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-sol-ring",
+     "souche": "acte-sol-ring",
+     "cartes": [
+      "Sol Ring"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-sol-ring-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9199eee3a202007c",
+       "image": "miniatures/acte-sol-ring-v01.webp?v=9199eee3",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-sol-ring-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-sol-ring-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-stroke-of-midnight",
+     "souche": "acte-stroke-of-midnight",
+     "cartes": [
+      "Stroke of Midnight"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-stroke-of-midnight-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "bd999f2aea8c938a",
+       "image": "miniatures/acte-stroke-of-midnight-v01.webp?v=bd999f2a",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-stroke-of-midnight-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-stroke-of-midnight-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-suture-priest",
+     "souche": "acte-suture-priest",
+     "cartes": [
+      "Suture Priest"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-suture-priest-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2f6380f7079cfe81",
+       "image": "miniatures/acte-suture-priest-v01.webp?v=2f6380f7",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-suture-priest-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-suture-priest-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "04-kambal-teysa|marais-04",
      "souche": "marais-04",
      "cartes": [
@@ -4818,6 +6384,78 @@
      ]
     },
     {
+     "cle": "04-kambal-teysa|acte-swords-to-plowshares",
+     "souche": "acte-swords-to-plowshares",
+     "cartes": [
+      "Swords to Plowshares"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-swords-to-plowshares-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "62eb0256a0d62b17",
+       "image": "miniatures/acte-swords-to-plowshares-v01.webp?v=62eb0256",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-swords-to-plowshares-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-swords-to-plowshares-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-tainted-field",
+     "souche": "acte-tainted-field",
+     "cartes": [
+      "Tainted Field"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-tainted-field-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c7f5799bd707a744",
+       "image": "miniatures/acte-tainted-field-v01.webp?v=c7f5799b",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-tainted-field-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-tainted-field-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-talisman-of-hierarchy",
+     "souche": "acte-talisman-of-hierarchy",
+     "cartes": [
+      "Talisman of Hierarchy"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-talisman-of-hierarchy-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "eca5c53aef9e51ff",
+       "image": "miniatures/acte-talisman-of-hierarchy-v01.webp?v=eca5c53a",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-talisman-of-hierarchy-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-talisman-of-hierarchy-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-tempt-with-bunnies",
+     "souche": "acte-tempt-with-bunnies",
+     "cartes": [
+      "Tempt with Bunnies"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-tempt-with-bunnies-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "373aded50252dbe0",
+       "image": "miniatures/acte-tempt-with-bunnies-v01.webp?v=373aded5",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-tempt-with-bunnies-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-tempt-with-bunnies-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "04-kambal-teysa|teysa",
      "souche": "teysa",
      "cartes": [],
@@ -4830,6 +6468,24 @@
        "image": "miniatures/teysa-v01.webp?v=8b5c14a4",
        "grande": "../cartes/04-kambal-teysa/apercus/teysa-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/teysa-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-teysa-karlov",
+     "souche": "acte-teysa-karlov",
+     "cartes": [
+      "Teysa Karlov"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-teysa-karlov-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d01a218c71c33ed8",
+       "image": "miniatures/acte-teysa-karlov-v01.webp?v=d01a218c",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-teysa-karlov-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-teysa-karlov-v01.svg"
       }
      ]
     },
@@ -4898,6 +6554,222 @@
        "image": "miniatures/teysa-nb-v01.webp?v=1cd4c3bc",
        "grande": "../cartes/04-kambal-teysa/apercus/teysa-nb-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/teysa-nb-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-thalisse-reverent-medium",
+     "souche": "acte-thalisse-reverent-medium",
+     "cartes": [
+      "Thalisse, Reverent Medium"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-thalisse-reverent-medium-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "875902ad568d5823",
+       "image": "miniatures/acte-thalisse-reverent-medium-v01.webp?v=875902ad",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-thalisse-reverent-medium-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-thalisse-reverent-medium-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-vault-of-champions",
+     "souche": "acte-vault-of-champions",
+     "cartes": [
+      "Vault of Champions"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-vault-of-champions-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "795c194ab2bcb2ae",
+       "image": "miniatures/acte-vault-of-champions-v01.webp?v=795c194a",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-vault-of-champions-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-vault-of-champions-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-vault-of-the-archangel",
+     "souche": "acte-vault-of-the-archangel",
+     "cartes": [
+      "Vault of the Archangel"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-vault-of-the-archangel-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b6c950ad370ab281",
+       "image": "miniatures/acte-vault-of-the-archangel-v01.webp?v=b6c950ad",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-vault-of-the-archangel-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-vault-of-the-archangel-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-village-rites",
+     "souche": "acte-village-rites",
+     "cartes": [
+      "Village Rites"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-village-rites-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f07c2f294873b11f",
+       "image": "miniatures/acte-village-rites-v01.webp?v=f07c2f29",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-village-rites-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-village-rites-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-viscera-seer",
+     "souche": "acte-viscera-seer",
+     "cartes": [
+      "Viscera Seer"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-viscera-seer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "201541d1cc054b75",
+       "image": "miniatures/acte-viscera-seer-v01.webp?v=201541d1",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-viscera-seer-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-viscera-seer-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-wedding-ring",
+     "souche": "acte-wedding-ring",
+     "cartes": [
+      "Wedding Ring"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-wedding-ring-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3ebaf4b94907fd0b",
+       "image": "miniatures/acte-wedding-ring-v01.webp?v=3ebaf4b9",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-wedding-ring-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-wedding-ring-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-welcoming-vampire",
+     "souche": "acte-welcoming-vampire",
+     "cartes": [
+      "Welcoming Vampire"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-welcoming-vampire-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "93e1f3d454878503",
+       "image": "miniatures/acte-welcoming-vampire-v01.webp?v=93e1f3d4",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-welcoming-vampire-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-welcoming-vampire-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-westvale-abbey",
+     "souche": "acte-westvale-abbey",
+     "cartes": [
+      "Westvale Abbey // Ormendahl, Profane Prince"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-westvale-abbey-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "276e571dd2fee517",
+       "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-ormendahl-profane-prince",
+     "souche": "acte-ormendahl-profane-prince",
+     "cartes": [
+      "Westvale Abbey // Ormendahl, Profane Prince"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-ormendahl-profane-prince-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e969609c7545c7f5",
+       "image": "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-witch-s-oven",
+     "souche": "acte-witch-s-oven",
+     "cartes": [
+      "Witch's Oven"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-witch-s-oven-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "06ffd85e2af53e1d",
+       "image": "miniatures/acte-witch-s-oven-v01.webp?v=06ffd85e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-witch-s-oven-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-witch-s-oven-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-woe-strider",
+     "souche": "acte-woe-strider",
+     "cartes": [
+      "Woe Strider"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-woe-strider-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f051adeb64a7e055",
+       "image": "miniatures/acte-woe-strider-v01.webp?v=f051adeb",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-woe-strider-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-woe-strider-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-zulaport-cutthroat",
+     "souche": "acte-zulaport-cutthroat",
+     "cartes": [
+      "Zulaport Cutthroat"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-zulaport-cutthroat-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8e8e8c13bb276410",
+       "image": "miniatures/acte-zulaport-cutthroat-v01.webp?v=8e8e8c13",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-zulaport-cutthroat-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-zulaport-cutthroat-v01.svg"
       }
      ]
     }

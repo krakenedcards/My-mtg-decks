@@ -8,35 +8,36 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
-| Bovidé | 2/2 | blanc | — | 1 | à faire |
-| Centaure | 3/3 | vert | Protection contre le noir | 1 | à faire |
-| Changeforme | 3/2 | incolore | Changelin | 1 | à faire |
-| Chien | 1/1 | blanc | — | 1 | à faire |
-| Chèvre | 0/1 | blanc | — | 2 | à faire |
-| Eldrazi | 10/10 | incolore | — | 1 | à faire |
-| Encrelin | 2/1 | blanc, noir | Vol | 3 | à faire |
-| Esprit | 1/1 | blanc | Vol | 2 | à faire |
-| Esprit | 1/1 | incolore | — | 1 | à faire |
-| Esprit | 1/1 | blanc, noir | Vol | 1 | à faire |
-| Humain | 1/1 | blanc | — | 1 | à faire |
-| Humain et Clerc | 1/1 | blanc, noir | — | 1 | à faire |
-| Humain et Soldat | 1/1 | blanc | — | 1 | à faire |
-| Lapin | 1/1 | blanc | — | 1 | à faire |
-| Serpent | 1/1 | noir | Contact mortel | 1 | à faire |
-| Servo | 1/1 | incolore | — | 1 | à faire |
-| Vampire | 1/1 | blanc | Lien de vie | 1 | à faire |
-| Zombie | 2/2 | noir | Décomposition | 1 | à faire |
-| Éléphant | 3/3 | vert | — | 1 | à faire |
-| Carte | — | incolore | {1}, {T}, sacrifiez cet artefact : Une créature ciblée qu… | 1 | à faire |
-| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 2 | à faire |
-| Nourriture | — | incolore | {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points d… | 1 | à faire |
-| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 5 | à faire |
+| Bovidé | 2/2 | blanc | — | 1 | oui |
+| Centaure | 3/3 | vert | Protection contre le noir | 1 | oui |
+| Changeforme | 3/2 | incolore | Changelin | 1 | oui |
+| Chien | 1/1 | blanc | — | 1 | oui |
+| Chèvre | 0/1 | blanc | — | 2 | oui |
+| Eldrazi | 10/10 | incolore | — | 1 | oui |
+| Encrelin | 2/1 | blanc, noir | Vol | 3 | oui |
+| Esprit | 1/1 | blanc | Vol | 2 | oui |
+| Esprit | 1/1 | incolore | — | 1 | oui |
+| Esprit | 1/1 | blanc, noir | Vol | 1 | oui |
+| Humain | 1/1 | blanc | — | 1 | oui |
+| Humain et Clerc | 1/1 | blanc, noir | — | 1 | oui |
+| Humain et Soldat | 1/1 | blanc | — | 1 | oui |
+| Lapin | 1/1 | blanc | — | 1 | oui |
+| Serpent | 1/1 | noir | Contact mortel | 1 | oui |
+| Servo | 1/1 | incolore | — | 1 | oui |
+| Vampire | 1/1 | blanc | Lien de vie | 1 | oui |
+| Zombie | 2/2 | noir | Décomposition | 1 | oui |
+| Éléphant | 3/3 | vert | — | 1 | oui |
+| Carte | — | incolore | {1}, {T}, sacrifiez cet artefact : Une créature ciblée qu… | 1 | oui |
+| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 2 | oui |
+| Nourriture | — | incolore | {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points d… | 1 | oui |
+| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 5 | oui |
 
 ## Bovidé — 2/2
 
 - Clé : `Jeton/w_2_2_ox`
 - Ligne de type : Créature-jeton : bovidé (anglais : Token Creature Ox)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-2-2-ox-v01`
 - Créé par : Intervention bovine (Bovine Intervention)
   - Intervention bovine : « Son contrôleur crée un jeton de créature 2/2 blanche Bovidé. »
 
@@ -47,6 +48,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : vert
 - Texte :
   > Protection contre le noir
+- Proxy : `acte-jeton-g-3-3-centaur-pro-black-v01`
 - Créé par : Horreur au rabais (Hunted Horror)
   - Horreur au rabais : « Quand l'Horreur au rabais arrive en jeu, mettez en jeu, sous le contrôle de l'adversaire ciblé, deux jetons de créature 3/3 verte Centaure avec la protection contre le noir. »
 
@@ -57,6 +59,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > Changelin
+- Proxy : `acte-jeton-c-3-2-shapeshifter-changeling-v01`
 - Créé par : Connexions du marché noir (Black Market Connections)
   - Connexions du marché noir : « • Engager un mercenaire — Créez un jeton de créature 3/2 incolore Changeforme avec le changelin. »
 
@@ -65,6 +68,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/w_1_1_dog`
 - Ligne de type : Créature-jeton : chien (anglais : Token Creature Dog)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-1-1-dog-v01`
 - Créé par : Brutos au rabais (Hunted Bonebrute)
   - Brutos au rabais : « Quand le Brutos au rabais arrive sur le champ de bataille, un adversaire ciblé crée deux jetons de créature 1/1 blanche Chien. »
 
@@ -73,6 +77,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/w_0_1_goat`
 - Ligne de type : Créature-jeton : chèvre (anglais : Token Creature Goat)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-0-1-goat-v01`
 - Créé par : Troll du ponceau (Clackbridge Troll), Enjambeur du malheur (Woe Strider)
   - Troll du ponceau : « Quand le Troll du ponceau arrive sur le champ de bataille, l'adversaire ciblé crée trois jetons de créature 0/1 blanche Chèvre. »
   - Enjambeur du malheur : « Quand l'Enjambeur du malheur arrive sur le champ de bataille, créez un jeton de créature 0/1 blanche Chèvre. »
@@ -82,6 +87,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_10_10_eldrazi`
 - Ligne de type : Créature-jeton : eldrazi (anglais : Token Creature Eldrazi)
 - Couleur : incolore
+- Proxy : `acte-jeton-c-10-10-eldrazi-v01`
 - Créé par : Idole de l'oubli (Idol of Oblivion)
   - Idole de l'oubli : « {8}, {T}, sacrifiez l'Idole de l'oubli : Créez un jeton de créature 10/10 incolore Eldrazi. »
 
@@ -92,6 +98,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc, noir
 - Texte :
   > Vol
+- Proxy : `acte-jeton-wb-2-1-inkling-flying-v01`
 - Créé par : Calligraphe de combat (Combat Calligrapher), Bouclier d'encre (Inkshield), Shadrix Plumargent (Shadrix Silverquill)
   - Calligraphe de combat : « À chaque fois qu'un joueur attaque un de vos adversaires, ce joueur attaquant crée un jeton de créature 2/1 blanche et noire Encrelin avec le vol engagé qui attaque cet adversaire. »
   - Bouclier d'encre : « Pour chaque 1 blessure prévenue de cette manière, créez un jeton de créature 2/1 blanche et noire Encrelin avec le vol. »
@@ -104,6 +111,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc
 - Texte :
   > Vol
+- Proxy : `acte-jeton-w-1-1-spirit-flying-v01`
 - Créé par : Offrande bienveillante (Benevolent Offering), Thalisse, révérende médium (Thalisse, Reverent Medium)
   - Offrande bienveillante : « Ce joueur et vous créez chacun trois jetons de créature 1/1 blanche Esprit avec le vol. »
   - Thalisse, révérende médium : « Au début de chaque étape de fin, créez X jetons de créature 1/1 blanche Esprit avec le vol, X étant le nombre de jetons que vous avez créés ce tour-ci. »
@@ -113,6 +121,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_spirit`
 - Ligne de type : Créature-jeton : esprit (anglais : Token Creature Spirit)
 - Couleur : incolore
+- Proxy : `acte-jeton-c-1-1-spirit-v01`
 - Créé par : Cerisaie interdite (Forbidden Orchard)
   - Cerisaie interdite : « À chaque fois que vous engagez la Cerisaie interdite pour du mana, mettez en jeu un jeton de créature 1/1 incolore Esprit sous le contrôle de l'adversaire ciblé. »
 
@@ -123,6 +132,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc, noir
 - Texte :
   > Vol
+- Proxy : `acte-jeton-wb-1-1-spirit-flying-v01`
 - Créé par : Teysa, oligarque opulente (Teysa, Opulent Oligarch)
   - Teysa, oligarque opulente : « À chaque fois qu'un indice que vous contrôlez est mis dans un cimetière depuis le champ de bataille, créez un jeton de créature 1/1 blanche et noire Esprit avec le vol. »
 
@@ -131,6 +141,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/w_1_1_human`
 - Ligne de type : Créature-jeton : humain (anglais : Token Creature Human)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-1-1-human-v01`
 - Créé par : Coup de minuit (Stroke of Midnight)
   - Coup de minuit : « Son contrôleur crée un jeton de créature 1/1 blanche humain. »
 
@@ -139,6 +150,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/wb_1_1_human_cleric`
 - Ligne de type : Créature-jeton : humain et clerc (anglais : Token Creature Human Cleric)
 - Couleur : blanc, noir
+- Proxy : `acte-jeton-wb-1-1-human-cleric-v01`
 - Créé par : Westvale Abbey // Ormendahl, Profane Prince
   - Westvale Abbey // Ormendahl, Profane Prince : « {5}, {T}, payez 1 point de vie : Mettez sur le champ de bataille un jeton de créature 1/1 blanche et noire Humain et Clerc. »
 
@@ -147,6 +159,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/w_1_1_human_soldier`
 - Ligne de type : Créature-jeton : humain et soldat (anglais : Token Creature Human Soldier)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-1-1-human-soldier-v01`
 - Créé par : Bastion du souvenir (Bastion of Remembrance)
   - Bastion du souvenir : « Quand le Bastion du souvenir arrive sur le champ de bataille, créez un jeton de créature 1/1 blanche Humain et Soldat. »
 
@@ -155,6 +168,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/w_1_1_rabbit`
 - Ligne de type : Créature-jeton : lapin (anglais : Token Creature Rabbit)
 - Couleur : blanc
+- Proxy : `acte-jeton-w-1-1-rabbit-v01`
 - Créé par : Tenter avec des lapins (Tempt with Bunnies)
   - Tenter avec des lapins : « Offre tentante — Piochez une carte et créez un jeton de créature 1/1 blanche Lapin. Puis chaque adversaire peut piocher une carte et créer un jeton de créature 1/1 blanche Lapin. Pour chaque adversaire qui fait ainsi, vous piochez une carte et vous créez un jeton de créature 1/1 blanche Lapin. »
 
@@ -165,6 +179,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : noir
 - Texte :
   > Contact mortel
+- Proxy : `acte-jeton-b-1-1-snake-deathtouch-v01`
 - Créé par : Ophiomancienne (Ophiomancer)
   - Ophiomancienne : « Au début de chaque entretien, si vous ne contrôlez aucun serpent, mettez sur le champ de bataille un jeton de créature 1/1 noire Serpent avec le contact mortel. »
 
@@ -173,6 +188,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_a_servo`
 - Ligne de type : Créature-artefact-jeton : servo (anglais : Token Artifact Creature Servo)
 - Couleur : incolore
+- Proxy : `acte-jeton-c-1-1-a-servo-v01`
 - Créé par : Apprentie marionnettiste (Marionette Apprentice)
 
 ## Vampire — 1/1
@@ -182,6 +198,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc
 - Texte :
   > Lien de vie
+- Proxy : `acte-jeton-w-1-1-vampire-lifelink-v01`
 - Créé par : Conquérant charismatique (Charismatic Conqueror)
   - Conquérant charismatique : « S'il ne le fait pas, vous créez un jeton de créature 1/1 blanche Vampire avec le lien de vie. »
 
@@ -192,6 +209,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : noir
 - Texte :
   > Décomposition
+- Proxy : `acte-jeton-b-2-2-zombie-decayed-v01`
 - Créé par : Jadar, meneur de goule de Néphalie (Jadar, Ghoulcaller of Nephalia)
   - Jadar, meneur de goule de Néphalie : « Au début de votre étape de fin, si vous ne contrôlez pas de créature avec la décomposition, créez un jeton de créature 2/2 noire Zombie avec la décomposition. »
 
@@ -200,6 +218,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_3_3_elephant`
 - Ligne de type : Créature-jeton : éléphant (anglais : Token Creature Elephant)
 - Couleur : vert
+- Proxy : `acte-jeton-g-3-3-elephant-v01`
 - Créé par : Cadeau généreux (Generous Gift)
   - Cadeau généreux : « Son contrôleur crée un jeton de créature 3/3 verte Éléphant. »
 
@@ -210,6 +229,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {1}, {T}, sacrifiez cet artefact : Une créature ciblée que vous contrôlez explore. N'activez qu'en tant que rituel.
+- Proxy : `acte-jeton-c-a-map-sac-explore-v01`
 - Créé par : Sortie explosive (Get Lost)
   - Sortie explosive : « Son contrôleur crée deux jetons Carte. »
 
@@ -220,6 +240,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, sacrifiez cet artefact : Piochez une carte.
+- Proxy : `acte-jeton-c-a-clue-draw-v01`
 - Créé par : Fouiller les lieux (Search the Premises), Teysa, oligarque opulente (Teysa, Opulent Oligarch)
   - Teysa, oligarque opulente : « À chaque fois qu'un indice que vous contrôlez est mis dans un cimetière depuis le champ de bataille, créez un jeton de créature 1/1 blanche et noire Esprit avec le vol. »
 
@@ -230,6 +251,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points de vie.
+- Proxy : `acte-jeton-c-a-food-sac-v01`
 - Créé par : Four de l'envoûteuse (Witch's Oven)
   - Four de l'envoûteuse : « {T}, sacrifiez une créature : Créez un jeton Nourriture. Si l'endurance de la créature sacrifiée était supérieure ou égale à 4, créez deux jetons Nourriture à la place. »
 
@@ -240,6 +262,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix.
+- Proxy : `acte-jeton-c-a-treasure-sac-v01`
 - Créé par : Connexions du marché noir (Black Market Connections), Dispute mortelle (Deadly Dispute), Lotho, shirriff corrompu (Lotho, Corrupt Shirriff), Duodrone défilant (Marching Duodrone), Saccageur impitoyable (Pitiless Plunderer)
   - Connexions du marché noir : « • Vendre de la contrebande — Créez un jeton Trésor. »
   - Dispute mortelle : « Piochez deux cartes et créez un jeton Trésor. »

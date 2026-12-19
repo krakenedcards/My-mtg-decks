@@ -8446,6 +8446,314 @@
     ],
     "Swamp": [
      "miniatures/marais-04-v03.webp?v=60c92b0f"
+    ],
+    "Command Tower": [
+     "miniatures/acte-command-tower-v01.webp?v=11fb1611"
+    ],
+    "Godless Shrine": [
+     "miniatures/acte-godless-shrine-v01.webp?v=3bce6de1"
+    ],
+    "Isolated Chapel": [
+     "miniatures/acte-isolated-chapel-v01.webp?v=7e0b5af3"
+    ],
+    "Caves of Koilos": [
+     "miniatures/acte-caves-of-koilos-v01.webp?v=74747ffb"
+    ],
+    "Vault of Champions": [
+     "miniatures/acte-vault-of-champions-v01.webp?v=795c194a"
+    ],
+    "Shattered Sanctum": [
+     "miniatures/acte-shattered-sanctum-v01.webp?v=9ee44351"
+    ],
+    "Fetid Heath": [
+     "miniatures/acte-fetid-heath-v01.webp?v=d3160de8"
+    ],
+    "Tainted Field": [
+     "miniatures/acte-tainted-field-v01.webp?v=c7f5799b"
+    ],
+    "Brightclimb Pathway // Grimclimb Pathway": [
+     "miniatures/acte-brightclimb-pathway-v01.webp?v=922ee87e",
+     "miniatures/acte-grimclimb-pathway-v01.webp?v=6e7d0d9d"
+    ],
+    "Forbidden Orchard": [
+     "miniatures/acte-forbidden-orchard-v01.webp?v=7b6b8dbd"
+    ],
+    "Exotic Orchard": [
+     "miniatures/acte-exotic-orchard-v01.webp?v=1bd19244"
+    ],
+    "Bojuka Bog": [
+     "miniatures/acte-bojuka-bog-v01.webp?v=fba7eae7"
+    ],
+    "High Market": [
+     "miniatures/acte-high-market-v01.webp?v=0c9e3ee5"
+    ],
+    "Westvale Abbey // Ormendahl, Profane Prince": [
+     "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
+     "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c"
+    ],
+    "Vault of the Archangel": [
+     "miniatures/acte-vault-of-the-archangel-v01.webp?v=b6c950ad"
+    ],
+    "Orzhov Basilica": [
+     "miniatures/acte-orzhov-basilica-v01.webp?v=33ba431e"
+    ],
+    "Shadowy Backstreet": [
+     "miniatures/acte-shadowy-backstreet-v01.webp?v=cd742a18"
+    ],
+    "Sol Ring": [
+     "miniatures/acte-sol-ring-v01.webp?v=9199eee3"
+    ],
+    "Arcane Signet": [
+     "miniatures/acte-arcane-signet-v01.webp?v=1f320a3b"
+    ],
+    "Orzhov Signet": [
+     "miniatures/acte-orzhov-signet-v01.webp?v=8f5cfc14"
+    ],
+    "Talisman of Hierarchy": [
+     "miniatures/acte-talisman-of-hierarchy-v01.webp?v=eca5c53a"
+    ],
+    "Mind Stone": [
+     "miniatures/acte-mind-stone-v01.webp?v=3334c631"
+    ],
+    "Lotho, Corrupt Shirriff": [
+     "miniatures/acte-lotho-corrupt-shirriff-v01.webp?v=9e21728a"
+    ],
+    "Pitiless Plunderer": [
+     "miniatures/acte-pitiless-plunderer-v01.webp?v=89fd0a11"
+    ],
+    "Pontiff of Blight": [
+     "miniatures/acte-pontiff-of-blight-v01.webp?v=9fd33bcf"
+    ],
+    "Charismatic Conqueror": [
+     "miniatures/acte-charismatic-conqueror-v01.webp?v=7fc5bc6e"
+    ],
+    "Hunted Horror": [
+     "miniatures/acte-hunted-horror-v01.webp?v=98139cd0"
+    ],
+    "Hunted Bonebrute": [
+     "miniatures/acte-hunted-bonebrute-v01.webp?v=3276442e"
+    ],
+    "Combat Calligrapher": [
+     "miniatures/acte-combat-calligrapher-v01.webp?v=f851d116"
+    ],
+    "Clackbridge Troll": [
+     "miniatures/acte-clackbridge-troll-v01.webp?v=5f8448a4"
+    ],
+    "Shadrix Silverquill": [
+     "miniatures/acte-shadrix-silverquill-v01.webp?v=f45667b2"
+    ],
+    "Benevolent Offering": [
+     "miniatures/acte-benevolent-offering-v01.webp?v=0e8efa51"
+    ],
+    "Tempt with Bunnies": [
+     "miniatures/acte-tempt-with-bunnies-v01.webp?v=373aded5"
+    ],
+    "Wedding Ring": [
+     "miniatures/acte-wedding-ring-v01.webp?v=3ebaf4b9"
+    ],
+    "Black Market Connections": [
+     "miniatures/acte-black-market-connections-v01.webp?v=9eb0be92"
+    ],
+    "Thalisse, Reverent Medium": [
+     "miniatures/acte-thalisse-reverent-medium-v01.webp?v=875902ad"
+    ],
+    "Jadar, Ghoulcaller of Nephalia": [
+     "miniatures/acte-jadar-ghoulcaller-of-nephalia-v01.webp?v=76bdf25f"
+    ],
+    "Ophiomancer": [
+     "miniatures/acte-ophiomancer-v01.webp?v=a37f58aa"
+    ],
+    "Suture Priest": [
+     "miniatures/acte-suture-priest-v01.webp?v=2f6380f7"
+    ],
+    "Blood Artist": [
+     "miniatures/acte-blood-artist-v01.webp?v=bc8205e5"
+    ],
+    "Zulaport Cutthroat": [
+     "miniatures/acte-zulaport-cutthroat-v01.webp?v=8e8e8c13"
+    ],
+    "Corpse Knight": [
+     "miniatures/acte-corpse-knight-v01.webp?v=aae5277e"
+    ],
+    "Cruel Celebrant": [
+     "miniatures/acte-cruel-celebrant-v01.webp?v=3aec9fd2"
+    ],
+    "Elas il-Kor, Sadistic Pilgrim": [
+     "miniatures/acte-elas-il-kor-sadistic-pilgrim-v01.webp?v=55f50456"
+    ],
+    "Mirkwood Bats": [
+     "miniatures/acte-mirkwood-bats-v01.webp?v=558682f9"
+    ],
+    "Nadier's Nightblade": [
+     "miniatures/acte-nadier-s-nightblade-v01.webp?v=897fa71d"
+    ],
+    "Marionette Apprentice": [
+     "miniatures/acte-marionette-apprentice-v01.webp?v=fbc946d9"
+    ],
+    "Bastion of Remembrance": [
+     "miniatures/acte-bastion-of-remembrance-v01.webp?v=1729e700"
+    ],
+    "Blind Obedience": [
+     "miniatures/acte-blind-obedience-v01.webp?v=601ec2e0"
+    ],
+    "Viscera Seer": [
+     "miniatures/acte-viscera-seer-v01.webp?v=201541d1"
+    ],
+    "Carrion Feeder": [
+     "miniatures/acte-carrion-feeder-v01.webp?v=8dc90af0"
+    ],
+    "Woe Strider": [
+     "miniatures/acte-woe-strider-v01.webp?v=f051adeb"
+    ],
+    "Ashnod's Altar": [
+     "miniatures/acte-ashnod-s-altar-v01.webp?v=ec6d448b"
+    ],
+    "Bartolomé del Presidio": [
+     "miniatures/acte-bartolom-del-presidio-v01.webp?v=79fa2adb"
+    ],
+    "Witch's Oven": [
+     "miniatures/acte-witch-s-oven-v01.webp?v=06ffd85e"
+    ],
+    "Skullclamp": [
+     "miniatures/acte-skullclamp-v01.webp?v=d9a5d6e8"
+    ],
+    "Idol of Oblivion": [
+     "miniatures/acte-idol-of-oblivion-v01.webp?v=ed6989c8"
+    ],
+    "Bennie Bracks, Zoologist": [
+     "miniatures/acte-bennie-bracks-zoologist-v01.webp?v=0500a456"
+    ],
+    "Welcoming Vampire": [
+     "miniatures/acte-welcoming-vampire-v01.webp?v=93e1f3d4"
+    ],
+    "Deadly Dispute": [
+     "miniatures/acte-deadly-dispute-v01.webp?v=f8fc6689"
+    ],
+    "Village Rites": [
+     "miniatures/acte-village-rites-v01.webp?v=f07c2f29"
+    ],
+    "Search the Premises": [
+     "miniatures/acte-search-the-premises-v01.webp?v=5b2bd505"
+    ],
+    "Caretaker's Talent": [
+     "miniatures/acte-caretaker-s-talent-v01.webp?v=7154c5db"
+    ],
+    "Swords to Plowshares": [
+     "miniatures/acte-swords-to-plowshares-v01.webp?v=62eb0256"
+    ],
+    "Path to Exile": [
+     "miniatures/acte-path-to-exile-v01.webp?v=a664bf5b"
+    ],
+    "Stroke of Midnight": [
+     "miniatures/acte-stroke-of-midnight-v01.webp?v=bd999f2a"
+    ],
+    "Generous Gift": [
+     "miniatures/acte-generous-gift-v01.webp?v=34e29bed"
+    ],
+    "Get Lost": [
+     "miniatures/acte-get-lost-v01.webp?v=668415fb"
+    ],
+    "Bovine Intervention": [
+     "miniatures/acte-bovine-intervention-v01.webp?v=063d472d"
+    ],
+    "Anguished Unmaking": [
+     "miniatures/acte-anguished-unmaking-v01.webp?v=27393fc7"
+    ],
+    "Damn": [
+     "miniatures/acte-damn-v01.webp?v=c1d4730c"
+    ],
+    "Austere Command": [
+     "miniatures/acte-austere-command-v01.webp?v=b32f744a"
+    ],
+    "Selfless Spirit": [
+     "miniatures/acte-selfless-spirit-v01.webp?v=54e6a6ee"
+    ],
+    "Anointed Procession": [
+     "miniatures/acte-anointed-procession-v01.webp?v=9058ab66"
+    ],
+    "Mondrak, Glory Dominus": [
+     "miniatures/acte-mondrak-glory-dominus-v01.webp?v=68b633d2"
+    ],
+    "Teysa Karlov": [
+     "miniatures/acte-teysa-karlov-v01.webp?v=d01a218c"
+    ],
+    "Inkshield": [
+     "miniatures/acte-inkshield-v01.webp?v=2d3d8b27"
+    ],
+    "Gray Merchant of Asphodel": [
+     "miniatures/acte-gray-merchant-of-asphodel-v01.webp?v=e1c2b9cf"
+    ],
+    "Jeton/w_2_2_ox": [
+     "miniatures/acte-jeton-w-2-2-ox-v01.webp?v=1ca4c26d"
+    ],
+    "Jeton/g_3_3_centaur_pro_black": [
+     "miniatures/acte-jeton-g-3-3-centaur-pro-black-v01.webp?v=c8741c72"
+    ],
+    "Jeton/c_3_2_shapeshifter_changeling": [
+     "miniatures/acte-jeton-c-3-2-shapeshifter-changeling-v01.webp?v=e890e198"
+    ],
+    "Jeton/w_1_1_dog": [
+     "miniatures/acte-jeton-w-1-1-dog-v01.webp?v=30c6572b"
+    ],
+    "Jeton/w_0_1_goat": [
+     "miniatures/acte-jeton-w-0-1-goat-v01.webp?v=ad18edcd"
+    ],
+    "Jeton/c_10_10_eldrazi": [
+     "miniatures/acte-jeton-c-10-10-eldrazi-v01.webp?v=783a51c5"
+    ],
+    "Jeton/wb_2_1_inkling_flying": [
+     "miniatures/acte-jeton-wb-2-1-inkling-flying-v01.webp?v=a9ae49f1"
+    ],
+    "Jeton/w_1_1_spirit_flying": [
+     "miniatures/acte-jeton-w-1-1-spirit-flying-v01.webp?v=ff5bdfe7"
+    ],
+    "Jeton/c_1_1_spirit": [
+     "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4"
+    ],
+    "Jeton/wb_1_1_spirit_flying": [
+     "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72"
+    ],
+    "Jeton/w_1_1_human": [
+     "miniatures/acte-jeton-w-1-1-human-v01.webp?v=d06febf1"
+    ],
+    "Jeton/wb_1_1_human_cleric": [
+     "miniatures/acte-jeton-wb-1-1-human-cleric-v01.webp?v=dd3634a7"
+    ],
+    "Jeton/w_1_1_human_soldier": [
+     "miniatures/acte-jeton-w-1-1-human-soldier-v01.webp?v=317650e0"
+    ],
+    "Jeton/w_1_1_rabbit": [
+     "miniatures/acte-jeton-w-1-1-rabbit-v01.webp?v=4750eb00"
+    ],
+    "Jeton/b_1_1_snake_deathtouch": [
+     "miniatures/acte-jeton-b-1-1-snake-deathtouch-v01.webp?v=105c3418"
+    ],
+    "Jeton/c_1_1_a_servo": [
+     "miniatures/acte-jeton-c-1-1-a-servo-v01.webp?v=01e72fbe"
+    ],
+    "Jeton/w_1_1_vampire_lifelink": [
+     "miniatures/acte-jeton-w-1-1-vampire-lifelink-v01.webp?v=9a8a2b9e"
+    ],
+    "Jeton/b_2_2_zombie_decayed": [
+     "miniatures/acte-jeton-b-2-2-zombie-decayed-v01.webp?v=1da75843"
+    ],
+    "Jeton/g_3_3_elephant": [
+     "miniatures/acte-jeton-g-3-3-elephant-v01.webp?v=1e6719f7"
+    ],
+    "Jeton/c_a_map_sac_explore": [
+     "miniatures/acte-jeton-c-a-map-sac-explore-v01.webp?v=46cfb0ee"
+    ],
+    "Jeton/c_a_clue_draw": [
+     "miniatures/acte-jeton-c-a-clue-draw-v01.webp?v=56211e27"
+    ],
+    "Jeton/c_a_food_sac": [
+     "miniatures/acte-jeton-c-a-food-sac-v01.webp?v=13342059"
+    ],
+    "Jeton/c_a_treasure_sac": [
+     "miniatures/acte-jeton-c-a-treasure-sac-v01.webp?v=536daf5e"
+    ],
+    "Copie": [
+     "miniatures/acte-copie-v01.webp?v=7ae471fe"
     ]
    },
    "impression": {
@@ -8477,6 +8785,626 @@
      {
       "png": "../cartes/04-kambal-teysa/apercus/marais-04-v03.png",
       "svg": "../cartes/04-kambal-teysa/cartes/marais-04-v03.svg"
+     }
+    ],
+    "Command Tower": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-command-tower-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-command-tower-v01.svg"
+     }
+    ],
+    "Godless Shrine": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-godless-shrine-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-godless-shrine-v01.svg"
+     }
+    ],
+    "Isolated Chapel": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-isolated-chapel-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-isolated-chapel-v01.svg"
+     }
+    ],
+    "Caves of Koilos": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-caves-of-koilos-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-caves-of-koilos-v01.svg"
+     }
+    ],
+    "Vault of Champions": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-vault-of-champions-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-vault-of-champions-v01.svg"
+     }
+    ],
+    "Shattered Sanctum": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-shattered-sanctum-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-shattered-sanctum-v01.svg"
+     }
+    ],
+    "Fetid Heath": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-fetid-heath-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-fetid-heath-v01.svg"
+     }
+    ],
+    "Tainted Field": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-tainted-field-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-tainted-field-v01.svg"
+     }
+    ],
+    "Brightclimb Pathway // Grimclimb Pathway": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-brightclimb-pathway-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-brightclimb-pathway-v01.svg"
+     },
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-grimclimb-pathway-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-grimclimb-pathway-v01.svg"
+     }
+    ],
+    "Forbidden Orchard": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-forbidden-orchard-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-forbidden-orchard-v01.svg"
+     }
+    ],
+    "Exotic Orchard": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-exotic-orchard-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-exotic-orchard-v01.svg"
+     }
+    ],
+    "Bojuka Bog": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-bojuka-bog-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-bojuka-bog-v01.svg"
+     }
+    ],
+    "High Market": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-high-market-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-high-market-v01.svg"
+     }
+    ],
+    "Westvale Abbey // Ormendahl, Profane Prince": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
+     },
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
+     }
+    ],
+    "Vault of the Archangel": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-vault-of-the-archangel-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-vault-of-the-archangel-v01.svg"
+     }
+    ],
+    "Orzhov Basilica": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-orzhov-basilica-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-orzhov-basilica-v01.svg"
+     }
+    ],
+    "Shadowy Backstreet": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-shadowy-backstreet-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-shadowy-backstreet-v01.svg"
+     }
+    ],
+    "Sol Ring": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-sol-ring-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-sol-ring-v01.svg"
+     }
+    ],
+    "Arcane Signet": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-arcane-signet-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-arcane-signet-v01.svg"
+     }
+    ],
+    "Orzhov Signet": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-orzhov-signet-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-orzhov-signet-v01.svg"
+     }
+    ],
+    "Talisman of Hierarchy": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-talisman-of-hierarchy-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-talisman-of-hierarchy-v01.svg"
+     }
+    ],
+    "Mind Stone": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-mind-stone-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-mind-stone-v01.svg"
+     }
+    ],
+    "Lotho, Corrupt Shirriff": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-lotho-corrupt-shirriff-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-lotho-corrupt-shirriff-v01.svg"
+     }
+    ],
+    "Pitiless Plunderer": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-pitiless-plunderer-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-pitiless-plunderer-v01.svg"
+     }
+    ],
+    "Pontiff of Blight": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-pontiff-of-blight-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-pontiff-of-blight-v01.svg"
+     }
+    ],
+    "Charismatic Conqueror": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-charismatic-conqueror-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-charismatic-conqueror-v01.svg"
+     }
+    ],
+    "Hunted Horror": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-hunted-horror-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-hunted-horror-v01.svg"
+     }
+    ],
+    "Hunted Bonebrute": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-hunted-bonebrute-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-hunted-bonebrute-v01.svg"
+     }
+    ],
+    "Combat Calligrapher": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-combat-calligrapher-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-combat-calligrapher-v01.svg"
+     }
+    ],
+    "Clackbridge Troll": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-clackbridge-troll-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-clackbridge-troll-v01.svg"
+     }
+    ],
+    "Shadrix Silverquill": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-shadrix-silverquill-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-shadrix-silverquill-v01.svg"
+     }
+    ],
+    "Benevolent Offering": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-benevolent-offering-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-benevolent-offering-v01.svg"
+     }
+    ],
+    "Tempt with Bunnies": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-tempt-with-bunnies-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-tempt-with-bunnies-v01.svg"
+     }
+    ],
+    "Wedding Ring": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-wedding-ring-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-wedding-ring-v01.svg"
+     }
+    ],
+    "Black Market Connections": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-black-market-connections-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-black-market-connections-v01.svg"
+     }
+    ],
+    "Thalisse, Reverent Medium": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-thalisse-reverent-medium-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-thalisse-reverent-medium-v01.svg"
+     }
+    ],
+    "Jadar, Ghoulcaller of Nephalia": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jadar-ghoulcaller-of-nephalia-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jadar-ghoulcaller-of-nephalia-v01.svg"
+     }
+    ],
+    "Ophiomancer": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-ophiomancer-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-ophiomancer-v01.svg"
+     }
+    ],
+    "Suture Priest": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-suture-priest-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-suture-priest-v01.svg"
+     }
+    ],
+    "Blood Artist": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-blood-artist-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-blood-artist-v01.svg"
+     }
+    ],
+    "Zulaport Cutthroat": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-zulaport-cutthroat-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-zulaport-cutthroat-v01.svg"
+     }
+    ],
+    "Corpse Knight": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-corpse-knight-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-corpse-knight-v01.svg"
+     }
+    ],
+    "Cruel Celebrant": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-cruel-celebrant-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-cruel-celebrant-v01.svg"
+     }
+    ],
+    "Elas il-Kor, Sadistic Pilgrim": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-elas-il-kor-sadistic-pilgrim-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-elas-il-kor-sadistic-pilgrim-v01.svg"
+     }
+    ],
+    "Mirkwood Bats": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-mirkwood-bats-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-mirkwood-bats-v01.svg"
+     }
+    ],
+    "Nadier's Nightblade": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-nadier-s-nightblade-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-nadier-s-nightblade-v01.svg"
+     }
+    ],
+    "Marionette Apprentice": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-marionette-apprentice-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-marionette-apprentice-v01.svg"
+     }
+    ],
+    "Bastion of Remembrance": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-bastion-of-remembrance-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-bastion-of-remembrance-v01.svg"
+     }
+    ],
+    "Blind Obedience": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-blind-obedience-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-blind-obedience-v01.svg"
+     }
+    ],
+    "Viscera Seer": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-viscera-seer-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-viscera-seer-v01.svg"
+     }
+    ],
+    "Carrion Feeder": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-carrion-feeder-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-carrion-feeder-v01.svg"
+     }
+    ],
+    "Woe Strider": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-woe-strider-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-woe-strider-v01.svg"
+     }
+    ],
+    "Ashnod's Altar": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-ashnod-s-altar-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-ashnod-s-altar-v01.svg"
+     }
+    ],
+    "Bartolomé del Presidio": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-bartolom-del-presidio-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-bartolom-del-presidio-v01.svg"
+     }
+    ],
+    "Witch's Oven": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-witch-s-oven-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-witch-s-oven-v01.svg"
+     }
+    ],
+    "Skullclamp": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-skullclamp-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-skullclamp-v01.svg"
+     }
+    ],
+    "Idol of Oblivion": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-idol-of-oblivion-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-idol-of-oblivion-v01.svg"
+     }
+    ],
+    "Bennie Bracks, Zoologist": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-bennie-bracks-zoologist-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-bennie-bracks-zoologist-v01.svg"
+     }
+    ],
+    "Welcoming Vampire": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-welcoming-vampire-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-welcoming-vampire-v01.svg"
+     }
+    ],
+    "Deadly Dispute": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-deadly-dispute-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-deadly-dispute-v01.svg"
+     }
+    ],
+    "Village Rites": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-village-rites-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-village-rites-v01.svg"
+     }
+    ],
+    "Search the Premises": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-search-the-premises-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-search-the-premises-v01.svg"
+     }
+    ],
+    "Caretaker's Talent": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-caretaker-s-talent-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-caretaker-s-talent-v01.svg"
+     }
+    ],
+    "Swords to Plowshares": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-swords-to-plowshares-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-swords-to-plowshares-v01.svg"
+     }
+    ],
+    "Path to Exile": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-path-to-exile-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-path-to-exile-v01.svg"
+     }
+    ],
+    "Stroke of Midnight": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-stroke-of-midnight-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-stroke-of-midnight-v01.svg"
+     }
+    ],
+    "Generous Gift": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-generous-gift-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-generous-gift-v01.svg"
+     }
+    ],
+    "Get Lost": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-get-lost-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-get-lost-v01.svg"
+     }
+    ],
+    "Bovine Intervention": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-bovine-intervention-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-bovine-intervention-v01.svg"
+     }
+    ],
+    "Anguished Unmaking": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-anguished-unmaking-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-anguished-unmaking-v01.svg"
+     }
+    ],
+    "Damn": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-damn-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-damn-v01.svg"
+     }
+    ],
+    "Austere Command": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-austere-command-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-austere-command-v01.svg"
+     }
+    ],
+    "Selfless Spirit": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-selfless-spirit-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-selfless-spirit-v01.svg"
+     }
+    ],
+    "Anointed Procession": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-anointed-procession-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-anointed-procession-v01.svg"
+     }
+    ],
+    "Mondrak, Glory Dominus": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-mondrak-glory-dominus-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-mondrak-glory-dominus-v01.svg"
+     }
+    ],
+    "Teysa Karlov": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-teysa-karlov-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-teysa-karlov-v01.svg"
+     }
+    ],
+    "Inkshield": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-inkshield-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-inkshield-v01.svg"
+     }
+    ],
+    "Gray Merchant of Asphodel": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-gray-merchant-of-asphodel-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-gray-merchant-of-asphodel-v01.svg"
+     }
+    ],
+    "Jeton/w_2_2_ox": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-2-2-ox-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-2-2-ox-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_centaur_pro_black": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-g-3-3-centaur-pro-black-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-g-3-3-centaur-pro-black-v01.svg"
+     }
+    ],
+    "Jeton/c_3_2_shapeshifter_changeling": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-3-2-shapeshifter-changeling-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-3-2-shapeshifter-changeling-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_dog": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-dog-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-dog-v01.svg"
+     }
+    ],
+    "Jeton/w_0_1_goat": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-0-1-goat-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-0-1-goat-v01.svg"
+     }
+    ],
+    "Jeton/c_10_10_eldrazi": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-10-10-eldrazi-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-10-10-eldrazi-v01.svg"
+     }
+    ],
+    "Jeton/wb_2_1_inkling_flying": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-2-1-inkling-flying-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-2-1-inkling-flying-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_spirit_flying": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-spirit-flying-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-spirit-flying-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_spirit": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
+     }
+    ],
+    "Jeton/wb_1_1_spirit_flying": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_human": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-human-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-human-v01.svg"
+     }
+    ],
+    "Jeton/wb_1_1_human_cleric": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-human-cleric-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-human-cleric-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_human_soldier": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-human-soldier-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-human-soldier-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_rabbit": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-rabbit-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-rabbit-v01.svg"
+     }
+    ],
+    "Jeton/b_1_1_snake_deathtouch": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-b-1-1-snake-deathtouch-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-b-1-1-snake-deathtouch-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_servo": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-a-servo-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-a-servo-v01.svg"
+     }
+    ],
+    "Jeton/w_1_1_vampire_lifelink": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-vampire-lifelink-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-vampire-lifelink-v01.svg"
+     }
+    ],
+    "Jeton/b_2_2_zombie_decayed": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-b-2-2-zombie-decayed-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-b-2-2-zombie-decayed-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_elephant": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-g-3-3-elephant-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-g-3-3-elephant-v01.svg"
+     }
+    ],
+    "Jeton/c_a_map_sac_explore": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-map-sac-explore-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-map-sac-explore-v01.svg"
+     }
+    ],
+    "Jeton/c_a_clue_draw": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-clue-draw-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-clue-draw-v01.svg"
+     }
+    ],
+    "Jeton/c_a_food_sac": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-food-sac-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-food-sac-v01.svg"
+     }
+    ],
+    "Jeton/c_a_treasure_sac": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-a-treasure-sac-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-a-treasure-sac-v01.svg"
+     }
+    ],
+    "Copie": [
+     {
+      "png": "../cartes/04-kambal-teysa/apercus/acte-copie-v01.png",
+      "svg": "../cartes/04-kambal-teysa/cartes/acte-copie-v01.svg"
      }
     ]
    }
