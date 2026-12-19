@@ -10621,6 +10621,66 @@
     ],
     "Mountain": [
      "miniatures/montagne-06-v01.webp?v=7a8932ff"
+    ],
+    "Dragon's Hoard": [
+     "miniatures/dragon-s-hoard-v01.webp?v=b440b10f"
+    ],
+    "Arcane Signet": [
+     "miniatures/arcane-signet-v01.webp?v=30ac4564"
+    ],
+    "Rakdos Signet": [
+     "miniatures/rakdos-signet-v01.webp?v=3f4741c9"
+    ],
+    "Talisman of Indulgence": [
+     "miniatures/talisman-of-indulgence-v01.webp?v=0d34c9b6"
+    ],
+    "Fellwar Stone": [
+     "miniatures/fellwar-stone-v01.webp?v=d547adca"
+    ],
+    "Strike It Rich": [
+     "miniatures/strike-it-rich-v01.webp?v=566ed008"
+    ],
+    "Big Score": [
+     "miniatures/big-score-v01.webp?v=7171e3e8"
+    ],
+    "Unexpected Windfall": [
+     "miniatures/unexpected-windfall-v01.webp?v=0e0f01ae"
+    ],
+    "Seize the Spoils": [
+     "miniatures/seize-the-spoils-v01.webp?v=87b91a47"
+    ],
+    "Revel in Riches": [
+     "miniatures/revel-in-riches-v01.webp?v=70c3eada"
+    ],
+    "Goldspan Dragon": [
+     "miniatures/goldspan-dragon-v01.webp?v=03ef5c35"
+    ],
+    "Hellkite Tyrant": [
+     "miniatures/hellkite-tyrant-v01.webp?v=82273a46"
+    ],
+    "Xorn": [
+     "miniatures/xorn-v01.webp?v=cecd9526"
+    ],
+    "Academy Manufactor": [
+     "miniatures/academy-manufactor-v01.webp?v=13111610"
+    ],
+    "Storm-Kiln Artist": [
+     "miniatures/storm-kiln-artist-v01.webp?v=b8d1a3c7"
+    ],
+    "Crime Novelist": [
+     "miniatures/crime-novelist-v01.webp?v=74307792"
+    ],
+    "Mahadi, Emporium Master": [
+     "miniatures/mahadi-emporium-master-v01.webp?v=330f0a51"
+    ],
+    "Grim Hireling": [
+     "miniatures/grim-hireling-v01.webp?v=573efe13"
+    ],
+    "Captain Lannery Storm": [
+     "miniatures/captain-lannery-storm-v01.webp?v=3c82c1a9"
+    ],
+    "Professional Face-Breaker": [
+     "miniatures/professional-face-breaker-v01.webp?v=51d16903"
     ]
    },
    "impression": {
@@ -10646,6 +10706,126 @@
      {
       "png": "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png",
       "svg": "../cartes/06-smaug-prosper/cartes/montagne-06-v01.svg"
+     }
+    ],
+    "Dragon's Hoard": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/dragon-s-hoard-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/dragon-s-hoard-v01.svg"
+     }
+    ],
+    "Arcane Signet": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/arcane-signet-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/arcane-signet-v01.svg"
+     }
+    ],
+    "Rakdos Signet": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/rakdos-signet-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/rakdos-signet-v01.svg"
+     }
+    ],
+    "Talisman of Indulgence": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/talisman-of-indulgence-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/talisman-of-indulgence-v01.svg"
+     }
+    ],
+    "Fellwar Stone": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/fellwar-stone-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/fellwar-stone-v01.svg"
+     }
+    ],
+    "Strike It Rich": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/strike-it-rich-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/strike-it-rich-v01.svg"
+     }
+    ],
+    "Big Score": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/big-score-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/big-score-v01.svg"
+     }
+    ],
+    "Unexpected Windfall": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/unexpected-windfall-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/unexpected-windfall-v01.svg"
+     }
+    ],
+    "Seize the Spoils": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/seize-the-spoils-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/seize-the-spoils-v01.svg"
+     }
+    ],
+    "Revel in Riches": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/revel-in-riches-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/revel-in-riches-v01.svg"
+     }
+    ],
+    "Goldspan Dragon": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/goldspan-dragon-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/goldspan-dragon-v01.svg"
+     }
+    ],
+    "Hellkite Tyrant": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/hellkite-tyrant-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/hellkite-tyrant-v01.svg"
+     }
+    ],
+    "Xorn": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/xorn-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/xorn-v01.svg"
+     }
+    ],
+    "Academy Manufactor": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/academy-manufactor-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/academy-manufactor-v01.svg"
+     }
+    ],
+    "Storm-Kiln Artist": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/storm-kiln-artist-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/storm-kiln-artist-v01.svg"
+     }
+    ],
+    "Crime Novelist": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/crime-novelist-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/crime-novelist-v01.svg"
+     }
+    ],
+    "Mahadi, Emporium Master": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/mahadi-emporium-master-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/mahadi-emporium-master-v01.svg"
+     }
+    ],
+    "Grim Hireling": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/grim-hireling-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/grim-hireling-v01.svg"
+     }
+    ],
+    "Captain Lannery Storm": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/captain-lannery-storm-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/captain-lannery-storm-v01.svg"
+     }
+    ],
+    "Professional Face-Breaker": [
+     {
+      "png": "../cartes/06-smaug-prosper/apercus/professional-face-breaker-v01.png",
+      "svg": "../cartes/06-smaug-prosper/cartes/professional-face-breaker-v01.svg"
      }
     ]
    }

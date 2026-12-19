@@ -59,3 +59,37 @@ Ordre de gauche à droite, avec les quantités par configuration. Cartouches en 
 
 - 11 × Marais (Swamp) · [SVG](cartes/marais-06-v01.svg) · [Aperçu](apercus/marais-06-v01.png)
 - 11 × Montagne (Mountain) · [SVG](cartes/montagne-06-v01.svg) · [Aperçu](apercus/montagne-06-v01.png)
+
+## Artefacts et sorts · v01
+
+[Liste v0.3](../../decks/06-smaug-prosper/v0.3.md) · Cadre v07 des commandants.
+
+| Aperçu | SVG | Illustration |
+|---|---|---|
+| [Butin du dragon](apercus/dragon-s-hoard-v01.png) | [v01](cartes/dragon-s-hoard-v01.svg) | [erebor-01-v01.png](illustrations/erebor-01-v01.png) |
+| [Cachet d’ésotérisme](apercus/arcane-signet-v01.png) | [v01](cartes/arcane-signet-v01.svg) | [erebor-01-v01.png](illustrations/erebor-01-v01.png) |
+| [Cachet de Rakdos](apercus/rakdos-signet-v01.png) | [v01](cartes/rakdos-signet-v01.svg) | [erebor-02-v01.png](illustrations/erebor-02-v01.png) |
+| [Talisman d’indulgence](apercus/talisman-of-indulgence-v01.png) | [v01](cartes/talisman-of-indulgence-v01.svg) | [erebor-02-v01.png](illustrations/erebor-02-v01.png) |
+| [Pierre de Guermont](apercus/fellwar-stone-v01.png) | [v01](cartes/fellwar-stone-v01.svg) | [erebor-03-v01.png](illustrations/erebor-03-v01.png) |
+| [Faire fortune](apercus/strike-it-rich-v01.png) | [v01](cartes/strike-it-rich-v01.svg) | [erebor-03-v01.png](illustrations/erebor-03-v01.png) |
+| [Le pactole](apercus/big-score-v01.png) | [v01](cartes/big-score-v01.svg) | [erebor-04-v01.png](illustrations/erebor-04-v01.png) |
+| [Aubaine inattendue](apercus/unexpected-windfall-v01.png) | [v01](cartes/unexpected-windfall-v01.svg) | [erebor-04-v01.png](illustrations/erebor-04-v01.png) |
+| [S’emparer du butin](apercus/seize-the-spoils-v01.png) | [v01](cartes/seize-the-spoils-v01.svg) | [erebor-05-v01.png](illustrations/erebor-05-v01.png) |
+| [Jouissance des richesses](apercus/revel-in-riches-v01.png) | [v01](cartes/revel-in-riches-v01.svg) | [erebor-05-v01.png](illustrations/erebor-05-v01.png) |
+
+## Créatures · v01
+
+[Liste v0.3](../../decks/06-smaug-prosper/v0.3.md) · Cadre v07 des commandants.
+
+| Aperçu | SVG | Illustration |
+|---|---|---|
+| [Dragon d’Orpont](apercus/goldspan-dragon-v01.png) | [v01](cartes/goldspan-dragon-v01.svg) | [erebor-06-v01.png](illustrations/erebor-06-v01.png) |
+| [Escouflenfer tyran](apercus/hellkite-tyrant-v01.png) | [v01](cartes/hellkite-tyrant-v01.svg) | [erebor-06-v01.png](illustrations/erebor-06-v01.png) |
+| [Xorn](apercus/xorn-v01.png) | [v01](cartes/xorn-v01.svg) | [erebor-07-v01.png](illustrations/erebor-07-v01.png) |
+| [Fabricateur de l’académie](apercus/academy-manufactor-v01.png) | [v01](cartes/academy-manufactor-v01.svg) | [erebor-07-v01.png](illustrations/erebor-07-v01.png) |
+| [Artiste au four à tempête](apercus/storm-kiln-artist-v01.png) | [v01](cartes/storm-kiln-artist-v01.svg) | [erebor-08-v01.png](illustrations/erebor-08-v01.png) |
+| [Romancière d’histoires criminelles](apercus/crime-novelist-v01.png) | [v01](cartes/crime-novelist-v01.svg) | [erebor-08-v01.png](illustrations/erebor-08-v01.png) |
+| [Mahadi, maître du bazar errant](apercus/mahadi-emporium-master-v01.png) | [v01](cartes/mahadi-emporium-master-v01.svg) | [erebor-09-v01.png](illustrations/erebor-09-v01.png) |
+| [Employée sinistre](apercus/grim-hireling-v01.png) | [v01](cartes/grim-hireling-v01.svg) | [erebor-09-v01.png](illustrations/erebor-09-v01.png) |
+| [Capitaine Lanneray Tempeste](apercus/captain-lannery-storm-v01.png) | [v01](cartes/captain-lannery-storm-v01.svg) | [erebor-10-v01.png](illustrations/erebor-10-v01.png) |
+| [Casseuse de figure professionnelle](apercus/professional-face-breaker-v01.png) | [v01](cartes/professional-face-breaker-v01.svg) | [erebor-10-v01.png](illustrations/erebor-10-v01.png) |

@@ -4025,6 +4025,204 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Academy Manufactor",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Academy Manufactor"
+   ],
+   "fichiers": [
+    "academy-manufactor-v01"
+   ],
+   "empreinte": "13111610e27a94f2",
+   "images": [
+    "miniatures/academy-manufactor-v01.webp?v=13111610"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/academy-manufactor-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Arcane Signet",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Arcane Signet"
+   ],
+   "fichiers": [
+    "arcane-signet-v01"
+   ],
+   "empreinte": "30ac456412ee83ed",
+   "images": [
+    "miniatures/arcane-signet-v01.webp?v=30ac4564"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/arcane-signet-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Big Score",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Big Score"
+   ],
+   "fichiers": [
+    "big-score-v01"
+   ],
+   "empreinte": "7171e3e8979cb90d",
+   "images": [
+    "miniatures/big-score-v01.webp?v=7171e3e8"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/big-score-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Captain Lannery Storm",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Captain Lannery Storm"
+   ],
+   "fichiers": [
+    "captain-lannery-storm-v01"
+   ],
+   "empreinte": "3c82c1a9f09ad01b",
+   "images": [
+    "miniatures/captain-lannery-storm-v01.webp?v=3c82c1a9"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/captain-lannery-storm-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Crime Novelist",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Crime Novelist"
+   ],
+   "fichiers": [
+    "crime-novelist-v01"
+   ],
+   "empreinte": "743077920065373a",
+   "images": [
+    "miniatures/crime-novelist-v01.webp?v=74307792"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/crime-novelist-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Dragon's Hoard",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Dragon's Hoard"
+   ],
+   "fichiers": [
+    "dragon-s-hoard-v01"
+   ],
+   "empreinte": "b440b10f35b49885",
+   "images": [
+    "miniatures/dragon-s-hoard-v01.webp?v=b440b10f"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/dragon-s-hoard-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Fellwar Stone",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Fellwar Stone"
+   ],
+   "fichiers": [
+    "fellwar-stone-v01"
+   ],
+   "empreinte": "d547adca7788d707",
+   "images": [
+    "miniatures/fellwar-stone-v01.webp?v=d547adca"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/fellwar-stone-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Goldspan Dragon",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Goldspan Dragon"
+   ],
+   "fichiers": [
+    "goldspan-dragon-v01"
+   ],
+   "empreinte": "03ef5c352ee53949",
+   "images": [
+    "miniatures/goldspan-dragon-v01.webp?v=03ef5c35"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/goldspan-dragon-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Grim Hireling",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Grim Hireling"
+   ],
+   "fichiers": [
+    "grim-hireling-v01"
+   ],
+   "empreinte": "573efe139f5514de",
+   "images": [
+    "miniatures/grim-hireling-v01.webp?v=573efe13"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/grim-hireling-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Hellkite Tyrant",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Hellkite Tyrant"
+   ],
+   "fichiers": [
+    "hellkite-tyrant-v01"
+   ],
+   "empreinte": "82273a466128ba07",
+   "images": [
+    "miniatures/hellkite-tyrant-v01.webp?v=82273a46"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/hellkite-tyrant-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Mahadi, Emporium Master",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Mahadi, Emporium Master"
+   ],
+   "fichiers": [
+    "mahadi-emporium-master-v01"
+   ],
+   "empreinte": "330f0a512ed91e4b",
+   "images": [
+    "miniatures/mahadi-emporium-master-v01.webp?v=330f0a51"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/mahadi-emporium-master-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Mountain",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4040,6 +4238,24 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Professional Face-Breaker",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Professional Face-Breaker"
+   ],
+   "fichiers": [
+    "professional-face-breaker-v01"
+   ],
+   "empreinte": "51d16903c3470b75",
+   "images": [
+    "miniatures/professional-face-breaker-v01.webp?v=51d16903"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/professional-face-breaker-v01.png"
    ]
   },
   {
@@ -4061,6 +4277,60 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Rakdos Signet",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Rakdos Signet"
+   ],
+   "fichiers": [
+    "rakdos-signet-v01"
+   ],
+   "empreinte": "3f4741c99dc2f51b",
+   "images": [
+    "miniatures/rakdos-signet-v01.webp?v=3f4741c9"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/rakdos-signet-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Revel in Riches",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Revel in Riches"
+   ],
+   "fichiers": [
+    "revel-in-riches-v01"
+   ],
+   "empreinte": "70c3eadab0178ecf",
+   "images": [
+    "miniatures/revel-in-riches-v01.webp?v=70c3eada"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/revel-in-riches-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Seize the Spoils",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Seize the Spoils"
+   ],
+   "fichiers": [
+    "seize-the-spoils-v01"
+   ],
+   "empreinte": "87b91a478e34a636",
+   "images": [
+    "miniatures/seize-the-spoils-v01.webp?v=87b91a47"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/seize-the-spoils-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Smaug the Impenetrable",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4079,6 +4349,42 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Storm-Kiln Artist",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Storm-Kiln Artist"
+   ],
+   "fichiers": [
+    "storm-kiln-artist-v01"
+   ],
+   "empreinte": "b8d1a3c7bfcbb7b6",
+   "images": [
+    "miniatures/storm-kiln-artist-v01.webp?v=b8d1a3c7"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/storm-kiln-artist-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Strike It Rich",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Strike It Rich"
+   ],
+   "fichiers": [
+    "strike-it-rich-v01"
+   ],
+   "empreinte": "566ed008086c3f0c",
+   "images": [
+    "miniatures/strike-it-rich-v01.webp?v=566ed008"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/strike-it-rich-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Swamp",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4094,6 +4400,60 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/marais-06-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Talisman of Indulgence",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Talisman of Indulgence"
+   ],
+   "fichiers": [
+    "talisman-of-indulgence-v01"
+   ],
+   "empreinte": "0d34c9b60488d15b",
+   "images": [
+    "miniatures/talisman-of-indulgence-v01.webp?v=0d34c9b6"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/talisman-of-indulgence-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Unexpected Windfall",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Unexpected Windfall"
+   ],
+   "fichiers": [
+    "unexpected-windfall-v01"
+   ],
+   "empreinte": "0e0f01ae55835465",
+   "images": [
+    "miniatures/unexpected-windfall-v01.webp?v=0e0f01ae"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/unexpected-windfall-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Xorn",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Xorn"
+   ],
+   "fichiers": [
+    "xorn-v01"
+   ],
+   "empreinte": "cecd95261bcae638",
+   "images": [
+    "miniatures/xorn-v01.webp?v=cecd9526"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/xorn-v01.png"
    ]
   },
   {
