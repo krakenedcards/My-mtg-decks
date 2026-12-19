@@ -286,7 +286,7 @@ function jetonHtml(p, j, jetons = []) {
 }
 // Marqueurs du joueur (énergie, expérience) : ceux que les cartes utilisent (jetons.py) et ceux qui ont un proxy.
 // Clé de proxy = nom du marqueur, sans « Jeton/ ».
-const MARQUEURS = { 'Énergie': { sym: '⚡', lib: 'Marqueur énergie' }, 'Expérience': { sym: '★', lib: 'Marqueur expérience' } };
+const MARQUEURS = { 'Emblème de Chandra': { sym: '◇', lib: 'Emblème de Chandra' }, 'Énergie': { sym: '⚡', lib: 'Marqueur énergie' }, 'Expérience': { sym: '★', lib: 'Marqueur expérience' } };
 function marqueursDe(p, v) {
   const l = (v.marqueurs || []).filter(m => MARQUEURS[m.id]);
   for (const id of Object.keys(MARQUEURS)) if (p.proxies?.[id] && !l.some(m => m.id === id)) l.push({ id, sources: [] });
@@ -478,8 +478,8 @@ function majFiche() {
   $('#fiche-retourner').hidden = faces < 2;
   fiche.nombreFaces = faces;
   document.getElementById("fiche-retourner").textContent = fiche.nom === 'Swamp' && !fiche.officielle ? 'Illustration suivante' : 'Retourner';
-  $('#fiche-source').hidden = !prox || ['Copie', 'Énergie', 'Expérience'].includes(fiche.nom);
-  $('#fiche-lien').hidden = ['Copie', 'Énergie', 'Expérience'].includes(fiche.nom);
+  $('#fiche-source').hidden = !prox || ['Copie', 'Énergie', 'Expérience', 'Emblème de Chandra'].includes(fiche.nom);
+  $('#fiche-lien').hidden = ['Copie', 'Énergie', 'Expérience', 'Emblème de Chandra'].includes(fiche.nom);
   $('#fiche-source').textContent = fiche.officielle ? 'Mon proxy' : 'Image officielle';
   $('#fiche-lien').href = c.uri || `https://scryfall.com/search?q=${encodeURIComponent('!"' + fiche.nom + '"')}`;
 }
@@ -584,6 +584,7 @@ async function lancerApercu() {
   if ($('#export-jetons').checked) {
     if (p.impression['Énergie']) cartes.push({ nom: 'Énergie', n: 1, libelle: 'Marqueur énergie' });
     if (p.impression['Expérience']) cartes.push({ nom: 'Expérience', n: 1, libelle: 'Marqueur expérience' });
+    if (p.impression['Emblème de Chandra']) cartes.push({ nom: 'Emblème de Chandra', n: 1, libelle: 'Emblème de Chandra' });
     if (p.impression.Copie) cartes.push({ nom: 'Copie', n: 1, libelle: 'Marqueur de copie' });
     for (const j of v.jetons || []) {
       const d = defJeton(j.id);

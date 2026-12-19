@@ -8,17 +8,18 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
-| Gobelin | 1/1 | rouge | — | 1 | à faire |
-| Servo | 1/1 | incolore | — | 1 | à faire |
-| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 1 | à faire |
-| Nourriture | — | incolore | {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points d… | 1 | à faire |
-| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 23 | à faire |
+| Gobelin | 1/1 | rouge | — | 1 | oui |
+| Servo | 1/1 | incolore | — | 1 | oui |
+| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 1 | oui |
+| Nourriture | — | incolore | {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points d… | 1 | oui |
+| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 23 | oui |
 
 ## Gobelin — 1/1
 
 - Clé : `Jeton/r_1_1_goblin`
 - Ligne de type : Créature-jeton : gobelin (anglais : Token Creature Goblin)
 - Couleur : rouge
+- Proxy : `erebor-jeton-r-1-1-goblin-v01`
 - Créé par : Tanière du gobelours (Den of the Bugbear)
   - Tanière du gobelours : « {3}{R} : Jusqu'à la fin du tour, la Tanière du gobelours devient une créature 3/2 rouge Gobelin avec « À chaque fois que cette créature attaque, créez un jeton de créature 1/1 rouge Gobelin qui est engagé et attaquant ». »
 
@@ -27,6 +28,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/c_1_1_a_servo`
 - Ligne de type : Créature-artefact-jeton : servo (anglais : Token Artifact Creature Servo)
 - Couleur : incolore
+- Proxy : `erebor-jeton-c-1-1-a-servo-v01`
 - Créé par : Maîtresse des marionnettes (Marionette Master)
   - Maîtresse des marionnettes : « Fabrication 3 (Quand cette créature arrive sur le champ de bataille, mettez trois marqueurs +1/+1 sur elle ou créez trois jetons de créature-artefact 1/1 incolore Servo.) »
 
@@ -37,6 +39,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, sacrifiez cet artefact : Piochez une carte.
+- Proxy : `erebor-jeton-c-a-clue-draw-v01`
 - Créé par : Fabricateur de l'académie (Academy Manufactor)
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
 
@@ -47,6 +50,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points de vie.
+- Proxy : `erebor-jeton-c-a-food-sac-v01`
 - Créé par : Fabricateur de l'académie (Academy Manufactor)
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
 
@@ -57,6 +61,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix.
+- Proxy : `erebor-jeton-c-a-treasure-sac-v01`
 - Créé par : Fabricateur de l'académie (Academy Manufactor), Le pactole (Big Score), Capitaine Lanneray Tempeste (Captain Lannery Storm), Dispute mortelle (Deadly Dispute), Dragon d'Orpont (Goldspan Dragon), Employée sinistre (Grim Hireling), Bricolage inspiré (Inspired Tinkering), Mahadi, maître du bazar errant (Mahadi, Emporium Master), Pillage de pirate (Pirate's Pillage), Casseuse de figure professionnelle (Professional Face-Breaker), Prosper, lié au grimoire (Prosper, Tome-Bound), Pluie de richesses (Rain of Riches), Jouissance des richesses (Revel in Riches), S'emparer du butin (Seize the Spoils), Smaug the Impenetrable, Smaug the Magnificent, Smaug, Wicked Worm, Banditisme malveillant (Spiteful Banditry), Artiste au four à tempête (Storm-Kiln Artist), Faire fortune (Strike It Rich), Salle au trésor (Treasure Vault), Aubaine inattendue (Unexpected Windfall), Xorn
   - Fabricateur de l'académie : « Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque. »
   - Le pactole : « Piochez deux cartes et créez deux jetons Trésor. »

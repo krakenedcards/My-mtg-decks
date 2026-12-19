@@ -4025,6 +4025,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Abrade",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Abrade"
+   ],
+   "fichiers": [
+    "erebor-abrade-v01"
+   ],
+   "empreinte": "37bf327955127039",
+   "images": [
+    "miniatures/erebor-abrade-v01.webp?v=37bf3279"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-abrade-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Academy Manufactor",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4061,6 +4079,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Bedevil",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Bedevil"
+   ],
+   "fichiers": [
+    "erebor-bedevil-v01"
+   ],
+   "empreinte": "1035715c7301313e",
+   "images": [
+    "miniatures/erebor-bedevil-v01.webp?v=1035715c"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-bedevil-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Big Score",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4076,6 +4112,117 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/big-score-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Blackcleave Cliffs",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Blackcleave Cliffs"
+   ],
+   "fichiers": [
+    "erebor-blackcleave-cliffs-v01"
+   ],
+   "empreinte": "01dd41701785aa04",
+   "images": [
+    "miniatures/erebor-blackcleave-cliffs-v01.webp?v=01dd4170"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-blackcleave-cliffs-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Blasphemous Act",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Blasphemous Act"
+   ],
+   "fichiers": [
+    "erebor-blasphemous-act-v01"
+   ],
+   "empreinte": "039e684eedc4d962",
+   "images": [
+    "miniatures/erebor-blasphemous-act-v01.webp?v=039e684e"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-blasphemous-act-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Blightstep Pathway // Searstep Pathway",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Blightstep Pathway // Searstep Pathway"
+   ],
+   "fichiers": [
+    "erebor-blightstep-pathway-v01",
+    "erebor-searstep-pathway-v01"
+   ],
+   "empreinte": "ed03ca27c664dff5+140953641caa9a22",
+   "images": [
+    "miniatures/erebor-blightstep-pathway-v01.webp?v=ed03ca27",
+    "miniatures/erebor-searstep-pathway-v01.webp?v=14095364"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-blightstep-pathway-v01.png",
+    "../cartes/06-smaug-prosper/apercus/erebor-searstep-pathway-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Blood Crypt",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Blood Crypt"
+   ],
+   "fichiers": [
+    "erebor-blood-crypt-v01"
+   ],
+   "empreinte": "d717990cec9ec962",
+   "images": [
+    "miniatures/erebor-blood-crypt-v01.webp?v=d717990c"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-blood-crypt-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Bojuka Bog",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Bojuka Bog"
+   ],
+   "fichiers": [
+    "erebor-bojuka-bog-v01"
+   ],
+   "empreinte": "94de0085ecdd1c66",
+   "images": [
+    "miniatures/erebor-bojuka-bog-v01.webp?v=94de0085"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-bojuka-bog-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Brotherhood's End",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Brotherhood's End"
+   ],
+   "fichiers": [
+    "erebor-brotherhood-s-end-v01"
+   ],
+   "empreinte": "f6e3f0bff37e9cd6",
+   "images": [
+    "miniatures/erebor-brotherhood-s-end-v01.webp?v=f6e3f0bf"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-brotherhood-s-end-v01.png"
    ]
   },
   {
@@ -4097,6 +4244,96 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Chandra, Torch of Defiance",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Chandra, Torch of Defiance"
+   ],
+   "fichiers": [
+    "erebor-chandra-torch-of-defiance-v01"
+   ],
+   "empreinte": "95984914285c7e41",
+   "images": [
+    "miniatures/erebor-chandra-torch-of-defiance-v01.webp?v=95984914"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-chandra-torch-of-defiance-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Chaos Warp",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Chaos Warp"
+   ],
+   "fichiers": [
+    "erebor-chaos-warp-v01"
+   ],
+   "empreinte": "0844e7a675284e19",
+   "images": [
+    "miniatures/erebor-chaos-warp-v01.webp?v=0844e7a6"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-chaos-warp-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Command Tower",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Command Tower"
+   ],
+   "fichiers": [
+    "erebor-command-tower-v01"
+   ],
+   "empreinte": "0cd97bc1e7bb86e7",
+   "images": [
+    "miniatures/erebor-command-tower-v01.webp?v=0cd97bc1"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-command-tower-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Copie",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Copie"
+   ],
+   "fichiers": [
+    "erebor-copie-v01"
+   ],
+   "empreinte": "c12c253d0e4b1528",
+   "images": [
+    "miniatures/erebor-copie-v01.webp?v=c12c253d"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-copie-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Crackle with Power",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Crackle with Power"
+   ],
+   "fichiers": [
+    "erebor-crackle-with-power-v01"
+   ],
+   "empreinte": "43ac2d8663c6a302",
+   "images": [
+    "miniatures/erebor-crackle-with-power-v01.webp?v=43ac2d86"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-crackle-with-power-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Crime Novelist",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4112,6 +4349,42 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/crime-novelist-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Deadly Dispute",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Deadly Dispute"
+   ],
+   "fichiers": [
+    "erebor-deadly-dispute-v01"
+   ],
+   "empreinte": "24753d811894dd2d",
+   "images": [
+    "miniatures/erebor-deadly-dispute-v01.webp?v=24753d81"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-deadly-dispute-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Den of the Bugbear",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Den of the Bugbear"
+   ],
+   "fichiers": [
+    "erebor-den-of-the-bugbear-v01"
+   ],
+   "empreinte": "a66376518988211f",
+   "images": [
+    "miniatures/erebor-den-of-the-bugbear-v01.webp?v=a6637651"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-den-of-the-bugbear-v01.png"
    ]
   },
   {
@@ -4133,6 +4406,96 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Dragonskull Summit",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Dragonskull Summit"
+   ],
+   "fichiers": [
+    "erebor-dragonskull-summit-v01"
+   ],
+   "empreinte": "958a47e504183fe9",
+   "images": [
+    "miniatures/erebor-dragonskull-summit-v01.webp?v=958a47e5"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-dragonskull-summit-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Emblème de Chandra",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Emblème de Chandra"
+   ],
+   "fichiers": [
+    "erebor-embl-me-de-chandra-v01"
+   ],
+   "empreinte": "b4f29b66605f0cad",
+   "images": [
+    "miniatures/erebor-embl-me-de-chandra-v01.webp?v=b4f29b66"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-embl-me-de-chandra-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Exsanguinate",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Exsanguinate"
+   ],
+   "fichiers": [
+    "erebor-exsanguinate-v01"
+   ],
+   "empreinte": "f218d3961816afa0",
+   "images": [
+    "miniatures/erebor-exsanguinate-v01.webp?v=f218d396"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-exsanguinate-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Fathom Fleet Swordjack",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Fathom Fleet Swordjack"
+   ],
+   "fichiers": [
+    "erebor-fathom-fleet-swordjack-v01"
+   ],
+   "empreinte": "b64735bf588ec93f",
+   "images": [
+    "miniatures/erebor-fathom-fleet-swordjack-v01.webp?v=b64735bf"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-fathom-fleet-swordjack-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Feed the Swarm",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Feed the Swarm"
+   ],
+   "fichiers": [
+    "erebor-feed-the-swarm-v01"
+   ],
+   "empreinte": "cd1bbf78aab3beb5",
+   "images": [
+    "miniatures/erebor-feed-the-swarm-v01.webp?v=cd1bbf78"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-feed-the-swarm-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Fellwar Stone",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4148,6 +4511,60 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/fellwar-stone-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Fiery Confluence",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Fiery Confluence"
+   ],
+   "fichiers": [
+    "erebor-fiery-confluence-v01"
+   ],
+   "empreinte": "a43c1ecd85ba27a4",
+   "images": [
+    "miniatures/erebor-fiery-confluence-v01.webp?v=a43c1ecd"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-fiery-confluence-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Flame Slash",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Flame Slash"
+   ],
+   "fichiers": [
+    "erebor-flame-slash-v01"
+   ],
+   "empreinte": "a5294eaf33775887",
+   "images": [
+    "miniatures/erebor-flame-slash-v01.webp?v=a5294eaf"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-flame-slash-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Foreboding Ruins",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Foreboding Ruins"
+   ],
+   "fichiers": [
+    "erebor-foreboding-ruins-v01"
+   ],
+   "empreinte": "9602365b0b126a15",
+   "images": [
+    "miniatures/erebor-foreboding-ruins-v01.webp?v=9602365b"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-foreboding-ruins-v01.png"
    ]
   },
   {
@@ -4169,6 +4586,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Graven Cairns",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Graven Cairns"
+   ],
+   "fichiers": [
+    "erebor-graven-cairns-v01"
+   ],
+   "empreinte": "a02f53f002f3b361",
+   "images": [
+    "miniatures/erebor-graven-cairns-v01.webp?v=a02f53f0"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-graven-cairns-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Grim Hireling",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4184,6 +4619,24 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/grim-hireling-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Haunted Ridge",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Haunted Ridge"
+   ],
+   "fichiers": [
+    "erebor-haunted-ridge-v01"
+   ],
+   "empreinte": "f9262cff2ec9b4c3",
+   "images": [
+    "miniatures/erebor-haunted-ridge-v01.webp?v=f9262cff"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-haunted-ridge-v01.png"
    ]
   },
   {
@@ -4205,6 +4658,204 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Ignite the Future",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Ignite the Future"
+   ],
+   "fichiers": [
+    "erebor-ignite-the-future-v01"
+   ],
+   "empreinte": "8c182fe662bb464c",
+   "images": [
+    "miniatures/erebor-ignite-the-future-v01.webp?v=8c182fe6"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-ignite-the-future-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Inspired Tinkering",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Inspired Tinkering"
+   ],
+   "fichiers": [
+    "erebor-inspired-tinkering-v01"
+   ],
+   "empreinte": "68bf0204378cb14e",
+   "images": [
+    "miniatures/erebor-inspired-tinkering-v01.webp?v=68bf0204"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-inspired-tinkering-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Jeton Gobelin 1/1",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Jeton Gobelin 1/1"
+   ],
+   "fichiers": [
+    "erebor-jeton-r-1-1-goblin-v01"
+   ],
+   "empreinte": "3b05ae59c950871d",
+   "images": [
+    "miniatures/erebor-jeton-r-1-1-goblin-v01.webp?v=3b05ae59"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-jeton-r-1-1-goblin-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Jeton Indice",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Jeton Indice"
+   ],
+   "fichiers": [
+    "erebor-jeton-c-a-clue-draw-v01"
+   ],
+   "empreinte": "c1d29cc76bb8bbaf",
+   "images": [
+    "miniatures/erebor-jeton-c-a-clue-draw-v01.webp?v=c1d29cc7"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-jeton-c-a-clue-draw-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Jeton Nourriture",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Jeton Nourriture"
+   ],
+   "fichiers": [
+    "erebor-jeton-c-a-food-sac-v01"
+   ],
+   "empreinte": "e037287bc595e1ce",
+   "images": [
+    "miniatures/erebor-jeton-c-a-food-sac-v01.webp?v=e037287b"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-jeton-c-a-food-sac-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Jeton Servo 1/1",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Jeton Servo 1/1"
+   ],
+   "fichiers": [
+    "erebor-jeton-c-1-1-a-servo-v01"
+   ],
+   "empreinte": "4520824f01f33a74",
+   "images": [
+    "miniatures/erebor-jeton-c-1-1-a-servo-v01.webp?v=4520824f"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-jeton-c-1-1-a-servo-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Jeton Trésor",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Jeton Trésor"
+   ],
+   "fichiers": [
+    "erebor-jeton-c-a-treasure-sac-v01"
+   ],
+   "empreinte": "bd46b0a0536d53b1",
+   "images": [
+    "miniatures/erebor-jeton-c-a-treasure-sac-v01.webp?v=bd46b0a0"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-jeton-c-a-treasure-sac-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Laelia, the Blade Reforged",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Laelia, the Blade Reforged"
+   ],
+   "fichiers": [
+    "erebor-laelia-the-blade-reforged-v01"
+   ],
+   "empreinte": "72980a2c8ce33632",
+   "images": [
+    "miniatures/erebor-laelia-the-blade-reforged-v01.webp?v=72980a2c"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-laelia-the-blade-reforged-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Light Up the Stage",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Light Up the Stage"
+   ],
+   "fichiers": [
+    "erebor-light-up-the-stage-v01"
+   ],
+   "empreinte": "4ba361d1f463fbc2",
+   "images": [
+    "miniatures/erebor-light-up-the-stage-v01.webp?v=4ba361d1"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-light-up-the-stage-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Lightning Greaves",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Lightning Greaves"
+   ],
+   "fichiers": [
+    "erebor-lightning-greaves-v01"
+   ],
+   "empreinte": "6689397f5446280f",
+   "images": [
+    "miniatures/erebor-lightning-greaves-v01.webp?v=6689397f"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-lightning-greaves-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Luxury Suite",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Luxury Suite"
+   ],
+   "fichiers": [
+    "erebor-luxury-suite-v01"
+   ],
+   "empreinte": "24d43649909767f8",
+   "images": [
+    "miniatures/erebor-luxury-suite-v01.webp?v=24d43649"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-luxury-suite-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Mahadi, Emporium Master",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4223,6 +4874,45 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Malakir Rebirth // Malakir Mire",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Malakir Rebirth // Malakir Mire"
+   ],
+   "fichiers": [
+    "erebor-malakir-rebirth-v01",
+    "erebor-malakir-mire-v01"
+   ],
+   "empreinte": "2bba5b2552b48b40+078a12b48c7f201e",
+   "images": [
+    "miniatures/erebor-malakir-rebirth-v01.webp?v=2bba5b25",
+    "miniatures/erebor-malakir-mire-v01.webp?v=078a12b4"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-malakir-rebirth-v01.png",
+    "../cartes/06-smaug-prosper/apercus/erebor-malakir-mire-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Marionette Master",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Marionette Master"
+   ],
+   "fichiers": [
+    "erebor-marionette-master-v01"
+   ],
+   "empreinte": "8ae0b786309ae436",
+   "images": [
+    "miniatures/erebor-marionette-master-v01.webp?v=8ae0b786"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-marionette-master-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Mountain",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4238,6 +4928,96 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/montagne-06-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Nalfeshnee",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Nalfeshnee"
+   ],
+   "fichiers": [
+    "erebor-nalfeshnee-v01"
+   ],
+   "empreinte": "fae0053a2ed02403",
+   "images": [
+    "miniatures/erebor-nalfeshnee-v01.webp?v=fae0053a"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-nalfeshnee-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Night's Whisper",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Night's Whisper"
+   ],
+   "fichiers": [
+    "erebor-night-s-whisper-v01"
+   ],
+   "empreinte": "6cd9c970bc75154c",
+   "images": [
+    "miniatures/erebor-night-s-whisper-v01.webp?v=6cd9c970"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-night-s-whisper-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Outpost Siege",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Outpost Siege"
+   ],
+   "fichiers": [
+    "erebor-outpost-siege-v01"
+   ],
+   "empreinte": "e3c478235c437fa5",
+   "images": [
+    "miniatures/erebor-outpost-siege-v01.webp?v=e3c47823"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-outpost-siege-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Passionate Archaeologist",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Passionate Archaeologist"
+   ],
+   "fichiers": [
+    "erebor-passionate-archaeologist-v01"
+   ],
+   "empreinte": "a73e05159e106cda",
+   "images": [
+    "miniatures/erebor-passionate-archaeologist-v01.webp?v=a73e0515"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-passionate-archaeologist-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Pirate's Pillage",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Pirate's Pillage"
+   ],
+   "fichiers": [
+    "erebor-pirate-s-pillage-v01"
+   ],
+   "empreinte": "01155d15255cd6c5",
+   "images": [
+    "miniatures/erebor-pirate-s-pillage-v01.webp?v=01155d15"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-pirate-s-pillage-v01.png"
    ]
   },
   {
@@ -4277,6 +5057,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Rain of Riches",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Rain of Riches"
+   ],
+   "fichiers": [
+    "erebor-rain-of-riches-v01"
+   ],
+   "empreinte": "3a76282387121011",
+   "images": [
+    "miniatures/erebor-rain-of-riches-v01.webp?v=3a762823"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-rain-of-riches-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Rakdos Signet",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4292,6 +5090,78 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/rakdos-signet-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Read the Bones",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Read the Bones"
+   ],
+   "fichiers": [
+    "erebor-read-the-bones-v01"
+   ],
+   "empreinte": "bb06ebd875368a35",
+   "images": [
+    "miniatures/erebor-read-the-bones-v01.webp?v=bb06ebd8"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-read-the-bones-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Reckless Impulse",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Reckless Impulse"
+   ],
+   "fichiers": [
+    "erebor-reckless-impulse-v01"
+   ],
+   "empreinte": "721502f241b131b0",
+   "images": [
+    "miniatures/erebor-reckless-impulse-v01.webp?v=721502f2"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-reckless-impulse-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Reckoner's Bargain",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Reckoner's Bargain"
+   ],
+   "fichiers": [
+    "erebor-reckoner-s-bargain-v01"
+   ],
+   "empreinte": "599f15980b56c001",
+   "images": [
+    "miniatures/erebor-reckoner-s-bargain-v01.webp?v=599f1598"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-reckoner-s-bargain-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Rending Flame",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Rending Flame"
+   ],
+   "fichiers": [
+    "erebor-rending-flame-v01"
+   ],
+   "empreinte": "a7c52a7c43582fad",
+   "images": [
+    "miniatures/erebor-rending-flame-v01.webp?v=a7c52a7c"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-rending-flame-v01.png"
    ]
   },
   {
@@ -4331,6 +5201,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Shivan Meteor",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Shivan Meteor"
+   ],
+   "fichiers": [
+    "erebor-shivan-meteor-v01"
+   ],
+   "empreinte": "95fa96c78f1c7799",
+   "images": [
+    "miniatures/erebor-shivan-meteor-v01.webp?v=95fa96c7"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-shivan-meteor-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Smaug the Impenetrable",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4346,6 +5234,96 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/smaug-v07.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Smaug the Magnificent",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Smaug the Magnificent"
+   ],
+   "fichiers": [
+    "erebor-smaug-the-magnificent-v01"
+   ],
+   "empreinte": "2c2a54ee631273ea",
+   "images": [
+    "miniatures/erebor-smaug-the-magnificent-v01.webp?v=2c2a54ee"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-smaug-the-magnificent-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Smaug, Wicked Worm",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Smaug, Wicked Worm"
+   ],
+   "fichiers": [
+    "erebor-smaug-wicked-worm-v01"
+   ],
+   "empreinte": "ddf36c59cc01d0f6",
+   "images": [
+    "miniatures/erebor-smaug-wicked-worm-v01.webp?v=ddf36c59"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-smaug-wicked-worm-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Spire of Industry",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Spire of Industry"
+   ],
+   "fichiers": [
+    "erebor-spire-of-industry-v01"
+   ],
+   "empreinte": "887ea62247e8af0e",
+   "images": [
+    "miniatures/erebor-spire-of-industry-v01.webp?v=887ea622"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-spire-of-industry-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Spiteful Banditry",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Spiteful Banditry"
+   ],
+   "fichiers": [
+    "erebor-spiteful-banditry-v01"
+   ],
+   "empreinte": "f4d5ddb911f41c7d",
+   "images": [
+    "miniatures/erebor-spiteful-banditry-v01.webp?v=f4d5ddb9"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-spiteful-banditry-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Star of Extinction",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Star of Extinction"
+   ],
+   "fichiers": [
+    "erebor-star-of-extinction-v01"
+   ],
+   "empreinte": "f41dbe1dc3c65288",
+   "images": [
+    "miniatures/erebor-star-of-extinction-v01.webp?v=f41dbe1d"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-star-of-extinction-v01.png"
    ]
   },
   {
@@ -4385,6 +5363,24 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Sulfurous Springs",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Sulfurous Springs"
+   ],
+   "fichiers": [
+    "erebor-sulfurous-springs-v01"
+   ],
+   "empreinte": "28d8aeeac40d30a7",
+   "images": [
+    "miniatures/erebor-sulfurous-springs-v01.webp?v=28d8aeea"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-sulfurous-springs-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Swamp",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4400,6 +5396,42 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/marais-06-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Swiftfoot Boots",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Swiftfoot Boots"
+   ],
+   "fichiers": [
+    "erebor-swiftfoot-boots-v01"
+   ],
+   "empreinte": "adec0b574a7b0802",
+   "images": [
+    "miniatures/erebor-swiftfoot-boots-v01.webp?v=adec0b57"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-swiftfoot-boots-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Tainted Peak",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Tainted Peak"
+   ],
+   "fichiers": [
+    "erebor-tainted-peak-v01"
+   ],
+   "empreinte": "9b5f90eb482dc478",
+   "images": [
+    "miniatures/erebor-tainted-peak-v01.webp?v=9b5f90eb"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-tainted-peak-v01.png"
    ]
   },
   {
@@ -4421,6 +5453,42 @@
    ]
   },
   {
+   "id": "06-smaug-prosper|Torment of Hailfire",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Torment of Hailfire"
+   ],
+   "fichiers": [
+    "erebor-torment-of-hailfire-v01"
+   ],
+   "empreinte": "36de60cd53f737e3",
+   "images": [
+    "miniatures/erebor-torment-of-hailfire-v01.webp?v=36de60cd"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-torment-of-hailfire-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Treasure Vault",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Treasure Vault"
+   ],
+   "fichiers": [
+    "erebor-treasure-vault-v01"
+   ],
+   "empreinte": "3f6d63297547459f",
+   "images": [
+    "miniatures/erebor-treasure-vault-v01.webp?v=3f6d6329"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-treasure-vault-v01.png"
+   ]
+  },
+  {
    "id": "06-smaug-prosper|Unexpected Windfall",
    "projet": "06-smaug-prosper",
    "deck": "Smaug / Prosper",
@@ -4436,6 +5504,96 @@
    ],
    "grandes": [
     "../cartes/06-smaug-prosper/apercus/unexpected-windfall-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Valakut Exploration",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Valakut Exploration"
+   ],
+   "fichiers": [
+    "erebor-valakut-exploration-v01"
+   ],
+   "empreinte": "52b0bccacd05de43",
+   "images": [
+    "miniatures/erebor-valakut-exploration-v01.webp?v=52b0bcca"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-valakut-exploration-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Vandalblast",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Vandalblast"
+   ],
+   "fichiers": [
+    "erebor-vandalblast-v01"
+   ],
+   "empreinte": "95670821a09d322f",
+   "images": [
+    "miniatures/erebor-vandalblast-v01.webp?v=95670821"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-vandalblast-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Volcanic Fallout",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Volcanic Fallout"
+   ],
+   "fichiers": [
+    "erebor-volcanic-fallout-v01"
+   ],
+   "empreinte": "e9ceffbf1dcb7e69",
+   "images": [
+    "miniatures/erebor-volcanic-fallout-v01.webp?v=e9ceffbf"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-volcanic-fallout-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Wild-Magic Sorcerer",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Wild-Magic Sorcerer"
+   ],
+   "fichiers": [
+    "erebor-wild-magic-sorcerer-v01"
+   ],
+   "empreinte": "ee423124962696db",
+   "images": [
+    "miniatures/erebor-wild-magic-sorcerer-v01.webp?v=ee423124"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-wild-magic-sorcerer-v01.png"
+   ]
+  },
+  {
+   "id": "06-smaug-prosper|Wrenn's Resolve",
+   "projet": "06-smaug-prosper",
+   "deck": "Smaug / Prosper",
+   "cartes": [
+    "Wrenn's Resolve"
+   ],
+   "fichiers": [
+    "erebor-wrenn-s-resolve-v01"
+   ],
+   "empreinte": "4d98f0f1e8bacd40",
+   "images": [
+    "miniatures/erebor-wrenn-s-resolve-v01.webp?v=4d98f0f1"
+   ],
+   "grandes": [
+    "../cartes/06-smaug-prosper/apercus/erebor-wrenn-s-resolve-v01.png"
    ]
   },
   {
