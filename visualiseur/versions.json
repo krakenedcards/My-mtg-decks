@@ -5562,24 +5562,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-jeton-c-1-1-spirit",
-     "souche": "acte-jeton-c-1-1-spirit",
-     "cartes": [
-      "Jeton Esprit 1/1"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-jeton-c-1-1-spirit-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "9489f7d4109745b3",
-       "image": "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-jeton-w-1-1-spirit-flying",
      "souche": "acte-jeton-w-1-1-spirit-flying",
      "cartes": [
@@ -5594,6 +5576,24 @@
        "image": "miniatures/acte-jeton-w-1-1-spirit-flying-v01.webp?v=ff5bdfe7",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-w-1-1-spirit-flying-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-w-1-1-spirit-flying-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-c-1-1-spirit",
+     "souche": "acte-jeton-c-1-1-spirit",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-c-1-1-spirit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9489f7d4109745b3",
+       "image": "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
       }
      ]
     },
@@ -6684,24 +6684,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-westvale-abbey",
-     "souche": "acte-westvale-abbey",
-     "cartes": [
-      "Westvale Abbey // Ormendahl, Profane Prince"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-westvale-abbey-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "276e571dd2fee517",
-       "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-ormendahl-profane-prince",
      "souche": "acte-ormendahl-profane-prince",
      "cartes": [
@@ -6716,6 +6698,24 @@
        "image": "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-westvale-abbey",
+     "souche": "acte-westvale-abbey",
+     "cartes": [
+      "Westvale Abbey // Ormendahl, Profane Prince"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-westvale-abbey-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "276e571dd2fee517",
+       "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
       }
      ]
     },
