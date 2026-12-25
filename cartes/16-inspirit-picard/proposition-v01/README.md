@@ -2,7 +2,11 @@
 
 Duo validé, composition proposée en attente de validation. Aucun changement de liste active ni de matrice.
 
-![Programme Prométhée](Diptyque.jpg)
+![Programme Prométhée](Diptyque-v02.jpg)
+
+Maquettes v02 · [Exhortation](Inspirit-v02.png) · [Picard](Picard-v02.png) · [Première version](Diptyque.jpg)
+
+Jauge conservée, interlignes agrandis et capacités séparées par un filet. Composition inchangée.
 
 [Liste avec liens Oracle](Liste.md) · [Import Inspirit](Inspirit.txt) · [Import Picard](Picard.txt)
 
