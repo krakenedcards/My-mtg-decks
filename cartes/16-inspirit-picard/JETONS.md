@@ -9,13 +9,13 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
 | Borg | 1/1 | incolore | — | 2 | oui |
-| Officier | 1/1 | rouge | — | 2 | oui |
-| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 2 | oui |
+| Eldrazi | 10/10 | incolore | — | 1 | oui |
+| Myr | 1/1 | incolore | — | 1 | oui |
 | Mécanoptère | 1/1 | incolore | Vol | 2 | oui |
 | Mécanoptère | 1/1 | bleu | Vol | 1 | oui |
-| Myr | 1/1 | incolore | — | 1 | oui |
-| Eldrazi | 10/10 | incolore | — | 1 | oui |
+| Officer | 1/1 | rouge | — | 2 | oui |
 | Éléphant | 3/3 | vert | — | 1 | oui |
+| Indice | — | incolore | {2}, sacrifiez cet artefact : Piochez une carte. | 2 | oui |
 
 ## Borg — 1/1
 
@@ -25,23 +25,23 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Proxy : `promethee-094-v01`
 - Créé par : Class-4 Tactical Cube, Type-03 Borg Vessel
 
-## Officier — 1/1
+## Eldrazi — 10/10
 
-- Clé : `Jeton/r_1_1_officer`
-- Ligne de type : Créature-jeton : officier (anglais : Token Creature Officer)
-- Couleur : rouge
-- Proxy : `promethee-095-v01`
-- Créé par : Shuttlecraft Galileo, U.S.S. Enterprise-A, Free Spirit
-
-## Indice
-
-- Clé : `Jeton/c_a_clue_draw`
-- Ligne de type : Artefact-jeton : indice (anglais : Token Artifact Clue)
+- Clé : `Jeton/c_10_10_eldrazi`
+- Ligne de type : Créature-jeton : eldrazi (anglais : Token Creature Eldrazi)
 - Couleur : incolore
-- Texte :
-  > {2}, sacrifiez cet artefact : Piochez une carte.
-- Proxy : `promethee-096-v01`
-- Créé par : Thraben Inspector, Novice Inspector
+- Proxy : `promethee-100-v01`
+- Créé par : Idole de l'oubli (Idol of Oblivion)
+  - Idole de l'oubli : « {8}, {T}, sacrifiez l'Idole de l'oubli : Créez un jeton de créature 10/10 incolore Eldrazi. »
+
+## Myr — 1/1
+
+- Clé : `Jeton/c_1_1_a_myr`
+- Ligne de type : Créature-artefact-jeton : myr (anglais : Token Artifact Creature Myr)
+- Couleur : incolore
+- Proxy : `promethee-099-v01`
+- Créé par : Sphère de bataille myr (Myr Battlesphere)
+  - Sphère de bataille myr : « Quand la Sphère de bataille myr arrive sur le champ de bataille, créez quatre jetons de créature-artefact 1/1 incolore Myr. »
 
 ## Mécanoptère — 1/1
 
@@ -51,7 +51,9 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Texte :
   > Vol
 - Proxy : `promethee-097-v01`
-- Créé par : Sai, Master Thopterist, Whirler Rogue
+- Créé par : Sai, maître mécanoptériste (Sai, Master Thopterist), Gredine à voltigeurs (Whirler Rogue)
+  - Sai, maître mécanoptériste : « À chaque fois que vous lancez un sort d'artefact, créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol. »
+  - Gredine à voltigeurs : « Quand la Gredine à voltigeurs arrive sur le champ de bataille, créez deux jetons de créature-artefact 1/1 incolore Mécanoptère avec le vol. »
 
 ## Mécanoptère — 1/1
 
@@ -61,23 +63,16 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Texte :
   > Vol
 - Proxy : `promethee-098-v01`
-- Créé par : Sharding Sphinx
+- Créé par : Sphinge écailleuse (Sharding Sphinx)
+  - Sphinge écailleuse : « À chaque fois qu'une créature-artefact que vous contrôlez inflige des blessures de combat à un joueur, vous pouvez mettre en jeu un jeton de créature-artefact 1/1 bleue Mécanoptère avec le vol. »
 
-## Myr — 1/1
+## Officer — 1/1
 
-- Clé : `Jeton/c_1_1_a_myr`
-- Ligne de type : Créature-artefact-jeton : myr (anglais : Token Artifact Creature Myr)
-- Couleur : incolore
-- Proxy : `promethee-099-v01`
-- Créé par : Myr Battlesphere
-
-## Eldrazi — 10/10
-
-- Clé : `Jeton/c_10_10_eldrazi`
-- Ligne de type : Créature-jeton : eldrazi (anglais : Token Creature Eldrazi)
-- Couleur : incolore
-- Proxy : `promethee-100-v01`
-- Créé par : Idol of Oblivion
+- Clé : `Jeton/r_1_1_officer`
+- Ligne de type : Créature-jeton : officer (anglais : Token Creature Officer)
+- Couleur : rouge
+- Proxy : `promethee-095-v01`
+- Créé par : Shuttlecraft Galileo, U.S.S. Enterprise-A, Free Spirit
 
 ## Éléphant — 3/3
 
@@ -85,4 +80,17 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Ligne de type : Créature-jeton : éléphant (anglais : Token Creature Elephant)
 - Couleur : vert
 - Proxy : `promethee-101-v01`
-- Créé par : Generous Gift
+- Créé par : Cadeau généreux (Generous Gift)
+  - Cadeau généreux : « Son contrôleur crée un jeton de créature 3/3 verte Éléphant. »
+
+## Indice
+
+- Clé : `Jeton/c_a_clue_draw`
+- Ligne de type : Artefact-jeton : indice (anglais : Token Artifact Clue)
+- Couleur : incolore
+- Texte :
+  > {2}, sacrifiez cet artefact : Piochez une carte.
+- Proxy : `promethee-096-v01`
+- Créé par : Inspecteur postulant (Novice Inspector), Inspectrice de Thraben (Thraben Inspector)
+  - Inspecteur postulant : « (Créez un jeton Indice. »
+  - Inspectrice de Thraben : « (Créez un jeton d'artefact incolore Indice avec « {2}, sacrifiez cet artefact : Piochez une carte. »

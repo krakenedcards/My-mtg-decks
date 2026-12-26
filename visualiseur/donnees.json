@@ -6902,7 +6902,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -6914,7 +6914,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7335,7 +7335,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_trample",
+       "id": "c_3_3_a_golem_vigilance",
        "sources": [
         "Triplicate Titan"
        ]
@@ -7347,7 +7347,7 @@
        ]
       },
       {
-       "id": "c_3_3_a_golem_vigilance",
+       "id": "c_3_3_a_golem_trample",
        "sources": [
         "Triplicate Titan"
        ]
@@ -26243,17 +26243,15 @@
        ]
       },
       {
-       "id": "r_1_1_officer",
+       "id": "c_10_10_eldrazi",
        "sources": [
-        "Shuttlecraft Galileo",
-        "U.S.S. Enterprise-A, Free Spirit"
+        "Idol of Oblivion"
        ]
       },
       {
-       "id": "c_a_clue_draw",
+       "id": "c_1_1_a_myr",
        "sources": [
-        "Thraben Inspector",
-        "Novice Inspector"
+        "Myr Battlesphere"
        ]
       },
       {
@@ -26270,21 +26268,23 @@
        ]
       },
       {
-       "id": "c_1_1_a_myr",
+       "id": "r_1_1_officer",
        "sources": [
-        "Myr Battlesphere"
-       ]
-      },
-      {
-       "id": "c_10_10_eldrazi",
-       "sources": [
-        "Idol of Oblivion"
+        "Shuttlecraft Galileo",
+        "U.S.S. Enterprise-A, Free Spirit"
        ]
       },
       {
        "id": "g_3_3_elephant",
        "sources": [
         "Generous Gift"
+       ]
+      },
+      {
+       "id": "c_a_clue_draw",
+       "sources": [
+        "Novice Inspector",
+        "Thraben Inspector"
        ]
       }
      ],
@@ -27975,8 +27975,8 @@
   },
   "r_1_1_officer": {
    "nom": "Officer",
-   "nom_fr": "Officier",
-   "type_fr": "Créature-jeton : officier",
+   "nom_fr": "Officer",
+   "type_fr": "Créature-jeton : officer",
    "couleurs": [
     "R"
    ],

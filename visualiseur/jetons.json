@@ -859,9 +859,9 @@
   "r_1_1_officer": {
    "id": "r_1_1_officer",
    "nom": "Officer",
-   "nom_fr": "Officier",
+   "nom_fr": "Officer",
    "type": "Creature Officer",
-   "type_fr": "Créature-jeton : officier",
+   "type_fr": "Créature-jeton : officer",
    "couleurs": [
     "R"
    ],
@@ -3148,7 +3148,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3176,7 +3176,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3326,7 +3326,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_trample",
+      "id": "c_3_3_a_golem_vigilance",
       "sources": [
        "Triplicate Titan"
       ],
@@ -3354,7 +3354,7 @@
       }
      },
      {
-      "id": "c_3_3_a_golem_vigilance",
+      "id": "c_3_3_a_golem_trample",
       "sources": [
        "Triplicate Titan"
       ],
@@ -9754,6 +9754,67 @@
       "sources_fr": {}
      },
      {
+      "id": "c_10_10_eldrazi",
+      "sources": [
+       "Idol of Oblivion"
+      ],
+      "extraits": {
+       "Idol of Oblivion": [
+        "{8}, {T}, sacrifiez l'Idole de l'oubli : Créez un jeton de créature 10/10 incolore Eldrazi."
+       ]
+      },
+      "sources_fr": {
+       "Idol of Oblivion": "Idole de l'oubli"
+      }
+     },
+     {
+      "id": "c_1_1_a_myr",
+      "sources": [
+       "Myr Battlesphere"
+      ],
+      "extraits": {
+       "Myr Battlesphere": [
+        "Quand la Sphère de bataille myr arrive sur le champ de bataille, créez quatre jetons de créature-artefact 1/1 incolore Myr."
+       ]
+      },
+      "sources_fr": {
+       "Myr Battlesphere": "Sphère de bataille myr"
+      }
+     },
+     {
+      "id": "c_1_1_a_thopter_flying",
+      "sources": [
+       "Sai, Master Thopterist",
+       "Whirler Rogue"
+      ],
+      "extraits": {
+       "Sai, Master Thopterist": [
+        "À chaque fois que vous lancez un sort d'artefact, créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol."
+       ],
+       "Whirler Rogue": [
+        "Quand la Gredine à voltigeurs arrive sur le champ de bataille, créez deux jetons de créature-artefact 1/1 incolore Mécanoptère avec le vol."
+       ]
+      },
+      "sources_fr": {
+       "Sai, Master Thopterist": "Sai, maître mécanoptériste",
+       "Whirler Rogue": "Gredine à voltigeurs"
+      }
+     },
+     {
+      "id": "u_1_1_a_thopter_flying",
+      "sources": [
+       "Sharding Sphinx"
+      ],
+      "extraits": {
+       "Sharding Sphinx": [
+        "À chaque fois qu'une créature-artefact que vous contrôlez inflige des blessures de combat à un joueur, vous pouvez mettre en jeu un jeton de créature-artefact 1/1 bleue Mécanoptère avec le vol."
+       ]
+      },
+      "sources_fr": {
+       "Sharding Sphinx": "Sphinge écailleuse"
+      }
+     },
+     {
       "id": "r_1_1_officer",
       "sources": [
        "Shuttlecraft Galileo",
@@ -9763,54 +9824,37 @@
       "sources_fr": {}
      },
      {
-      "id": "c_a_clue_draw",
-      "sources": [
-       "Thraben Inspector",
-       "Novice Inspector"
-      ],
-      "extraits": {},
-      "sources_fr": {}
-     },
-     {
-      "id": "c_1_1_a_thopter_flying",
-      "sources": [
-       "Sai, Master Thopterist",
-       "Whirler Rogue"
-      ],
-      "extraits": {},
-      "sources_fr": {}
-     },
-     {
-      "id": "u_1_1_a_thopter_flying",
-      "sources": [
-       "Sharding Sphinx"
-      ],
-      "extraits": {},
-      "sources_fr": {}
-     },
-     {
-      "id": "c_1_1_a_myr",
-      "sources": [
-       "Myr Battlesphere"
-      ],
-      "extraits": {},
-      "sources_fr": {}
-     },
-     {
-      "id": "c_10_10_eldrazi",
-      "sources": [
-       "Idol of Oblivion"
-      ],
-      "extraits": {},
-      "sources_fr": {}
-     },
-     {
       "id": "g_3_3_elephant",
       "sources": [
        "Generous Gift"
       ],
-      "extraits": {},
-      "sources_fr": {}
+      "extraits": {
+       "Generous Gift": [
+        "Son contrôleur crée un jeton de créature 3/3 verte Éléphant."
+       ]
+      },
+      "sources_fr": {
+       "Generous Gift": "Cadeau généreux"
+      }
+     },
+     {
+      "id": "c_a_clue_draw",
+      "sources": [
+       "Novice Inspector",
+       "Thraben Inspector"
+      ],
+      "extraits": {
+       "Novice Inspector": [
+        "(Créez un jeton Indice."
+       ],
+       "Thraben Inspector": [
+        "(Créez un jeton d'artefact incolore Indice avec « {2}, sacrifiez cet artefact : Piochez une carte."
+       ]
+      },
+      "sources_fr": {
+       "Novice Inspector": "Inspecteur postulant",
+       "Thraben Inspector": "Inspectrice de Thraben"
+      }
      }
     ]
    }

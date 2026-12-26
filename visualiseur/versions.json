@@ -986,24 +986,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|vallee",
-     "souche": "vallee",
-     "cartes": [
-      "Kazandu Mammoth // Kazandu Valley"
-     ],
-     "versions": [
-      {
-       "fichier": "vallee-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "86999b1f3ffb3602",
-       "image": "miniatures/vallee-v01.webp?v=86999b1f",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|mammouth",
      "souche": "mammouth",
      "cartes": [
@@ -1018,6 +1000,24 @@
        "image": "miniatures/mammouth-v01.webp?v=441c74a2",
        "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|vallee",
+     "souche": "vallee",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "vallee-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "86999b1f3ffb3602",
+       "image": "miniatures/vallee-v01.webp?v=86999b1f",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
       }
      ]
     },
@@ -4896,24 +4896,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-grimclimb-pathway",
-     "souche": "acte-grimclimb-pathway",
-     "cartes": [
-      "Brightclimb Pathway // Grimclimb Pathway"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-grimclimb-pathway-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "6e7d0d9d1d1b34ea",
-       "image": "miniatures/acte-grimclimb-pathway-v01.webp?v=6e7d0d9d",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-grimclimb-pathway-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-grimclimb-pathway-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-brightclimb-pathway",
      "souche": "acte-brightclimb-pathway",
      "cartes": [
@@ -4928,6 +4910,24 @@
        "image": "miniatures/acte-brightclimb-pathway-v01.webp?v=922ee87e",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-brightclimb-pathway-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-brightclimb-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-grimclimb-pathway",
+     "souche": "acte-grimclimb-pathway",
+     "cartes": [
+      "Brightclimb Pathway // Grimclimb Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-grimclimb-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6e7d0d9d1d1b34ea",
+       "image": "miniatures/acte-grimclimb-pathway-v01.webp?v=6e7d0d9d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-grimclimb-pathway-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-grimclimb-pathway-v01.svg"
       }
      ]
     },
@@ -5562,24 +5562,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-spirit-flying",
-     "souche": "acte-jeton-wb-1-1-spirit-flying",
-     "cartes": [
-      "Jeton Esprit 1/1"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-jeton-wb-1-1-spirit-flying-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "1b7a5b72a272a199",
-       "image": "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-jeton-w-1-1-spirit-flying",
      "souche": "acte-jeton-w-1-1-spirit-flying",
      "cartes": [
@@ -5612,6 +5594,24 @@
        "image": "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-spirit-flying",
+     "souche": "acte-jeton-wb-1-1-spirit-flying",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-wb-1-1-spirit-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1b7a5b72a272a199",
+       "image": "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
       }
      ]
     },
@@ -6684,24 +6684,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-westvale-abbey",
-     "souche": "acte-westvale-abbey",
-     "cartes": [
-      "Westvale Abbey // Ormendahl, Profane Prince"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-westvale-abbey-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "276e571dd2fee517",
-       "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-ormendahl-profane-prince",
      "souche": "acte-ormendahl-profane-prince",
      "cartes": [
@@ -6716,6 +6698,24 @@
        "image": "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-westvale-abbey",
+     "souche": "acte-westvale-abbey",
+     "cartes": [
+      "Westvale Abbey // Ormendahl, Profane Prince"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-westvale-abbey-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "276e571dd2fee517",
+       "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
       }
      ]
     },
@@ -7047,24 +7047,6 @@
      ]
     },
     {
-     "cle": "06-smaug-prosper|erebor-searstep-pathway",
-     "souche": "erebor-searstep-pathway",
-     "cartes": [
-      "Blightstep Pathway // Searstep Pathway"
-     ],
-     "versions": [
-      {
-       "fichier": "erebor-searstep-pathway-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "140953641caa9a22",
-       "image": "miniatures/erebor-searstep-pathway-v01.webp?v=14095364",
-       "grande": "../cartes/06-smaug-prosper/apercus/erebor-searstep-pathway-v01.png",
-       "svg": "../cartes/06-smaug-prosper/cartes/erebor-searstep-pathway-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "06-smaug-prosper|erebor-blightstep-pathway",
      "souche": "erebor-blightstep-pathway",
      "cartes": [
@@ -7079,6 +7061,24 @@
        "image": "miniatures/erebor-blightstep-pathway-v01.webp?v=ed03ca27",
        "grande": "../cartes/06-smaug-prosper/apercus/erebor-blightstep-pathway-v01.png",
        "svg": "../cartes/06-smaug-prosper/cartes/erebor-blightstep-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "06-smaug-prosper|erebor-searstep-pathway",
+     "souche": "erebor-searstep-pathway",
+     "cartes": [
+      "Blightstep Pathway // Searstep Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "erebor-searstep-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "140953641caa9a22",
+       "image": "miniatures/erebor-searstep-pathway-v01.webp?v=14095364",
+       "grande": "../cartes/06-smaug-prosper/apercus/erebor-searstep-pathway-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/erebor-searstep-pathway-v01.svg"
       }
      ]
     },
@@ -10762,24 +10762,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
-     "souche": "jeton-wn-w-2-2-samurai-vigilance",
-     "cartes": [
-      "Jeton Samouraï 2/2"
-     ],
-     "versions": [
-      {
-       "fichier": "jeton-wn-w-2-2-samurai-vigilance-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "c72bc1b14dedcd2b",
-       "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
-       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-double-strike",
      "souche": "jeton-wn-w-2-2-samurai-double-strike",
      "cartes": [
@@ -10794,6 +10776,24 @@
        "image": "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3",
        "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
+     "souche": "jeton-wn-w-2-2-samurai-vigilance",
+     "cartes": [
+      "Jeton Samouraï 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-samurai-vigilance-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c72bc1b14dedcd2b",
+       "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
       }
      ]
     },
@@ -10816,24 +10816,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier",
-     "souche": "jeton-wn-w-1-1-soldier",
-     "cartes": [
-      "Jeton Soldat 1/1"
-     ],
-     "versions": [
-      {
-       "fichier": "jeton-wn-w-1-1-soldier-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "839de030bb9ae43b",
-       "image": "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030",
-       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier-lifelink",
      "souche": "jeton-wn-w-1-1-soldier-lifelink",
      "cartes": [
@@ -10848,6 +10830,24 @@
        "image": "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9",
        "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-lifelink-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier",
+     "souche": "jeton-wn-w-1-1-soldier",
+     "cartes": [
+      "Jeton Soldat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-soldier-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "839de030bb9ae43b",
+       "image": "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-v01.svg"
       }
      ]
     },
@@ -12895,7 +12895,7 @@
      "cle": "16-inspirit-picard|promethee-095",
      "souche": "promethee-095",
      "cartes": [
-      "Jeton Officier 1/1"
+      "Jeton Officer 1/1"
      ],
      "versions": [
       {
