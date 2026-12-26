@@ -25810,6 +25810,1441 @@
    "dossier": "15-otharri-zirda",
    "compagnon": "Zirda, the Dawnwaker",
    "actif": "v0.1"
+  },
+  {
+   "id": "16",
+   "versions": [
+    {
+     "version": "v0.1",
+     "chemin": "decks/16-inspirit-picard/v0.1.md",
+     "dossier": "16-inspirit-picard",
+     "titre": "Inspirit / Picard — v0.1",
+     "intro": "Programme Prométhée, Jeskai. Commandant principal : Inspirit, Flagship Vessel (Exhortation, vaisseau amiral). Alternative : Jean-Luc Picard, Luminary (remplacer uniquement le commandant). Liste validée, 99 cartes communes dont 37 terrains. Bracket 3 visé, sans Game Changer ni Sol Ring. Les deux recherches sont limitées aux terrains de base.",
+     "proposition": false,
+     "actif": true,
+     "configurations": [
+      {
+       "nom": "Inspirit, Flagship Vessel",
+       "ajouts": []
+      },
+      {
+       "nom": "Jean-Luc Picard, Luminary",
+       "ajouts": []
+      }
+     ],
+     "sections": [
+      {
+       "titre": "Vaisseaux",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Borg Scout Sphere"
+        },
+        {
+         "n": 1,
+         "nom": "Class-4 Tactical Cube"
+        },
+        {
+         "n": 1,
+         "nom": "Class-F Shuttlecraft"
+        },
+        {
+         "n": 1,
+         "nom": "Dawnsire, Sunstar Dreadnought"
+        },
+        {
+         "n": 1,
+         "nom": "K'Vort-Class Raider"
+        },
+        {
+         "n": 1,
+         "nom": "Lumen-Class Frigate"
+        },
+        {
+         "n": 1,
+         "nom": "Shuttlecraft Galileo"
+        },
+        {
+         "n": 1,
+         "nom": "Starship Enterprise"
+        },
+        {
+         "n": 1,
+         "nom": "Suurok-Class Science Vessel"
+        },
+        {
+         "n": 1,
+         "nom": "Synthesizer Labship"
+        },
+        {
+         "n": 1,
+         "nom": "Type-03 Borg Vessel"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Defiant, Tough Little Ship"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Enterprise-A, Free Spirit"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Enterprise-D, Galaxy-Class"
+        },
+        {
+         "n": 1,
+         "nom": "U.S.S. Prometheus, Prototype"
+        },
+        {
+         "n": 1,
+         "nom": "Uthros Research Craft"
+        },
+        {
+         "n": 1,
+         "nom": "Uthros Scanship"
+        },
+        {
+         "n": 1,
+         "nom": "Warmaker Gunship"
+        }
+       ]
+      },
+      {
+       "titre": "Équipage",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Thraben Inspector"
+        },
+        {
+         "n": 1,
+         "nom": "Novice Inspector"
+        },
+        {
+         "n": 1,
+         "nom": "Toolcraft Exemplar"
+        },
+        {
+         "n": 1,
+         "nom": "Thrummingbird"
+        },
+        {
+         "n": 1,
+         "nom": "Etherium Sculptor"
+        },
+        {
+         "n": 1,
+         "nom": "Foundry Inspector"
+        },
+        {
+         "n": 1,
+         "nom": "Steel Overseer"
+        },
+        {
+         "n": 1,
+         "nom": "Hemmer, Fixing What Is Broken"
+        },
+        {
+         "n": 1,
+         "nom": "Sai, Master Thopterist"
+        },
+        {
+         "n": 1,
+         "nom": "Whirler Rogue"
+        },
+        {
+         "n": 1,
+         "nom": "Sharding Sphinx"
+        },
+        {
+         "n": 1,
+         "nom": "Myr Battlesphere"
+        },
+        {
+         "n": 1,
+         "nom": "Coretapper"
+        },
+        {
+         "n": 1,
+         "nom": "Drumbellower"
+        },
+        {
+         "n": 1,
+         "nom": "Losheel, Clockwork Scholar"
+        },
+        {
+         "n": 1,
+         "nom": "Jhoira, Weatherlight Captain"
+        },
+        {
+         "n": 1,
+         "nom": "Emry, Lurker of the Loch"
+        },
+        {
+         "n": 1,
+         "nom": "Solemn Simulacrum"
+        }
+       ]
+      },
+      {
+       "titre": "Accélération",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Arcane Signet"
+        },
+        {
+         "n": 1,
+         "nom": "Fellwar Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Talisman of Progress"
+        },
+        {
+         "n": 1,
+         "nom": "Talisman of Creativity"
+        },
+        {
+         "n": 1,
+         "nom": "Talisman of Conviction"
+        },
+        {
+         "n": 1,
+         "nom": "Mind Stone"
+        },
+        {
+         "n": 1,
+         "nom": "Coldsteel Heart"
+        },
+        {
+         "n": 1,
+         "nom": "Wayfarer's Bauble"
+        },
+        {
+         "n": 1,
+         "nom": "Midnight Clock"
+        }
+       ]
+      },
+      {
+       "titre": "Pioche et charge",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Thoughtcast"
+        },
+        {
+         "n": 1,
+         "nom": "Thirst for Knowledge"
+        },
+        {
+         "n": 1,
+         "nom": "Tezzeret's Gambit"
+        },
+        {
+         "n": 1,
+         "nom": "Experimental Augury"
+        },
+        {
+         "n": 1,
+         "nom": "Idol of Oblivion"
+        },
+        {
+         "n": 1,
+         "nom": "Contentious Plan"
+        }
+       ]
+      },
+      {
+       "titre": "Interactions",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Swords to Plowshares"
+        },
+        {
+         "n": 1,
+         "nom": "Dispatch"
+        },
+        {
+         "n": 1,
+         "nom": "Generous Gift"
+        },
+        {
+         "n": 1,
+         "nom": "Wear // Tear"
+        },
+        {
+         "n": 1,
+         "nom": "Dovin's Veto"
+        },
+        {
+         "n": 1,
+         "nom": "Blasphemous Act"
+        },
+        {
+         "n": 1,
+         "nom": "Organic Extinction"
+        }
+       ]
+      },
+      {
+       "titre": "Protection",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Slip Out the Back"
+        },
+        {
+         "n": 1,
+         "nom": "Boros Charm"
+        },
+        {
+         "n": 1,
+         "nom": "Unbreakable Formation"
+        },
+        {
+         "n": 1,
+         "nom": "Selfless Spirit"
+        }
+       ]
+      },
+      {
+       "titre": "Terrains",
+       "cartes": [
+        {
+         "n": 1,
+         "nom": "Command Tower"
+        },
+        {
+         "n": 1,
+         "nom": "Exotic Orchard"
+        },
+        {
+         "n": 1,
+         "nom": "Mystic Monastery"
+        },
+        {
+         "n": 1,
+         "nom": "Raugrin Triome"
+        },
+        {
+         "n": 1,
+         "nom": "Hallowed Fountain"
+        },
+        {
+         "n": 1,
+         "nom": "Steam Vents"
+        },
+        {
+         "n": 1,
+         "nom": "Sacred Foundry"
+        },
+        {
+         "n": 1,
+         "nom": "Glacial Fortress"
+        },
+        {
+         "n": 1,
+         "nom": "Sulfur Falls"
+        },
+        {
+         "n": 1,
+         "nom": "Clifftop Retreat"
+        },
+        {
+         "n": 1,
+         "nom": "Adarkar Wastes"
+        },
+        {
+         "n": 1,
+         "nom": "Shivan Reef"
+        },
+        {
+         "n": 1,
+         "nom": "Battlefield Forge"
+        },
+        {
+         "n": 1,
+         "nom": "Sea of Clouds"
+        },
+        {
+         "n": 1,
+         "nom": "Training Center"
+        },
+        {
+         "n": 1,
+         "nom": "Spectator Seating"
+        },
+        {
+         "n": 1,
+         "nom": "Deserted Beach"
+        },
+        {
+         "n": 1,
+         "nom": "Stormcarved Coast"
+        },
+        {
+         "n": 1,
+         "nom": "Sundown Pass"
+        },
+        {
+         "n": 1,
+         "nom": "Spire of Industry"
+        },
+        {
+         "n": 1,
+         "nom": "Karn's Bastion"
+        },
+        {
+         "n": 1,
+         "nom": "Buried Ruin"
+        },
+        {
+         "n": 1,
+         "nom": "Academy Ruins"
+        },
+        {
+         "n": 1,
+         "nom": "Seat of the Synod"
+        },
+        {
+         "n": 1,
+         "nom": "Ancient Den"
+        },
+        {
+         "n": 1,
+         "nom": "Great Furnace"
+        },
+        {
+         "n": 3,
+         "nom": "Plains"
+        },
+        {
+         "n": 5,
+         "nom": "Island"
+        },
+        {
+         "n": 3,
+         "nom": "Mountain"
+        }
+       ]
+      }
+     ],
+     "presentation": "Programme Prométhée, Jeskai. Commandant principal : Inspirit, Flagship Vessel (Exhortation, vaisseau amiral). Alternative : Jean-Luc Picard, Luminary (remplacer uniquement le commandant). Liste validée, 99 cartes communes dont 37 terrains. Bracket 3 visé, sans Game Changer ni Sol Ring. Les deux recherches sont limitées aux terrains de base.\n## Plan de jeu\n\n- Poser des créatures à faible coût et des producteurs de jetons pour stationner les 18 vaisseaux. Une créature qui vient d’arriver peut être engagée pour stationner, en rituel.\n- Exhortation charge un autre artefact en début de combat dès son premier palier. À huit marqueurs, elle protège les autres artefacts. Garder une protection pour le vaisseau amiral.\n- Picard récompense les permanents historiques de valeur de mana 3 ou plus. Hemmer peut déclencher la deuxième pioche du tour en stationnant.\n- Viser une attaque de Prometheus à huit marqueurs. Tester la fréquence des mains sans équipage et les reprises après une destruction d’artefacts.\n\n[Cartes et impression](../../cartes/16-inspirit-picard/README.md)",
+     "jetons": [
+      {
+       "id": "c_1_1_a_borg",
+       "sources": [
+        "Class-4 Tactical Cube",
+        "Type-03 Borg Vessel"
+       ]
+      },
+      {
+       "id": "r_1_1_officer",
+       "sources": [
+        "Shuttlecraft Galileo",
+        "U.S.S. Enterprise-A, Free Spirit"
+       ]
+      },
+      {
+       "id": "c_a_clue_draw",
+       "sources": [
+        "Thraben Inspector",
+        "Novice Inspector"
+       ]
+      },
+      {
+       "id": "c_1_1_a_thopter_flying",
+       "sources": [
+        "Sai, Master Thopterist",
+        "Whirler Rogue"
+       ]
+      },
+      {
+       "id": "u_1_1_a_thopter_flying",
+       "sources": [
+        "Sharding Sphinx"
+       ]
+      },
+      {
+       "id": "c_1_1_a_myr",
+       "sources": [
+        "Myr Battlesphere"
+       ]
+      },
+      {
+       "id": "c_10_10_eldrazi",
+       "sources": [
+        "Idol of Oblivion"
+       ]
+      },
+      {
+       "id": "g_3_3_elephant",
+       "sources": [
+        "Generous Gift"
+       ]
+      }
+     ],
+     "copies": [],
+     "marqueurs": []
+    }
+   ],
+   "nom": "Inspirit / Picard",
+   "dossier": "16-inspirit-picard",
+   "compagnon": null,
+   "actif": "v0.1",
+   "proxies": {
+    "Borg Scout Sphere": [
+     "miniatures/promethee-003-v01.webp?v=33c4921c"
+    ],
+    "Class-4 Tactical Cube": [
+     "miniatures/promethee-004-v01.webp?v=39507642"
+    ],
+    "Class-F Shuttlecraft": [
+     "miniatures/promethee-005-v01.webp?v=f28139e8"
+    ],
+    "Dawnsire, Sunstar Dreadnought": [
+     "miniatures/promethee-006-v01.webp?v=fb35f2d9"
+    ],
+    "K'Vort-Class Raider": [
+     "miniatures/promethee-007-v01.webp?v=14d04adf"
+    ],
+    "Lumen-Class Frigate": [
+     "miniatures/promethee-008-v01.webp?v=83ca26a7"
+    ],
+    "Shuttlecraft Galileo": [
+     "miniatures/promethee-009-v01.webp?v=ed5bb727"
+    ],
+    "Starship Enterprise": [
+     "miniatures/promethee-010-v01.webp?v=38ebd30f"
+    ],
+    "Suurok-Class Science Vessel": [
+     "miniatures/promethee-011-v01.webp?v=47390f12"
+    ],
+    "Synthesizer Labship": [
+     "miniatures/promethee-012-v01.webp?v=086d1851"
+    ],
+    "Type-03 Borg Vessel": [
+     "miniatures/promethee-013-v01.webp?v=99c4653d"
+    ],
+    "U.S.S. Defiant, Tough Little Ship": [
+     "miniatures/promethee-014-v01.webp?v=7e51e3c0"
+    ],
+    "U.S.S. Enterprise-A, Free Spirit": [
+     "miniatures/promethee-015-v01.webp?v=7d60e68f"
+    ],
+    "U.S.S. Enterprise-D, Galaxy-Class": [
+     "miniatures/promethee-016-v01.webp?v=4de9d30d"
+    ],
+    "U.S.S. Prometheus, Prototype": [
+     "miniatures/promethee-017-v01.webp?v=6b169a49"
+    ],
+    "Uthros Research Craft": [
+     "miniatures/promethee-018-v01.webp?v=e745d120"
+    ],
+    "Uthros Scanship": [
+     "miniatures/promethee-019-v01.webp?v=72545075"
+    ],
+    "Warmaker Gunship": [
+     "miniatures/promethee-020-v01.webp?v=2d818326"
+    ],
+    "Thraben Inspector": [
+     "miniatures/promethee-021-v01.webp?v=b5067d3b"
+    ],
+    "Novice Inspector": [
+     "miniatures/promethee-022-v01.webp?v=5bcc2f0a"
+    ],
+    "Toolcraft Exemplar": [
+     "miniatures/promethee-023-v01.webp?v=aaa205a3"
+    ],
+    "Thrummingbird": [
+     "miniatures/promethee-024-v01.webp?v=a0241c76"
+    ],
+    "Etherium Sculptor": [
+     "miniatures/promethee-025-v01.webp?v=3025f711"
+    ],
+    "Foundry Inspector": [
+     "miniatures/promethee-026-v01.webp?v=8b21451d"
+    ],
+    "Steel Overseer": [
+     "miniatures/promethee-027-v01.webp?v=f89cd59c"
+    ],
+    "Hemmer, Fixing What Is Broken": [
+     "miniatures/promethee-028-v01.webp?v=a69881d8"
+    ],
+    "Sai, Master Thopterist": [
+     "miniatures/promethee-029-v01.webp?v=727f44ba"
+    ],
+    "Whirler Rogue": [
+     "miniatures/promethee-030-v01.webp?v=26fa6cf6"
+    ],
+    "Sharding Sphinx": [
+     "miniatures/promethee-031-v01.webp?v=4e1a84e8"
+    ],
+    "Myr Battlesphere": [
+     "miniatures/promethee-032-v01.webp?v=b6c09a87"
+    ],
+    "Coretapper": [
+     "miniatures/promethee-033-v01.webp?v=b22ea4d3"
+    ],
+    "Drumbellower": [
+     "miniatures/promethee-034-v01.webp?v=779e90aa"
+    ],
+    "Losheel, Clockwork Scholar": [
+     "miniatures/promethee-035-v01.webp?v=5ba3ba93"
+    ],
+    "Jhoira, Weatherlight Captain": [
+     "miniatures/promethee-036-v01.webp?v=fcdd1bf7"
+    ],
+    "Emry, Lurker of the Loch": [
+     "miniatures/promethee-037-v01.webp?v=334e6a66"
+    ],
+    "Solemn Simulacrum": [
+     "miniatures/promethee-038-v01.webp?v=9fa30998"
+    ],
+    "Arcane Signet": [
+     "miniatures/promethee-039-v01.webp?v=310facda"
+    ],
+    "Fellwar Stone": [
+     "miniatures/promethee-040-v01.webp?v=a8364db4"
+    ],
+    "Talisman of Progress": [
+     "miniatures/promethee-041-v01.webp?v=68101ad2"
+    ],
+    "Talisman of Creativity": [
+     "miniatures/promethee-042-v01.webp?v=dee153c9"
+    ],
+    "Talisman of Conviction": [
+     "miniatures/promethee-043-v01.webp?v=cbc7c374"
+    ],
+    "Mind Stone": [
+     "miniatures/promethee-044-v01.webp?v=b765a5ea"
+    ],
+    "Coldsteel Heart": [
+     "miniatures/promethee-045-v01.webp?v=61fd58f7"
+    ],
+    "Wayfarer's Bauble": [
+     "miniatures/promethee-046-v01.webp?v=32d000ab"
+    ],
+    "Midnight Clock": [
+     "miniatures/promethee-047-v01.webp?v=a6a7862f"
+    ],
+    "Thoughtcast": [
+     "miniatures/promethee-048-v01.webp?v=33951c29"
+    ],
+    "Thirst for Knowledge": [
+     "miniatures/promethee-049-v01.webp?v=d53c0f1c"
+    ],
+    "Tezzeret's Gambit": [
+     "miniatures/promethee-050-v01.webp?v=ea7b3d20"
+    ],
+    "Experimental Augury": [
+     "miniatures/promethee-051-v01.webp?v=c7b44ccb"
+    ],
+    "Idol of Oblivion": [
+     "miniatures/promethee-052-v01.webp?v=caf76aaf"
+    ],
+    "Contentious Plan": [
+     "miniatures/promethee-053-v01.webp?v=4fc34f7e"
+    ],
+    "Swords to Plowshares": [
+     "miniatures/promethee-054-v01.webp?v=5d074f89"
+    ],
+    "Dispatch": [
+     "miniatures/promethee-055-v01.webp?v=ddf2245f"
+    ],
+    "Generous Gift": [
+     "miniatures/promethee-056-v01.webp?v=2e0386ab"
+    ],
+    "Wear // Tear": [
+     "miniatures/promethee-057-v01.webp?v=5f5bb1e3"
+    ],
+    "Dovin's Veto": [
+     "miniatures/promethee-058-v01.webp?v=98567b4e"
+    ],
+    "Blasphemous Act": [
+     "miniatures/promethee-059-v01.webp?v=599c394c"
+    ],
+    "Organic Extinction": [
+     "miniatures/promethee-060-v01.webp?v=a7a19861"
+    ],
+    "Slip Out the Back": [
+     "miniatures/promethee-061-v01.webp?v=fde277da"
+    ],
+    "Boros Charm": [
+     "miniatures/promethee-062-v01.webp?v=6f5dd39d"
+    ],
+    "Unbreakable Formation": [
+     "miniatures/promethee-063-v01.webp?v=063f32f1"
+    ],
+    "Selfless Spirit": [
+     "miniatures/promethee-064-v01.webp?v=09ca1229"
+    ],
+    "Command Tower": [
+     "miniatures/promethee-065-v01.webp?v=aac12856"
+    ],
+    "Exotic Orchard": [
+     "miniatures/promethee-066-v01.webp?v=d89c268c"
+    ],
+    "Mystic Monastery": [
+     "miniatures/promethee-067-v01.webp?v=071393cd"
+    ],
+    "Raugrin Triome": [
+     "miniatures/promethee-068-v01.webp?v=fa230006"
+    ],
+    "Hallowed Fountain": [
+     "miniatures/promethee-069-v01.webp?v=c647f065"
+    ],
+    "Steam Vents": [
+     "miniatures/promethee-070-v01.webp?v=a3c20c63"
+    ],
+    "Sacred Foundry": [
+     "miniatures/promethee-071-v01.webp?v=aaf802bc"
+    ],
+    "Glacial Fortress": [
+     "miniatures/promethee-072-v01.webp?v=a28e8ecf"
+    ],
+    "Sulfur Falls": [
+     "miniatures/promethee-073-v01.webp?v=b2b86ad1"
+    ],
+    "Clifftop Retreat": [
+     "miniatures/promethee-074-v01.webp?v=94bd19da"
+    ],
+    "Adarkar Wastes": [
+     "miniatures/promethee-075-v01.webp?v=c9d51b9b"
+    ],
+    "Shivan Reef": [
+     "miniatures/promethee-076-v01.webp?v=035e2c71"
+    ],
+    "Battlefield Forge": [
+     "miniatures/promethee-077-v01.webp?v=cd275687"
+    ],
+    "Sea of Clouds": [
+     "miniatures/promethee-078-v01.webp?v=aab7022b"
+    ],
+    "Training Center": [
+     "miniatures/promethee-079-v01.webp?v=4baf1cda"
+    ],
+    "Spectator Seating": [
+     "miniatures/promethee-080-v01.webp?v=84854aa7"
+    ],
+    "Deserted Beach": [
+     "miniatures/promethee-081-v01.webp?v=f6d66d78"
+    ],
+    "Stormcarved Coast": [
+     "miniatures/promethee-082-v01.webp?v=15f6c1ed"
+    ],
+    "Sundown Pass": [
+     "miniatures/promethee-083-v01.webp?v=033347c2"
+    ],
+    "Spire of Industry": [
+     "miniatures/promethee-084-v01.webp?v=b9822b64"
+    ],
+    "Karn's Bastion": [
+     "miniatures/promethee-085-v01.webp?v=a68c39c4"
+    ],
+    "Buried Ruin": [
+     "miniatures/promethee-086-v01.webp?v=81b0fed9"
+    ],
+    "Academy Ruins": [
+     "miniatures/promethee-087-v01.webp?v=1da4a350"
+    ],
+    "Seat of the Synod": [
+     "miniatures/promethee-088-v01.webp?v=2c7633f3"
+    ],
+    "Ancient Den": [
+     "miniatures/promethee-089-v01.webp?v=793dbcb6"
+    ],
+    "Great Furnace": [
+     "miniatures/promethee-090-v01.webp?v=2e4b53bb"
+    ],
+    "Plains": [
+     "miniatures/promethee-091-v01.webp?v=7a1cbcd8"
+    ],
+    "Island": [
+     "miniatures/promethee-092-v01.webp?v=27c76e58"
+    ],
+    "Mountain": [
+     "miniatures/promethee-093-v01.webp?v=9c80c5a6"
+    ],
+    "Panorama/Plains/2": [
+     "miniatures/promethee-091-orbite-v01.webp?v=d1248062"
+    ],
+    "Panorama/Island/2": [
+     "miniatures/promethee-092-orbite-v01.webp?v=27389a4a"
+    ],
+    "Panorama/Mountain/2": [
+     "miniatures/promethee-093-orbite-v01.webp?v=7e5e44d6"
+    ],
+    "Panorama/Island/4": [
+     "miniatures/promethee-092-orbite-v01.webp?v=27389a4a"
+    ],
+    "Inspirit, Flagship Vessel": [
+     "miniatures/Inspirit-v02.webp?v=1021cb93"
+    ],
+    "Jean-Luc Picard, Luminary": [
+     "miniatures/Picard-v02.webp?v=4e0ffd1f"
+    ],
+    "Jeton/c_1_1_a_borg": [
+     "miniatures/promethee-094-v01.webp?v=bbed36b5"
+    ],
+    "Jeton/r_1_1_officer": [
+     "miniatures/promethee-095-v01.webp?v=1e5dd5e2"
+    ],
+    "Jeton/c_a_clue_draw": [
+     "miniatures/promethee-096-v01.webp?v=416c24df"
+    ],
+    "Jeton/c_1_1_a_thopter_flying": [
+     "miniatures/promethee-097-v01.webp?v=4d4a4785"
+    ],
+    "Jeton/u_1_1_a_thopter_flying": [
+     "miniatures/promethee-098-v01.webp?v=a97c256f"
+    ],
+    "Jeton/c_1_1_a_myr": [
+     "miniatures/promethee-099-v01.webp?v=b6b17af9"
+    ],
+    "Jeton/c_10_10_eldrazi": [
+     "miniatures/promethee-100-v01.webp?v=f3d249a3"
+    ],
+    "Jeton/g_3_3_elephant": [
+     "miniatures/promethee-101-v01.webp?v=c363d42f"
+    ]
+   },
+   "impression": {
+    "Borg Scout Sphere": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-003-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-003-v01.svg"
+     }
+    ],
+    "Class-4 Tactical Cube": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-004-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-004-v01.svg"
+     }
+    ],
+    "Class-F Shuttlecraft": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-005-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-005-v01.svg"
+     }
+    ],
+    "Dawnsire, Sunstar Dreadnought": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-006-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-006-v01.svg"
+     }
+    ],
+    "K'Vort-Class Raider": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-007-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-007-v01.svg"
+     }
+    ],
+    "Lumen-Class Frigate": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-008-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-008-v01.svg"
+     }
+    ],
+    "Shuttlecraft Galileo": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-009-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-009-v01.svg"
+     }
+    ],
+    "Starship Enterprise": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-010-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-010-v01.svg"
+     }
+    ],
+    "Suurok-Class Science Vessel": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-011-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-011-v01.svg"
+     }
+    ],
+    "Synthesizer Labship": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-012-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-012-v01.svg"
+     }
+    ],
+    "Type-03 Borg Vessel": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-013-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-013-v01.svg"
+     }
+    ],
+    "U.S.S. Defiant, Tough Little Ship": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-014-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-014-v01.svg"
+     }
+    ],
+    "U.S.S. Enterprise-A, Free Spirit": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-015-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-015-v01.svg"
+     }
+    ],
+    "U.S.S. Enterprise-D, Galaxy-Class": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-016-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-016-v01.svg"
+     }
+    ],
+    "U.S.S. Prometheus, Prototype": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-017-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-017-v01.svg"
+     }
+    ],
+    "Uthros Research Craft": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-018-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-018-v01.svg"
+     }
+    ],
+    "Uthros Scanship": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-019-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-019-v01.svg"
+     }
+    ],
+    "Warmaker Gunship": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-020-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-020-v01.svg"
+     }
+    ],
+    "Thraben Inspector": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-021-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-021-v01.svg"
+     }
+    ],
+    "Novice Inspector": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-022-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-022-v01.svg"
+     }
+    ],
+    "Toolcraft Exemplar": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-023-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-023-v01.svg"
+     }
+    ],
+    "Thrummingbird": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-024-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-024-v01.svg"
+     }
+    ],
+    "Etherium Sculptor": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-025-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-025-v01.svg"
+     }
+    ],
+    "Foundry Inspector": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-026-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-026-v01.svg"
+     }
+    ],
+    "Steel Overseer": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-027-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-027-v01.svg"
+     }
+    ],
+    "Hemmer, Fixing What Is Broken": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-028-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-028-v01.svg"
+     }
+    ],
+    "Sai, Master Thopterist": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-029-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-029-v01.svg"
+     }
+    ],
+    "Whirler Rogue": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-030-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-030-v01.svg"
+     }
+    ],
+    "Sharding Sphinx": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-031-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-031-v01.svg"
+     }
+    ],
+    "Myr Battlesphere": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-032-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-032-v01.svg"
+     }
+    ],
+    "Coretapper": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-033-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-033-v01.svg"
+     }
+    ],
+    "Drumbellower": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-034-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-034-v01.svg"
+     }
+    ],
+    "Losheel, Clockwork Scholar": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-035-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-035-v01.svg"
+     }
+    ],
+    "Jhoira, Weatherlight Captain": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-036-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-036-v01.svg"
+     }
+    ],
+    "Emry, Lurker of the Loch": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-037-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-037-v01.svg"
+     }
+    ],
+    "Solemn Simulacrum": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-038-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-038-v01.svg"
+     }
+    ],
+    "Arcane Signet": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-039-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-039-v01.svg"
+     }
+    ],
+    "Fellwar Stone": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-040-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-040-v01.svg"
+     }
+    ],
+    "Talisman of Progress": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-041-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-041-v01.svg"
+     }
+    ],
+    "Talisman of Creativity": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-042-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-042-v01.svg"
+     }
+    ],
+    "Talisman of Conviction": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-043-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-043-v01.svg"
+     }
+    ],
+    "Mind Stone": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-044-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-044-v01.svg"
+     }
+    ],
+    "Coldsteel Heart": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-045-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-045-v01.svg"
+     }
+    ],
+    "Wayfarer's Bauble": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-046-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-046-v01.svg"
+     }
+    ],
+    "Midnight Clock": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-047-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-047-v01.svg"
+     }
+    ],
+    "Thoughtcast": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-048-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-048-v01.svg"
+     }
+    ],
+    "Thirst for Knowledge": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-049-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-049-v01.svg"
+     }
+    ],
+    "Tezzeret's Gambit": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-050-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-050-v01.svg"
+     }
+    ],
+    "Experimental Augury": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-051-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-051-v01.svg"
+     }
+    ],
+    "Idol of Oblivion": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-052-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-052-v01.svg"
+     }
+    ],
+    "Contentious Plan": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-053-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-053-v01.svg"
+     }
+    ],
+    "Swords to Plowshares": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-054-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-054-v01.svg"
+     }
+    ],
+    "Dispatch": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-055-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-055-v01.svg"
+     }
+    ],
+    "Generous Gift": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-056-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-056-v01.svg"
+     }
+    ],
+    "Wear // Tear": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-057-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-057-v01.svg"
+     }
+    ],
+    "Dovin's Veto": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-058-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-058-v01.svg"
+     }
+    ],
+    "Blasphemous Act": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-059-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-059-v01.svg"
+     }
+    ],
+    "Organic Extinction": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-060-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-060-v01.svg"
+     }
+    ],
+    "Slip Out the Back": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-061-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-061-v01.svg"
+     }
+    ],
+    "Boros Charm": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-062-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-062-v01.svg"
+     }
+    ],
+    "Unbreakable Formation": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-063-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-063-v01.svg"
+     }
+    ],
+    "Selfless Spirit": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-064-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-064-v01.svg"
+     }
+    ],
+    "Command Tower": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-065-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-065-v01.svg"
+     }
+    ],
+    "Exotic Orchard": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-066-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-066-v01.svg"
+     }
+    ],
+    "Mystic Monastery": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-067-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-067-v01.svg"
+     }
+    ],
+    "Raugrin Triome": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-068-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-068-v01.svg"
+     }
+    ],
+    "Hallowed Fountain": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-069-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-069-v01.svg"
+     }
+    ],
+    "Steam Vents": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-070-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-070-v01.svg"
+     }
+    ],
+    "Sacred Foundry": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-071-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-071-v01.svg"
+     }
+    ],
+    "Glacial Fortress": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-072-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-072-v01.svg"
+     }
+    ],
+    "Sulfur Falls": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-073-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-073-v01.svg"
+     }
+    ],
+    "Clifftop Retreat": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-074-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-074-v01.svg"
+     }
+    ],
+    "Adarkar Wastes": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-075-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-075-v01.svg"
+     }
+    ],
+    "Shivan Reef": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-076-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-076-v01.svg"
+     }
+    ],
+    "Battlefield Forge": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-077-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-077-v01.svg"
+     }
+    ],
+    "Sea of Clouds": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-078-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-078-v01.svg"
+     }
+    ],
+    "Training Center": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-079-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-079-v01.svg"
+     }
+    ],
+    "Spectator Seating": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-080-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-080-v01.svg"
+     }
+    ],
+    "Deserted Beach": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-081-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-081-v01.svg"
+     }
+    ],
+    "Stormcarved Coast": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-082-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-082-v01.svg"
+     }
+    ],
+    "Sundown Pass": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-083-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-083-v01.svg"
+     }
+    ],
+    "Spire of Industry": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-084-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-084-v01.svg"
+     }
+    ],
+    "Karn's Bastion": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-085-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-085-v01.svg"
+     }
+    ],
+    "Buried Ruin": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-086-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-086-v01.svg"
+     }
+    ],
+    "Academy Ruins": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-087-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-087-v01.svg"
+     }
+    ],
+    "Seat of the Synod": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-088-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-088-v01.svg"
+     }
+    ],
+    "Ancient Den": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-089-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-089-v01.svg"
+     }
+    ],
+    "Great Furnace": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-090-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-090-v01.svg"
+     }
+    ],
+    "Plains": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-091-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-091-v01.svg"
+     }
+    ],
+    "Island": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-092-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-092-v01.svg"
+     }
+    ],
+    "Mountain": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-093-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-093-v01.svg"
+     }
+    ],
+    "Panorama/Plains/2": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-091-orbite-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-091-orbite-v01.svg"
+     }
+    ],
+    "Panorama/Island/2": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-092-orbite-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-092-orbite-v01.svg"
+     }
+    ],
+    "Panorama/Mountain/2": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-093-orbite-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-093-orbite-v01.svg"
+     }
+    ],
+    "Panorama/Island/4": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-092-orbite-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-092-orbite-v01.svg"
+     }
+    ],
+    "Inspirit, Flagship Vessel": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/Inspirit-v02.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/Inspirit-v02.svg"
+     }
+    ],
+    "Jean-Luc Picard, Luminary": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/Picard-v02.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/Picard-v02.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_borg": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-094-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-094-v01.svg"
+     }
+    ],
+    "Jeton/r_1_1_officer": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-095-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-095-v01.svg"
+     }
+    ],
+    "Jeton/c_a_clue_draw": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-096-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-096-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_thopter_flying": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-097-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-097-v01.svg"
+     }
+    ],
+    "Jeton/u_1_1_a_thopter_flying": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-098-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-098-v01.svg"
+     }
+    ],
+    "Jeton/c_1_1_a_myr": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-099-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-099-v01.svg"
+     }
+    ],
+    "Jeton/c_10_10_eldrazi": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-100-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-100-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_elephant": [
+     {
+      "png": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-101-v01.png",
+      "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-101-v01.svg"
+     }
+    ]
+   }
   }
  ],
  "jetons": {
@@ -25941,6 +27376,16 @@
    "texte": "",
    "texte_fr": "",
    "type": "Creature Eldrazi"
+  },
+  "c_1_1_a_borg": {
+   "nom": "Borg",
+   "nom_fr": "Borg",
+   "type_fr": "Créature-artefact-jeton : borg",
+   "couleurs": [],
+   "pt": "1/1",
+   "texte": "",
+   "texte_fr": "",
+   "type": "Artifact Creature Borg"
   },
   "c_1_1_a_myr": {
    "nom": "Myr",
@@ -26527,6 +27972,18 @@
    "texte": "{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.",
    "texte_fr": "{T} : Une créature ciblée que vous contrôlez gagne +1/+0 jusqu'à la fin du tour.",
    "type": "Creature Mercenary"
+  },
+  "r_1_1_officer": {
+   "nom": "Officer",
+   "nom_fr": "Officier",
+   "type_fr": "Créature-jeton : officier",
+   "couleurs": [
+    "R"
+   ],
+   "pt": "1/1",
+   "texte": "",
+   "texte_fr": "",
+   "type": "Creature Officer"
   },
   "r_2_2_goblin_shaman_treasure": {
    "nom": "Goblin Shaman",
@@ -27197,8 +28654,8 @@
   }
  },
  "simulation": {
-  "titre": "Matrice Commander — 2026-12-16",
-  "total": 28,
+  "titre": "Matrice Commander — 2026-12-26",
+  "total": 30,
   "configs": {
    "Toph, the First Metalbender": {
     "nom": "Toph",
@@ -27231,11 +28688,11 @@
       36.355
      ]
     ],
-    "rang": 19,
+    "rang": 20,
     "version": "v0.9",
     "score": 3.67,
-    "part": 20.6,
-    "indiceDuel": 47.2
+    "part": 20.9,
+    "indiceDuel": 47.4
    },
    "Hearthhull, the Worldseed": {
     "nom": "Coquefoyer",
@@ -27271,8 +28728,8 @@
     "rang": 12,
     "version": "v0.9",
     "score": 3.75,
-    "part": 25.2,
-    "indiceDuel": 50.9
+    "part": 25.6,
+    "indiceDuel": 51.2
    },
    "Saheeli, Radiant Creator": {
     "nom": "Saheeli",
@@ -27308,8 +28765,8 @@
     "rang": 8,
     "version": "v0.2",
     "score": 4.15,
-    "part": 29.5,
-    "indiceDuel": 60.5
+    "part": 29.8,
+    "indiceDuel": 60.7
    },
    "Rashmi and Ragavan": {
     "nom": "Rashmi",
@@ -27345,8 +28802,8 @@
     "rang": 10,
     "version": "v0.2",
     "score": 3.98,
-    "part": 28.3,
-    "indiceDuel": 57.9
+    "part": 28.6,
+    "indiceDuel": 58.1
    },
    "T'Challa, the Black Panther": {
     "nom": "T’Challa",
@@ -27379,7 +28836,7 @@
       28.854
      ]
     ],
-    "rang": 26,
+    "rang": 28,
     "version": "v0.3",
     "score": 3.6,
     "part": 13.8,
@@ -27416,11 +28873,11 @@
       32.382
      ]
     ],
-    "rang": 21,
+    "rang": 23,
     "version": "v0.3",
     "score": 3.68,
-    "part": 19.6,
-    "indiceDuel": 46.1
+    "part": 19.7,
+    "indiceDuel": 46.2
    },
    "Kambal, Profiteering Mayor": {
     "nom": "Kambal",
@@ -27456,8 +28913,8 @@
     "rang": 3,
     "version": "v0.1",
     "score": 3.92,
-    "part": 37.0,
-    "indiceDuel": 59.7
+    "part": 37.2,
+    "indiceDuel": 59.8
    },
    "Teysa, Opulent Oligarch": {
     "nom": "Teysa",
@@ -27490,10 +28947,10 @@
       37.168
      ]
     ],
-    "rang": 15,
+    "rang": 16,
     "version": "v0.1",
     "score": 3.65,
-    "part": 22.9,
+    "part": 23.1,
     "indiceDuel": 47.6
    },
    "Killian, Decisive Mentor": {
@@ -27527,11 +28984,11 @@
       31.083
      ]
     ],
-    "rang": 16,
+    "rang": 17,
     "version": "v0.2",
     "score": 3.48,
-    "part": 22.3,
-    "indiceDuel": 43.4
+    "part": 22.6,
+    "indiceDuel": 43.6
    },
    "Eriette of the Charmed Apple": {
     "nom": "Eriette",
@@ -27567,8 +29024,8 @@
     "rang": 13,
     "version": "v0.2",
     "score": 3.55,
-    "part": 24.4,
-    "indiceDuel": 47.9
+    "part": 24.7,
+    "indiceDuel": 48.2
    },
    "Smaug the Impenetrable": {
     "nom": "Smaug",
@@ -27604,8 +29061,8 @@
     "rang": 5,
     "version": "v0.3",
     "score": 3.53,
-    "part": 32.8,
-    "indiceDuel": 56.2
+    "part": 33.2,
+    "indiceDuel": 56.5
    },
    "Prosper, Tome-Bound": {
     "nom": "Prosper",
@@ -27641,8 +29098,8 @@
     "rang": 1,
     "version": "v0.3",
     "score": 4.03,
-    "part": 49.9,
-    "indiceDuel": 73.1
+    "part": 50.3,
+    "indiceDuel": 73.3
    },
    "Azula, Cunning Usurper": {
     "nom": "Azula",
@@ -27657,8 +29114,8 @@
       66.68
      ],
      [
-      "Otharri, Suns' Glory",
-      64.566
+      "Inspirit, Flagship Vessel",
+      65.814
      ]
     ],
     "pires": [
@@ -27678,8 +29135,8 @@
     "rang": 7,
     "version": "v0.2",
     "score": 3.63,
-    "part": 29.9,
-    "indiceDuel": 54.9
+    "part": 30.6,
+    "indiceDuel": 55.4
    },
    "Tasha, the Witch Queen": {
     "nom": "Tasha",
@@ -27712,11 +29169,11 @@
       37.93
      ]
     ],
-    "rang": 14,
+    "rang": 15,
     "version": "v0.2",
     "score": 3.52,
-    "part": 23.3,
-    "indiceDuel": 48.7
+    "part": 23.7,
+    "indiceDuel": 49.0
    },
    "Quintorius, History Chaser": {
     "nom": "Quintorius",
@@ -27749,11 +29206,11 @@
       34.95
      ]
     ],
-    "rang": 20,
+    "rang": 21,
     "version": "v0.2",
     "score": 3.55,
-    "part": 20.4,
-    "indiceDuel": 45.8
+    "part": 20.6,
+    "indiceDuel": 46.1
    },
    "Queen Kayla bin-Kroog": {
     "nom": "Kayla",
@@ -27786,11 +29243,11 @@
       34.751
      ]
     ],
-    "rang": 23,
+    "rang": 24,
     "version": "v0.2",
     "score": 3.55,
-    "part": 18.9,
-    "indiceDuel": 45.9
+    "part": 19.1,
+    "indiceDuel": 46.2
    },
    "Abigale, Poet Laureate // Heroic Stanza": {
     "nom": "Abrise",
@@ -27823,10 +29280,10 @@
       29.525
      ]
     ],
-    "rang": 24,
+    "rang": 26,
     "version": "v0.2",
     "score": 3.55,
-    "part": 14.9,
+    "part": 15.0,
     "indiceDuel": 41.4
    },
    "Breena, the Demagogue": {
@@ -27860,10 +29317,10 @@
       29.525
      ]
     ],
-    "rang": 18,
+    "rang": 19,
     "version": "v0.2",
     "score": 3.55,
-    "part": 21.5,
+    "part": 21.6,
     "indiceDuel": 41.4
    },
    "Whtz, the Bibliophile": {
@@ -27900,8 +29357,8 @@
     "rang": 4,
     "version": "v0.5",
     "score": 3.73,
-    "part": 33.9,
-    "indiceDuel": 60.1
+    "part": 34.4,
+    "indiceDuel": 60.4
    },
    "Zimone, Infinite Analyst": {
     "nom": "Zimone",
@@ -27937,8 +29394,8 @@
     "rang": 2,
     "version": "v0.2",
     "score": 3.95,
-    "part": 41.9,
-    "indiceDuel": 67.8
+    "part": 42.2,
+    "indiceDuel": 68.0
    },
    "Tolabow, Loch Rascal": {
     "nom": "Tolabow",
@@ -27974,8 +29431,8 @@
     "rang": 6,
     "version": "v0.2",
     "score": 3.75,
-    "part": 30.4,
-    "indiceDuel": 57.5
+    "part": 30.7,
+    "indiceDuel": 57.6
    },
    "Worzel, the Protector": {
     "nom": "Worzel",
@@ -28008,11 +29465,11 @@
       36.644
      ]
     ],
-    "rang": 17,
+    "rang": 18,
     "version": "v0.7",
     "score": 3.48,
-    "part": 22.3,
-    "indiceDuel": 47.9
+    "part": 22.5,
+    "indiceDuel": 48.1
    },
    "Nils, Discipline Enforcer": {
     "nom": "Nils",
@@ -28048,8 +29505,8 @@
     "rang": 22,
     "version": "v0.7",
     "score": 3.3,
-    "part": 19.5,
-    "indiceDuel": 41.4
+    "part": 19.7,
+    "indiceDuel": 41.7
    },
    "Olinda the Oblivious": {
     "nom": "Olinda",
@@ -28085,7 +29542,7 @@
     "rang": 11,
     "version": "v0.2",
     "score": 3.6,
-    "part": 27.0,
+    "part": 27.1,
     "indiceDuel": 50.2
    },
    "Lord Skitter, Sewer King": {
@@ -28156,11 +29613,11 @@
       23.081
      ]
     ],
-    "rang": 28,
+    "rang": 30,
     "version": "v0.1",
     "score": 3.4,
-    "part": 13.3,
-    "indiceDuel": 32.8
+    "part": 13.4,
+    "indiceDuel": 32.7
    },
    "Peregrin Took": {
     "nom": "Peregrin",
@@ -28193,11 +29650,11 @@
       25.947
      ]
     ],
-    "rang": 27,
+    "rang": 29,
     "version": "v0.1",
     "score": 3.5,
     "part": 13.4,
-    "indiceDuel": 36.2
+    "indiceDuel": 36.1
    },
    "Otharri, Suns' Glory": {
     "nom": "Otharri + Zirda",
@@ -28230,11 +29687,85 @@
       28.802
      ]
     ],
-    "rang": 25,
+    "rang": 27,
     "version": "v0.1",
     "score": 3.62,
-    "part": 14.8,
+    "part": 14.9,
     "indiceDuel": 39.6
+   },
+   "Inspirit, Flagship Vessel": {
+    "nom": "Inspirit",
+    "cle": "16a",
+    "meilleurs": [
+     [
+      "The Cabbage Merchant",
+      64.423
+     ],
+     [
+      "Peregrin Took",
+      60.796
+     ],
+     [
+      "Otharri, Suns' Glory",
+      56.095
+     ]
+    ],
+    "pires": [
+     [
+      "Prosper, Tome-Bound",
+      20.999
+     ],
+     [
+      "Zimone, Infinite Analyst",
+      25.755
+     ],
+     [
+      "Whtz, the Bibliophile",
+      31.865
+     ]
+    ],
+    "rang": 25,
+    "version": "v0.1",
+    "score": 3.53,
+    "part": 18.9,
+    "indiceDuel": 43.9
+   },
+   "Jean-Luc Picard, Luminary": {
+    "nom": "Picard",
+    "cle": "16b",
+    "meilleurs": [
+     [
+      "The Cabbage Merchant",
+      71.172
+     ],
+     [
+      "Peregrin Took",
+      67.891
+     ],
+     [
+      "Otharri, Suns' Glory",
+      63.529
+     ]
+    ],
+    "pires": [
+     [
+      "Prosper, Tome-Bound",
+      26.6
+     ],
+     [
+      "Zimone, Infinite Analyst",
+      32.109
+     ],
+     [
+      "Whtz, the Bibliophile",
+      38.936
+     ]
+    ],
+    "rang": 14,
+    "version": "v0.1",
+    "score": 3.73,
+    "part": 24.0,
+    "indiceDuel": 51.2
    }
   }
  }

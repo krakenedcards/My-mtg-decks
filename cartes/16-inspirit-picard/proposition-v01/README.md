@@ -1,6 +1,6 @@
-# Programme Prométhée · proposition v0.1
+# Programme Prométhée · v0.1 validée
 
-Duo validé, composition proposée en attente de validation. Aucun changement de liste active ni de matrice.
+[Liste validée](../../../decks/16-inspirit-picard/v0.1.md) · 99 cartes communes, deux commandants au choix.
 
 ![Programme Prométhée](Diptyque-v02.jpg)
 

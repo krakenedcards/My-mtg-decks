@@ -152,6 +152,18 @@
    "texte_fr": "",
    "creature": true
   },
+  "c_1_1_a_borg": {
+   "id": "c_1_1_a_borg",
+   "nom": "Borg",
+   "nom_fr": "Borg",
+   "type": "Artifact Creature Borg",
+   "type_fr": "Créature-artefact-jeton : borg",
+   "couleurs": [],
+   "pt": "1/1",
+   "texte": "",
+   "texte_fr": "",
+   "creature": true
+  },
   "c_1_1_a_myr": {
    "id": "c_1_1_a_myr",
    "nom": "Myr",
@@ -842,6 +854,20 @@
    "pt": "1/1",
    "texte": "{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.",
    "texte_fr": "{T} : Une créature ciblée que vous contrôlez gagne +1/+0 jusqu'à la fin du tour.",
+   "creature": true
+  },
+  "r_1_1_officer": {
+   "id": "r_1_1_officer",
+   "nom": "Officer",
+   "nom_fr": "Officier",
+   "type": "Creature Officer",
+   "type_fr": "Créature-jeton : officier",
+   "couleurs": [
+    "R"
+   ],
+   "pt": "1/1",
+   "texte": "",
+   "texte_fr": "",
    "creature": true
   },
   "r_2_2_goblin_shaman_treasure": {
@@ -9706,6 +9732,85 @@
        "Big Score": "Le pactole",
        "Unexpected Windfall": "Aubaine inattendue"
       }
+     }
+    ]
+   }
+  },
+  "16-inspirit-picard": {
+   "v0.1": {
+    "chemin": "decks/16-inspirit-picard/v0.1.md",
+    "actif": true,
+    "copies": [],
+    "inconnus": [],
+    "marqueurs": [],
+    "jetons": [
+     {
+      "id": "c_1_1_a_borg",
+      "sources": [
+       "Class-4 Tactical Cube",
+       "Type-03 Borg Vessel"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "r_1_1_officer",
+      "sources": [
+       "Shuttlecraft Galileo",
+       "U.S.S. Enterprise-A, Free Spirit"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "c_a_clue_draw",
+      "sources": [
+       "Thraben Inspector",
+       "Novice Inspector"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "c_1_1_a_thopter_flying",
+      "sources": [
+       "Sai, Master Thopterist",
+       "Whirler Rogue"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "u_1_1_a_thopter_flying",
+      "sources": [
+       "Sharding Sphinx"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "c_1_1_a_myr",
+      "sources": [
+       "Myr Battlesphere"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "c_10_10_eldrazi",
+      "sources": [
+       "Idol of Oblivion"
+      ],
+      "extraits": {},
+      "sources_fr": {}
+     },
+     {
+      "id": "g_3_3_elephant",
+      "sources": [
+       "Generous Gift"
+      ],
+      "extraits": {},
+      "sources_fr": {}
      }
     ]
    }

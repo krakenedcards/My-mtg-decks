@@ -11,8 +11,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 REG = HERE / 'registry.json'
 BASICS = {'Plains', 'Island', 'Swamp', 'Mountain', 'Forest', 'Wastes'}
-PROJECTS = 15
-CONFIGS = 28  # deux configurations par projet, sauf ceux avec compagnon
+PROJECTS = 16
+CONFIGS = 30  # deux configurations par projet, sauf ceux avec compagnon
 COMPANIONS = {10: 'Yorion, Sky Nomad', 15: 'Zirda, the Dawnwaker'}
 
 

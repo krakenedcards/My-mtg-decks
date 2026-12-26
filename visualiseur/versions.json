@@ -986,24 +986,6 @@
      ]
     },
     {
-     "cle": "01-toph-coquefoyer|mammouth",
-     "souche": "mammouth",
-     "cartes": [
-      "Kazandu Mammoth // Kazandu Valley"
-     ],
-     "versions": [
-      {
-       "fichier": "mammouth-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "441c74a205dcfb6a",
-       "image": "miniatures/mammouth-v01.webp?v=441c74a2",
-       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
-       "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "01-toph-coquefoyer|vallee",
      "souche": "vallee",
      "cartes": [
@@ -1018,6 +1000,24 @@
        "image": "miniatures/vallee-v01.webp?v=86999b1f",
        "grande": "../cartes/01-toph-coquefoyer/apercus/vallee-v01.png",
        "svg": "../cartes/01-toph-coquefoyer/cartes/vallee-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "01-toph-coquefoyer|mammouth",
+     "souche": "mammouth",
+     "cartes": [
+      "Kazandu Mammoth // Kazandu Valley"
+     ],
+     "versions": [
+      {
+       "fichier": "mammouth-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "441c74a205dcfb6a",
+       "image": "miniatures/mammouth-v01.webp?v=441c74a2",
+       "grande": "../cartes/01-toph-coquefoyer/apercus/mammouth-v01.png",
+       "svg": "../cartes/01-toph-coquefoyer/cartes/mammouth-v01.svg"
       }
      ]
     },
@@ -4896,24 +4896,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-brightclimb-pathway",
-     "souche": "acte-brightclimb-pathway",
-     "cartes": [
-      "Brightclimb Pathway // Grimclimb Pathway"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-brightclimb-pathway-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "922ee87e1cacb049",
-       "image": "miniatures/acte-brightclimb-pathway-v01.webp?v=922ee87e",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-brightclimb-pathway-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-brightclimb-pathway-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-grimclimb-pathway",
      "souche": "acte-grimclimb-pathway",
      "cartes": [
@@ -4928,6 +4910,24 @@
        "image": "miniatures/acte-grimclimb-pathway-v01.webp?v=6e7d0d9d",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-grimclimb-pathway-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-grimclimb-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-brightclimb-pathway",
+     "souche": "acte-brightclimb-pathway",
+     "cartes": [
+      "Brightclimb Pathway // Grimclimb Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-brightclimb-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "922ee87e1cacb049",
+       "image": "miniatures/acte-brightclimb-pathway-v01.webp?v=922ee87e",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-brightclimb-pathway-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-brightclimb-pathway-v01.svg"
       }
      ]
     },
@@ -5562,6 +5562,24 @@
      ]
     },
     {
+     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-spirit-flying",
+     "souche": "acte-jeton-wb-1-1-spirit-flying",
+     "cartes": [
+      "Jeton Esprit 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-jeton-wb-1-1-spirit-flying-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1b7a5b72a272a199",
+       "image": "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "04-kambal-teysa|acte-jeton-w-1-1-spirit-flying",
      "souche": "acte-jeton-w-1-1-spirit-flying",
      "cartes": [
@@ -5594,24 +5612,6 @@
        "image": "miniatures/acte-jeton-c-1-1-spirit-v01.webp?v=9489f7d4",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-c-1-1-spirit-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-c-1-1-spirit-v01.svg"
-      }
-     ]
-    },
-    {
-     "cle": "04-kambal-teysa|acte-jeton-wb-1-1-spirit-flying",
-     "souche": "acte-jeton-wb-1-1-spirit-flying",
-     "cartes": [
-      "Jeton Esprit 1/1"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-jeton-wb-1-1-spirit-flying-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "1b7a5b72a272a199",
-       "image": "miniatures/acte-jeton-wb-1-1-spirit-flying-v01.webp?v=1b7a5b72",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-jeton-wb-1-1-spirit-flying-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-jeton-wb-1-1-spirit-flying-v01.svg"
       }
      ]
     },
@@ -6684,24 +6684,6 @@
      ]
     },
     {
-     "cle": "04-kambal-teysa|acte-ormendahl-profane-prince",
-     "souche": "acte-ormendahl-profane-prince",
-     "cartes": [
-      "Westvale Abbey // Ormendahl, Profane Prince"
-     ],
-     "versions": [
-      {
-       "fichier": "acte-ormendahl-profane-prince-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "e969609c7545c7f5",
-       "image": "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c",
-       "grande": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
-       "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "04-kambal-teysa|acte-westvale-abbey",
      "souche": "acte-westvale-abbey",
      "cartes": [
@@ -6716,6 +6698,24 @@
        "image": "miniatures/acte-westvale-abbey-v01.webp?v=276e571d",
        "grande": "../cartes/04-kambal-teysa/apercus/acte-westvale-abbey-v01.png",
        "svg": "../cartes/04-kambal-teysa/cartes/acte-westvale-abbey-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "04-kambal-teysa|acte-ormendahl-profane-prince",
+     "souche": "acte-ormendahl-profane-prince",
+     "cartes": [
+      "Westvale Abbey // Ormendahl, Profane Prince"
+     ],
+     "versions": [
+      {
+       "fichier": "acte-ormendahl-profane-prince-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e969609c7545c7f5",
+       "image": "miniatures/acte-ormendahl-profane-prince-v01.webp?v=e969609c",
+       "grande": "../cartes/04-kambal-teysa/apercus/acte-ormendahl-profane-prince-v01.png",
+       "svg": "../cartes/04-kambal-teysa/cartes/acte-ormendahl-profane-prince-v01.svg"
       }
      ]
     },
@@ -7047,24 +7047,6 @@
      ]
     },
     {
-     "cle": "06-smaug-prosper|erebor-blightstep-pathway",
-     "souche": "erebor-blightstep-pathway",
-     "cartes": [
-      "Blightstep Pathway // Searstep Pathway"
-     ],
-     "versions": [
-      {
-       "fichier": "erebor-blightstep-pathway-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "ed03ca27c664dff5",
-       "image": "miniatures/erebor-blightstep-pathway-v01.webp?v=ed03ca27",
-       "grande": "../cartes/06-smaug-prosper/apercus/erebor-blightstep-pathway-v01.png",
-       "svg": "../cartes/06-smaug-prosper/cartes/erebor-blightstep-pathway-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "06-smaug-prosper|erebor-searstep-pathway",
      "souche": "erebor-searstep-pathway",
      "cartes": [
@@ -7079,6 +7061,24 @@
        "image": "miniatures/erebor-searstep-pathway-v01.webp?v=14095364",
        "grande": "../cartes/06-smaug-prosper/apercus/erebor-searstep-pathway-v01.png",
        "svg": "../cartes/06-smaug-prosper/cartes/erebor-searstep-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "06-smaug-prosper|erebor-blightstep-pathway",
+     "souche": "erebor-blightstep-pathway",
+     "cartes": [
+      "Blightstep Pathway // Searstep Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "erebor-blightstep-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ed03ca27c664dff5",
+       "image": "miniatures/erebor-blightstep-pathway-v01.webp?v=ed03ca27",
+       "grande": "../cartes/06-smaug-prosper/apercus/erebor-blightstep-pathway-v01.png",
+       "svg": "../cartes/06-smaug-prosper/cartes/erebor-blightstep-pathway-v01.svg"
       }
      ]
     },
@@ -10762,24 +10762,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-double-strike",
-     "souche": "jeton-wn-w-2-2-samurai-double-strike",
-     "cartes": [
-      "Jeton Samouraï 2/2"
-     ],
-     "versions": [
-      {
-       "fichier": "jeton-wn-w-2-2-samurai-double-strike-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "7527f8f3844354c8",
-       "image": "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3",
-       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-vigilance",
      "souche": "jeton-wn-w-2-2-samurai-vigilance",
      "cartes": [
@@ -10794,6 +10776,24 @@
        "image": "miniatures/jeton-wn-w-2-2-samurai-vigilance-v01.webp?v=c72bc1b1",
        "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-vigilance-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-vigilance-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-2-2-samurai-double-strike",
+     "souche": "jeton-wn-w-2-2-samurai-double-strike",
+     "cartes": [
+      "Jeton Samouraï 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-2-2-samurai-double-strike-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7527f8f3844354c8",
+       "image": "miniatures/jeton-wn-w-2-2-samurai-double-strike-v01.webp?v=7527f8f3",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-2-2-samurai-double-strike-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-2-2-samurai-double-strike-v01.svg"
       }
      ]
     },
@@ -10816,24 +10816,6 @@
      ]
     },
     {
-     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier-lifelink",
-     "souche": "jeton-wn-w-1-1-soldier-lifelink",
-     "cartes": [
-      "Jeton Soldat 1/1"
-     ],
-     "versions": [
-      {
-       "fichier": "jeton-wn-w-1-1-soldier-lifelink-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "b32d89c98dac4649",
-       "image": "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9",
-       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png",
-       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-lifelink-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier",
      "souche": "jeton-wn-w-1-1-soldier",
      "cartes": [
@@ -10848,6 +10830,24 @@
        "image": "miniatures/jeton-wn-w-1-1-soldier-v01.webp?v=839de030",
        "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-v01.png",
        "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "12-worzel-nils|jeton-wn-w-1-1-soldier-lifelink",
+     "souche": "jeton-wn-w-1-1-soldier-lifelink",
+     "cartes": [
+      "Jeton Soldat 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "jeton-wn-w-1-1-soldier-lifelink-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b32d89c98dac4649",
+       "image": "miniatures/jeton-wn-w-1-1-soldier-lifelink-v01.webp?v=b32d89c9",
+       "grande": "../cartes/12-worzel-nils/apercus/jeton-wn-w-1-1-soldier-lifelink-v01.png",
+       "svg": "../cartes/12-worzel-nils/cartes/jeton-wn-w-1-1-soldier-lifelink-v01.svg"
       }
      ]
     },
@@ -12126,6 +12126,1885 @@
        "image": "miniatures/breena-v05.webp?v=7653b270",
        "grande": "../cartes/09-abrise-breena/apercus/breena-v05.png",
        "svg": "../cartes/09-abrise-breena/cartes/breena-v05.svg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "projet": "16-inspirit-picard",
+   "deck": "Inspirit / Picard",
+   "cartes": [
+    {
+     "cle": "16-inspirit-picard|promethee-087",
+     "souche": "promethee-087",
+     "cartes": [
+      "Academy Ruins"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-087-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1da4a350b24ec371",
+       "image": "miniatures/promethee-087-v01.webp?v=1da4a350",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-087-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-087-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-075",
+     "souche": "promethee-075",
+     "cartes": [
+      "Adarkar Wastes"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-075-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c9d51b9b01dadf3b",
+       "image": "miniatures/promethee-075-v01.webp?v=c9d51b9b",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-075-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-075-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-089",
+     "souche": "promethee-089",
+     "cartes": [
+      "Ancient Den"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-089-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "793dbcb663525e22",
+       "image": "miniatures/promethee-089-v01.webp?v=793dbcb6",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-089-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-089-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-039",
+     "souche": "promethee-039",
+     "cartes": [
+      "Arcane Signet"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-039-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "310facda5aa2d401",
+       "image": "miniatures/promethee-039-v01.webp?v=310facda",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-039-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-039-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-077",
+     "souche": "promethee-077",
+     "cartes": [
+      "Battlefield Forge"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-077-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cd27568772c19d74",
+       "image": "miniatures/promethee-077-v01.webp?v=cd275687",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-077-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-077-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-059",
+     "souche": "promethee-059",
+     "cartes": [
+      "Blasphemous Act"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-059-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "599c394ca2064f9b",
+       "image": "miniatures/promethee-059-v01.webp?v=599c394c",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-059-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-059-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-003",
+     "souche": "promethee-003",
+     "cartes": [
+      "Borg Scout Sphere"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-003-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "33c4921c0a31ac0c",
+       "image": "miniatures/promethee-003-v01.webp?v=33c4921c",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-003-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-003-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-062",
+     "souche": "promethee-062",
+     "cartes": [
+      "Boros Charm"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-062-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6f5dd39d232a1158",
+       "image": "miniatures/promethee-062-v01.webp?v=6f5dd39d",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-062-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-062-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-086",
+     "souche": "promethee-086",
+     "cartes": [
+      "Buried Ruin"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-086-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "81b0fed9842dcc93",
+       "image": "miniatures/promethee-086-v01.webp?v=81b0fed9",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-086-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-086-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-004",
+     "souche": "promethee-004",
+     "cartes": [
+      "Class-4 Tactical Cube"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-004-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "39507642b74d9dd5",
+       "image": "miniatures/promethee-004-v01.webp?v=39507642",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-004-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-004-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-005",
+     "souche": "promethee-005",
+     "cartes": [
+      "Class-F Shuttlecraft"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-005-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f28139e81f79f974",
+       "image": "miniatures/promethee-005-v01.webp?v=f28139e8",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-005-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-005-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-074",
+     "souche": "promethee-074",
+     "cartes": [
+      "Clifftop Retreat"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-074-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "94bd19da483be6f1",
+       "image": "miniatures/promethee-074-v01.webp?v=94bd19da",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-074-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-074-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-045",
+     "souche": "promethee-045",
+     "cartes": [
+      "Coldsteel Heart"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-045-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "61fd58f72fa10e39",
+       "image": "miniatures/promethee-045-v01.webp?v=61fd58f7",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-045-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-045-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-065",
+     "souche": "promethee-065",
+     "cartes": [
+      "Command Tower"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-065-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aac128561e339d47",
+       "image": "miniatures/promethee-065-v01.webp?v=aac12856",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-065-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-065-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-053",
+     "souche": "promethee-053",
+     "cartes": [
+      "Contentious Plan"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-053-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4fc34f7e3071b0ea",
+       "image": "miniatures/promethee-053-v01.webp?v=4fc34f7e",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-053-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-053-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-033",
+     "souche": "promethee-033",
+     "cartes": [
+      "Coretapper"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-033-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b22ea4d33a214865",
+       "image": "miniatures/promethee-033-v01.webp?v=b22ea4d3",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-033-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-033-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-006",
+     "souche": "promethee-006",
+     "cartes": [
+      "Dawnsire, Sunstar Dreadnought"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-006-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fb35f2d9574b197e",
+       "image": "miniatures/promethee-006-v01.webp?v=fb35f2d9",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-006-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-006-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-081",
+     "souche": "promethee-081",
+     "cartes": [
+      "Deserted Beach"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-081-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f6d66d788dd809cf",
+       "image": "miniatures/promethee-081-v01.webp?v=f6d66d78",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-081-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-081-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-055",
+     "souche": "promethee-055",
+     "cartes": [
+      "Dispatch"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-055-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ddf2245f903fd897",
+       "image": "miniatures/promethee-055-v01.webp?v=ddf2245f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-055-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-055-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-058",
+     "souche": "promethee-058",
+     "cartes": [
+      "Dovin's Veto"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-058-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "98567b4e969b154f",
+       "image": "miniatures/promethee-058-v01.webp?v=98567b4e",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-058-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-058-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-034",
+     "souche": "promethee-034",
+     "cartes": [
+      "Drumbellower"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-034-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "779e90aa781196b6",
+       "image": "miniatures/promethee-034-v01.webp?v=779e90aa",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-034-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-034-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-037",
+     "souche": "promethee-037",
+     "cartes": [
+      "Emry, Lurker of the Loch"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-037-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "334e6a66397dab0d",
+       "image": "miniatures/promethee-037-v01.webp?v=334e6a66",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-037-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-037-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-025",
+     "souche": "promethee-025",
+     "cartes": [
+      "Etherium Sculptor"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-025-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3025f7115bd9ff25",
+       "image": "miniatures/promethee-025-v01.webp?v=3025f711",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-025-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-025-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-066",
+     "souche": "promethee-066",
+     "cartes": [
+      "Exotic Orchard"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-066-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d89c268c7ab70bd9",
+       "image": "miniatures/promethee-066-v01.webp?v=d89c268c",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-066-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-066-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-051",
+     "souche": "promethee-051",
+     "cartes": [
+      "Experimental Augury"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-051-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c7b44ccbdb180452",
+       "image": "miniatures/promethee-051-v01.webp?v=c7b44ccb",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-051-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-051-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-040",
+     "souche": "promethee-040",
+     "cartes": [
+      "Fellwar Stone"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-040-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a8364db450d2a9df",
+       "image": "miniatures/promethee-040-v01.webp?v=a8364db4",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-040-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-040-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-026",
+     "souche": "promethee-026",
+     "cartes": [
+      "Foundry Inspector"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-026-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8b21451d8aba11bb",
+       "image": "miniatures/promethee-026-v01.webp?v=8b21451d",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-026-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-026-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-056",
+     "souche": "promethee-056",
+     "cartes": [
+      "Generous Gift"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-056-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2e0386ab2575abeb",
+       "image": "miniatures/promethee-056-v01.webp?v=2e0386ab",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-056-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-056-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-072",
+     "souche": "promethee-072",
+     "cartes": [
+      "Glacial Fortress"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-072-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a28e8ecf901e87a4",
+       "image": "miniatures/promethee-072-v01.webp?v=a28e8ecf",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-072-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-072-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-090",
+     "souche": "promethee-090",
+     "cartes": [
+      "Great Furnace"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-090-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2e4b53bbc85f06df",
+       "image": "miniatures/promethee-090-v01.webp?v=2e4b53bb",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-090-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-090-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-069",
+     "souche": "promethee-069",
+     "cartes": [
+      "Hallowed Fountain"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-069-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c647f065b0c48e7c",
+       "image": "miniatures/promethee-069-v01.webp?v=c647f065",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-069-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-069-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-028",
+     "souche": "promethee-028",
+     "cartes": [
+      "Hemmer, Fixing What Is Broken"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-028-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a69881d86cd5c1c9",
+       "image": "miniatures/promethee-028-v01.webp?v=a69881d8",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-028-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-028-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-052",
+     "souche": "promethee-052",
+     "cartes": [
+      "Idol of Oblivion"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-052-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "caf76aaf3a1cc1f8",
+       "image": "miniatures/promethee-052-v01.webp?v=caf76aaf",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-052-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-052-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|Inspirit",
+     "souche": "Inspirit",
+     "cartes": [
+      "Inspirit, Flagship Vessel"
+     ],
+     "versions": [
+      {
+       "fichier": "Inspirit-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "1021cb93beab2326",
+       "image": "miniatures/Inspirit-v02.webp?v=1021cb93",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/Inspirit-v02.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/Inspirit-v02.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-092",
+     "souche": "promethee-092",
+     "cartes": [
+      "Island"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-092-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "27c76e586cec2928",
+       "image": "miniatures/promethee-092-v01.webp?v=27c76e58",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-092-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-092-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|Picard",
+     "souche": "Picard",
+     "cartes": [
+      "Jean-Luc Picard, Luminary"
+     ],
+     "versions": [
+      {
+       "fichier": "Picard-v02",
+       "v": 2,
+       "actuelle": true,
+       "empreinte": "4e0ffd1f19062fa2",
+       "image": "miniatures/Picard-v02.webp?v=4e0ffd1f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/Picard-v02.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/Picard-v02.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-094",
+     "souche": "promethee-094",
+     "cartes": [
+      "Jeton Borg 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-094-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "bbed36b5bdc6797e",
+       "image": "miniatures/promethee-094-v01.webp?v=bbed36b5",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-094-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-094-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-100",
+     "souche": "promethee-100",
+     "cartes": [
+      "Jeton Eldrazi 10/10"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-100-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f3d249a3a6655f64",
+       "image": "miniatures/promethee-100-v01.webp?v=f3d249a3",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-100-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-100-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-096",
+     "souche": "promethee-096",
+     "cartes": [
+      "Jeton Indice"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-096-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "416c24df071f592d",
+       "image": "miniatures/promethee-096-v01.webp?v=416c24df",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-096-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-096-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-099",
+     "souche": "promethee-099",
+     "cartes": [
+      "Jeton Myr 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-099-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b6b17af98abac5b5",
+       "image": "miniatures/promethee-099-v01.webp?v=b6b17af9",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-099-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-099-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-098",
+     "souche": "promethee-098",
+     "cartes": [
+      "Jeton Mécanoptère 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-098-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a97c256f45140311",
+       "image": "miniatures/promethee-098-v01.webp?v=a97c256f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-098-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-098-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-097",
+     "souche": "promethee-097",
+     "cartes": [
+      "Jeton Mécanoptère 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-097-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4d4a4785e621ad7b",
+       "image": "miniatures/promethee-097-v01.webp?v=4d4a4785",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-097-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-097-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-095",
+     "souche": "promethee-095",
+     "cartes": [
+      "Jeton Officier 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-095-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1e5dd5e24523d03f",
+       "image": "miniatures/promethee-095-v01.webp?v=1e5dd5e2",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-095-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-095-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-101",
+     "souche": "promethee-101",
+     "cartes": [
+      "Jeton Éléphant 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-101-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c363d42feaa55576",
+       "image": "miniatures/promethee-101-v01.webp?v=c363d42f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-101-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-101-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-036",
+     "souche": "promethee-036",
+     "cartes": [
+      "Jhoira, Weatherlight Captain"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-036-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fcdd1bf7343eda63",
+       "image": "miniatures/promethee-036-v01.webp?v=fcdd1bf7",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-036-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-036-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-007",
+     "souche": "promethee-007",
+     "cartes": [
+      "K'Vort-Class Raider"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-007-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "14d04adfddb9e620",
+       "image": "miniatures/promethee-007-v01.webp?v=14d04adf",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-007-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-007-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-085",
+     "souche": "promethee-085",
+     "cartes": [
+      "Karn's Bastion"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-085-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a68c39c4a05605a2",
+       "image": "miniatures/promethee-085-v01.webp?v=a68c39c4",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-085-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-085-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-035",
+     "souche": "promethee-035",
+     "cartes": [
+      "Losheel, Clockwork Scholar"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-035-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5ba3ba9341a38e56",
+       "image": "miniatures/promethee-035-v01.webp?v=5ba3ba93",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-035-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-035-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-008",
+     "souche": "promethee-008",
+     "cartes": [
+      "Lumen-Class Frigate"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-008-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "83ca26a72315e2cd",
+       "image": "miniatures/promethee-008-v01.webp?v=83ca26a7",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-008-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-008-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-047",
+     "souche": "promethee-047",
+     "cartes": [
+      "Midnight Clock"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-047-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a6a7862f211b51b2",
+       "image": "miniatures/promethee-047-v01.webp?v=a6a7862f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-047-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-047-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-044",
+     "souche": "promethee-044",
+     "cartes": [
+      "Mind Stone"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-044-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b765a5eaaaa18872",
+       "image": "miniatures/promethee-044-v01.webp?v=b765a5ea",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-044-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-044-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-093",
+     "souche": "promethee-093",
+     "cartes": [
+      "Mountain"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-093-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9c80c5a6649f9674",
+       "image": "miniatures/promethee-093-v01.webp?v=9c80c5a6",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-093-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-093-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-032",
+     "souche": "promethee-032",
+     "cartes": [
+      "Myr Battlesphere"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-032-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b6c09a876f2a19e6",
+       "image": "miniatures/promethee-032-v01.webp?v=b6c09a87",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-032-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-032-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-067",
+     "souche": "promethee-067",
+     "cartes": [
+      "Mystic Monastery"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-067-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "071393cdca8f25a4",
+       "image": "miniatures/promethee-067-v01.webp?v=071393cd",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-067-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-067-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-022",
+     "souche": "promethee-022",
+     "cartes": [
+      "Novice Inspector"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-022-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5bcc2f0ab3445639",
+       "image": "miniatures/promethee-022-v01.webp?v=5bcc2f0a",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-022-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-022-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-060",
+     "souche": "promethee-060",
+     "cartes": [
+      "Organic Extinction"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-060-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a7a198610abd00f6",
+       "image": "miniatures/promethee-060-v01.webp?v=a7a19861",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-060-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-060-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-092-orbite",
+     "souche": "promethee-092-orbite",
+     "cartes": [
+      "Panorama/Island/2",
+      "Panorama/Island/4"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-092-orbite-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "27389a4addffac23",
+       "image": "miniatures/promethee-092-orbite-v01.webp?v=27389a4a",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-092-orbite-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-092-orbite-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-093-orbite",
+     "souche": "promethee-093-orbite",
+     "cartes": [
+      "Panorama/Mountain/2"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-093-orbite-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7e5e44d6b2390477",
+       "image": "miniatures/promethee-093-orbite-v01.webp?v=7e5e44d6",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-093-orbite-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-093-orbite-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-091-orbite",
+     "souche": "promethee-091-orbite",
+     "cartes": [
+      "Panorama/Plains/2"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-091-orbite-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d1248062120ed217",
+       "image": "miniatures/promethee-091-orbite-v01.webp?v=d1248062",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-091-orbite-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-091-orbite-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-091",
+     "souche": "promethee-091",
+     "cartes": [
+      "Plains"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-091-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7a1cbcd8a9cafcd3",
+       "image": "miniatures/promethee-091-v01.webp?v=7a1cbcd8",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-091-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-091-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-068",
+     "souche": "promethee-068",
+     "cartes": [
+      "Raugrin Triome"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-068-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fa230006433c102b",
+       "image": "miniatures/promethee-068-v01.webp?v=fa230006",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-068-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-068-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-071",
+     "souche": "promethee-071",
+     "cartes": [
+      "Sacred Foundry"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-071-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aaf802bcdd06d08b",
+       "image": "miniatures/promethee-071-v01.webp?v=aaf802bc",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-071-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-071-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-029",
+     "souche": "promethee-029",
+     "cartes": [
+      "Sai, Master Thopterist"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-029-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "727f44baae99286d",
+       "image": "miniatures/promethee-029-v01.webp?v=727f44ba",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-029-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-029-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-078",
+     "souche": "promethee-078",
+     "cartes": [
+      "Sea of Clouds"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-078-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aab7022baa7f2a59",
+       "image": "miniatures/promethee-078-v01.webp?v=aab7022b",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-078-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-078-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-088",
+     "souche": "promethee-088",
+     "cartes": [
+      "Seat of the Synod"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-088-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2c7633f35a39488c",
+       "image": "miniatures/promethee-088-v01.webp?v=2c7633f3",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-088-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-088-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-064",
+     "souche": "promethee-064",
+     "cartes": [
+      "Selfless Spirit"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-064-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "09ca1229d04c01d3",
+       "image": "miniatures/promethee-064-v01.webp?v=09ca1229",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-064-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-064-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-031",
+     "souche": "promethee-031",
+     "cartes": [
+      "Sharding Sphinx"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-031-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4e1a84e8116f36e7",
+       "image": "miniatures/promethee-031-v01.webp?v=4e1a84e8",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-031-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-031-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-076",
+     "souche": "promethee-076",
+     "cartes": [
+      "Shivan Reef"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-076-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "035e2c714b1e53fc",
+       "image": "miniatures/promethee-076-v01.webp?v=035e2c71",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-076-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-076-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-009",
+     "souche": "promethee-009",
+     "cartes": [
+      "Shuttlecraft Galileo"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-009-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ed5bb7270e316926",
+       "image": "miniatures/promethee-009-v01.webp?v=ed5bb727",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-009-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-009-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-061",
+     "souche": "promethee-061",
+     "cartes": [
+      "Slip Out the Back"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-061-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fde277da7a93ef61",
+       "image": "miniatures/promethee-061-v01.webp?v=fde277da",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-061-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-061-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-038",
+     "souche": "promethee-038",
+     "cartes": [
+      "Solemn Simulacrum"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-038-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9fa30998fcd47959",
+       "image": "miniatures/promethee-038-v01.webp?v=9fa30998",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-038-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-038-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-080",
+     "souche": "promethee-080",
+     "cartes": [
+      "Spectator Seating"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-080-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "84854aa7a1b4eb5c",
+       "image": "miniatures/promethee-080-v01.webp?v=84854aa7",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-080-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-080-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-084",
+     "souche": "promethee-084",
+     "cartes": [
+      "Spire of Industry"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-084-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b9822b641ddf68c3",
+       "image": "miniatures/promethee-084-v01.webp?v=b9822b64",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-084-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-084-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-010",
+     "souche": "promethee-010",
+     "cartes": [
+      "Starship Enterprise"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-010-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "38ebd30f53680279",
+       "image": "miniatures/promethee-010-v01.webp?v=38ebd30f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-010-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-010-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-070",
+     "souche": "promethee-070",
+     "cartes": [
+      "Steam Vents"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-070-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a3c20c637f18ee1e",
+       "image": "miniatures/promethee-070-v01.webp?v=a3c20c63",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-070-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-070-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-027",
+     "souche": "promethee-027",
+     "cartes": [
+      "Steel Overseer"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-027-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f89cd59c53480709",
+       "image": "miniatures/promethee-027-v01.webp?v=f89cd59c",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-027-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-027-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-082",
+     "souche": "promethee-082",
+     "cartes": [
+      "Stormcarved Coast"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-082-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "15f6c1edcae26a27",
+       "image": "miniatures/promethee-082-v01.webp?v=15f6c1ed",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-082-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-082-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-073",
+     "souche": "promethee-073",
+     "cartes": [
+      "Sulfur Falls"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-073-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b2b86ad1c2818d3a",
+       "image": "miniatures/promethee-073-v01.webp?v=b2b86ad1",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-073-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-073-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-083",
+     "souche": "promethee-083",
+     "cartes": [
+      "Sundown Pass"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-083-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "033347c2a5af0202",
+       "image": "miniatures/promethee-083-v01.webp?v=033347c2",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-083-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-083-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-011",
+     "souche": "promethee-011",
+     "cartes": [
+      "Suurok-Class Science Vessel"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-011-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "47390f12e86a4668",
+       "image": "miniatures/promethee-011-v01.webp?v=47390f12",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-011-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-011-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-054",
+     "souche": "promethee-054",
+     "cartes": [
+      "Swords to Plowshares"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-054-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5d074f899724fa4b",
+       "image": "miniatures/promethee-054-v01.webp?v=5d074f89",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-054-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-054-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-012",
+     "souche": "promethee-012",
+     "cartes": [
+      "Synthesizer Labship"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-012-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "086d18516df728d0",
+       "image": "miniatures/promethee-012-v01.webp?v=086d1851",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-012-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-012-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-043",
+     "souche": "promethee-043",
+     "cartes": [
+      "Talisman of Conviction"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-043-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cbc7c3744c82270b",
+       "image": "miniatures/promethee-043-v01.webp?v=cbc7c374",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-043-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-043-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-042",
+     "souche": "promethee-042",
+     "cartes": [
+      "Talisman of Creativity"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-042-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "dee153c974d96cbc",
+       "image": "miniatures/promethee-042-v01.webp?v=dee153c9",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-042-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-042-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-041",
+     "souche": "promethee-041",
+     "cartes": [
+      "Talisman of Progress"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-041-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "68101ad21a375b56",
+       "image": "miniatures/promethee-041-v01.webp?v=68101ad2",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-041-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-041-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-050",
+     "souche": "promethee-050",
+     "cartes": [
+      "Tezzeret's Gambit"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-050-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ea7b3d2042b16a46",
+       "image": "miniatures/promethee-050-v01.webp?v=ea7b3d20",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-050-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-050-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-049",
+     "souche": "promethee-049",
+     "cartes": [
+      "Thirst for Knowledge"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-049-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d53c0f1c092e8b6b",
+       "image": "miniatures/promethee-049-v01.webp?v=d53c0f1c",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-049-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-049-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-048",
+     "souche": "promethee-048",
+     "cartes": [
+      "Thoughtcast"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-048-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "33951c298bd4f228",
+       "image": "miniatures/promethee-048-v01.webp?v=33951c29",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-048-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-048-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-021",
+     "souche": "promethee-021",
+     "cartes": [
+      "Thraben Inspector"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-021-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b5067d3b1e28166e",
+       "image": "miniatures/promethee-021-v01.webp?v=b5067d3b",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-021-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-021-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-024",
+     "souche": "promethee-024",
+     "cartes": [
+      "Thrummingbird"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-024-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a0241c76aaab478e",
+       "image": "miniatures/promethee-024-v01.webp?v=a0241c76",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-024-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-024-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-023",
+     "souche": "promethee-023",
+     "cartes": [
+      "Toolcraft Exemplar"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-023-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aaa205a34dbc385f",
+       "image": "miniatures/promethee-023-v01.webp?v=aaa205a3",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-023-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-023-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-079",
+     "souche": "promethee-079",
+     "cartes": [
+      "Training Center"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-079-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4baf1cdacb766a7b",
+       "image": "miniatures/promethee-079-v01.webp?v=4baf1cda",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-079-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-079-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-013",
+     "souche": "promethee-013",
+     "cartes": [
+      "Type-03 Borg Vessel"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-013-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "99c4653d01498582",
+       "image": "miniatures/promethee-013-v01.webp?v=99c4653d",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-013-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-013-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-014",
+     "souche": "promethee-014",
+     "cartes": [
+      "U.S.S. Defiant, Tough Little Ship"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-014-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7e51e3c04411023f",
+       "image": "miniatures/promethee-014-v01.webp?v=7e51e3c0",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-014-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-014-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-015",
+     "souche": "promethee-015",
+     "cartes": [
+      "U.S.S. Enterprise-A, Free Spirit"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-015-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7d60e68f1d6f32f0",
+       "image": "miniatures/promethee-015-v01.webp?v=7d60e68f",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-015-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-015-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-016",
+     "souche": "promethee-016",
+     "cartes": [
+      "U.S.S. Enterprise-D, Galaxy-Class"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-016-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4de9d30d86042877",
+       "image": "miniatures/promethee-016-v01.webp?v=4de9d30d",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-016-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-016-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-017",
+     "souche": "promethee-017",
+     "cartes": [
+      "U.S.S. Prometheus, Prototype"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-017-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6b169a491cd60ccb",
+       "image": "miniatures/promethee-017-v01.webp?v=6b169a49",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-017-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-017-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-063",
+     "souche": "promethee-063",
+     "cartes": [
+      "Unbreakable Formation"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-063-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "063f32f111e71aec",
+       "image": "miniatures/promethee-063-v01.webp?v=063f32f1",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-063-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-063-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-018",
+     "souche": "promethee-018",
+     "cartes": [
+      "Uthros Research Craft"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-018-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e745d1206fcd5388",
+       "image": "miniatures/promethee-018-v01.webp?v=e745d120",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-018-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-018-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-019",
+     "souche": "promethee-019",
+     "cartes": [
+      "Uthros Scanship"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-019-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7254507517d59f6d",
+       "image": "miniatures/promethee-019-v01.webp?v=72545075",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-019-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-019-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-020",
+     "souche": "promethee-020",
+     "cartes": [
+      "Warmaker Gunship"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-020-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2d818326e31e21cd",
+       "image": "miniatures/promethee-020-v01.webp?v=2d818326",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-020-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-020-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-046",
+     "souche": "promethee-046",
+     "cartes": [
+      "Wayfarer's Bauble"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-046-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "32d000abbeb97fbd",
+       "image": "miniatures/promethee-046-v01.webp?v=32d000ab",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-046-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-046-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-057",
+     "souche": "promethee-057",
+     "cartes": [
+      "Wear // Tear"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-057-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5f5bb1e310d2fb4f",
+       "image": "miniatures/promethee-057-v01.webp?v=5f5bb1e3",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-057-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-057-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "16-inspirit-picard|promethee-030",
+     "souche": "promethee-030",
+     "cartes": [
+      "Whirler Rogue"
+     ],
+     "versions": [
+      {
+       "fichier": "promethee-030-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "26fa6cf6f49fcbb7",
+       "image": "miniatures/promethee-030-v01.webp?v=26fa6cf6",
+       "grande": "../cartes/16-inspirit-picard/proposition-v01/png/promethee-030-v01.png",
+       "svg": "../cartes/16-inspirit-picard/proposition-v01/cartes/promethee-030-v01.svg"
       }
      ]
     }

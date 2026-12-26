@@ -139,5 +139,75 @@
     "nom": "Éclaireur de Grand'Peur",
     "type": "Créature : elfe et rôdeur",
     "texte": "La force et l'endurance de l'Éclaireur de Grand'Peur sont chacune égales au nombre de terrains que vous contrôlez."
+  },
+  "Borg Scout Sphere": {
+    "nom": "Sphère d'éclaireur borg",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "Quand ce vaisseau spatial arrive, piochez une carte.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+| Les créatures-artefacts que vous contrôlez ont le vol."
+  },
+  "Class-4 Tactical Cube": {
+    "nom": "Cube tactique de classe-4",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "Quand ce vaisseau spatial arrive, créez deux jetons de créature-artefact 1/1 incolore Borg.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol\nLes créatures-artefacts que vous contrôlez gagnent +1/+1."
+  },
+  "Class-F Shuttlecraft": {
+    "nom": "Navette de classe-F",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "{T} : Ajoutez un mana de la couleur de votre choix.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol, vigilance"
+  },
+  "K'Vort-Class Raider": {
+    "nom": "Croiseur de classe K'Vort",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "Pendant votre tour, ce vaisseau spatial et les créatures que vous contrôlez ont la défense talismanique.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 4+.)\n4+ | Vol, menace, célérité"
+  },
+  "Shuttlecraft Galileo": {
+    "nom": "Navette Galilée",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Toucheterre - À chaque fois qu'un terrain que vous contrôlez arrive, créez un jeton de créature 1/1 rouge Officier.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol\nÀ chaque fois que la Navette Galilée attaque, jusqu'à sept créatures attaquantes ciblées acquièrent le vol jusqu'à la fin du tour."
+  },
+  "Starship Enterprise": {
+    "nom": "Vaisseau Enterprise",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Toucheterre - À chaque fois qu'un terrain que vous contrôlez arrive, mettez quatre marqueurs « charge » sur le Vaisseau Enterprise.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 16+.)\n16+ | Vol\nÀ chaque fois que le Vaisseau Enterprise inflige des blessures de combat à un joueur, piochez autant de cartes."
+  },
+  "Suurok-Class Science Vessel": {
+    "nom": "Vaisseau scientifique de classe Suurok",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "Quand ce vaisseau spatial arrive, piochez une carte.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 5+.)\n5+ | Vol"
+  },
+  "Type-03 Borg Vessel": {
+    "nom": "Vaisseau borg type-03",
+    "type": "Artefact : vaisseau spatial",
+    "texte": "Les sorts d'artefact que vous lancez coûtent {1} de moins à lancer.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol\nÀ chaque fois que vous lancez un sort, créez un jeton de créature-artefact 1/1 incolore Borg."
+  },
+  "U.S.S. Defiant, Tough Little Ship": {
+    "nom": "U.S.S. Defiant, petit mais solide",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Quand l'U.S.S. Defiant arrive, détruisez jusqu'à une cible, artefact ou enchantement.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 5+.)\n5+ | Vol, défense talismanique"
+  },
+  "U.S.S. Enterprise-A, Free Spirit": {
+    "nom": "U.S.S. Enterprise-A, un esprit libre",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Parade {2}\nQuand l'U.S.S. Enterprise-A arrive, créez trois jetons de créature 1/1 rouge officier.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol, lien de vie"
+  },
+  "U.S.S. Enterprise-D, Galaxy-Class": {
+    "nom": "U.S.S. Enterprise-D, classe Galaxy",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "À chaque fois qu'au moins un marqueur « charge » est mis sur l'U.S.S. Enterprise-D pour la première fois à chaque tour, exilez la carte du dessus de votre bibliothèque. Vous pouvez jouer cette carte ce tour-ci.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol, vigilance"
+  },
+  "U.S.S. Prometheus, Prototype": {
+    "nom": "U.S.S. Prometheus, prototype",
+    "type": "Artefact légendaire : vaisseau spatial",
+    "texte": "Station (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 4+.)\n4+ | Vol\n8+ | Mode d'assaut multivectoriel - À chaque fois que l'U.S.S. Prometheus inflige des blessures de combat à un adversaire, il inflige autant de blessures à chaque autre adversaire."
+  },
+  "Hemmer, Fixing What Is Broken": {
+    "nom": "Hemmer, qui répare ce qui en a besoin",
+    "type": "Créature légendaire : aenar et artificier",
+    "texte": "Pendant votre tour, les vaisseaux spatiaux que vous contrôlez ont la défense talismanique. (Ils ne peuvent pas être les cibles de sorts ou de capacités que vos adversaires contrôlent.)\nÀ chaque fois que Hemmer devient engagé, piochez une carte, puis défaussez-vous d'une carte."
+  },
+  "Jean-Luc Picard, Luminary": {
+    "nom": "Jean-Luc Picard, sommité",
+    "type": "Créature légendaire : humain et officier",
+    "texte": "À chaque fois qu'un autre permanent historique que vous contrôlez avec une valeur de mana supérieure ou égale à 3 arrive, piochez une carte. (Les artefacts, les légendaires et les sagas sont historiques.)\nDécouvrir - À chaque fois que vous piochez votre deuxième carte à chaque tour, mettez un marqueur +1/+1 sur jusqu'à une autre créature ciblée et deux marqueurs « charge » sur jusqu'à un vaisseau spatial ciblé."
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "model": "heuristique-v1",
-  "date": "2026-12-16",
+  "date": "2026-12-26",
   "sources": [
     {
       "path": "decks/01-toph-coquefoyer/v0.9.md",
@@ -62,6 +62,10 @@
     {
       "path": "decks/15-otharri-zirda/v0.1.md",
       "blob": "7b1c21509d8c7cc816e427b91048e1f2c61411eb"
+    },
+    {
+      "path": "decks/16-inspirit-picard/v0.1.md",
+      "blob": "27682935314cbc2c55abfe12c3310b71e934cbdf"
     }
   ],
   "dims": [
@@ -873,6 +877,62 @@
       ],
       "multiplayer": 0.1,
       "note": "Rebelles Boros : équipements « Pour Mirrodin ! », expérience d'Otharri gonflée par la prolifération, doublement de jetons et combat supplémentaire ; Otharri revient du cimetière sans taxe. Zirda compagnon réduit les équipements et capacités. Pioche limitée."
+    },
+    {
+      "project": 16,
+      "name": "Inspirit",
+      "scores": [
+        3,
+        3.5,
+        3.5,
+        3.5,
+        4,
+        4
+      ],
+      "counters": [
+        2,
+        2,
+        0,
+        2,
+        2
+      ],
+      "dependence": [
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "multiplayer": 0.1,
+      "note": "Le stationnement demande un équipage. La charge gratuite accélère les paliers, puis la protection des autres artefacts soutient le combat aérien. Prometheus récompense les tables nombreuses."
+    },
+    {
+      "project": 16,
+      "name": "Picard",
+      "scores": [
+        3,
+        4,
+        4.5,
+        3.5,
+        3,
+        4
+      ],
+      "counters": [
+        2,
+        2,
+        0,
+        2,
+        2
+      ],
+      "dependence": [
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "multiplayer": 0.1,
+      "note": "La pioche sur les permanents historiques et la seconde pioche du tour alimentent la flotte et sa régularité. Le plan est moins protégé contre les destructions de masse. Prometheus menace plusieurs adversaires."
     }
   ]
 }

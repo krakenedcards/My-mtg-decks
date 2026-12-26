@@ -607,5 +607,43 @@
     "sourceBlob": "7b1c21509d8c7cc816e427b91048e1f2c61411eb",
     "githubHash": "8f4246a91254763c60d1011b67461f4b95f4bd8f3f66e1d8afcfe2d98ea70430",
     "proposal": false
+  },
+  {
+    "foilwickId": null,
+    "url": null,
+    "syncedVersion": null,
+    "syncedHash": null,
+    "syncedAt": null,
+    "status": "unknown",
+    "differences": [],
+    "error": null,
+    "key": "16a",
+    "project": "16-inspirit-picard",
+    "commander": "Inspirit, Flagship Vessel",
+    "companion": null,
+    "path": "decks/16-inspirit-picard/v0.1.md",
+    "version": "v0.1",
+    "sourceBlob": "27682935314cbc2c55abfe12c3310b71e934cbdf",
+    "githubHash": "be133d7c4bb0d4cffa37cce00cf53053e9c726ef5b40db2bd4c7366b7395ed49",
+    "proposal": false
+  },
+  {
+    "foilwickId": null,
+    "url": null,
+    "syncedVersion": null,
+    "syncedHash": null,
+    "syncedAt": null,
+    "status": "unknown",
+    "differences": [],
+    "error": null,
+    "key": "16b",
+    "project": "16-inspirit-picard",
+    "commander": "Jean-Luc Picard, Luminary",
+    "companion": null,
+    "path": "decks/16-inspirit-picard/v0.1.md",
+    "version": "v0.1",
+    "sourceBlob": "27682935314cbc2c55abfe12c3310b71e934cbdf",
+    "githubHash": "a261d8895e1022671df7b9b35e7e1fbd1463a033bad5e404bf1a71b5496f92bd",
+    "proposal": false
   }
 ]

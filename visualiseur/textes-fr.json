@@ -50,6 +50,11 @@
 "texte": "Si vous deviez créer un jeton Indice, Nourriture ou Trésor, à la place créez un jeton de chaque.",
 "type": "Créature-artefact : ouvrier spécialisé"
 },
+"Academy Ruins": {
+"nom": "Ruines de l'académie",
+"texte": "{T} : Ajoutez {1} à votre réserve.\n{1}{U}, {T} : Mettez la carte d'artefact ciblée de votre cimetière au-dessus de votre bibliothèque.",
+"type": "Terrain légendaire"
+},
 "Access Tunnel": {
 "nom": "Tunnel d'accès",
 "texte": "{T} : Ajoutez {C}.\n{3}, {T} : Une créature ciblée de force inférieure ou égale à 3 ne peut pas être bloquée ce tour-ci.",
@@ -185,6 +190,11 @@
 "nom": "Amulette de vigueur",
 "texte": "À chaque fois qu'un permanent arrive sur le champ de bataille engagé et sous votre contrôle, dégagez-le.",
 "type": "Artefact"
+},
+"Ancient Den": {
+"nom": "Ancienne tanière",
+"texte": "(L'Ancienne tanière n'est pas un sort.){T} : Ajoutez {W} à votre réserve.",
+"type": "Terrain-artefact"
 },
 "Ancient Greenwarden": {
 "nom": "Gardien vert ancien",
@@ -616,6 +626,12 @@
 "texte": "{T} : Ajoutez {C}.\n{3}, {T} : Piochez une carte. N'activez cette capacité que si vous contrôlez une créature de force supérieure ou égale à 4.",
 "type": "Terrain"
 },
+"Borg Scout Sphere": {
+"manuel": true,
+"nom": "Sphère d'éclaireur borg",
+"texte": "Quand ce vaisseau spatial arrive, piochez une carte.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+| Les créatures-artefacts que vous contrôlez ont le vol.",
+"type": "Artefact : vaisseau spatial"
+},
 "Boros Charm": {
 "nom": "Charme de Boros",
 "texte": "Choisissez l'un — Le Charme de Boros inflige 4 blessures au joueur ciblé ; ou les permanents que vous contrôlez acquièrent l'indestructible jusqu'à la fin du tour ; ou une créature ciblée acquiert la double initiative jusqu'à la fin du tour.",
@@ -892,6 +908,18 @@
 "texte": "Vigilance\nQuand le Voleur de concession arrive sur le champ de bataille, si un adversaire contrôle plus de terrains que vous, vous pouvez chercher dans votre bibliothèque une carte de plaine et la mettre sur le champ de bataille engagée. Puis, si un adversaire contrôle plus de terrains que vous, répétez ce processus une fois. Si vous cherchez dans votre bibliothèque de cette manière, mélangez.",
 "type": "Créature — lapin et mercenaire"
 },
+"Class-4 Tactical Cube": {
+"manuel": true,
+"nom": "Cube tactique de classe-4",
+"texte": "Quand ce vaisseau spatial arrive, créez deux jetons de créature-artefact 1/1 incolore Borg.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol\nLes créatures-artefacts que vous contrôlez gagnent +1/+1.",
+"type": "Artefact : vaisseau spatial"
+},
+"Class-F Shuttlecraft": {
+"manuel": true,
+"nom": "Navette de classe-F",
+"texte": "{T} : Ajoutez un mana de la couleur de votre choix.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol, vigilance",
+"type": "Artefact : vaisseau spatial"
+},
 "Cleansing Nova": {
 "nom": "Nova purificatrice",
 "texte": "Choisissez l'un —\n• Détruisez toutes les créatures.\n• Détruisez tous les artefacts et tous les enchantements.",
@@ -1007,10 +1035,20 @@
 "texte": "À chaque fois que vous vous défaussez d'une carte, vous pouvez exiler cette carte depuis votre cimetière. Si vous faites ainsi, vous pouvez jouer cette carte ce tour-ci.",
 "type": "Créature-artefact : construction"
 },
+"Contentious Plan": {
+"nom": "Plan litigieux",
+"texte": "Proliférez. (Choisissez n'importe quel nombre de permanents et/ou de joueurs, puis donnez-leur à chacun un autre marqueur de chaque sorte déjà présente.)\nPiochez une carte.",
+"type": "Rituel"
+},
 "Control Magic": {
 "nom": "Contrôle magique",
 "texte": "Enchanter : créature\nVous contrôlez la créature enchantée.",
 "type": "Enchantement : aura"
+},
+"Coretapper": {
+"nom": "Noyaupompe",
+"texte": "{T} : Mettez un marqueur « charge » sur l'artefact ciblé.\nSacrifiez le Noyaupompe : Mettez deux marqueurs « charge » sur l'artefact ciblé.",
+"type": "Créature-artefact : myr"
 },
 "Corpse Knight": {
 "nom": "Chevalier cadavérique",
@@ -1157,6 +1195,11 @@
 "nom": "Aube de l'espoir",
 "texte": "À chaque fois que vous gagnez des points de vie, vous pouvez payer {2}. Si vous faites ainsi, piochez une carte.\n{3}{W} : Créez un jeton de créature 1/1 blanche Soldat avec le lien de vie.",
 "type": "Enchantement"
+},
+"Dawnsire, Sunstar Dreadnought": {
+"nom": "Père de l'aube, cuirassé de Solétoile",
+"texte": "Station\n10+ VERT Whenever you attack, Dawnsire deals 100 damage to up to one target creature or planeswalker.\n20+ VERT Flying",
+"type": ""
 },
 "Day of Judgment": {
 "nom": "Jour de condamnation",
@@ -1594,6 +1637,11 @@
 "nom": "Verger exotique",
 "texte": "{T} : Ajoutez un mana de la couleur de votre choix qu'un terrain qu'un adversaire contrôle pourrait produire.",
 "type": "Terrain"
+},
+"Experimental Augury": {
+"nom": "Augure expérimental",
+"texte": "Regardez les trois cartes du dessus de votre bibliothèque. Mettez l'une d'elles dans votre main et le reste au-dessous de votre bibliothèque, dans l'ordre de votre choix. Proliférez. (Choisissez n'importe quel nombre de permanents et/ou de joueurs, puis donnez-leur à chacun un autre marqueur de chaque sorte déjà présente.),",
+"type": "Éphémère"
 },
 "Experimental Synthesizer": {
 "nom": "Synthétiseur expérimental",
@@ -2197,6 +2245,12 @@
 "texte": "Renvoyez sur le champ de bataille, engagée, une carte de créature ciblée avec une valeur de mana inférieure ou égale à 3 depuis votre cimetière.",
 "type": "Rituel"
 },
+"Hemmer, Fixing What Is Broken": {
+"manuel": true,
+"nom": "Hemmer, qui répare ce qui en a besoin",
+"texte": "Pendant votre tour, les vaisseaux spatiaux que vous contrôlez ont la défense talismanique. (Ils ne peuvent pas être les cibles de sorts ou de capacités que vos adversaires contrôlent.)\nÀ chaque fois que Hemmer devient engagé, piochez une carte, puis défaussez-vous d'une carte.",
+"type": "Créature légendaire : aenar et artificier"
+},
 "Hengegate Pathway": {
 "nom": "Passage de Porte-Cromlech",
 "texte": "{T} : Ajoutez {W}.\nTerrain\n{T} : Ajoutez {U}.",
@@ -2399,6 +2453,11 @@
 "texte": "Le Point de vue exaltant arrive sur le champ de bataille engagé à moins que vous ne contrôliez deux autres terrains ou moins.\n{T} : Ajoutez {R} ou {W} à votre réserve.",
 "type": "Terrain"
 },
+"Inspirit, Flagship Vessel": {
+"nom": "Exhortation, vaisseau amiral",
+"texte": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n1+ VERT At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.\n8+ VERT Flying\nOther artifacts you control have hexproof and indestructible.",
+"type": ""
+},
 "Instant Ramen": {
 "nom": "Ramen instantané",
 "texte": "Flash\nQuand cet artefact arrive, piochez une carte.\n{2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points de vie.",
@@ -2449,6 +2508,12 @@
 "texte": "Initiative\n{3}{W}{W} : Les créatures attaquantes que vous contrôlez gagnent +X/+X jusqu'à la fin du tour, X étant le nombre de créatures attaquantes.",
 "type": "Créature légendaire : chat et guerrier"
 },
+"Jean-Luc Picard, Luminary": {
+"manuel": true,
+"nom": "Jean-Luc Picard, sommité",
+"texte": "À chaque fois qu'un autre permanent historique que vous contrôlez avec une valeur de mana supérieure ou égale à 3 arrive, piochez une carte. (Les artefacts, les légendaires et les sagas sont historiques.)\nDécouvrir - À chaque fois que vous piochez votre deuxième carte à chaque tour, mettez un marqueur +1/+1 sur jusqu'à une autre créature ciblée et deux marqueurs « charge » sur jusqu'à un vaisseau spatial ciblé.",
+"type": "Créature légendaire : humain et officier"
+},
 "Jhoira's Familiar": {
 "nom": "Familier de Djoïra",
 "texte": "Vol\nLes sorts historiques que vous lancez coûtent {1} de moins à lancer. (Les artefacts, les légendaires et les sagas sont historiques.)",
@@ -2468,6 +2533,12 @@
 "nom": "Portail du justicier",
 "texte": "Exilez une créature ciblée que vous contrôlez, puis renvoyez cette carte sur le champ de bataille sous le contrôle de son propriétaire. Elle acquiert l'initiative jusqu'à la fin du tour.",
 "type": "Éphémère"
+},
+"K'Vort-Class Raider": {
+"manuel": true,
+"nom": "Croiseur de classe K'Vort",
+"texte": "Pendant votre tour, ce vaisseau spatial et les créatures que vous contrôlez ont la défense talismanique.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 4+.)\n4+ | Vol, menace, célérité",
+"type": "Artefact : vaisseau spatial"
 },
 "Kaervek, the Punisher": {
 "nom": "Kaervek, le châtieur",
@@ -2724,6 +2795,11 @@
 "texte": "Au début de votre étape de fin, meulez une carte. Si une carte de terrain a été meulée de cette manière, vous gagnez 1 point de vie. Sinon, l'Excavation de Forsapience inflige 1 blessure à chaque adversaire. (Pour meuler une carte, mettez la carte du dessus de votre bibliothèque dans votre cimetière.)\n{5}, exilez une carte de créature depuis votre cimetière : Créez un jeton de créature 3/2 rouge et blanche Esprit engagé.",
 "type": "Enchantement"
 },
+"Losheel, Clockwork Scholar": {
+"nom": "Losheel, érudite en mécanique",
+"texte": "Prévenez toutes les blessures de combat qui devraient être infligées aux créatures-artefacts attaquantes que vous contrôlez.\nÀ chaque fois qu'au moins une créature-artefact arrive sur le champ de bataille sous votre contrôle, piochez une carte. Cette capacité ne se déclenche qu'une seule fois par tour.",
+"type": "Créature légendaire : éléphant et artificier"
+},
 "Lotho, Corrupt Shirriff": {
 "nom": "Lotho, shirriff corrompu",
 "texte": "À chaque fois qu'un joueur lance son deuxième sort à chaque tour, vous perdez 1 point de vie et créez un jeton Trésor.",
@@ -2748,6 +2824,11 @@
 "nom": "Lulu, oliphante loyale",
 "texte": "Vol\nAu début de votre étape de fin, si un permanent que vous contrôliez a quitté le champ de bataille ce tour-ci, mettez un marqueur +1/+1 sur chaque créature engagée que vous contrôlez, puis dégagez-les.\nChoisissez un passé",
 "type": "Créature légendaire : éléphant et ange"
+},
+"Lumen-Class Frigate": {
+"nom": "Frégate de classe Lumen",
+"texte": "Station\n2+ VERT Other creatures you control get +1/+1.\n12+ VERT Flying, lifelink",
+"type": ""
 },
 "Luminarch Aspirant": {
 "nom": "Aspirante luminarque",
@@ -3163,6 +3244,11 @@
 "texte": "{T} : Ajoutez {1} à votre réserve.\n{W/U}, {T} : Ajoutez {W}{W}, {W}{U} ou {U}{U} à votre réserve.",
 "type": "Terrain"
 },
+"Mystic Monastery": {
+"nom": "Monastère mystique",
+"texte": "Le Monastère mystique arrive sur le champ de bataille engagé.\n{T} : Ajoutez {U}, {R} ou {W} à votre réserve.",
+"type": "Terrain"
+},
 "Nadier's Nightblade": {
 "nom": "Lamenuit de Nadier",
 "texte": "À chaque fois qu'un jeton que vous contrôlez quitte le champ de bataille, chaque adversaire perd 1 point de vie et vous gagnez 1 point de vie.",
@@ -3293,6 +3379,11 @@
 "texte": "Jusqu'à la fin du tour, une créature ciblée que vous contrôlez acquiert « Quand cette créature meurt, renvoyez-la sur le champ de bataille engagée sous le contrôle de son propriétaire, puis créez un jeton de rôle Maléfique qui lui est attaché. » (La créature enchantée gagne +1/+1. Quand cette aura est mise dans un cimetière, chaque adversaire perd 1 point de vie.)",
 "type": "Éphémère"
 },
+"Novice Inspector": {
+"nom": "Inspecteur postulant",
+"texte": "Quand l'Inspecteur postulant arrive sur le champ de bataille, enquêtez. (Créez un jeton Indice. C'est un artefact avec « {2}, sacrifiez cet artefact : Piochez une carte. »)",
+"type": "Créature — humain et détective"
+},
 "Nuka-Cola Vending Machine": {
 "nom": "Distributeur de Nuka-Cola",
 "texte": "{1}, {T} : Créez un jeton Nourriture. (C'est un artefact avec « {2}, {T}, sacrifiez cet artefact : Vous gagnez 3 points de vie. »)\nÀ chaque fois que vous sacrifiez une nourriture, créez un jeton Trésor engagé. (C'est un artefact avec « {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix. »)",
@@ -3368,6 +3459,11 @@
 "nom": "Oracle de Mul Daya",
 "texte": "Vous pouvez jouer un terrain supplémentaire pendant chacun de vos tours.\nJouez avec la carte du dessus de votre bibliothèque révélée.\nVous pouvez jouer la carte du dessus de votre bibliothèque si c'est une carte de terrain.",
 "type": "Créature : elfe et shamane"
+},
+"Organic Extinction": {
+"nom": "Extinction organique",
+"texte": "Improvisation (Vos artefacts peuvent aider à lancer ce sort. Chaque artefact que vous engagez après avoir activé des capacités de mana paie {1}.)\nDétruisez toutes les créatures non-artefact.",
+"type": "Rituel"
 },
 "Ormendahl, Profane Prince": {
 "nom": "Ormendahl, prince des profanes",
@@ -3783,6 +3879,11 @@
 "nom": "Roi des rats, verministre",
 "texte": "Volatilisation - Au début de votre étape de fin, si un permanent a quitté le champ de bataille sous votre contrôle ce tour-ci, créez un jeton de créature 1/1 noire Rat et mettez un marqueur +1/+1 sur le Roi des rats.\n{T}, sacrifiez trois rats : Renvoyez sur le champ de bataille, engagées, une carte de créature ciblée et toutes les autres cartes ayant le même nom que cette carte depuis votre cimetière.",
 "type": ""
+},
+"Raugrin Triome": {
+"nom": "Triome de Raugrin",
+"texte": "({T} : Ajoutez {U}, {R} ou {W}.)\nLe Triome de Raugrin arrive sur le champ de bataille engagé.\nRecyclage {3} ({3}, défaussez-vous de cette carte : Piochez une carte.)",
+"type": "Terrain : île et montagne et plaine"
 },
 "Raven of Fell Omens": {
 "nom": "Corbeau des présages cruels",
@@ -4229,6 +4330,12 @@
 "texte": "Quand cet artefact arrive, créez deux jetons Vibranium engagés. (Ce sont des artefacts avec l'indestructible et « {T} : Ajoutez {C}. Ce mana ne peut pas être dépensé pour lancer un sort non-artefact. »)\n{6}, {T} : Renvoyez sur le champ de bataille une carte d'artefact ciblée depuis votre cimetière avec un marqueur « fatalité » sur elle. N'activez que lorsque vous pourriez lancer un rituel. (Si un permanent avec un marqueur « fatalité » sur lui devait être mis dans un cimetière, exilez-le à la place.)",
 "type": ""
 },
+"Shuttlecraft Galileo": {
+"manuel": true,
+"nom": "Navette Galilée",
+"texte": "Toucheterre - À chaque fois qu'un terrain que vous contrôlez arrive, créez un jeton de créature 1/1 rouge Officier.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol\nÀ chaque fois que la Navette Galilée attaque, jusqu'à sept créatures attaquantes ciblées acquièrent le vol jusqu'à la fin du tour.",
+"type": "Artefact légendaire : vaisseau spatial"
+},
 "Sigil of the Empty Throne": {
 "nom": "Sigille du trône vacant",
 "texte": "À chaque fois que vous jouez un sort d'enchantement, mettez en jeu un jeton de créature 4/4 blanche Ange avec le vol.",
@@ -4324,6 +4431,11 @@
 "nom": "Pont de Boiscories",
 "texte": "Le Pont de Boiscories arrive sur le champ de bataille engagé.\nIndestructible\n{T} : Ajoutez {R} ou {G}.",
 "type": "Terrain-artefact"
+},
+"Slip Out the Back": {
+"nom": "Sortir par derrière",
+"texte": "Mettez un marqueur +1/+1 sur une créature ciblée. Elle passe hors phase. (Traitez-la et tout ce qui lui est attaché comme s'ils n'existaient pas jusqu'au prochain tour de son contrôleur.)",
+"type": "Éphémère"
 },
 "Smaug the Impenetrable": {
 "manuel": true,
@@ -4536,6 +4648,17 @@
 "texte": "Créez un jeton de créature 4/4 blanche Ange et Guerrier avec le vol et la vigilance. Si ce sort a été prédit, créez X de ces jetons à la place.\nPrédiction {X}{X}{W}",
 "type": "Rituel"
 },
+"Starship Enterprise": {
+"manuel": true,
+"nom": "Vaisseau Enterprise",
+"texte": "Toucheterre - À chaque fois qu'un terrain que vous contrôlez arrive, mettez quatre marqueurs « charge » sur le Vaisseau Enterprise.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 16+.)\n16+ | Vol\nÀ chaque fois que le Vaisseau Enterprise inflige des blessures de combat à un joueur, piochez autant de cartes.",
+"type": "Artefact légendaire : vaisseau spatial"
+},
+"Steam Vents": {
+"nom": "Cheminées à vapeur",
+"texte": "({T} : Ajoutez {U} ou {R} à votre réserve.)\nAu moment où les Cheminées à vapeur arrivent en jeu, vous pouvez payer 2 points de vie. Si vous ne le faites pas, les Cheminées à vapeur arrivent en jeu engagées à la place.",
+"type": "Terrain : île et montagne"
+},
 "Steel Hellkite": {
 "nom": "Escouflenfer d'acier",
 "texte": "Vol\n{2} : L'Escouflenfer d'acier gagne +1/+0 jusqu'à la fin du tour.\n{X} : Détruisez chaque permanent non-terrain avec un coût converti de mana de X dont le contrôleur a subi des blessures de combat par l'Escouflenfer d'acier ce tour-ci. N'activez cette capacité qu'une seule fois par tour.",
@@ -4586,6 +4709,11 @@
 "texte": "L'Artiste au four à tempête gagne +1/+0 pour chaque artefact que vous contrôlez.\nSorcellerie — À chaque fois que vous lancez ou copiez un sort d'éphémère ou de rituel, créez un jeton Trésor.",
 "type": "Créature : nain et shamane"
 },
+"Stormcarved Coast": {
+"nom": "Côte sculptée par les tempêtes",
+"texte": "La Côte sculptée par les tempêtes arrive sur le champ de bataille engagée à moins que vous ne contrôliez au moins deux autres terrains.\n{T} : Ajoutez {U} ou {R}.",
+"type": "Terrain"
+},
 "Stridehangar Automaton": {
 "nom": "Automate hangar enjambeur",
 "texte": "Les mécanoptères que vous contrôlez gagnent +1/+1.\nSi au moins un jeton d'artefact devait être créé sous votre contrôle, ces jetons plus un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol supplémentaire sont créés à la place.",
@@ -4610,6 +4738,11 @@
 "nom": "Première année studieuse",
 "texte": "Cette créature arrive préparée. (Tant qu'elle est préparée, vous pouvez lancer une copie de son sort. Faire ainsi déprépare la créature.)",
 "type": ""
+},
+"Sulfur Falls": {
+"nom": "Chutes de soufre",
+"texte": "Les Chutes de soufre arrivent sur le champ de bataille engagées à moins que vous ne contrôliez une île ou une montagne.\n{T} : Ajoutez {U} ou {R} à votre réserve.",
+"type": "Terrain"
 },
 "Sulfurous Springs": {
 "nom": "Sources sulfureuses",
@@ -4650,6 +4783,12 @@
 "nom": "Prêtresse de suture",
 "texte": "À chaque fois qu'une autre créature arrive sur le champ de bataille sous votre contrôle, vous pouvez gagner 1 point de vie.\nÀ chaque fois qu'une créature arrive sur le champ de bataille sous le contrôle d'un adversaire, vous pouvez faire que ce joueur perde 1 point de vie.",
 "type": "Créature : clerc"
+},
+"Suurok-Class Science Vessel": {
+"manuel": true,
+"nom": "Vaisseau scientifique de classe Suurok",
+"texte": "Quand ce vaisseau spatial arrive, piochez une carte.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 5+.)\n5+ | Vol",
+"type": "Artefact : vaisseau spatial"
 },
 "Swamp": {
 "nom": "Marais",
@@ -4710,6 +4849,11 @@
 "nom": "Syncope",
 "texte": "Contrecarrez le sort ciblé à moins que son contrôleur ne paie {X}. Si ce sort est contrecarré de cette manière, exilez-le à la place de le mettre dans le cimetière de son propriétaire.",
 "type": "Éphémère"
+},
+"Synthesizer Labship": {
+"nom": "Vaisseau laboratoire synthétiseur",
+"texte": "Station\n2+ VERT At the beginning of combat on your turn, up to one other target artifact you control becomes an artifact creature with base power and toughness 2/2 and gains flying until end of turn.\n9+ VERT Flying, vigilance",
+"type": ""
 },
 "Syr Ginger, the Meal Ender": {
 "nom": "Syr Gingembre, la fin du dessert",
@@ -4921,6 +5065,11 @@
 "texte": "Contact mortel\nAu début de votre étape de fin, enquêtez pour chaque adversaire qui a perdu des points de vie ce tour-ci.\nÀ chaque fois qu'un indice que vous contrôlez est mis dans un cimetière depuis le champ de bataille, créez un jeton de créature 1/1 blanche et noire Esprit avec le vol. Cette capacité ne se déclenche qu'une seule fois par tour.",
 "type": "Créature légendaire — humain et conseiller"
 },
+"Tezzeret's Gambit": {
+"nom": "Pari de Tezzeret",
+"texte": "({U/P} peut être payé au choix avec {U} ou 2 points de vie.)\nPiochez deux cartes, puis proliférez. (Choisissez n'importe quel nombre de permanents et/ou de joueurs, puis donnez-leur à chacun un autre marqueur de chaque sorte déjà présente.)",
+"type": "Rituel"
+},
 "Thalisse, Reverent Medium": {
 "nom": "Thalisse, révérende médium",
 "texte": "Au début de chaque étape de fin, créez X jetons de créature 1/1 blanche Esprit avec le vol, X étant le nombre de jetons que vous avez créés ce tour-ci.",
@@ -5027,6 +5176,11 @@
 "texte": "À chaque fois que vous lancez un sort non-créature, créez un jeton de créature-artefact 1/1 incolore Soldat.",
 "type": "Créature : humain et moine"
 },
+"Thirst for Knowledge": {
+"nom": "Soif de connaissance",
+"texte": "Piochez trois cartes. Défaussez-vous ensuite de deux cartes de votre main à moins que vous ne vous défaussiez d'une carte d'artefact de votre main.",
+"type": "Éphémère"
+},
 "Thopter Spy Network": {
 "nom": "Réseau de mécanoptères espions",
 "texte": "Au début de votre entretien, si vous contrôlez un artefact, créez un jeton de créature-artefact 1/1 incolore Mécanoptère avec le vol.\nÀ chaque fois qu'au moins une créature-artefact que vous contrôlez inflige des blessures de combat à un joueur, piochez une carte.",
@@ -5051,6 +5205,11 @@
 "nom": "Élixir de mille ans",
 "texte": "Vous pouvez activer les capacités des créatures que vous contrôlez comme si ces créatures avaient la célérité.\n{1}, {T} : Dégagez une créature ciblée.",
 "type": "Artefact"
+},
+"Thraben Inspector": {
+"nom": "Inspectrice de Thraben",
+"texte": "Quand l'Inspectrice de Thraben arrive sur le champ de bataille, enquêtez. (Créez un jeton d'artefact incolore Indice avec « {2}, sacrifiez cet artefact : Piochez une carte. »)",
+"type": "Créature : humain et soldat"
 },
 "Thran Dynamo": {
 "nom": "Dynamo Thran",
@@ -5081,6 +5240,11 @@
 "nom": "Trône de Geth",
 "texte": "{T}, sacrifiez un artefact : Proliférez. (Choisissez n'importe quel nombre de permanents et/ou de joueurs, puis donnez-leur à chacun un autre marqueur de chaque sorte déjà présente.)",
 "type": "Artefact"
+},
+"Thrummingbird": {
+"nom": "Colipervier",
+"texte": "Vol\nÀ chaque fois que le Colipervier inflige des blessures de combat à un joueur, proliférez. (Vous choisissez n'importe quel nombre de permanents et/ou de joueurs avec des marqueurs sur eux, puis vous leur donnez à chacun un autre marqueur d'une sorte déjà présente.)",
+"type": "Créature : oiseau et horreur"
 },
 "Timely Ward": {
 "nom": "Rune de garde providentielle",
@@ -5138,6 +5302,11 @@
 "nom": "Tomik, légiste orzhov",
 "texte": "Vol\nLes planeswalkers que vous contrôlez ont « Une seule créature au plus peut attaquer ce planeswalker à chaque combat. »\n{T} : Une créature ciblée avec un marqueur +1/+1 acquiert le vol jusqu'à la fin du tour.",
 "type": "Créature légendaire : humain et conseiller"
+},
+"Toolcraft Exemplar": {
+"nom": "Archétype de façonneur d'outils",
+"texte": "Au début du combat pendant votre tour, si vous contrôlez un artefact, l'Archétype de façonneur d'outils gagne +2/+1 jusqu'à la fin du tour. Si vous contrôlez au moins trois artefacts, il acquiert aussi l'initiative jusqu'à la fin du tour.",
+"type": "Créature : nain et artificier"
 },
 "Toothy, Imaginary Friend": {
 "manuel": true,
@@ -5265,6 +5434,12 @@
 "texte": "Quand l'Envoûteuse des égouts corrompue arrive sur le champ de bataille, créez un jeton de créature 1/1 noire Rat avec « Cette créature ne peut pas bloquer. » Puis, pour chaque rat que vous contrôlez, créez un jeton de rôle Maléfique attaché à ce rat. (Si vous contrôlez un autre rôle sur lui, mettez-le au cimetière. La créature enchantée gagne +1/+1. Quand cette aura est mise dans un cimetière, chaque adversaire perd 1 point de vie.)",
 "type": "Créature — humain et psychagogue"
 },
+"Type-03 Borg Vessel": {
+"manuel": true,
+"nom": "Vaisseau borg type-03",
+"texte": "Les sorts d'artefact que vous lancez coûtent {1} de moins à lancer.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol\nÀ chaque fois que vous lancez un sort, créez un jeton de créature-artefact 1/1 incolore Borg.",
+"type": "Artefact : vaisseau spatial"
+},
 "Typhoid Rats": {
 "nom": "Rats typhoïdiens",
 "texte": "Contact mortel (Le nombre de blessures que cette créature inflige à une créature, quel qu'il soit, est suffisant pour la détruire.)",
@@ -5274,6 +5449,30 @@
 "nom": "Position de Tyvar",
 "texte": "Une créature ciblée que vous contrôlez gagne +X/+X et acquiert la défense talismanique et l'indestructible jusqu'à la fin du tour. (Une créature avec la défense talismanique et l'indestructible ne peut pas être la cible de sorts ou de capacités que vos adversaires contrôlent. Les blessures et les effets qui disent « détruisez » ne la détruisent pas.)",
 "type": "Éphémère"
+},
+"U.S.S. Defiant, Tough Little Ship": {
+"manuel": true,
+"nom": "U.S.S. Defiant, petit mais solide",
+"texte": "Quand l'U.S.S. Defiant arrive, détruisez jusqu'à une cible, artefact ou enchantement.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 5+.)\n5+ | Vol, défense talismanique",
+"type": "Artefact légendaire : vaisseau spatial"
+},
+"U.S.S. Enterprise-A, Free Spirit": {
+"manuel": true,
+"nom": "U.S.S. Enterprise-A, un esprit libre",
+"texte": "Parade {2}\nQuand l'U.S.S. Enterprise-A arrive, créez trois jetons de créature 1/1 rouge officier.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 6+.)\n6+ | Vol, lien de vie",
+"type": "Artefact légendaire : vaisseau spatial"
+},
+"U.S.S. Enterprise-D, Galaxy-Class": {
+"manuel": true,
+"nom": "U.S.S. Enterprise-D, classe Galaxy",
+"texte": "À chaque fois qu'au moins un marqueur « charge » est mis sur l'U.S.S. Enterprise-D pour la première fois à chaque tour, exilez la carte du dessus de votre bibliothèque. Vous pouvez jouer cette carte ce tour-ci.\nStation (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 7+.)\n7+ | Vol, vigilance",
+"type": "Artefact légendaire : vaisseau spatial"
+},
+"U.S.S. Prometheus, Prototype": {
+"manuel": true,
+"nom": "U.S.S. Prometheus, prototype",
+"texte": "Station (Engagez une autre créature que vous contrôlez : Mettez un nombre de marqueurs « charge » égal à sa force sur ce vaisseau spatial. N'utilisez la station que lorsque vous pourriez lancer un rituel. C'est une créature-artefact à 4+.)\n4+ | Vol\n8+ | Mode d'assaut multivectoriel - À chaque fois que l'U.S.S. Prometheus inflige des blessures de combat à un adversaire, il inflige autant de blessures à chaque autre adversaire.",
+"type": "Artefact légendaire : vaisseau spatial"
 },
 "U.S.S. Voyager, Lone Wanderer": {
 "manuel": true,
@@ -5294,6 +5493,11 @@
 "Unbounded Potential": {
 "nom": "Potentiel illimité",
 "texte": "Choisissez l'un —\n• Ciblez jusqu'à deux créatures. Mettez un marqueur +1/+1 sur chacune d'elles.\n• Proliférez. (Choisissez n'importe quel nombre de permanents et/ou de joueurs, puis donnez-leur à chacun un autre marqueur de chaque sorte déjà présente.)\nUnion {3}{W} (Choisissez les deux si vous payez le coût d'union.)",
+"type": "Éphémère"
+},
+"Unbreakable Formation": {
+"nom": "Formation inébranlable",
+"texte": "Les créatures que vous contrôlez acquièrent l'indestructible jusqu'à la fin du tour.\nAddenda — Si vous avez lancé ce sort pendant votre phase principale, mettez un marqueur +1/+1 sur chacune de ces créatures et elles acquièrent la vigilance jusqu'à la fin du tour.",
 "type": "Éphémère"
 },
 "Undercity Sewers": {
@@ -5355,6 +5559,16 @@
 "nom": "Caverne d'Urza",
 "texte": "{T} : Ajoutez {C}.\n{3}, {T}, sacrifiez la Caverne d'Urza : Cherchez dans votre bibliothèque une carte de terrain, mettez-la sur le champ de bataille engagée, puis mélangez.",
 "type": "Terrain — Caverne d'Urza"
+},
+"Uthros Research Craft": {
+"nom": "Navire de recherche d'Uthros",
+"texte": "Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 12+.)\n3+ VERT Whenever you cast an artifact spell, draw a card. Put a charge counter on this Spacecraft.\n12+ VERT Flying\nThis Spacecraft gets +1/+0 for each artifact you control.",
+"type": ""
+},
+"Uthros Scanship": {
+"nom": "Vaisseau scanner d'Uthros",
+"texte": "When this Spacecraft enters, draw two cards, then discard a card.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\n8+ VERT Flying",
+"type": ""
 },
 "Utopia Sprawl": {
 "nom": "Étendue de l'utopie",
@@ -5522,6 +5736,11 @@
 "texte": "{T} : Ajoutez {C}.\n{3}, {T}, payez un nombre de points de vie égal au nombre de couleurs dans l'identité couleur de votre commandant : Piochez une carte.",
 "type": "Terrain"
 },
+"Warmaker Gunship": {
+"nom": "Canonnière du faiseur de guerre",
+"texte": "When this Spacecraft enters, it deals damage equal to the number of artifacts you control to target creature an opponent controls.\nStation\n6+ VERT Flying",
+"type": ""
+},
 "Waterbender Ascension": {
 "nom": "Ascension du maître de l'Eau",
 "texte": "À chaque fois qu'une créature que vous contrôlez inflige des blessures de combat à un joueur, mettez un marqueur « quête » sur cet enchantement. Puis, s'il a au moins quatre marqueurs « quête » sur lui, piochez une carte.\nMaîtrisez l'Eau {4} : Une créature ciblée ne peut pas être bloquée ce tour-ci. (Vous pouvez engager vos artefacts et vos créatures pour vous aider à payer un coût de maîtrise de l'Eau. Chaque permanent engagé ainsi paie {1}.)",
@@ -5593,6 +5812,11 @@
 "nom": "Lanceur de bolas",
 "texte": "{W}, {T} : Engagez la créature ciblée.\nMue {W} (Vous pouvez jouer cette carte face cachée comme une créature 2/2 pour {3}. Retournez-la quand vous le désirez pour son coût de mue.)",
 "type": "Créature : soldat et rebelle"
+},
+"Whirler Rogue": {
+"nom": "Gredine à voltigeurs",
+"texte": "Quand la Gredine à voltigeurs arrive sur le champ de bataille, créez deux jetons de créature-artefact 1/1 incolore Mécanoptère avec le vol.\nEngagez deux artefacts dégagés que vous contrôlez : Une créature ciblée ne peut pas être bloquée ce tour-ci.",
+"type": "Créature : humain et gredin et artificier"
 },
 "Whirler Virtuoso": {
 "nom": "Virtuose des voltigeurs",

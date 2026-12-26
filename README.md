@@ -34,7 +34,7 @@ Objectif : construire et tester les listes, inventorier les cartes possédées, 
 
 Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026 ; Nils remplace Lae'zel comme commandant alternatif du projet mono-blanc le 10 décembre 2026. Les listes et la légalité des configurations restent à valider.
 
-- 15 projets de decks confirmés (Cabbage Merchant / Peregrin ajouté le 13 décembre 2026, Otharri / Zirda le 16 décembre 2026), 30 cartes de commandement/compagnon (28 commandants potentiels et 2 compagnons).
+- 16 projets confirmés, 30 configurations de commandants et 2 compagnons.
 - [Toph / Coquefoyer : v0.9](decks/01-toph-coquefoyer/v0.9.md) — Lumra, Bellow of the Woods remplace Splendid Reclamation dans les deux configurations. [Historique v0.8](decks/01-toph-coquefoyer/v0.8.md).
 - [Saheeli / Rashmi : v0.2](decks/02-saheeli-rashmi/v0.2.md) — 13 échanges approuvés, 37 terrains, énergie, petits artefacts, jetons, protection et récursivité renforcées ; Sol Ring conservé (exception artefacts). [v0.1](decks/02-saheeli-rashmi/v0.1.md) conservée.
 - [Black Panther / The Everforger : v0.3](decks/03-black-panther-everforger/v0.3.md) — 6 échanges : Ugin, the Ineffable, The Mightstone and Weakstone, Mind's Eye, Sword of Fire and Ice, Staff of Nin et Karn, Scion of Urza ; 36 terrains, pioche et gestion renforcées. [v0.2](decks/03-black-panther-everforger/v0.2.md) et [v0.1](decks/03-black-panther-everforger/v0.1.md) conservées.
@@ -50,7 +50,8 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 - [Olinda / Seigneur Grouilleur : v0.2](decks/13-olinda-skitter/v0.2.md) — 15 échanges approuvés, 37 terrains plus Malakir Rebirth, soutien tribal et gestion des cimetières renforcés ; sans Sol Ring, zéro Game Changer identifié. [v0.1](decks/13-olinda-skitter/v0.1.md) conservée.
 - [Cabbage Merchant / Peregrin : v0.1](decks/14-cabbage-peregrin/v0.1.md) — mono-vert Nourriture (thème Avatar et Seigneur des Anneaux), validé le 13 décembre 2026 : les Nourritures servent de rampe, brouillards pour protéger les choux, finition en largeur ; 35 terrains, sans Sol Ring ni tuteur générique.
 - [Otharri / Zirda : v0.1](decks/15-otharri-zirda/v0.1.md) — Boros Rebelles : équipements « Pour Mirrodin ! », expérience d'Otharri gonflée par la prolifération, Zirda compagnon (chaque permanent a une capacité activée) ; ajouté le 16 décembre 2026 pour test, 36 terrains, sans Sol Ring ni tuteur.
-- Les 15 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
+- [Inspirit / Picard : v0.1](decks/16-inspirit-picard/v0.1.md) — Programme Prométhée, flotte Jeskai avec 18 vaisseaux et 99 cartes communes. [Illustrations et PDF](cartes/16-inspirit-picard/README.md)
+- Les 16 projets ont maintenant une liste versionnée ; inventaire, besoins d'impression, validation des imports et tests de partie restent à établir.
 - Abrise / Breena : Assurance de Killian conservée ; les trois tuteurs génériques ont été remplacés par des sorts de ciblage et de récursivité en v0.2. Vérifier la fluidité en partie.
 - Olinda / Seigneur Grouilleur : noyau commun de crimes, rats et pertes de vie approuvé en v0.2 ; tester les deux configurations.
 - Zimone / Tolabow : v0.2 approuvée ; vert choisi pour Rulebreaker, noyau unique de 99 cartes, tester les deux configurations.
@@ -68,7 +69,7 @@ Les 13 associations initiales sont confirmées par le joueur le 9 décembre 2026
 
 ## Maintenance et Moxfield
 
-[Instructions permanentes](AGENTS.md) · [Procédure et audit initial](moxfield/README.md) · [Registre des 25 configurations](moxfield/registry.json)
+[Instructions permanentes](AGENTS.md) · [Procédure et audit initial](moxfield/README.md) · [Registre des 30 configurations](moxfield/registry.json)
 
 La synchronisation passe désormais par [Foilwick](foilwick/README.md) et son [registre indépendant](foilwick/registry.json).
 

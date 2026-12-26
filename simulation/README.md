@@ -73,3 +73,7 @@ Smaug the Magnificent et Smaug, Wicked Worm remplacent Hoarding Ogre et Crime No
 ### Smaug et Prosper · v0.3 · 16 décembre 2026
 
 Sept échanges autour des Trésors : Crime Novelist revient à la place de Worn Powerstone ; Dragon's Hoard remplace Sol Ring ; Fiery Confluence, Spiteful Banditry, Rain of Riches, Academy Manufactor et Pirate's Pillage remplacent Sweltering Suns, Chain Reaction, Tectonic Giant, Mind Stone et Sign in Blood. Vitesse possiblement un peu plus faible sans Sol Ring, régularité et résilience en hausse : non chiffrées, notes inchangées.
+
+### Programme Prométhée · v0.1
+
+Deux nouveaux profils, sans modification des 28 notes antérieures. Vitesse moyenne, car les vaisseaux demandent un équipage. Picard améliore la régularité et la pioche, Exhortation protège la flotte. Les deux dépendent fortement des artefacts et du combat, mais peu du cimetière et des jetons. Les retraits et nettoyages répondent aux permanents et aux jetons, sans interaction directe avec les cimetières. Bonus de 0,1 pour les dégâts collectifs de Prometheus. Aucune partie Forge ajoutée.
