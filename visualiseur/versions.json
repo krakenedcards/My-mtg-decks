@@ -10113,6 +10113,762 @@
    "deck": "Quintorius / Kayla",
    "cartes": [
     {
+     "cle": "08-quintorius-kayla|marbre-abrade",
+     "souche": "marbre-abrade",
+     "cartes": [
+      "Abrade"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-abrade-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2a44e9d637d20134",
+       "image": "miniatures/marbre-abrade-v01.webp?v=2a44e9d6",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-abrade-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-abrade-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-arcane-signet",
+     "souche": "marbre-arcane-signet",
+     "cartes": [
+      "Arcane Signet"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-arcane-signet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "25aef488eae8baaf",
+       "image": "miniatures/marbre-arcane-signet-v01.webp?v=25aef488",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-arcane-signet-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-arcane-signet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-austere-command",
+     "souche": "marbre-austere-command",
+     "cartes": [
+      "Austere Command"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-austere-command-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c48c367e00b14220",
+       "image": "miniatures/marbre-austere-command-v01.webp?v=c48c367e",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-austere-command-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-austere-command-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-battlefield-forge",
+     "souche": "marbre-battlefield-forge",
+     "cartes": [
+      "Battlefield Forge"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-battlefield-forge-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "145251bfdee73402",
+       "image": "miniatures/marbre-battlefield-forge-v01.webp?v=145251bf",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-battlefield-forge-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-battlefield-forge-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-bitter-reunion",
+     "souche": "marbre-bitter-reunion",
+     "cartes": [
+      "Bitter Reunion"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-bitter-reunion-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6af4c22343d8dd51",
+       "image": "miniatures/marbre-bitter-reunion-v01.webp?v=6af4c223",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-bitter-reunion-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-bitter-reunion-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-boros-charm",
+     "souche": "marbre-boros-charm",
+     "cartes": [
+      "Boros Charm"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-boros-charm-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1e752ec0beac9884",
+       "image": "miniatures/marbre-boros-charm-v01.webp?v=1e752ec0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-boros-charm-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-boros-charm-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-boros-signet",
+     "souche": "marbre-boros-signet",
+     "cartes": [
+      "Boros Signet"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-boros-signet-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "56b6516d514697e0",
+       "image": "miniatures/marbre-boros-signet-v01.webp?v=56b6516d",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-boros-signet-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-boros-signet-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-brought-back",
+     "souche": "marbre-brought-back",
+     "cartes": [
+      "Brought Back"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-brought-back-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "710c0852dd24ce52",
+       "image": "miniatures/marbre-brought-back-v01.webp?v=710c0852",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-brought-back-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-brought-back-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-buried-ruin",
+     "souche": "marbre-buried-ruin",
+     "cartes": [
+      "Buried Ruin"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-buried-ruin-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ecae7ffef75a11ae",
+       "image": "miniatures/marbre-buried-ruin-v01.webp?v=ecae7ffe",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-buried-ruin-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-buried-ruin-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-burnished-hart",
+     "souche": "marbre-burnished-hart",
+     "cartes": [
+      "Burnished Hart"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-burnished-hart-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7bbcbf17b22400dd",
+       "image": "miniatures/marbre-burnished-hart-v01.webp?v=7bbcbf17",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-burnished-hart-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-burnished-hart-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-cathartic-pyre",
+     "souche": "marbre-cathartic-pyre",
+     "cartes": [
+      "Cathartic Pyre"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-cathartic-pyre-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "89a84d2f2acd9201",
+       "image": "miniatures/marbre-cathartic-pyre-v01.webp?v=89a84d2f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-cathartic-pyre-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-cathartic-pyre-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-clifftop-retreat",
+     "souche": "marbre-clifftop-retreat",
+     "cartes": [
+      "Clifftop Retreat"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-clifftop-retreat-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a8019a0cd93c4b6f",
+       "image": "miniatures/marbre-clifftop-retreat-v01.webp?v=a8019a0c",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-clifftop-retreat-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-clifftop-retreat-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-command-tower",
+     "souche": "marbre-command-tower",
+     "cartes": [
+      "Command Tower"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-command-tower-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1f517bb7c693feed",
+       "image": "miniatures/marbre-command-tower-v01.webp?v=1f517bb7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-command-tower-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-command-tower-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-containment-construct",
+     "souche": "marbre-containment-construct",
+     "cartes": [
+      "Containment Construct"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-containment-construct-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fdf9399217e3cf72",
+       "image": "miniatures/marbre-containment-construct-v01.webp?v=fdf93992",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-containment-construct-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-containment-construct-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-copie",
+     "souche": "marbre-copie",
+     "cartes": [
+      "Copie"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-copie-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "97462bc7b46e2aa7",
+       "image": "miniatures/marbre-copie-v01.webp?v=97462bc7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-copie-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-copie-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-currency-converter",
+     "souche": "marbre-currency-converter",
+     "cartes": [
+      "Currency Converter"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-currency-converter-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e3d2a4e953d5923c",
+       "image": "miniatures/marbre-currency-converter-v01.webp?v=e3d2a4e9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-currency-converter-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-currency-converter-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-daretti-scrap-savant",
+     "souche": "marbre-daretti-scrap-savant",
+     "cartes": [
+      "Daretti, Scrap Savant"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-daretti-scrap-savant-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5bb56a14e8406e91",
+       "image": "miniatures/marbre-daretti-scrap-savant-v01.webp?v=5bb56a14",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-daretti-scrap-savant-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-daretti-scrap-savant-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-demand-answers",
+     "souche": "marbre-demand-answers",
+     "cartes": [
+      "Demand Answers"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-demand-answers-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3b545dde67735931",
+       "image": "miniatures/marbre-demand-answers-v01.webp?v=3b545dde",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-demand-answers-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-demand-answers-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-dusk-rose-reliquary",
+     "souche": "marbre-dusk-rose-reliquary",
+     "cartes": [
+      "Dusk Rose Reliquary"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-dusk-rose-reliquary-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d90905241797d796",
+       "image": "miniatures/marbre-dusk-rose-reliquary-v01.webp?v=d9090524",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-dusk-rose-reliquary-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-dusk-rose-reliquary-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-elegant-parlor",
+     "souche": "marbre-elegant-parlor",
+     "cartes": [
+      "Elegant Parlor"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-elegant-parlor-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "57014076252e50fa",
+       "image": "miniatures/marbre-elegant-parlor-v01.webp?v=57014076",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-elegant-parlor-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-elegant-parlor-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-embleme-de-daretti",
+     "souche": "marbre-embleme-de-daretti",
+     "cartes": [
+      "Emblème de Daretti"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-embleme-de-daretti-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "61c56425414632c4",
+       "image": "miniatures/marbre-embleme-de-daretti-v01.webp?v=61c56425",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-embleme-de-daretti-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-embleme-de-daretti-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-exotic-orchard",
+     "souche": "marbre-exotic-orchard",
+     "cartes": [
+      "Exotic Orchard"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-exotic-orchard-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cc377e61d50dd7a7",
+       "image": "miniatures/marbre-exotic-orchard-v01.webp?v=cc377e61",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-exotic-orchard-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-exotic-orchard-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-reflection-of-kiki-jiki",
+     "souche": "marbre-reflection-of-kiki-jiki",
+     "cartes": [
+      "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-reflection-of-kiki-jiki-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d170f767594398a5",
+       "image": "miniatures/marbre-reflection-of-kiki-jiki-v01.webp?v=d170f767",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-reflection-of-kiki-jiki-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-reflection-of-kiki-jiki-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-fable-of-the-mirror-breaker",
+     "souche": "marbre-fable-of-the-mirror-breaker",
+     "cartes": [
+      "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-fable-of-the-mirror-breaker-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "9911706452a6063f",
+       "image": "miniatures/marbre-fable-of-the-mirror-breaker-v01.webp?v=99117064",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-fable-of-the-mirror-breaker-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-fable-of-the-mirror-breaker-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-faithless-looting",
+     "souche": "marbre-faithless-looting",
+     "cartes": [
+      "Faithless Looting"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-faithless-looting-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6444c7d77f464f6e",
+       "image": "miniatures/marbre-faithless-looting-v01.webp?v=6444c7d7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-faithless-looting-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-faithless-looting-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-feldon-of-the-third-path",
+     "souche": "marbre-feldon-of-the-third-path",
+     "cartes": [
+      "Feldon of the Third Path"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-feldon-of-the-third-path-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "65143586b699856f",
+       "image": "miniatures/marbre-feldon-of-the-third-path-v01.webp?v=65143586",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-feldon-of-the-third-path-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-feldon-of-the-third-path-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-generous-gift",
+     "souche": "marbre-generous-gift",
+     "cartes": [
+      "Generous Gift"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-generous-gift-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "05c256557b7f6c4f",
+       "image": "miniatures/marbre-generous-gift-v01.webp?v=05c25655",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-generous-gift-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-generous-gift-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-goblin-engineer",
+     "souche": "marbre-goblin-engineer",
+     "cartes": [
+      "Goblin Engineer"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-goblin-engineer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e194ddc5eebcb4d0",
+       "image": "miniatures/marbre-goblin-engineer-v01.webp?v=e194ddc5",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-goblin-engineer-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-goblin-engineer-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-goblin-welder",
+     "souche": "marbre-goblin-welder",
+     "cartes": [
+      "Goblin Welder"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-goblin-welder-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f6ec2c639f18cdde",
+       "image": "miniatures/marbre-goblin-welder-v01.webp?v=f6ec2c63",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-goblin-welder-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-goblin-welder-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-helping-hand",
+     "souche": "marbre-helping-hand",
+     "cartes": [
+      "Helping Hand"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-helping-hand-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b153f677e4abcf0d",
+       "image": "miniatures/marbre-helping-hand-v01.webp?v=b153f677",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-helping-hand-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-helping-hand-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-hofri-ghostforge",
+     "souche": "marbre-hofri-ghostforge",
+     "cartes": [
+      "Hofri Ghostforge"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-hofri-ghostforge-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0c51a665ae98c111",
+       "image": "miniatures/marbre-hofri-ghostforge-v01.webp?v=0c51a665",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-hofri-ghostforge-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-hofri-ghostforge-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-ichor-wellspring",
+     "souche": "marbre-ichor-wellspring",
+     "cartes": [
+      "Ichor Wellspring"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-ichor-wellspring-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "c8cb0042163c751e",
+       "image": "miniatures/marbre-ichor-wellspring-v01.webp?v=c8cb0042",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-ichor-wellspring-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-ichor-wellspring-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-insolent-neonate",
+     "souche": "marbre-insolent-neonate",
+     "cartes": [
+      "Insolent Neonate"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-insolent-neonate-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0b49094f5ae8d4fc",
+       "image": "miniatures/marbre-insolent-neonate-v01.webp?v=0b49094f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-insolent-neonate-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-insolent-neonate-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-inspiring-vantage",
+     "souche": "marbre-inspiring-vantage",
+     "cartes": [
+      "Inspiring Vantage"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-inspiring-vantage-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b2446a59dddfa431",
+       "image": "miniatures/marbre-inspiring-vantage-v01.webp?v=b2446a59",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-inspiring-vantage-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-inspiring-vantage-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-rw-3-2-spirit",
+     "souche": "marbre-jeton-rw-3-2-spirit",
+     "cartes": [
+      "Jeton Esprit 3/2"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-rw-3-2-spirit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "98e6be34d15afaa0",
+       "image": "miniatures/marbre-jeton-rw-3-2-spirit-v01.webp?v=98e6be34",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-rw-3-2-spirit-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-rw-3-2-spirit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-r-2-2-goblin-shaman-treasure",
+     "souche": "marbre-jeton-r-2-2-goblin-shaman-treasure",
+     "cartes": [
+      "Jeton Gobelin et Shamane 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-r-2-2-goblin-shaman-treasure-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "5d3f1cf88f75a785",
+       "image": "miniatures/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.webp?v=5d3f1cf8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-b-2-2-rogue",
+     "souche": "marbre-jeton-b-2-2-rogue",
+     "cartes": [
+      "Jeton Gredin 2/2"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-b-2-2-rogue-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cc77ecf9dce4e605",
+       "image": "miniatures/marbre-jeton-b-2-2-rogue-v01.webp?v=cc77ecf9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-b-2-2-rogue-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-b-2-2-rogue-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-u-x-x-illusion",
+     "souche": "marbre-jeton-u-x-x-illusion",
+     "cartes": [
+      "Jeton Illusion */*"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-u-x-x-illusion-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7ec427c8e5bfc6f8",
+       "image": "miniatures/marbre-jeton-u-x-x-illusion-v01.webp?v=7ec427c8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-u-x-x-illusion-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-u-x-x-illusion-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-c-a-treasure-sac",
+     "souche": "marbre-jeton-c-a-treasure-sac",
+     "cartes": [
+      "Jeton Trésor"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-c-a-treasure-sac-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "04b212b9b30c8f01",
+       "image": "miniatures/marbre-jeton-c-a-treasure-sac-v01.webp?v=04b212b9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-c-a-treasure-sac-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-c-a-treasure-sac-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-r-1-1-elemental",
+     "souche": "marbre-jeton-r-1-1-elemental",
+     "cartes": [
+      "Jeton Élémental 1/1"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-r-1-1-elemental-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "945fadc5eadaab39",
+       "image": "miniatures/marbre-jeton-r-1-1-elemental-v01.webp?v=945fadc5",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-1-1-elemental-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-r-1-1-elemental-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-jeton-g-3-3-elephant",
+     "souche": "marbre-jeton-g-3-3-elephant",
+     "cartes": [
+      "Jeton Éléphant 3/3"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-jeton-g-3-3-elephant-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "d0f66e8c3fe44a59",
+       "image": "miniatures/marbre-jeton-g-3-3-elephant-v01.webp?v=d0f66e8c",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-g-3-3-elephant-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-g-3-3-elephant-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-junk-diver",
+     "souche": "marbre-junk-diver",
+     "cartes": [
+      "Junk Diver"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-junk-diver-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "66abe4d82eadd373",
+       "image": "miniatures/marbre-junk-diver-v01.webp?v=66abe4d8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-junk-diver-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-junk-diver-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "08-quintorius-kayla|kayla",
      "souche": "kayla",
      "cartes": [],
@@ -10134,6 +10890,150 @@
        "image": "miniatures/kayla-v02.webp?v=29ec08ee",
        "grande": "../cartes/08-quintorius-kayla/apercus/kayla-v02.png",
        "svg": "../cartes/08-quintorius-kayla/cartes/kayla-v02.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-knight-of-the-white-orchid",
+     "souche": "marbre-knight-of-the-white-orchid",
+     "cartes": [
+      "Knight of the White Orchid"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-knight-of-the-white-orchid-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "03d0ec768d409aec",
+       "image": "miniatures/marbre-knight-of-the-white-orchid-v01.webp?v=03d0ec76",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-knight-of-the-white-orchid-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-knight-of-the-white-orchid-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-lion-sash",
+     "souche": "marbre-lion-sash",
+     "cartes": [
+      "Lion Sash"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-lion-sash-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "dbad74e8487d695e",
+       "image": "miniatures/marbre-lion-sash-v01.webp?v=dbad74e8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-lion-sash-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-lion-sash-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-loran-of-the-third-path",
+     "souche": "marbre-loran-of-the-third-path",
+     "cartes": [
+      "Loran of the Third Path"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-loran-of-the-third-path-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "1de89804b327bc5a",
+       "image": "miniatures/marbre-loran-of-the-third-path-v01.webp?v=1de89804",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-loran-of-the-third-path-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-loran-of-the-third-path-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-lorehold-archivist",
+     "souche": "marbre-lorehold-archivist",
+     "cartes": [
+      "Lorehold Archivist"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-lorehold-archivist-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2f4ee8c367bb21b5",
+       "image": "miniatures/marbre-lorehold-archivist-v01.webp?v=2f4ee8c3",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-lorehold-archivist-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-lorehold-archivist-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-loyal-warhound",
+     "souche": "marbre-loyal-warhound",
+     "cartes": [
+      "Loyal Warhound"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-loyal-warhound-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a363b4e0305bb130",
+       "image": "miniatures/marbre-loyal-warhound-v01.webp?v=a363b4e0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-loyal-warhound-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-loyal-warhound-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-magus-of-the-wheel",
+     "souche": "marbre-magus-of-the-wheel",
+     "cartes": [
+      "Magus of the Wheel"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-magus-of-the-wheel-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cce5c4d699846766",
+       "image": "miniatures/marbre-magus-of-the-wheel-v01.webp?v=cce5c4d6",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-magus-of-the-wheel-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-magus-of-the-wheel-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-millikin",
+     "souche": "marbre-millikin",
+     "cartes": [
+      "Millikin"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-millikin-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "64d7a74fb4f92afe",
+       "image": "miniatures/marbre-millikin-v01.webp?v=64d7a74f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-millikin-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-millikin-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-mind-stone",
+     "souche": "marbre-mind-stone",
+     "cartes": [
+      "Mind Stone"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-mind-stone-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0ee0ecd8286aeacf",
+       "image": "miniatures/marbre-mind-stone-v01.webp?v=0ee0ecd8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-mind-stone-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-mind-stone-v01.svg"
       }
      ]
     },
@@ -10195,6 +11095,114 @@
        "image": "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0",
        "grande": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png",
        "svg": null
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-myr-retriever",
+     "souche": "marbre-myr-retriever",
+     "cartes": [
+      "Myr Retriever"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-myr-retriever-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cf13b7cc8176f041",
+       "image": "miniatures/marbre-myr-retriever-v01.webp?v=cf13b7cc",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-myr-retriever-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-myr-retriever-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-myriad-landscape",
+     "souche": "marbre-myriad-landscape",
+     "cartes": [
+      "Myriad Landscape"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-myriad-landscape-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fd55644077c15b3c",
+       "image": "miniatures/marbre-myriad-landscape-v01.webp?v=fd556440",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-myriad-landscape-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-myriad-landscape-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-pillarverge-pathway",
+     "souche": "marbre-pillarverge-pathway",
+     "cartes": [
+      "Needleverge Pathway // Pillarverge Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-pillarverge-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fb22aad8ffcd9d22",
+       "image": "miniatures/marbre-pillarverge-pathway-v01.webp?v=fb22aad8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-pillarverge-pathway-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-pillarverge-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-needleverge-pathway",
+     "souche": "marbre-needleverge-pathway",
+     "cartes": [
+      "Needleverge Pathway // Pillarverge Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-needleverge-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "56632bc266b932a5",
+       "image": "miniatures/marbre-needleverge-pathway-v01.webp?v=56632bc2",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-needleverge-pathway-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-needleverge-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-patriar-s-seal",
+     "souche": "marbre-patriar-s-seal",
+     "cartes": [
+      "Patriar's Seal"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-patriar-s-seal-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "fecff404c6e643e9",
+       "image": "miniatures/marbre-patriar-s-seal-v01.webp?v=fecff404",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-patriar-s-seal-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-patriar-s-seal-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-perpetual-timepiece",
+     "souche": "marbre-perpetual-timepiece",
+     "cartes": [
+      "Perpetual Timepiece"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-perpetual-timepiece-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "97c354b17dee99b5",
+       "image": "miniatures/marbre-perpetual-timepiece-v01.webp?v=97c354b1",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-perpetual-timepiece-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-perpetual-timepiece-v01.svg"
       }
      ]
     },
@@ -10375,6 +11383,24 @@
      ]
     },
     {
+     "cle": "08-quintorius-kayla|marbre-quintorius-field-historian",
+     "souche": "marbre-quintorius-field-historian",
+     "cartes": [
+      "Quintorius, Field Historian"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-quintorius-field-historian-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e79f153a13a97b35",
+       "image": "miniatures/marbre-quintorius-field-historian-v01.webp?v=e79f153a",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-field-historian-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-quintorius-field-historian-v01.svg"
+      }
+     ]
+    },
+    {
      "cle": "08-quintorius-kayla|quintorius-fresque",
      "souche": "quintorius-fresque",
      "cartes": [
@@ -10479,6 +11505,564 @@
        "image": "miniatures/quintorius-fresque-v11.webp?v=d4c3e868",
        "grande": "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v11.png",
        "svg": "../cartes/08-quintorius-kayla/cartes/quintorius-fresque-v11.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-quintorius-loremaster",
+     "souche": "marbre-quintorius-loremaster",
+     "cartes": [
+      "Quintorius, Loremaster"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-quintorius-loremaster-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "0ea845b85449d0c7",
+       "image": "miniatures/marbre-quintorius-loremaster-v01.webp?v=0ea845b8",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-loremaster-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-quintorius-loremaster-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-recommission",
+     "souche": "marbre-recommission",
+     "cartes": [
+      "Recommission"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-recommission-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "cb636ce2eaa93e8c",
+       "image": "miniatures/marbre-recommission-v01.webp?v=cb636ce2",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-recommission-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-recommission-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-relic-of-progenitus",
+     "souche": "marbre-relic-of-progenitus",
+     "cartes": [
+      "Relic of Progenitus"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-relic-of-progenitus-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "aed1dbdedce666d5",
+       "image": "miniatures/marbre-relic-of-progenitus-v01.webp?v=aed1dbde",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-relic-of-progenitus-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-relic-of-progenitus-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-relic-retriever",
+     "souche": "marbre-relic-retriever",
+     "cartes": [
+      "Relic Retriever"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-relic-retriever-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "71d4eb294055433b",
+       "image": "miniatures/marbre-relic-retriever-v01.webp?v=71d4eb29",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-relic-retriever-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-relic-retriever-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-roadside-reliquary",
+     "souche": "marbre-roadside-reliquary",
+     "cartes": [
+      "Roadside Reliquary"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-roadside-reliquary-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "518145c9bcb139b9",
+       "image": "miniatures/marbre-roadside-reliquary-v01.webp?v=518145c9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-roadside-reliquary-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-roadside-reliquary-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-rugged-prairie",
+     "souche": "marbre-rugged-prairie",
+     "cartes": [
+      "Rugged Prairie"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-rugged-prairie-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "4edcdb1efe4d42db",
+       "image": "miniatures/marbre-rugged-prairie-v01.webp?v=4edcdb1e",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-rugged-prairie-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-rugged-prairie-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-sacred-foundry",
+     "souche": "marbre-sacred-foundry",
+     "cartes": [
+      "Sacred Foundry"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-sacred-foundry-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "42234d21cda5f4eb",
+       "image": "miniatures/marbre-sacred-foundry-v01.webp?v=42234d21",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-sacred-foundry-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sacred-foundry-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-scrabbling-claws",
+     "souche": "marbre-scrabbling-claws",
+     "cartes": [
+      "Scrabbling Claws"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-scrabbling-claws-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "becd0d4fb41adfbb",
+       "image": "miniatures/marbre-scrabbling-claws-v01.webp?v=becd0d4f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-scrabbling-claws-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrabbling-claws-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-scrap-trawler",
+     "souche": "marbre-scrap-trawler",
+     "cartes": [
+      "Scrap Trawler"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-scrap-trawler-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "eebba8b1ab652eee",
+       "image": "miniatures/marbre-scrap-trawler-v01.webp?v=eebba8b1",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-scrap-trawler-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrap-trawler-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-scrapwork-mutt",
+     "souche": "marbre-scrapwork-mutt",
+     "cartes": [
+      "Scrapwork Mutt"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-scrapwork-mutt-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "a9d3469f0d80dcab",
+       "image": "miniatures/marbre-scrapwork-mutt-v01.webp?v=a9d3469f",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-scrapwork-mutt-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrapwork-mutt-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-seasoned-pyromancer",
+     "souche": "marbre-seasoned-pyromancer",
+     "cartes": [
+      "Seasoned Pyromancer"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-seasoned-pyromancer-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "209ce9d0084a6eba",
+       "image": "miniatures/marbre-seasoned-pyromancer-v01.webp?v=209ce9d0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-seasoned-pyromancer-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-seasoned-pyromancer-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-selfless-spirit",
+     "souche": "marbre-selfless-spirit",
+     "cartes": [
+      "Selfless Spirit"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-selfless-spirit-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "2a17239574cbc49f",
+       "image": "miniatures/marbre-selfless-spirit-v01.webp?v=2a172395",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-selfless-spirit-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-selfless-spirit-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-sevinne-s-reclamation",
+     "souche": "marbre-sevinne-s-reclamation",
+     "cartes": [
+      "Sevinne's Reclamation"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-sevinne-s-reclamation-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f0639a7c104c7da3",
+       "image": "miniatures/marbre-sevinne-s-reclamation-v01.webp?v=f0639a7c",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-sevinne-s-reclamation-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sevinne-s-reclamation-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-skyclave-apparition",
+     "souche": "marbre-skyclave-apparition",
+     "cartes": [
+      "Skyclave Apparition"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-skyclave-apparition-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "98f3e6d1230245ab",
+       "image": "miniatures/marbre-skyclave-apparition-v01.webp?v=98f3e6d1",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-skyclave-apparition-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-skyclave-apparition-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-soul-guide-lantern",
+     "souche": "marbre-soul-guide-lantern",
+     "cartes": [
+      "Soul-Guide Lantern"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-soul-guide-lantern-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "7b09101c82b5cdbe",
+       "image": "miniatures/marbre-soul-guide-lantern-v01.webp?v=7b09101c",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-soul-guide-lantern-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-soul-guide-lantern-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-spectator-seating",
+     "souche": "marbre-spectator-seating",
+     "cartes": [
+      "Spectator Seating"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-spectator-seating-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "6b2561e27eb40ed9",
+       "image": "miniatures/marbre-spectator-seating-v01.webp?v=6b2561e2",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-spectator-seating-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spectator-seating-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-spirit-of-resilience",
+     "souche": "marbre-spirit-of-resilience",
+     "cartes": [
+      "Spirit of Resilience"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-spirit-of-resilience-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "81a57328acfb3e92",
+       "image": "miniatures/marbre-spirit-of-resilience-v01.webp?v=81a57328",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-spirit-of-resilience-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spirit-of-resilience-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-spirited-companion",
+     "souche": "marbre-spirited-companion",
+     "cartes": [
+      "Spirited Companion"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-spirited-companion-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "47e45d64c659f827",
+       "image": "miniatures/marbre-spirited-companion-v01.webp?v=47e45d64",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-spirited-companion-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spirited-companion-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-squee-goblin-nabob",
+     "souche": "marbre-squee-goblin-nabob",
+     "cartes": [
+      "Squee, Goblin Nabob"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-squee-goblin-nabob-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "60cc77e0d1ff0c81",
+       "image": "miniatures/marbre-squee-goblin-nabob-v01.webp?v=60cc77e0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-squee-goblin-nabob-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-squee-goblin-nabob-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-sun-titan",
+     "souche": "marbre-sun-titan",
+     "cartes": [
+      "Sun Titan"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-sun-titan-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b802976798ce96b3",
+       "image": "miniatures/marbre-sun-titan-v01.webp?v=b8029767",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-sun-titan-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sun-titan-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-sunbaked-canyon",
+     "souche": "marbre-sunbaked-canyon",
+     "cartes": [
+      "Sunbaked Canyon"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-sunbaked-canyon-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "ea7b93337571ef4c",
+       "image": "miniatures/marbre-sunbaked-canyon-v01.webp?v=ea7b9333",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-sunbaked-canyon-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sunbaked-canyon-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-sundown-pass",
+     "souche": "marbre-sundown-pass",
+     "cartes": [
+      "Sundown Pass"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-sundown-pass-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "b3453ac7368a7380",
+       "image": "miniatures/marbre-sundown-pass-v01.webp?v=b3453ac7",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-sundown-pass-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sundown-pass-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-swords-to-plowshares",
+     "souche": "marbre-swords-to-plowshares",
+     "cartes": [
+      "Swords to Plowshares"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-swords-to-plowshares-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "16035fd05f9e15d2",
+       "image": "miniatures/marbre-swords-to-plowshares-v01.webp?v=16035fd0",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-swords-to-plowshares-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-swords-to-plowshares-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-talisman-of-conviction",
+     "souche": "marbre-talisman-of-conviction",
+     "cartes": [
+      "Talisman of Conviction"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-talisman-of-conviction-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f6ad3072b8232b6c",
+       "image": "miniatures/marbre-talisman-of-conviction-v01.webp?v=f6ad3072",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-talisman-of-conviction-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-talisman-of-conviction-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-teshar-ancestor-s-apostle",
+     "souche": "marbre-teshar-ancestor-s-apostle",
+     "cartes": [
+      "Teshar, Ancestor's Apostle"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-teshar-ancestor-s-apostle-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "f775f17639bbd92f",
+       "image": "miniatures/marbre-teshar-ancestor-s-apostle-v01.webp?v=f775f176",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-teshar-ancestor-s-apostle-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-teshar-ancestor-s-apostle-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-thousand-year-elixir",
+     "souche": "marbre-thousand-year-elixir",
+     "cartes": [
+      "Thousand-Year Elixir"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-thousand-year-elixir-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "762bea6769458937",
+       "image": "miniatures/marbre-thousand-year-elixir-v01.webp?v=762bea67",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-thousand-year-elixir-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-thousand-year-elixir-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-unlicensed-hearse",
+     "souche": "marbre-unlicensed-hearse",
+     "cartes": [
+      "Unlicensed Hearse"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-unlicensed-hearse-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "85c3c22aacd02088",
+       "image": "miniatures/marbre-unlicensed-hearse-v01.webp?v=85c3c22a",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-unlicensed-hearse-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-unlicensed-hearse-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-vanguard-of-the-restless",
+     "souche": "marbre-vanguard-of-the-restless",
+     "cartes": [
+      "Vanguard of the Restless"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-vanguard-of-the-restless-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "006b7b39bb34ad2e",
+       "image": "miniatures/marbre-vanguard-of-the-restless-v01.webp?v=006b7b39",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-vanguard-of-the-restless-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-vanguard-of-the-restless-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-vanquish-the-horde",
+     "souche": "marbre-vanquish-the-horde",
+     "cartes": [
+      "Vanquish the Horde"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-vanquish-the-horde-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "abb05d419f1a2c39",
+       "image": "miniatures/marbre-vanquish-the-horde-v01.webp?v=abb05d41",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-vanquish-the-horde-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-vanquish-the-horde-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-wayfarer-s-bauble",
+     "souche": "marbre-wayfarer-s-bauble",
+     "cartes": [
+      "Wayfarer's Bauble"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-wayfarer-s-bauble-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "e87c37ea0e061f0f",
+       "image": "miniatures/marbre-wayfarer-s-bauble-v01.webp?v=e87c37ea",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-wayfarer-s-bauble-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-wayfarer-s-bauble-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "08-quintorius-kayla|marbre-wear-tear",
+     "souche": "marbre-wear-tear",
+     "cartes": [
+      "Wear // Tear"
+     ],
+     "versions": [
+      {
+       "fichier": "marbre-wear-tear-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "3613d9b95e848b1a",
+       "image": "miniatures/marbre-wear-tear-v01.webp?v=3613d9b9",
+       "grande": "../cartes/08-quintorius-kayla/apercus/marbre-wear-tear-v01.png",
+       "svg": "../cartes/08-quintorius-kayla/cartes/marbre-wear-tear-v01.svg"
       }
      ]
     }

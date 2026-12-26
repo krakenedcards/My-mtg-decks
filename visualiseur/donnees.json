@@ -14797,6 +14797,266 @@
     ],
     "Mountain": [
      "miniatures/montagne-08-fresque-v04.webp?v=9871a9f0"
+    ],
+    "Command Tower": [
+     "miniatures/marbre-command-tower-v01.webp?v=1f517bb7"
+    ],
+    "Sacred Foundry": [
+     "miniatures/marbre-sacred-foundry-v01.webp?v=42234d21"
+    ],
+    "Clifftop Retreat": [
+     "miniatures/marbre-clifftop-retreat-v01.webp?v=a8019a0c"
+    ],
+    "Battlefield Forge": [
+     "miniatures/marbre-battlefield-forge-v01.webp?v=145251bf"
+    ],
+    "Spectator Seating": [
+     "miniatures/marbre-spectator-seating-v01.webp?v=6b2561e2"
+    ],
+    "Sundown Pass": [
+     "miniatures/marbre-sundown-pass-v01.webp?v=b3453ac7"
+    ],
+    "Rugged Prairie": [
+     "miniatures/marbre-rugged-prairie-v01.webp?v=4edcdb1e"
+    ],
+    "Inspiring Vantage": [
+     "miniatures/marbre-inspiring-vantage-v01.webp?v=b2446a59"
+    ],
+    "Needleverge Pathway // Pillarverge Pathway": [
+     "miniatures/marbre-needleverge-pathway-v01.webp?v=56632bc2",
+     "miniatures/marbre-pillarverge-pathway-v01.webp?v=fb22aad8"
+    ],
+    "Sunbaked Canyon": [
+     "miniatures/marbre-sunbaked-canyon-v01.webp?v=ea7b9333"
+    ],
+    "Elegant Parlor": [
+     "miniatures/marbre-elegant-parlor-v01.webp?v=57014076"
+    ],
+    "Exotic Orchard": [
+     "miniatures/marbre-exotic-orchard-v01.webp?v=cc377e61"
+    ],
+    "Buried Ruin": [
+     "miniatures/marbre-buried-ruin-v01.webp?v=ecae7ffe"
+    ],
+    "Roadside Reliquary": [
+     "miniatures/marbre-roadside-reliquary-v01.webp?v=518145c9"
+    ],
+    "Myriad Landscape": [
+     "miniatures/marbre-myriad-landscape-v01.webp?v=fd556440"
+    ],
+    "Millikin": [
+     "miniatures/marbre-millikin-v01.webp?v=64d7a74f"
+    ],
+    "Arcane Signet": [
+     "miniatures/marbre-arcane-signet-v01.webp?v=25aef488"
+    ],
+    "Boros Signet": [
+     "miniatures/marbre-boros-signet-v01.webp?v=56b6516d"
+    ],
+    "Talisman of Conviction": [
+     "miniatures/marbre-talisman-of-conviction-v01.webp?v=f6ad3072"
+    ],
+    "Mind Stone": [
+     "miniatures/marbre-mind-stone-v01.webp?v=0ee0ecd8"
+    ],
+    "Wayfarer's Bauble": [
+     "miniatures/marbre-wayfarer-s-bauble-v01.webp?v=e87c37ea"
+    ],
+    "Burnished Hart": [
+     "miniatures/marbre-burnished-hart-v01.webp?v=7bbcbf17"
+    ],
+    "Patriar's Seal": [
+     "miniatures/marbre-patriar-s-seal-v01.webp?v=fecff404"
+    ],
+    "Loyal Warhound": [
+     "miniatures/marbre-loyal-warhound-v01.webp?v=a363b4e0"
+    ],
+    "Knight of the White Orchid": [
+     "miniatures/marbre-knight-of-the-white-orchid-v01.webp?v=03d0ec76"
+    ],
+    "Relic Retriever": [
+     "miniatures/marbre-relic-retriever-v01.webp?v=71d4eb29"
+    ],
+    "Faithless Looting": [
+     "miniatures/marbre-faithless-looting-v01.webp?v=6444c7d7"
+    ],
+    "Squee, Goblin Nabob": [
+     "miniatures/marbre-squee-goblin-nabob-v01.webp?v=60cc77e0"
+    ],
+    "Bitter Reunion": [
+     "miniatures/marbre-bitter-reunion-v01.webp?v=6af4c223"
+    ],
+    "Scrapwork Mutt": [
+     "miniatures/marbre-scrapwork-mutt-v01.webp?v=a9d3469f"
+    ],
+    "Demand Answers": [
+     "miniatures/marbre-demand-answers-v01.webp?v=3b545dde"
+    ],
+    "Magus of the Wheel": [
+     "miniatures/marbre-magus-of-the-wheel-v01.webp?v=cce5c4d6"
+    ],
+    "Seasoned Pyromancer": [
+     "miniatures/marbre-seasoned-pyromancer-v01.webp?v=209ce9d0"
+    ],
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": [
+     "miniatures/marbre-fable-of-the-mirror-breaker-v01.webp?v=99117064",
+     "miniatures/marbre-reflection-of-kiki-jiki-v01.webp?v=d170f767"
+    ],
+    "Insolent Neonate": [
+     "miniatures/marbre-insolent-neonate-v01.webp?v=0b49094f"
+    ],
+    "Cathartic Pyre": [
+     "miniatures/marbre-cathartic-pyre-v01.webp?v=89a84d2f"
+    ],
+    "Goblin Engineer": [
+     "miniatures/marbre-goblin-engineer-v01.webp?v=e194ddc5"
+    ],
+    "Goblin Welder": [
+     "miniatures/marbre-goblin-welder-v01.webp?v=f6ec2c63"
+    ],
+    "Scrap Trawler": [
+     "miniatures/marbre-scrap-trawler-v01.webp?v=eebba8b1"
+    ],
+    "Myr Retriever": [
+     "miniatures/marbre-myr-retriever-v01.webp?v=cf13b7cc"
+    ],
+    "Junk Diver": [
+     "miniatures/marbre-junk-diver-v01.webp?v=66abe4d8"
+    ],
+    "Sevinne's Reclamation": [
+     "miniatures/marbre-sevinne-s-reclamation-v01.webp?v=f0639a7c"
+    ],
+    "Recommission": [
+     "miniatures/marbre-recommission-v01.webp?v=cb636ce2"
+    ],
+    "Helping Hand": [
+     "miniatures/marbre-helping-hand-v01.webp?v=b153f677"
+    ],
+    "Lorehold Archivist": [
+     "miniatures/marbre-lorehold-archivist-v01.webp?v=2f4ee8c3"
+    ],
+    "Daretti, Scrap Savant": [
+     "miniatures/marbre-daretti-scrap-savant-v01.webp?v=5bb56a14"
+    ],
+    "Sun Titan": [
+     "miniatures/marbre-sun-titan-v01.webp?v=b8029767"
+    ],
+    "Teshar, Ancestor's Apostle": [
+     "miniatures/marbre-teshar-ancestor-s-apostle-v01.webp?v=f775f176"
+    ],
+    "Brought Back": [
+     "miniatures/marbre-brought-back-v01.webp?v=710c0852"
+    ],
+    "Quintorius, Loremaster": [
+     "miniatures/marbre-quintorius-loremaster-v01.webp?v=0ea845b8"
+    ],
+    "Quintorius, Field Historian": [
+     "miniatures/marbre-quintorius-field-historian-v01.webp?v=e79f153a"
+    ],
+    "Lion Sash": [
+     "miniatures/marbre-lion-sash-v01.webp?v=dbad74e8"
+    ],
+    "Spirit of Resilience": [
+     "miniatures/marbre-spirit-of-resilience-v01.webp?v=81a57328"
+    ],
+    "Hofri Ghostforge": [
+     "miniatures/marbre-hofri-ghostforge-v01.webp?v=0c51a665"
+    ],
+    "Feldon of the Third Path": [
+     "miniatures/marbre-feldon-of-the-third-path-v01.webp?v=65143586"
+    ],
+    "Containment Construct": [
+     "miniatures/marbre-containment-construct-v01.webp?v=fdf93992"
+    ],
+    "Currency Converter": [
+     "miniatures/marbre-currency-converter-v01.webp?v=e3d2a4e9"
+    ],
+    "Ichor Wellspring": [
+     "miniatures/marbre-ichor-wellspring-v01.webp?v=c8cb0042"
+    ],
+    "Spirited Companion": [
+     "miniatures/marbre-spirited-companion-v01.webp?v=47e45d64"
+    ],
+    "Vanguard of the Restless": [
+     "miniatures/marbre-vanguard-of-the-restless-v01.webp?v=006b7b39"
+    ],
+    "Swords to Plowshares": [
+     "miniatures/marbre-swords-to-plowshares-v01.webp?v=16035fd0"
+    ],
+    "Dusk Rose Reliquary": [
+     "miniatures/marbre-dusk-rose-reliquary-v01.webp?v=d9090524"
+    ],
+    "Abrade": [
+     "miniatures/marbre-abrade-v01.webp?v=2a44e9d6"
+    ],
+    "Generous Gift": [
+     "miniatures/marbre-generous-gift-v01.webp?v=05c25655"
+    ],
+    "Wear // Tear": [
+     "miniatures/marbre-wear-tear-v01.webp?v=3613d9b9"
+    ],
+    "Vanquish the Horde": [
+     "miniatures/marbre-vanquish-the-horde-v01.webp?v=abb05d41"
+    ],
+    "Austere Command": [
+     "miniatures/marbre-austere-command-v01.webp?v=c48c367e"
+    ],
+    "Selfless Spirit": [
+     "miniatures/marbre-selfless-spirit-v01.webp?v=2a172395"
+    ],
+    "Loran of the Third Path": [
+     "miniatures/marbre-loran-of-the-third-path-v01.webp?v=1de89804"
+    ],
+    "Skyclave Apparition": [
+     "miniatures/marbre-skyclave-apparition-v01.webp?v=98f3e6d1"
+    ],
+    "Boros Charm": [
+     "miniatures/marbre-boros-charm-v01.webp?v=1e752ec0"
+    ],
+    "Soul-Guide Lantern": [
+     "miniatures/marbre-soul-guide-lantern-v01.webp?v=7b09101c"
+    ],
+    "Scrabbling Claws": [
+     "miniatures/marbre-scrabbling-claws-v01.webp?v=becd0d4f"
+    ],
+    "Relic of Progenitus": [
+     "miniatures/marbre-relic-of-progenitus-v01.webp?v=aed1dbde"
+    ],
+    "Unlicensed Hearse": [
+     "miniatures/marbre-unlicensed-hearse-v01.webp?v=85c3c22a"
+    ],
+    "Thousand-Year Elixir": [
+     "miniatures/marbre-thousand-year-elixir-v01.webp?v=762bea67"
+    ],
+    "Perpetual Timepiece": [
+     "miniatures/marbre-perpetual-timepiece-v01.webp?v=97c354b1"
+    ],
+    "Jeton/rw_3_2_spirit": [
+     "miniatures/marbre-jeton-rw-3-2-spirit-v01.webp?v=98e6be34"
+    ],
+    "Jeton/r_2_2_goblin_shaman_treasure": [
+     "miniatures/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.webp?v=5d3f1cf8"
+    ],
+    "Jeton/b_2_2_rogue": [
+     "miniatures/marbre-jeton-b-2-2-rogue-v01.webp?v=cc77ecf9"
+    ],
+    "Jeton/u_x_x_illusion": [
+     "miniatures/marbre-jeton-u-x-x-illusion-v01.webp?v=7ec427c8"
+    ],
+    "Jeton/r_1_1_elemental": [
+     "miniatures/marbre-jeton-r-1-1-elemental-v01.webp?v=945fadc5"
+    ],
+    "Jeton/g_3_3_elephant": [
+     "miniatures/marbre-jeton-g-3-3-elephant-v01.webp?v=d0f66e8c"
+    ],
+    "Jeton/c_a_treasure_sac": [
+     "miniatures/marbre-jeton-c-a-treasure-sac-v01.webp?v=04b212b9"
+    ],
+    "Copie": [
+     "miniatures/marbre-copie-v01.webp?v=97462bc7"
+    ],
+    "Emblème de Daretti": [
+     "miniatures/marbre-embleme-de-daretti-v01.webp?v=61c56425"
     ]
    },
    "impression": {
@@ -14822,6 +15082,530 @@
      {
       "png": "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png",
       "svg": null
+     }
+    ],
+    "Command Tower": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-command-tower-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-command-tower-v01.svg"
+     }
+    ],
+    "Sacred Foundry": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-sacred-foundry-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sacred-foundry-v01.svg"
+     }
+    ],
+    "Clifftop Retreat": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-clifftop-retreat-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-clifftop-retreat-v01.svg"
+     }
+    ],
+    "Battlefield Forge": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-battlefield-forge-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-battlefield-forge-v01.svg"
+     }
+    ],
+    "Spectator Seating": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-spectator-seating-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spectator-seating-v01.svg"
+     }
+    ],
+    "Sundown Pass": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-sundown-pass-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sundown-pass-v01.svg"
+     }
+    ],
+    "Rugged Prairie": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-rugged-prairie-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-rugged-prairie-v01.svg"
+     }
+    ],
+    "Inspiring Vantage": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-inspiring-vantage-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-inspiring-vantage-v01.svg"
+     }
+    ],
+    "Needleverge Pathway // Pillarverge Pathway": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-needleverge-pathway-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-needleverge-pathway-v01.svg"
+     },
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-pillarverge-pathway-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-pillarverge-pathway-v01.svg"
+     }
+    ],
+    "Sunbaked Canyon": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-sunbaked-canyon-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sunbaked-canyon-v01.svg"
+     }
+    ],
+    "Elegant Parlor": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-elegant-parlor-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-elegant-parlor-v01.svg"
+     }
+    ],
+    "Exotic Orchard": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-exotic-orchard-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-exotic-orchard-v01.svg"
+     }
+    ],
+    "Buried Ruin": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-buried-ruin-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-buried-ruin-v01.svg"
+     }
+    ],
+    "Roadside Reliquary": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-roadside-reliquary-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-roadside-reliquary-v01.svg"
+     }
+    ],
+    "Myriad Landscape": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-myriad-landscape-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-myriad-landscape-v01.svg"
+     }
+    ],
+    "Millikin": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-millikin-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-millikin-v01.svg"
+     }
+    ],
+    "Arcane Signet": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-arcane-signet-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-arcane-signet-v01.svg"
+     }
+    ],
+    "Boros Signet": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-boros-signet-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-boros-signet-v01.svg"
+     }
+    ],
+    "Talisman of Conviction": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-talisman-of-conviction-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-talisman-of-conviction-v01.svg"
+     }
+    ],
+    "Mind Stone": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-mind-stone-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-mind-stone-v01.svg"
+     }
+    ],
+    "Wayfarer's Bauble": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-wayfarer-s-bauble-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-wayfarer-s-bauble-v01.svg"
+     }
+    ],
+    "Burnished Hart": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-burnished-hart-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-burnished-hart-v01.svg"
+     }
+    ],
+    "Patriar's Seal": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-patriar-s-seal-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-patriar-s-seal-v01.svg"
+     }
+    ],
+    "Loyal Warhound": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-loyal-warhound-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-loyal-warhound-v01.svg"
+     }
+    ],
+    "Knight of the White Orchid": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-knight-of-the-white-orchid-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-knight-of-the-white-orchid-v01.svg"
+     }
+    ],
+    "Relic Retriever": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-relic-retriever-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-relic-retriever-v01.svg"
+     }
+    ],
+    "Faithless Looting": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-faithless-looting-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-faithless-looting-v01.svg"
+     }
+    ],
+    "Squee, Goblin Nabob": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-squee-goblin-nabob-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-squee-goblin-nabob-v01.svg"
+     }
+    ],
+    "Bitter Reunion": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-bitter-reunion-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-bitter-reunion-v01.svg"
+     }
+    ],
+    "Scrapwork Mutt": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-scrapwork-mutt-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrapwork-mutt-v01.svg"
+     }
+    ],
+    "Demand Answers": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-demand-answers-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-demand-answers-v01.svg"
+     }
+    ],
+    "Magus of the Wheel": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-magus-of-the-wheel-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-magus-of-the-wheel-v01.svg"
+     }
+    ],
+    "Seasoned Pyromancer": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-seasoned-pyromancer-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-seasoned-pyromancer-v01.svg"
+     }
+    ],
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-fable-of-the-mirror-breaker-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-fable-of-the-mirror-breaker-v01.svg"
+     },
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-reflection-of-kiki-jiki-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-reflection-of-kiki-jiki-v01.svg"
+     }
+    ],
+    "Insolent Neonate": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-insolent-neonate-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-insolent-neonate-v01.svg"
+     }
+    ],
+    "Cathartic Pyre": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-cathartic-pyre-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-cathartic-pyre-v01.svg"
+     }
+    ],
+    "Goblin Engineer": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-goblin-engineer-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-goblin-engineer-v01.svg"
+     }
+    ],
+    "Goblin Welder": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-goblin-welder-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-goblin-welder-v01.svg"
+     }
+    ],
+    "Scrap Trawler": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-scrap-trawler-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrap-trawler-v01.svg"
+     }
+    ],
+    "Myr Retriever": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-myr-retriever-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-myr-retriever-v01.svg"
+     }
+    ],
+    "Junk Diver": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-junk-diver-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-junk-diver-v01.svg"
+     }
+    ],
+    "Sevinne's Reclamation": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-sevinne-s-reclamation-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sevinne-s-reclamation-v01.svg"
+     }
+    ],
+    "Recommission": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-recommission-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-recommission-v01.svg"
+     }
+    ],
+    "Helping Hand": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-helping-hand-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-helping-hand-v01.svg"
+     }
+    ],
+    "Lorehold Archivist": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-lorehold-archivist-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-lorehold-archivist-v01.svg"
+     }
+    ],
+    "Daretti, Scrap Savant": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-daretti-scrap-savant-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-daretti-scrap-savant-v01.svg"
+     }
+    ],
+    "Sun Titan": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-sun-titan-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-sun-titan-v01.svg"
+     }
+    ],
+    "Teshar, Ancestor's Apostle": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-teshar-ancestor-s-apostle-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-teshar-ancestor-s-apostle-v01.svg"
+     }
+    ],
+    "Brought Back": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-brought-back-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-brought-back-v01.svg"
+     }
+    ],
+    "Quintorius, Loremaster": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-loremaster-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-quintorius-loremaster-v01.svg"
+     }
+    ],
+    "Quintorius, Field Historian": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-field-historian-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-quintorius-field-historian-v01.svg"
+     }
+    ],
+    "Lion Sash": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-lion-sash-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-lion-sash-v01.svg"
+     }
+    ],
+    "Spirit of Resilience": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-spirit-of-resilience-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spirit-of-resilience-v01.svg"
+     }
+    ],
+    "Hofri Ghostforge": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-hofri-ghostforge-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-hofri-ghostforge-v01.svg"
+     }
+    ],
+    "Feldon of the Third Path": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-feldon-of-the-third-path-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-feldon-of-the-third-path-v01.svg"
+     }
+    ],
+    "Containment Construct": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-containment-construct-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-containment-construct-v01.svg"
+     }
+    ],
+    "Currency Converter": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-currency-converter-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-currency-converter-v01.svg"
+     }
+    ],
+    "Ichor Wellspring": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-ichor-wellspring-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-ichor-wellspring-v01.svg"
+     }
+    ],
+    "Spirited Companion": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-spirited-companion-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-spirited-companion-v01.svg"
+     }
+    ],
+    "Vanguard of the Restless": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-vanguard-of-the-restless-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-vanguard-of-the-restless-v01.svg"
+     }
+    ],
+    "Swords to Plowshares": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-swords-to-plowshares-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-swords-to-plowshares-v01.svg"
+     }
+    ],
+    "Dusk Rose Reliquary": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-dusk-rose-reliquary-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-dusk-rose-reliquary-v01.svg"
+     }
+    ],
+    "Abrade": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-abrade-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-abrade-v01.svg"
+     }
+    ],
+    "Generous Gift": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-generous-gift-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-generous-gift-v01.svg"
+     }
+    ],
+    "Wear // Tear": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-wear-tear-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-wear-tear-v01.svg"
+     }
+    ],
+    "Vanquish the Horde": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-vanquish-the-horde-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-vanquish-the-horde-v01.svg"
+     }
+    ],
+    "Austere Command": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-austere-command-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-austere-command-v01.svg"
+     }
+    ],
+    "Selfless Spirit": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-selfless-spirit-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-selfless-spirit-v01.svg"
+     }
+    ],
+    "Loran of the Third Path": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-loran-of-the-third-path-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-loran-of-the-third-path-v01.svg"
+     }
+    ],
+    "Skyclave Apparition": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-skyclave-apparition-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-skyclave-apparition-v01.svg"
+     }
+    ],
+    "Boros Charm": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-boros-charm-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-boros-charm-v01.svg"
+     }
+    ],
+    "Soul-Guide Lantern": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-soul-guide-lantern-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-soul-guide-lantern-v01.svg"
+     }
+    ],
+    "Scrabbling Claws": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-scrabbling-claws-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-scrabbling-claws-v01.svg"
+     }
+    ],
+    "Relic of Progenitus": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-relic-of-progenitus-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-relic-of-progenitus-v01.svg"
+     }
+    ],
+    "Unlicensed Hearse": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-unlicensed-hearse-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-unlicensed-hearse-v01.svg"
+     }
+    ],
+    "Thousand-Year Elixir": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-thousand-year-elixir-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-thousand-year-elixir-v01.svg"
+     }
+    ],
+    "Perpetual Timepiece": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-perpetual-timepiece-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-perpetual-timepiece-v01.svg"
+     }
+    ],
+    "Jeton/rw_3_2_spirit": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-rw-3-2-spirit-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-rw-3-2-spirit-v01.svg"
+     }
+    ],
+    "Jeton/r_2_2_goblin_shaman_treasure": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.svg"
+     }
+    ],
+    "Jeton/b_2_2_rogue": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-b-2-2-rogue-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-b-2-2-rogue-v01.svg"
+     }
+    ],
+    "Jeton/u_x_x_illusion": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-u-x-x-illusion-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-u-x-x-illusion-v01.svg"
+     }
+    ],
+    "Jeton/r_1_1_elemental": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-1-1-elemental-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-r-1-1-elemental-v01.svg"
+     }
+    ],
+    "Jeton/g_3_3_elephant": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-g-3-3-elephant-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-g-3-3-elephant-v01.svg"
+     }
+    ],
+    "Jeton/c_a_treasure_sac": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-jeton-c-a-treasure-sac-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-jeton-c-a-treasure-sac-v01.svg"
+     }
+    ],
+    "Copie": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-copie-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-copie-v01.svg"
+     }
+    ],
+    "Emblème de Daretti": [
+     {
+      "png": "../cartes/08-quintorius-kayla/apercus/marbre-embleme-de-daretti-v01.png",
+      "svg": "../cartes/08-quintorius-kayla/cartes/marbre-embleme-de-daretti-v01.svg"
      }
     ]
    }

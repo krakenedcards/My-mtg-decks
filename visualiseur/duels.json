@@ -8972,6 +8972,891 @@
    ]
   },
   {
+   "id": "08-quintorius-kayla|Abrade",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Abrade"
+   ],
+   "fichiers": [
+    "marbre-abrade-v01"
+   ],
+   "empreinte": "2a44e9d637d20134",
+   "images": [
+    "miniatures/marbre-abrade-v01.webp?v=2a44e9d6"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-abrade-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Arcane Signet",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Arcane Signet"
+   ],
+   "fichiers": [
+    "marbre-arcane-signet-v01"
+   ],
+   "empreinte": "25aef488eae8baaf",
+   "images": [
+    "miniatures/marbre-arcane-signet-v01.webp?v=25aef488"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-arcane-signet-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Austere Command",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Austere Command"
+   ],
+   "fichiers": [
+    "marbre-austere-command-v01"
+   ],
+   "empreinte": "c48c367e00b14220",
+   "images": [
+    "miniatures/marbre-austere-command-v01.webp?v=c48c367e"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-austere-command-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Battlefield Forge",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Battlefield Forge"
+   ],
+   "fichiers": [
+    "marbre-battlefield-forge-v01"
+   ],
+   "empreinte": "145251bfdee73402",
+   "images": [
+    "miniatures/marbre-battlefield-forge-v01.webp?v=145251bf"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-battlefield-forge-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Bitter Reunion",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Bitter Reunion"
+   ],
+   "fichiers": [
+    "marbre-bitter-reunion-v01"
+   ],
+   "empreinte": "6af4c22343d8dd51",
+   "images": [
+    "miniatures/marbre-bitter-reunion-v01.webp?v=6af4c223"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-bitter-reunion-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Boros Charm",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Boros Charm"
+   ],
+   "fichiers": [
+    "marbre-boros-charm-v01"
+   ],
+   "empreinte": "1e752ec0beac9884",
+   "images": [
+    "miniatures/marbre-boros-charm-v01.webp?v=1e752ec0"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-boros-charm-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Boros Signet",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Boros Signet"
+   ],
+   "fichiers": [
+    "marbre-boros-signet-v01"
+   ],
+   "empreinte": "56b6516d514697e0",
+   "images": [
+    "miniatures/marbre-boros-signet-v01.webp?v=56b6516d"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-boros-signet-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Brought Back",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Brought Back"
+   ],
+   "fichiers": [
+    "marbre-brought-back-v01"
+   ],
+   "empreinte": "710c0852dd24ce52",
+   "images": [
+    "miniatures/marbre-brought-back-v01.webp?v=710c0852"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-brought-back-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Buried Ruin",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Buried Ruin"
+   ],
+   "fichiers": [
+    "marbre-buried-ruin-v01"
+   ],
+   "empreinte": "ecae7ffef75a11ae",
+   "images": [
+    "miniatures/marbre-buried-ruin-v01.webp?v=ecae7ffe"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-buried-ruin-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Burnished Hart",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Burnished Hart"
+   ],
+   "fichiers": [
+    "marbre-burnished-hart-v01"
+   ],
+   "empreinte": "7bbcbf17b22400dd",
+   "images": [
+    "miniatures/marbre-burnished-hart-v01.webp?v=7bbcbf17"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-burnished-hart-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Cathartic Pyre",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Cathartic Pyre"
+   ],
+   "fichiers": [
+    "marbre-cathartic-pyre-v01"
+   ],
+   "empreinte": "89a84d2f2acd9201",
+   "images": [
+    "miniatures/marbre-cathartic-pyre-v01.webp?v=89a84d2f"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-cathartic-pyre-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Clifftop Retreat",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Clifftop Retreat"
+   ],
+   "fichiers": [
+    "marbre-clifftop-retreat-v01"
+   ],
+   "empreinte": "a8019a0cd93c4b6f",
+   "images": [
+    "miniatures/marbre-clifftop-retreat-v01.webp?v=a8019a0c"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-clifftop-retreat-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Command Tower",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Command Tower"
+   ],
+   "fichiers": [
+    "marbre-command-tower-v01"
+   ],
+   "empreinte": "1f517bb7c693feed",
+   "images": [
+    "miniatures/marbre-command-tower-v01.webp?v=1f517bb7"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-command-tower-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Containment Construct",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Containment Construct"
+   ],
+   "fichiers": [
+    "marbre-containment-construct-v01"
+   ],
+   "empreinte": "fdf9399217e3cf72",
+   "images": [
+    "miniatures/marbre-containment-construct-v01.webp?v=fdf93992"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-containment-construct-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Copie",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Copie"
+   ],
+   "fichiers": [
+    "marbre-copie-v01"
+   ],
+   "empreinte": "97462bc7b46e2aa7",
+   "images": [
+    "miniatures/marbre-copie-v01.webp?v=97462bc7"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-copie-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Currency Converter",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Currency Converter"
+   ],
+   "fichiers": [
+    "marbre-currency-converter-v01"
+   ],
+   "empreinte": "e3d2a4e953d5923c",
+   "images": [
+    "miniatures/marbre-currency-converter-v01.webp?v=e3d2a4e9"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-currency-converter-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Daretti, Scrap Savant",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Daretti, Scrap Savant"
+   ],
+   "fichiers": [
+    "marbre-daretti-scrap-savant-v01"
+   ],
+   "empreinte": "5bb56a14e8406e91",
+   "images": [
+    "miniatures/marbre-daretti-scrap-savant-v01.webp?v=5bb56a14"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-daretti-scrap-savant-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Demand Answers",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Demand Answers"
+   ],
+   "fichiers": [
+    "marbre-demand-answers-v01"
+   ],
+   "empreinte": "3b545dde67735931",
+   "images": [
+    "miniatures/marbre-demand-answers-v01.webp?v=3b545dde"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-demand-answers-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Dusk Rose Reliquary",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Dusk Rose Reliquary"
+   ],
+   "fichiers": [
+    "marbre-dusk-rose-reliquary-v01"
+   ],
+   "empreinte": "d90905241797d796",
+   "images": [
+    "miniatures/marbre-dusk-rose-reliquary-v01.webp?v=d9090524"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-dusk-rose-reliquary-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Elegant Parlor",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Elegant Parlor"
+   ],
+   "fichiers": [
+    "marbre-elegant-parlor-v01"
+   ],
+   "empreinte": "57014076252e50fa",
+   "images": [
+    "miniatures/marbre-elegant-parlor-v01.webp?v=57014076"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-elegant-parlor-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Emblème de Daretti",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Emblème de Daretti"
+   ],
+   "fichiers": [
+    "marbre-embleme-de-daretti-v01"
+   ],
+   "empreinte": "61c56425414632c4",
+   "images": [
+    "miniatures/marbre-embleme-de-daretti-v01.webp?v=61c56425"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-embleme-de-daretti-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Exotic Orchard",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Exotic Orchard"
+   ],
+   "fichiers": [
+    "marbre-exotic-orchard-v01"
+   ],
+   "empreinte": "cc377e61d50dd7a7",
+   "images": [
+    "miniatures/marbre-exotic-orchard-v01.webp?v=cc377e61"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-exotic-orchard-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki"
+   ],
+   "fichiers": [
+    "marbre-fable-of-the-mirror-breaker-v01",
+    "marbre-reflection-of-kiki-jiki-v01"
+   ],
+   "empreinte": "9911706452a6063f+d170f767594398a5",
+   "images": [
+    "miniatures/marbre-fable-of-the-mirror-breaker-v01.webp?v=99117064",
+    "miniatures/marbre-reflection-of-kiki-jiki-v01.webp?v=d170f767"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-fable-of-the-mirror-breaker-v01.png",
+    "../cartes/08-quintorius-kayla/apercus/marbre-reflection-of-kiki-jiki-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Faithless Looting",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Faithless Looting"
+   ],
+   "fichiers": [
+    "marbre-faithless-looting-v01"
+   ],
+   "empreinte": "6444c7d77f464f6e",
+   "images": [
+    "miniatures/marbre-faithless-looting-v01.webp?v=6444c7d7"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-faithless-looting-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Feldon of the Third Path",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Feldon of the Third Path"
+   ],
+   "fichiers": [
+    "marbre-feldon-of-the-third-path-v01"
+   ],
+   "empreinte": "65143586b699856f",
+   "images": [
+    "miniatures/marbre-feldon-of-the-third-path-v01.webp?v=65143586"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-feldon-of-the-third-path-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Generous Gift",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Generous Gift"
+   ],
+   "fichiers": [
+    "marbre-generous-gift-v01"
+   ],
+   "empreinte": "05c256557b7f6c4f",
+   "images": [
+    "miniatures/marbre-generous-gift-v01.webp?v=05c25655"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-generous-gift-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Goblin Engineer",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Goblin Engineer"
+   ],
+   "fichiers": [
+    "marbre-goblin-engineer-v01"
+   ],
+   "empreinte": "e194ddc5eebcb4d0",
+   "images": [
+    "miniatures/marbre-goblin-engineer-v01.webp?v=e194ddc5"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-goblin-engineer-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Goblin Welder",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Goblin Welder"
+   ],
+   "fichiers": [
+    "marbre-goblin-welder-v01"
+   ],
+   "empreinte": "f6ec2c639f18cdde",
+   "images": [
+    "miniatures/marbre-goblin-welder-v01.webp?v=f6ec2c63"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-goblin-welder-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Helping Hand",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Helping Hand"
+   ],
+   "fichiers": [
+    "marbre-helping-hand-v01"
+   ],
+   "empreinte": "b153f677e4abcf0d",
+   "images": [
+    "miniatures/marbre-helping-hand-v01.webp?v=b153f677"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-helping-hand-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Hofri Ghostforge",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Hofri Ghostforge"
+   ],
+   "fichiers": [
+    "marbre-hofri-ghostforge-v01"
+   ],
+   "empreinte": "0c51a665ae98c111",
+   "images": [
+    "miniatures/marbre-hofri-ghostforge-v01.webp?v=0c51a665"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-hofri-ghostforge-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Ichor Wellspring",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Ichor Wellspring"
+   ],
+   "fichiers": [
+    "marbre-ichor-wellspring-v01"
+   ],
+   "empreinte": "c8cb0042163c751e",
+   "images": [
+    "miniatures/marbre-ichor-wellspring-v01.webp?v=c8cb0042"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-ichor-wellspring-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Insolent Neonate",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Insolent Neonate"
+   ],
+   "fichiers": [
+    "marbre-insolent-neonate-v01"
+   ],
+   "empreinte": "0b49094f5ae8d4fc",
+   "images": [
+    "miniatures/marbre-insolent-neonate-v01.webp?v=0b49094f"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-insolent-neonate-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Inspiring Vantage",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Inspiring Vantage"
+   ],
+   "fichiers": [
+    "marbre-inspiring-vantage-v01"
+   ],
+   "empreinte": "b2446a59dddfa431",
+   "images": [
+    "miniatures/marbre-inspiring-vantage-v01.webp?v=b2446a59"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-inspiring-vantage-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Esprit 3/2",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Esprit 3/2"
+   ],
+   "fichiers": [
+    "marbre-jeton-rw-3-2-spirit-v01"
+   ],
+   "empreinte": "98e6be34d15afaa0",
+   "images": [
+    "miniatures/marbre-jeton-rw-3-2-spirit-v01.webp?v=98e6be34"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-rw-3-2-spirit-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Gobelin et Shamane 2/2",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Gobelin et Shamane 2/2"
+   ],
+   "fichiers": [
+    "marbre-jeton-r-2-2-goblin-shaman-treasure-v01"
+   ],
+   "empreinte": "5d3f1cf88f75a785",
+   "images": [
+    "miniatures/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.webp?v=5d3f1cf8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-2-2-goblin-shaman-treasure-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Gredin 2/2",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Gredin 2/2"
+   ],
+   "fichiers": [
+    "marbre-jeton-b-2-2-rogue-v01"
+   ],
+   "empreinte": "cc77ecf9dce4e605",
+   "images": [
+    "miniatures/marbre-jeton-b-2-2-rogue-v01.webp?v=cc77ecf9"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-b-2-2-rogue-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Illusion */*",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Illusion */*"
+   ],
+   "fichiers": [
+    "marbre-jeton-u-x-x-illusion-v01"
+   ],
+   "empreinte": "7ec427c8e5bfc6f8",
+   "images": [
+    "miniatures/marbre-jeton-u-x-x-illusion-v01.webp?v=7ec427c8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-u-x-x-illusion-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Trésor",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Trésor"
+   ],
+   "fichiers": [
+    "marbre-jeton-c-a-treasure-sac-v01"
+   ],
+   "empreinte": "04b212b9b30c8f01",
+   "images": [
+    "miniatures/marbre-jeton-c-a-treasure-sac-v01.webp?v=04b212b9"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-c-a-treasure-sac-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Élémental 1/1",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Élémental 1/1"
+   ],
+   "fichiers": [
+    "marbre-jeton-r-1-1-elemental-v01"
+   ],
+   "empreinte": "945fadc5eadaab39",
+   "images": [
+    "miniatures/marbre-jeton-r-1-1-elemental-v01.webp?v=945fadc5"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-r-1-1-elemental-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Jeton Éléphant 3/3",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Jeton Éléphant 3/3"
+   ],
+   "fichiers": [
+    "marbre-jeton-g-3-3-elephant-v01"
+   ],
+   "empreinte": "d0f66e8c3fe44a59",
+   "images": [
+    "miniatures/marbre-jeton-g-3-3-elephant-v01.webp?v=d0f66e8c"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-jeton-g-3-3-elephant-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Junk Diver",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Junk Diver"
+   ],
+   "fichiers": [
+    "marbre-junk-diver-v01"
+   ],
+   "empreinte": "66abe4d82eadd373",
+   "images": [
+    "miniatures/marbre-junk-diver-v01.webp?v=66abe4d8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-junk-diver-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Knight of the White Orchid",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Knight of the White Orchid"
+   ],
+   "fichiers": [
+    "marbre-knight-of-the-white-orchid-v01"
+   ],
+   "empreinte": "03d0ec768d409aec",
+   "images": [
+    "miniatures/marbre-knight-of-the-white-orchid-v01.webp?v=03d0ec76"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-knight-of-the-white-orchid-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Lion Sash",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Lion Sash"
+   ],
+   "fichiers": [
+    "marbre-lion-sash-v01"
+   ],
+   "empreinte": "dbad74e8487d695e",
+   "images": [
+    "miniatures/marbre-lion-sash-v01.webp?v=dbad74e8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-lion-sash-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Loran of the Third Path",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Loran of the Third Path"
+   ],
+   "fichiers": [
+    "marbre-loran-of-the-third-path-v01"
+   ],
+   "empreinte": "1de89804b327bc5a",
+   "images": [
+    "miniatures/marbre-loran-of-the-third-path-v01.webp?v=1de89804"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-loran-of-the-third-path-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Lorehold Archivist",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Lorehold Archivist"
+   ],
+   "fichiers": [
+    "marbre-lorehold-archivist-v01"
+   ],
+   "empreinte": "2f4ee8c367bb21b5",
+   "images": [
+    "miniatures/marbre-lorehold-archivist-v01.webp?v=2f4ee8c3"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-lorehold-archivist-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Loyal Warhound",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Loyal Warhound"
+   ],
+   "fichiers": [
+    "marbre-loyal-warhound-v01"
+   ],
+   "empreinte": "a363b4e0305bb130",
+   "images": [
+    "miniatures/marbre-loyal-warhound-v01.webp?v=a363b4e0"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-loyal-warhound-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Magus of the Wheel",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Magus of the Wheel"
+   ],
+   "fichiers": [
+    "marbre-magus-of-the-wheel-v01"
+   ],
+   "empreinte": "cce5c4d699846766",
+   "images": [
+    "miniatures/marbre-magus-of-the-wheel-v01.webp?v=cce5c4d6"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-magus-of-the-wheel-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Millikin",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Millikin"
+   ],
+   "fichiers": [
+    "marbre-millikin-v01"
+   ],
+   "empreinte": "64d7a74fb4f92afe",
+   "images": [
+    "miniatures/marbre-millikin-v01.webp?v=64d7a74f"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-millikin-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Mind Stone",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Mind Stone"
+   ],
+   "fichiers": [
+    "marbre-mind-stone-v01"
+   ],
+   "empreinte": "0ee0ecd8286aeacf",
+   "images": [
+    "miniatures/marbre-mind-stone-v01.webp?v=0ee0ecd8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-mind-stone-v01.png"
+   ]
+  },
+  {
    "id": "08-quintorius-kayla|Mountain",
    "projet": "08-quintorius-kayla",
    "deck": "Quintorius / Kayla",
@@ -8987,6 +9872,99 @@
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/montagne-08-fresque-v04.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Myr Retriever",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Myr Retriever"
+   ],
+   "fichiers": [
+    "marbre-myr-retriever-v01"
+   ],
+   "empreinte": "cf13b7cc8176f041",
+   "images": [
+    "miniatures/marbre-myr-retriever-v01.webp?v=cf13b7cc"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-myr-retriever-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Myriad Landscape",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Myriad Landscape"
+   ],
+   "fichiers": [
+    "marbre-myriad-landscape-v01"
+   ],
+   "empreinte": "fd55644077c15b3c",
+   "images": [
+    "miniatures/marbre-myriad-landscape-v01.webp?v=fd556440"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-myriad-landscape-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Needleverge Pathway // Pillarverge Pathway",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Needleverge Pathway // Pillarverge Pathway"
+   ],
+   "fichiers": [
+    "marbre-needleverge-pathway-v01",
+    "marbre-pillarverge-pathway-v01"
+   ],
+   "empreinte": "56632bc266b932a5+fb22aad8ffcd9d22",
+   "images": [
+    "miniatures/marbre-needleverge-pathway-v01.webp?v=56632bc2",
+    "miniatures/marbre-pillarverge-pathway-v01.webp?v=fb22aad8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-needleverge-pathway-v01.png",
+    "../cartes/08-quintorius-kayla/apercus/marbre-pillarverge-pathway-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Patriar's Seal",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Patriar's Seal"
+   ],
+   "fichiers": [
+    "marbre-patriar-s-seal-v01"
+   ],
+   "empreinte": "fecff404c6e643e9",
+   "images": [
+    "miniatures/marbre-patriar-s-seal-v01.webp?v=fecff404"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-patriar-s-seal-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Perpetual Timepiece",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Perpetual Timepiece"
+   ],
+   "fichiers": [
+    "marbre-perpetual-timepiece-v01"
+   ],
+   "empreinte": "97c354b17dee99b5",
+   "images": [
+    "miniatures/marbre-perpetual-timepiece-v01.webp?v=97c354b1"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-perpetual-timepiece-v01.png"
    ]
   },
   {
@@ -9026,6 +10004,24 @@
    ]
   },
   {
+   "id": "08-quintorius-kayla|Quintorius, Field Historian",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Quintorius, Field Historian"
+   ],
+   "fichiers": [
+    "marbre-quintorius-field-historian-v01"
+   ],
+   "empreinte": "e79f153a13a97b35",
+   "images": [
+    "miniatures/marbre-quintorius-field-historian-v01.webp?v=e79f153a"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-field-historian-v01.png"
+   ]
+  },
+  {
    "id": "08-quintorius-kayla|Quintorius, History Chaser",
    "projet": "08-quintorius-kayla",
    "deck": "Quintorius / Kayla",
@@ -9041,6 +10037,564 @@
    ],
    "grandes": [
     "../cartes/08-quintorius-kayla/apercus/quintorius-fresque-v04.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Quintorius, Loremaster",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Quintorius, Loremaster"
+   ],
+   "fichiers": [
+    "marbre-quintorius-loremaster-v01"
+   ],
+   "empreinte": "0ea845b85449d0c7",
+   "images": [
+    "miniatures/marbre-quintorius-loremaster-v01.webp?v=0ea845b8"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-quintorius-loremaster-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Recommission",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Recommission"
+   ],
+   "fichiers": [
+    "marbre-recommission-v01"
+   ],
+   "empreinte": "cb636ce2eaa93e8c",
+   "images": [
+    "miniatures/marbre-recommission-v01.webp?v=cb636ce2"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-recommission-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Relic Retriever",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Relic Retriever"
+   ],
+   "fichiers": [
+    "marbre-relic-retriever-v01"
+   ],
+   "empreinte": "71d4eb294055433b",
+   "images": [
+    "miniatures/marbre-relic-retriever-v01.webp?v=71d4eb29"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-relic-retriever-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Relic of Progenitus",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Relic of Progenitus"
+   ],
+   "fichiers": [
+    "marbre-relic-of-progenitus-v01"
+   ],
+   "empreinte": "aed1dbdedce666d5",
+   "images": [
+    "miniatures/marbre-relic-of-progenitus-v01.webp?v=aed1dbde"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-relic-of-progenitus-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Roadside Reliquary",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Roadside Reliquary"
+   ],
+   "fichiers": [
+    "marbre-roadside-reliquary-v01"
+   ],
+   "empreinte": "518145c9bcb139b9",
+   "images": [
+    "miniatures/marbre-roadside-reliquary-v01.webp?v=518145c9"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-roadside-reliquary-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Rugged Prairie",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Rugged Prairie"
+   ],
+   "fichiers": [
+    "marbre-rugged-prairie-v01"
+   ],
+   "empreinte": "4edcdb1efe4d42db",
+   "images": [
+    "miniatures/marbre-rugged-prairie-v01.webp?v=4edcdb1e"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-rugged-prairie-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Sacred Foundry",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Sacred Foundry"
+   ],
+   "fichiers": [
+    "marbre-sacred-foundry-v01"
+   ],
+   "empreinte": "42234d21cda5f4eb",
+   "images": [
+    "miniatures/marbre-sacred-foundry-v01.webp?v=42234d21"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-sacred-foundry-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Scrabbling Claws",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Scrabbling Claws"
+   ],
+   "fichiers": [
+    "marbre-scrabbling-claws-v01"
+   ],
+   "empreinte": "becd0d4fb41adfbb",
+   "images": [
+    "miniatures/marbre-scrabbling-claws-v01.webp?v=becd0d4f"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-scrabbling-claws-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Scrap Trawler",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Scrap Trawler"
+   ],
+   "fichiers": [
+    "marbre-scrap-trawler-v01"
+   ],
+   "empreinte": "eebba8b1ab652eee",
+   "images": [
+    "miniatures/marbre-scrap-trawler-v01.webp?v=eebba8b1"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-scrap-trawler-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Scrapwork Mutt",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Scrapwork Mutt"
+   ],
+   "fichiers": [
+    "marbre-scrapwork-mutt-v01"
+   ],
+   "empreinte": "a9d3469f0d80dcab",
+   "images": [
+    "miniatures/marbre-scrapwork-mutt-v01.webp?v=a9d3469f"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-scrapwork-mutt-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Seasoned Pyromancer",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Seasoned Pyromancer"
+   ],
+   "fichiers": [
+    "marbre-seasoned-pyromancer-v01"
+   ],
+   "empreinte": "209ce9d0084a6eba",
+   "images": [
+    "miniatures/marbre-seasoned-pyromancer-v01.webp?v=209ce9d0"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-seasoned-pyromancer-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Selfless Spirit",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Selfless Spirit"
+   ],
+   "fichiers": [
+    "marbre-selfless-spirit-v01"
+   ],
+   "empreinte": "2a17239574cbc49f",
+   "images": [
+    "miniatures/marbre-selfless-spirit-v01.webp?v=2a172395"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-selfless-spirit-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Sevinne's Reclamation",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Sevinne's Reclamation"
+   ],
+   "fichiers": [
+    "marbre-sevinne-s-reclamation-v01"
+   ],
+   "empreinte": "f0639a7c104c7da3",
+   "images": [
+    "miniatures/marbre-sevinne-s-reclamation-v01.webp?v=f0639a7c"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-sevinne-s-reclamation-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Skyclave Apparition",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Skyclave Apparition"
+   ],
+   "fichiers": [
+    "marbre-skyclave-apparition-v01"
+   ],
+   "empreinte": "98f3e6d1230245ab",
+   "images": [
+    "miniatures/marbre-skyclave-apparition-v01.webp?v=98f3e6d1"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-skyclave-apparition-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Soul-Guide Lantern",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Soul-Guide Lantern"
+   ],
+   "fichiers": [
+    "marbre-soul-guide-lantern-v01"
+   ],
+   "empreinte": "7b09101c82b5cdbe",
+   "images": [
+    "miniatures/marbre-soul-guide-lantern-v01.webp?v=7b09101c"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-soul-guide-lantern-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Spectator Seating",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Spectator Seating"
+   ],
+   "fichiers": [
+    "marbre-spectator-seating-v01"
+   ],
+   "empreinte": "6b2561e27eb40ed9",
+   "images": [
+    "miniatures/marbre-spectator-seating-v01.webp?v=6b2561e2"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-spectator-seating-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Spirit of Resilience",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Spirit of Resilience"
+   ],
+   "fichiers": [
+    "marbre-spirit-of-resilience-v01"
+   ],
+   "empreinte": "81a57328acfb3e92",
+   "images": [
+    "miniatures/marbre-spirit-of-resilience-v01.webp?v=81a57328"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-spirit-of-resilience-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Spirited Companion",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Spirited Companion"
+   ],
+   "fichiers": [
+    "marbre-spirited-companion-v01"
+   ],
+   "empreinte": "47e45d64c659f827",
+   "images": [
+    "miniatures/marbre-spirited-companion-v01.webp?v=47e45d64"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-spirited-companion-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Squee, Goblin Nabob",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Squee, Goblin Nabob"
+   ],
+   "fichiers": [
+    "marbre-squee-goblin-nabob-v01"
+   ],
+   "empreinte": "60cc77e0d1ff0c81",
+   "images": [
+    "miniatures/marbre-squee-goblin-nabob-v01.webp?v=60cc77e0"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-squee-goblin-nabob-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Sun Titan",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Sun Titan"
+   ],
+   "fichiers": [
+    "marbre-sun-titan-v01"
+   ],
+   "empreinte": "b802976798ce96b3",
+   "images": [
+    "miniatures/marbre-sun-titan-v01.webp?v=b8029767"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-sun-titan-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Sunbaked Canyon",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Sunbaked Canyon"
+   ],
+   "fichiers": [
+    "marbre-sunbaked-canyon-v01"
+   ],
+   "empreinte": "ea7b93337571ef4c",
+   "images": [
+    "miniatures/marbre-sunbaked-canyon-v01.webp?v=ea7b9333"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-sunbaked-canyon-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Sundown Pass",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Sundown Pass"
+   ],
+   "fichiers": [
+    "marbre-sundown-pass-v01"
+   ],
+   "empreinte": "b3453ac7368a7380",
+   "images": [
+    "miniatures/marbre-sundown-pass-v01.webp?v=b3453ac7"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-sundown-pass-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Swords to Plowshares",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Swords to Plowshares"
+   ],
+   "fichiers": [
+    "marbre-swords-to-plowshares-v01"
+   ],
+   "empreinte": "16035fd05f9e15d2",
+   "images": [
+    "miniatures/marbre-swords-to-plowshares-v01.webp?v=16035fd0"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-swords-to-plowshares-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Talisman of Conviction",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Talisman of Conviction"
+   ],
+   "fichiers": [
+    "marbre-talisman-of-conviction-v01"
+   ],
+   "empreinte": "f6ad3072b8232b6c",
+   "images": [
+    "miniatures/marbre-talisman-of-conviction-v01.webp?v=f6ad3072"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-talisman-of-conviction-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Teshar, Ancestor's Apostle",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Teshar, Ancestor's Apostle"
+   ],
+   "fichiers": [
+    "marbre-teshar-ancestor-s-apostle-v01"
+   ],
+   "empreinte": "f775f17639bbd92f",
+   "images": [
+    "miniatures/marbre-teshar-ancestor-s-apostle-v01.webp?v=f775f176"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-teshar-ancestor-s-apostle-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Thousand-Year Elixir",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Thousand-Year Elixir"
+   ],
+   "fichiers": [
+    "marbre-thousand-year-elixir-v01"
+   ],
+   "empreinte": "762bea6769458937",
+   "images": [
+    "miniatures/marbre-thousand-year-elixir-v01.webp?v=762bea67"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-thousand-year-elixir-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Unlicensed Hearse",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Unlicensed Hearse"
+   ],
+   "fichiers": [
+    "marbre-unlicensed-hearse-v01"
+   ],
+   "empreinte": "85c3c22aacd02088",
+   "images": [
+    "miniatures/marbre-unlicensed-hearse-v01.webp?v=85c3c22a"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-unlicensed-hearse-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Vanguard of the Restless",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Vanguard of the Restless"
+   ],
+   "fichiers": [
+    "marbre-vanguard-of-the-restless-v01"
+   ],
+   "empreinte": "006b7b39bb34ad2e",
+   "images": [
+    "miniatures/marbre-vanguard-of-the-restless-v01.webp?v=006b7b39"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-vanguard-of-the-restless-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Vanquish the Horde",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Vanquish the Horde"
+   ],
+   "fichiers": [
+    "marbre-vanquish-the-horde-v01"
+   ],
+   "empreinte": "abb05d419f1a2c39",
+   "images": [
+    "miniatures/marbre-vanquish-the-horde-v01.webp?v=abb05d41"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-vanquish-the-horde-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Wayfarer's Bauble",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Wayfarer's Bauble"
+   ],
+   "fichiers": [
+    "marbre-wayfarer-s-bauble-v01"
+   ],
+   "empreinte": "e87c37ea0e061f0f",
+   "images": [
+    "miniatures/marbre-wayfarer-s-bauble-v01.webp?v=e87c37ea"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-wayfarer-s-bauble-v01.png"
+   ]
+  },
+  {
+   "id": "08-quintorius-kayla|Wear // Tear",
+   "projet": "08-quintorius-kayla",
+   "deck": "Quintorius / Kayla",
+   "cartes": [
+    "Wear // Tear"
+   ],
+   "fichiers": [
+    "marbre-wear-tear-v01"
+   ],
+   "empreinte": "3613d9b95e848b1a",
+   "images": [
+    "miniatures/marbre-wear-tear-v01.webp?v=3613d9b9"
+   ],
+   "grandes": [
+    "../cartes/08-quintorius-kayla/apercus/marbre-wear-tear-v01.png"
    ]
   },
   {

@@ -8,19 +8,20 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
-| Esprit | 3/2 | rouge, blanc | — | 3 | à faire |
-| Gobelin et Shamane | 2/2 | rouge | À chaque fois que cette créature attaque, créez un jeton… | 1 | à faire |
-| Gredin | 2/2 | noir | — | 1 | à faire |
-| Illusion | */* | bleu | — | 1 | à faire |
-| Élémental | 1/1 | rouge | — | 1 | à faire |
-| Éléphant | 3/3 | vert | — | 1 | à faire |
-| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 2 | à faire |
+| Esprit | 3/2 | rouge, blanc | — | 3 | oui |
+| Gobelin et Shamane | 2/2 | rouge | À chaque fois que cette créature attaque, créez un jeton… | 1 | oui |
+| Gredin | 2/2 | noir | — | 1 | oui |
+| Illusion | */* | bleu | — | 1 | oui |
+| Élémental | 1/1 | rouge | — | 1 | oui |
+| Éléphant | 3/3 | vert | — | 1 | oui |
+| Trésor | — | incolore | {T}, sacrifiez cet artefact : Ajoutez un mana de la coule… | 2 | oui |
 
 ## Esprit — 3/2
 
 - Clé : `Jeton/rw_3_2_spirit`
 - Ligne de type : Créature-jeton : esprit (anglais : Token Creature Spirit)
 - Couleur : rouge, blanc
+- Proxy : `marbre-jeton-rw-3-2-spirit-v01`
 - Créé par : Quintorius, historien de terrain (Quintorius, Field Historian), Quintorius, chasseur d'histoire (Quintorius, History Chaser), Quintorius, maître docte (Quintorius, Loremaster)
   - Quintorius, historien de terrain : « À chaque fois qu'au moins une carte quitte votre cimetière, créez un jeton de créature 3/2 rouge et blanche Esprit. »
   - Quintorius, chasseur d'histoire : « À chaque fois qu'au moins une carte quitte votre cimetière, créez un jeton de créature 3/2 rouge et blanche Esprit. »
@@ -33,6 +34,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : rouge
 - Texte :
   > À chaque fois que cette créature attaque, créez un jeton Trésor.
+- Proxy : `marbre-jeton-r-2-2-goblin-shaman-treasure-v01`
 - Créé par : Fable of the Mirror-Breaker // Reflection of Kiki-Jiki
   - Fable of the Mirror-Breaker // Reflection of Kiki-Jiki : « I — Créez un jeton de créature 2/2 rouge Gobelin et Shamane avec « À chaque fois que cette créature attaque, créez un jeton Trésor. »
 
@@ -41,6 +43,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/b_2_2_rogue`
 - Ligne de type : Créature-jeton : gredin (anglais : Token Creature Rogue)
 - Couleur : noir
+- Proxy : `marbre-jeton-b-2-2-rogue-v01`
 - Créé par : Convertisseur de devises (Currency Converter)
   - Convertisseur de devises : « Si c'est une carte non-terrain, créez un jeton de créature 2/2 noire Gredin. »
 
@@ -49,6 +52,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/u_x_x_illusion`
 - Ligne de type : Créature-jeton : illusion (anglais : Token Creature Illusion)
 - Couleur : bleu
+- Proxy : `marbre-jeton-u-x-x-illusion-v01`
 - Créé par : Apparition du fort céleste (Skyclave Apparition)
   - Apparition du fort céleste : « Quand l'Apparition du fort céleste quitte le champ de bataille, le propriétaire de la carte exilée crée un jeton de créature X/X bleue Illusion, X étant le coût converti de mana de la carte exilée. »
 
@@ -57,6 +61,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/r_1_1_elemental`
 - Ligne de type : Créature-jeton : élémental (anglais : Token Creature Elemental)
 - Couleur : rouge
+- Proxy : `marbre-jeton-r-1-1-elemental-v01`
 - Créé par : Pyromancien aguerri (Seasoned Pyromancer)
   - Pyromancien aguerri : « Pour chaque carte non-terrain défaussée de cette manière, créez un jeton de créature 1/1 rouge Élémental. {3}{R}{R}, exilez le Pyromancien aguerri depuis votre cimetière : Créez deux jetons de créature 1/1 rouge Élémental. »
 
@@ -65,6 +70,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Clé : `Jeton/g_3_3_elephant`
 - Ligne de type : Créature-jeton : éléphant (anglais : Token Creature Elephant)
 - Couleur : vert
+- Proxy : `marbre-jeton-g-3-3-elephant-v01`
 - Créé par : Cadeau généreux (Generous Gift)
   - Cadeau généreux : « Son contrôleur crée un jeton de créature 3/3 verte Éléphant. »
 
@@ -75,6 +81,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : incolore
 - Texte :
   > {T}, sacrifiez cet artefact : Ajoutez un mana de la couleur de votre choix.
+- Proxy : `marbre-jeton-c-a-treasure-sac-v01`
 - Créé par : Convertisseur de devises (Currency Converter), Récupérateur de reliques (Relic Retriever)
   - Convertisseur de devises : « Si c'est une carte de terrain, créez un jeton Trésor. »
   - Récupérateur de reliques : « Au début de chaque étape de fin, si une carte a quitté votre cimetière ce tour-ci, créez un jeton Trésor. »
