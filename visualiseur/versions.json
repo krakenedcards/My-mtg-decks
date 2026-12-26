@@ -6888,24 +6888,6 @@
      ]
     },
     {
-     "cle": "05-killian-eriette|conte-grimclimb-pathway",
-     "souche": "conte-grimclimb-pathway",
-     "cartes": [
-      "Brightclimb Pathway // Grimclimb Pathway"
-     ],
-     "versions": [
-      {
-       "fichier": "conte-grimclimb-pathway-v01",
-       "v": 1,
-       "actuelle": true,
-       "empreinte": "8c1ab38c1289de57",
-       "image": "miniatures/conte-grimclimb-pathway-v01.webp?v=8c1ab38c",
-       "grande": "../cartes/05-killian-eriette/apercus/conte-grimclimb-pathway-v01.png",
-       "svg": "../cartes/05-killian-eriette/cartes/conte-grimclimb-pathway-v01.svg"
-      }
-     ]
-    },
-    {
      "cle": "05-killian-eriette|conte-brightclimb-pathway",
      "souche": "conte-brightclimb-pathway",
      "cartes": [
@@ -6920,6 +6902,24 @@
        "image": "miniatures/conte-brightclimb-pathway-v01.webp?v=220bfb90",
        "grande": "../cartes/05-killian-eriette/apercus/conte-brightclimb-pathway-v01.png",
        "svg": "../cartes/05-killian-eriette/cartes/conte-brightclimb-pathway-v01.svg"
+      }
+     ]
+    },
+    {
+     "cle": "05-killian-eriette|conte-grimclimb-pathway",
+     "souche": "conte-grimclimb-pathway",
+     "cartes": [
+      "Brightclimb Pathway // Grimclimb Pathway"
+     ],
+     "versions": [
+      {
+       "fichier": "conte-grimclimb-pathway-v01",
+       "v": 1,
+       "actuelle": true,
+       "empreinte": "8c1ab38c1289de57",
+       "image": "miniatures/conte-grimclimb-pathway-v01.webp?v=8c1ab38c",
+       "grande": "../cartes/05-killian-eriette/apercus/conte-grimclimb-pathway-v01.png",
+       "svg": "../cartes/05-killian-eriette/cartes/conte-grimclimb-pathway-v01.svg"
       }
      ]
     },
