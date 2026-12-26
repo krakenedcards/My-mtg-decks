@@ -5777,6 +5777,297 @@
    ]
   },
   {
+   "id": "05-killian-eriette|All That Glitters",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "All That Glitters"
+   ],
+   "fichiers": [
+    "conte-all-that-glitters-v01"
+   ],
+   "empreinte": "c6e19284d4f9b2a4",
+   "images": [
+    "miniatures/conte-all-that-glitters-v01.webp?v=c6e19284"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-all-that-glitters-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Angelic Destiny",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Angelic Destiny"
+   ],
+   "fichiers": [
+    "conte-angelic-destiny-v01"
+   ],
+   "empreinte": "581ed3cc6bfccc32",
+   "images": [
+    "miniatures/conte-angelic-destiny-v01.webp?v=581ed3cc"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-angelic-destiny-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Arcane Signet",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Arcane Signet"
+   ],
+   "fichiers": [
+    "conte-arcane-signet-v01"
+   ],
+   "empreinte": "87628a55866cbaa3",
+   "images": [
+    "miniatures/conte-arcane-signet-v01.webp?v=87628a55"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-arcane-signet-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Archon of Sun's Grace",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Archon of Sun's Grace"
+   ],
+   "fichiers": [
+    "conte-archon-of-sun-s-grace-v01"
+   ],
+   "empreinte": "13ecacf499b46463",
+   "images": [
+    "miniatures/conte-archon-of-sun-s-grace-v01.webp?v=13ecacf4"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-archon-of-sun-s-grace-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Ashiok's Reaper",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Ashiok's Reaper"
+   ],
+   "fichiers": [
+    "conte-ashiok-s-reaper-v01"
+   ],
+   "empreinte": "820cc6902d18ace6",
+   "images": [
+    "miniatures/conte-ashiok-s-reaper-v01.webp?v=820cc690"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-ashiok-s-reaper-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Battle Mastery",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Battle Mastery"
+   ],
+   "fichiers": [
+    "conte-battle-mastery-v01"
+   ],
+   "empreinte": "55489e0b9076922b",
+   "images": [
+    "miniatures/conte-battle-mastery-v01.webp?v=55489e0b"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-battle-mastery-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Brightclimb Pathway // Grimclimb Pathway",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Brightclimb Pathway // Grimclimb Pathway"
+   ],
+   "fichiers": [
+    "conte-brightclimb-pathway-v01",
+    "conte-grimclimb-pathway-v01"
+   ],
+   "empreinte": "220bfb9061521a39+8c1ab38c1289de57",
+   "images": [
+    "miniatures/conte-brightclimb-pathway-v01.webp?v=220bfb90",
+    "miniatures/conte-grimclimb-pathway-v01.webp?v=8c1ab38c"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-brightclimb-pathway-v01.png",
+    "../cartes/05-killian-eriette/apercus/conte-grimclimb-pathway-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Caves of Koilos",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Caves of Koilos"
+   ],
+   "fichiers": [
+    "conte-caves-of-koilos-v01"
+   ],
+   "empreinte": "75c24399cc82ef60",
+   "images": [
+    "miniatures/conte-caves-of-koilos-v01.webp?v=75c24399"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-caves-of-koilos-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Cleansing Nova",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Cleansing Nova"
+   ],
+   "fichiers": [
+    "conte-cleansing-nova-v01"
+   ],
+   "empreinte": "80cd61b6534abeed",
+   "images": [
+    "miniatures/conte-cleansing-nova-v01.webp?v=80cd61b6"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-cleansing-nova-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Coercive Impetus",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Coercive Impetus"
+   ],
+   "fichiers": [
+    "conte-coercive-impetus-v01"
+   ],
+   "empreinte": "5d4ff903c7a1dc80",
+   "images": [
+    "miniatures/conte-coercive-impetus-v01.webp?v=5d4ff903"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-coercive-impetus-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Command Tower",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Command Tower"
+   ],
+   "fichiers": [
+    "conte-command-tower-v01"
+   ],
+   "empreinte": "a15050618690288d",
+   "images": [
+    "miniatures/conte-command-tower-v01.webp?v=a1505061"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-command-tower-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Danitha Capashen, Paragon",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Danitha Capashen, Paragon"
+   ],
+   "fichiers": [
+    "conte-danitha-capashen-paragon-v01"
+   ],
+   "empreinte": "13fea9e45afe017e",
+   "images": [
+    "miniatures/conte-danitha-capashen-paragon-v01.webp?v=13fea9e4"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-danitha-capashen-paragon-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Darksteel Mutation",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Darksteel Mutation"
+   ],
+   "fichiers": [
+    "conte-darksteel-mutation-v01"
+   ],
+   "empreinte": "039d0d63ccfe81be",
+   "images": [
+    "miniatures/conte-darksteel-mutation-v01.webp?v=039d0d63"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-darksteel-mutation-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Despark",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Despark"
+   ],
+   "fichiers": [
+    "conte-despark-v01"
+   ],
+   "empreinte": "c9735257c8e84433",
+   "images": [
+    "miniatures/conte-despark-v01.webp?v=c9735257"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-despark-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Duelist's Heritage",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Duelist's Heritage"
+   ],
+   "fichiers": [
+    "conte-duelist-s-heritage-v01"
+   ],
+   "empreinte": "3473ca05b0da04bc",
+   "images": [
+    "miniatures/conte-duelist-s-heritage-v01.webp?v=3473ca05"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-duelist-s-heritage-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Eiganjo, Seat of the Empire",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Eiganjo, Seat of the Empire"
+   ],
+   "fichiers": [
+    "conte-eiganjo-seat-of-the-empire-v01"
+   ],
+   "empreinte": "2fc6603782b8d9af",
+   "images": [
+    "miniatures/conte-eiganjo-seat-of-the-empire-v01.webp?v=2fc66037"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-eiganjo-seat-of-the-empire-v01.png"
+   ]
+  },
+  {
    "id": "05-killian-eriette|Eriette of the Charmed Apple",
    "projet": "05-killian-eriette",
    "deck": "Killian / Eriette",
@@ -5792,6 +6083,312 @@
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/eriette-v03.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Ethereal Armor",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Ethereal Armor"
+   ],
+   "fichiers": [
+    "conte-ethereal-armor-v01"
+   ],
+   "empreinte": "c3a5154089b64aac",
+   "images": [
+    "miniatures/conte-ethereal-armor-v01.webp?v=c3a51540"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-ethereal-armor-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Faith's Fetters",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Faith's Fetters"
+   ],
+   "fichiers": [
+    "conte-faith-s-fetters-v01"
+   ],
+   "empreinte": "4813fe7f4ddb25d9",
+   "images": [
+    "miniatures/conte-faith-s-fetters-v01.webp?v=4813fe7f"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-faith-s-fetters-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Fetid Heath",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Fetid Heath"
+   ],
+   "fichiers": [
+    "conte-fetid-heath-v01"
+   ],
+   "empreinte": "cf5012f0cb582e2e",
+   "images": [
+    "miniatures/conte-fetid-heath-v01.webp?v=cf5012f0"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-fetid-heath-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Forum Filibuster",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Forum Filibuster"
+   ],
+   "fichiers": [
+    "conte-forum-filibuster-v01"
+   ],
+   "empreinte": "d4ba963d2eb1f772",
+   "images": [
+    "miniatures/conte-forum-filibuster-v01.webp?v=d4ba963d"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-forum-filibuster-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Ghostly Prison",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Ghostly Prison"
+   ],
+   "fichiers": [
+    "conte-ghostly-prison-v01"
+   ],
+   "empreinte": "8fc20212ad6e5539",
+   "images": [
+    "miniatures/conte-ghostly-prison-v01.webp?v=8fc20212"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-ghostly-prison-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Ghoulish Impetus",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Ghoulish Impetus"
+   ],
+   "fichiers": [
+    "conte-ghoulish-impetus-v01"
+   ],
+   "empreinte": "0bc6b815aad6128b",
+   "images": [
+    "miniatures/conte-ghoulish-impetus-v01.webp?v=0bc6b815"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-ghoulish-impetus-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Godless Shrine",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Godless Shrine"
+   ],
+   "fichiers": [
+    "conte-godless-shrine-v01"
+   ],
+   "empreinte": "253fed7aaac7b62b",
+   "images": [
+    "miniatures/conte-godless-shrine-v01.webp?v=253fed7a"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-godless-shrine-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Grasp of Fate",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Grasp of Fate"
+   ],
+   "fichiers": [
+    "conte-grasp-of-fate-v01"
+   ],
+   "empreinte": "63d2e5525fcd28c8",
+   "images": [
+    "miniatures/conte-grasp-of-fate-v01.webp?v=63d2e552"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-grasp-of-fate-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Hall of Heliod's Generosity",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Hall of Heliod's Generosity"
+   ],
+   "fichiers": [
+    "conte-hall-of-heliod-s-generosity-v01"
+   ],
+   "empreinte": "75a9803639623a0e",
+   "images": [
+    "miniatures/conte-hall-of-heliod-s-generosity-v01.webp?v=75a98036"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-hall-of-heliod-s-generosity-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Hateful Eidolon",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Hateful Eidolon"
+   ],
+   "fichiers": [
+    "conte-hateful-eidolon-v01"
+   ],
+   "empreinte": "84b800ef3f21f8f0",
+   "images": [
+    "miniatures/conte-hateful-eidolon-v01.webp?v=84b800ef"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-hateful-eidolon-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Hyena Umbra",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Hyena Umbra"
+   ],
+   "fichiers": [
+    "conte-hyena-umbra-v01"
+   ],
+   "empreinte": "325026489018359d",
+   "images": [
+    "miniatures/conte-hyena-umbra-v01.webp?v=32502648"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-hyena-umbra-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Isolated Chapel",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Isolated Chapel"
+   ],
+   "fichiers": [
+    "conte-isolated-chapel-v01"
+   ],
+   "empreinte": "65580e0a2c25d213",
+   "images": [
+    "miniatures/conte-isolated-chapel-v01.webp?v=65580e0a"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-isolated-chapel-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Jeton Contrat",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Jeton Contrat"
+   ],
+   "fichiers": [
+    "conte-jeton-contract-v01"
+   ],
+   "empreinte": "2b107ea11d45a852",
+   "images": [
+    "miniatures/conte-jeton-contract-v01.webp?v=2b107ea1"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-jeton-contract-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Jeton Encrelin 2/1",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Jeton Encrelin 2/1"
+   ],
+   "fichiers": [
+    "conte-jeton-wb-2-1-inkling-flying-v01"
+   ],
+   "empreinte": "15c66496a5ba7107",
+   "images": [
+    "miniatures/conte-jeton-wb-2-1-inkling-flying-v01.webp?v=15c66496"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-jeton-wb-2-1-inkling-flying-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Jeton Pégase 2/2",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Jeton Pégase 2/2"
+   ],
+   "fichiers": [
+    "conte-jeton-w-2-2-pegasus-flying-v01"
+   ],
+   "empreinte": "6bfadb0795a28ca0",
+   "images": [
+    "miniatures/conte-jeton-w-2-2-pegasus-flying-v01.webp?v=6bfadb07"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-jeton-w-2-2-pegasus-flying-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Karmic Justice",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Karmic Justice"
+   ],
+   "fichiers": [
+    "conte-karmic-justice-v01"
+   ],
+   "empreinte": "62acfbf26078dc18",
+   "images": [
+    "miniatures/conte-karmic-justice-v01.webp?v=62acfbf2"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-karmic-justice-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Kaya's Ghostform",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Kaya's Ghostform"
+   ],
+   "fichiers": [
+    "conte-kaya-s-ghostform-v01"
+   ],
+   "empreinte": "d36bb5a1c89ba7b8",
+   "images": [
+    "miniatures/conte-kaya-s-ghostform-v01.webp?v=d36bb5a1"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-kaya-s-ghostform-v01.png"
    ]
   },
   {
@@ -5813,6 +6410,222 @@
    ]
   },
   {
+   "id": "05-killian-eriette|Killian, Ink Duelist",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Killian, Ink Duelist"
+   ],
+   "fichiers": [
+    "conte-killian-ink-duelist-v01"
+   ],
+   "empreinte": "404b9070af17dd9d",
+   "images": [
+    "miniatures/conte-killian-ink-duelist-v01.webp?v=404b9070"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-killian-ink-duelist-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Kor Spiritdancer",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Kor Spiritdancer"
+   ],
+   "fichiers": [
+    "conte-kor-spiritdancer-v01"
+   ],
+   "empreinte": "849d43cfc3c1391c",
+   "images": [
+    "miniatures/conte-kor-spiritdancer-v01.webp?v=849d43cf"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-kor-spiritdancer-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Land Tax",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Land Tax"
+   ],
+   "fichiers": [
+    "conte-land-tax-v01"
+   ],
+   "empreinte": "6d1806a410dae8eb",
+   "images": [
+    "miniatures/conte-land-tax-v01.webp?v=6d1806a4"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-land-tax-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Mantle of the Ancients",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Mantle of the Ancients"
+   ],
+   "fichiers": [
+    "conte-mantle-of-the-ancients-v01"
+   ],
+   "empreinte": "676121c963c2c0a2",
+   "images": [
+    "miniatures/conte-mantle-of-the-ancients-v01.webp?v=676121c9"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-mantle-of-the-ancients-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Martial Impetus",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Martial Impetus"
+   ],
+   "fichiers": [
+    "conte-martial-impetus-v01"
+   ],
+   "empreinte": "1ed1e77f342b08c4",
+   "images": [
+    "miniatures/conte-martial-impetus-v01.webp?v=1ed1e77f"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-martial-impetus-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Mesa Enchantress",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Mesa Enchantress"
+   ],
+   "fichiers": [
+    "conte-mesa-enchantress-v01"
+   ],
+   "empreinte": "a6203c5afa37f877",
+   "images": [
+    "miniatures/conte-mesa-enchantress-v01.webp?v=a6203c5a"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-mesa-enchantress-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Minimus Containment",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Minimus Containment"
+   ],
+   "fichiers": [
+    "conte-minimus-containment-v01"
+   ],
+   "empreinte": "e628050fc96625a1",
+   "images": [
+    "miniatures/conte-minimus-containment-v01.webp?v=e628050f"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-minimus-containment-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Minion's Return",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Minion's Return"
+   ],
+   "fichiers": [
+    "conte-minion-s-return-v01"
+   ],
+   "empreinte": "3609ca08b427fafc",
+   "images": [
+    "miniatures/conte-minion-s-return-v01.webp?v=3609ca08"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-minion-s-return-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Mortify",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Mortify"
+   ],
+   "fichiers": [
+    "conte-mortify-v01"
+   ],
+   "empreinte": "a242e47f07d64f5e",
+   "images": [
+    "miniatures/conte-mortify-v01.webp?v=a242e47f"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-mortify-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Orzhov Signet",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Orzhov Signet"
+   ],
+   "fichiers": [
+    "conte-orzhov-signet-v01"
+   ],
+   "empreinte": "2345a68813236384",
+   "images": [
+    "miniatures/conte-orzhov-signet-v01.webp?v=2345a688"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-orzhov-signet-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Parasitic Impetus",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Parasitic Impetus"
+   ],
+   "fichiers": [
+    "conte-parasitic-impetus-v01"
+   ],
+   "empreinte": "aaec5a7354375d6a",
+   "images": [
+    "miniatures/conte-parasitic-impetus-v01.webp?v=aaec5a73"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-parasitic-impetus-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Pearl-Ear, Imperial Advisor",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Pearl-Ear, Imperial Advisor"
+   ],
+   "fichiers": [
+    "conte-pearl-ear-imperial-advisor-v01"
+   ],
+   "empreinte": "d4f88e573b31159f",
+   "images": [
+    "miniatures/conte-pearl-ear-imperial-advisor-v01.webp?v=d4f88e57"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-pearl-ear-imperial-advisor-v01.png"
+   ]
+  },
+  {
    "id": "05-killian-eriette|Plains",
    "projet": "05-killian-eriette",
    "deck": "Killian / Eriette",
@@ -5828,6 +6641,114 @@
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/plaine-05-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Prison Term",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Prison Term"
+   ],
+   "fichiers": [
+    "conte-prison-term-v01"
+   ],
+   "empreinte": "6bc95e2952969382",
+   "images": [
+    "miniatures/conte-prison-term-v01.webp?v=6bc95e29"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-prison-term-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Reliquary Tower",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Reliquary Tower"
+   ],
+   "fichiers": [
+    "conte-reliquary-tower-v01"
+   ],
+   "empreinte": "30c878ef01a9429f",
+   "images": [
+    "miniatures/conte-reliquary-tower-v01.webp?v=30c878ef"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-reliquary-tower-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Replenish",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Replenish"
+   ],
+   "fichiers": [
+    "conte-replenish-v01"
+   ],
+   "empreinte": "3cf051bb3d1dbcc3",
+   "images": [
+    "miniatures/conte-replenish-v01.webp?v=3cf051bb"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-replenish-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Retether",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Retether"
+   ],
+   "fichiers": [
+    "conte-retether-v01"
+   ],
+   "empreinte": "8d3c75b096766738",
+   "images": [
+    "miniatures/conte-retether-v01.webp?v=8d3c75b0"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-retether-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Rogue's Passage",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Rogue's Passage"
+   ],
+   "fichiers": [
+    "conte-rogue-s-passage-v01"
+   ],
+   "empreinte": "71a9a63cca451eaf",
+   "images": [
+    "miniatures/conte-rogue-s-passage-v01.webp?v=71a9a63c"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-rogue-s-passage-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Sage's Reverie",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Sage's Reverie"
+   ],
+   "fichiers": [
+    "conte-sage-s-reverie-v01"
+   ],
+   "empreinte": "e1c20a47130b3021",
+   "images": [
+    "miniatures/conte-sage-s-reverie-v01.webp?v=e1c20a47"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-sage-s-reverie-v01.png"
    ]
   },
   {
@@ -5849,6 +6770,258 @@
    ]
   },
   {
+   "id": "05-killian-eriette|Shattered Sanctum",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Shattered Sanctum"
+   ],
+   "fichiers": [
+    "conte-shattered-sanctum-v01"
+   ],
+   "empreinte": "9b21813cb842d565",
+   "images": [
+    "miniatures/conte-shattered-sanctum-v01.webp?v=9b21813c"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-shattered-sanctum-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Sheltered by Ghosts",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Sheltered by Ghosts"
+   ],
+   "fichiers": [
+    "conte-sheltered-by-ghosts-v01"
+   ],
+   "empreinte": "0ffa9db994158189",
+   "images": [
+    "miniatures/conte-sheltered-by-ghosts-v01.webp?v=0ffa9db9"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-sheltered-by-ghosts-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Shielded by Faith",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Shielded by Faith"
+   ],
+   "fichiers": [
+    "conte-shielded-by-faith-v01"
+   ],
+   "empreinte": "e5474eb6bd6782b3",
+   "images": [
+    "miniatures/conte-shielded-by-faith-v01.webp?v=e5474eb6"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-shielded-by-faith-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Silent Clearing",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Silent Clearing"
+   ],
+   "fichiers": [
+    "conte-silent-clearing-v01"
+   ],
+   "empreinte": "7ab5359e850c0f02",
+   "images": [
+    "miniatures/conte-silent-clearing-v01.webp?v=7ab5359e"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-silent-clearing-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Songbirds' Blessing",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Songbirds' Blessing"
+   ],
+   "fichiers": [
+    "conte-songbirds-blessing-v01"
+   ],
+   "empreinte": "221cc2cab0835fc6",
+   "images": [
+    "miniatures/conte-songbirds-blessing-v01.webp?v=221cc2ca"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-songbirds-blessing-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Soul Shatter",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Soul Shatter"
+   ],
+   "fichiers": [
+    "conte-soul-shatter-v01"
+   ],
+   "empreinte": "33c1bf12711ae79c",
+   "images": [
+    "miniatures/conte-soul-shatter-v01.webp?v=33c1bf12"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-soul-shatter-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Spectral Grasp",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Spectral Grasp"
+   ],
+   "fichiers": [
+    "conte-spectral-grasp-v01"
+   ],
+   "empreinte": "989b5721210d3a19",
+   "images": [
+    "miniatures/conte-spectral-grasp-v01.webp?v=989b5721"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-spectral-grasp-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Sphere of Safety",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Sphere of Safety"
+   ],
+   "fichiers": [
+    "conte-sphere-of-safety-v01"
+   ],
+   "empreinte": "20dfe0d12e9b3341",
+   "images": [
+    "miniatures/conte-sphere-of-safety-v01.webp?v=20dfe0d1"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-sphere-of-safety-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Spirit Link",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Spirit Link"
+   ],
+   "fichiers": [
+    "conte-spirit-link-v01"
+   ],
+   "empreinte": "664e95d6f23131dd",
+   "images": [
+    "miniatures/conte-spirit-link-v01.webp?v=664e95d6"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-spirit-link-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Spirit Mantle",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Spirit Mantle"
+   ],
+   "fichiers": [
+    "conte-spirit-mantle-v01"
+   ],
+   "empreinte": "70ae0e585394d02d",
+   "images": [
+    "miniatures/conte-spirit-mantle-v01.webp?v=70ae0e58"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-spirit-mantle-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Sram, Senior Edificer",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Sram, Senior Edificer"
+   ],
+   "fichiers": [
+    "conte-sram-senior-edificer-v01"
+   ],
+   "empreinte": "f6f0ede871689be1",
+   "images": [
+    "miniatures/conte-sram-senior-edificer-v01.webp?v=f6f0ede8"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-sram-senior-edificer-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Starfield Mystic",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Starfield Mystic"
+   ],
+   "fichiers": [
+    "conte-starfield-mystic-v01"
+   ],
+   "empreinte": "d3dc731d33098e4c",
+   "images": [
+    "miniatures/conte-starfield-mystic-v01.webp?v=d3dc731d"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-starfield-mystic-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Starnheim Courser",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Starnheim Courser"
+   ],
+   "fichiers": [
+    "conte-starnheim-courser-v01"
+   ],
+   "empreinte": "5dd0d6b2b73a18d5",
+   "images": [
+    "miniatures/conte-starnheim-courser-v01.webp?v=5dd0d6b2"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-starnheim-courser-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Sun Titan",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Sun Titan"
+   ],
+   "fichiers": [
+    "conte-sun-titan-v01"
+   ],
+   "empreinte": "000457993efbebba",
+   "images": [
+    "miniatures/conte-sun-titan-v01.webp?v=00045799"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-sun-titan-v01.png"
+   ]
+  },
+  {
    "id": "05-killian-eriette|Swamp",
    "projet": "05-killian-eriette",
    "deck": "Killian / Eriette",
@@ -5864,6 +7037,276 @@
    ],
    "grandes": [
     "../cartes/05-killian-eriette/apercus/marais-05-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Tainted Field",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Tainted Field"
+   ],
+   "fichiers": [
+    "conte-tainted-field-v01"
+   ],
+   "empreinte": "442783dc234bc8bd",
+   "images": [
+    "miniatures/conte-tainted-field-v01.webp?v=442783dc"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-tainted-field-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Takenuma, Abandoned Mire",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Takenuma, Abandoned Mire"
+   ],
+   "fichiers": [
+    "conte-takenuma-abandoned-mire-v01"
+   ],
+   "empreinte": "74e192c18c456efe",
+   "images": [
+    "miniatures/conte-takenuma-abandoned-mire-v01.webp?v=74e192c1"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-takenuma-abandoned-mire-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Talisman of Hierarchy",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Talisman of Hierarchy"
+   ],
+   "fichiers": [
+    "conte-talisman-of-hierarchy-v01"
+   ],
+   "empreinte": "43828359e0898b21",
+   "images": [
+    "miniatures/conte-talisman-of-hierarchy-v01.webp?v=43828359"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-talisman-of-hierarchy-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Temple of Silence",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Temple of Silence"
+   ],
+   "fichiers": [
+    "conte-temple-of-silence-v01"
+   ],
+   "empreinte": "b67bc56e5ee59664",
+   "images": [
+    "miniatures/conte-temple-of-silence-v01.webp?v=b67bc56e"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-temple-of-silence-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Thought Vessel",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Thought Vessel"
+   ],
+   "fichiers": [
+    "conte-thought-vessel-v01"
+   ],
+   "empreinte": "bebbd4383ca49106",
+   "images": [
+    "miniatures/conte-thought-vessel-v01.webp?v=bebbd438"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-thought-vessel-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Timely Ward",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Timely Ward"
+   ],
+   "fichiers": [
+    "conte-timely-ward-v01"
+   ],
+   "empreinte": "f6490513e898d9ed",
+   "images": [
+    "miniatures/conte-timely-ward-v01.webp?v=f6490513"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-timely-ward-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Transcendent Envoy",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Transcendent Envoy"
+   ],
+   "fichiers": [
+    "conte-transcendent-envoy-v01"
+   ],
+   "empreinte": "3ec6b27b630c5e41",
+   "images": [
+    "miniatures/conte-transcendent-envoy-v01.webp?v=3ec6b27b"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-transcendent-envoy-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Unquestioned Authority",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Unquestioned Authority"
+   ],
+   "fichiers": [
+    "conte-unquestioned-authority-v01"
+   ],
+   "empreinte": "d0ad61309f635275",
+   "images": [
+    "miniatures/conte-unquestioned-authority-v01.webp?v=d0ad6130"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-unquestioned-authority-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Utter End",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Utter End"
+   ],
+   "fichiers": [
+    "conte-utter-end-v01"
+   ],
+   "empreinte": "416d0c13aecfdf63",
+   "images": [
+    "miniatures/conte-utter-end-v01.webp?v=416d0c13"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-utter-end-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Vanquish the Horde",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Vanquish the Horde"
+   ],
+   "fichiers": [
+    "conte-vanquish-the-horde-v01"
+   ],
+   "empreinte": "a55adce1f5e9ab91",
+   "images": [
+    "miniatures/conte-vanquish-the-horde-v01.webp?v=a55adce1"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-vanquish-the-horde-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Vault of Champions",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Vault of Champions"
+   ],
+   "fichiers": [
+    "conte-vault-of-champions-v01"
+   ],
+   "empreinte": "5a95751f7b7cd3da",
+   "images": [
+    "miniatures/conte-vault-of-champions-v01.webp?v=5a95751f"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-vault-of-champions-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Vow of Duty",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Vow of Duty"
+   ],
+   "fichiers": [
+    "conte-vow-of-duty-v01"
+   ],
+   "empreinte": "51942def7c561a26",
+   "images": [
+    "miniatures/conte-vow-of-duty-v01.webp?v=51942def"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-vow-of-duty-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Vow of Malice",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Vow of Malice"
+   ],
+   "fichiers": [
+    "conte-vow-of-malice-v01"
+   ],
+   "empreinte": "bf8773a5c2e00800",
+   "images": [
+    "miniatures/conte-vow-of-malice-v01.webp?v=bf8773a5"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-vow-of-malice-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Wayfarer's Bauble",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Wayfarer's Bauble"
+   ],
+   "fichiers": [
+    "conte-wayfarer-s-bauble-v01"
+   ],
+   "empreinte": "b7cbe1ad898fe148",
+   "images": [
+    "miniatures/conte-wayfarer-s-bauble-v01.webp?v=b7cbe1ad"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-wayfarer-s-bauble-v01.png"
+   ]
+  },
+  {
+   "id": "05-killian-eriette|Winds of Rath",
+   "projet": "05-killian-eriette",
+   "deck": "Killian / Eriette",
+   "cartes": [
+    "Winds of Rath"
+   ],
+   "fichiers": [
+    "conte-winds-of-rath-v01"
+   ],
+   "empreinte": "2b56622846e2ec78",
+   "images": [
+    "miniatures/conte-winds-of-rath-v01.webp?v=2b566228"
+   ],
+   "grandes": [
+    "../cartes/05-killian-eriette/apercus/conte-winds-of-rath-v01.png"
    ]
   },
   {

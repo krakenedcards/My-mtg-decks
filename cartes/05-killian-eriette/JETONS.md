@@ -8,9 +8,9 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 
 | Jeton | F/E | Couleur | Capacités | Cartes sources | Proxy |
 |---|---|---|---|---|---|
-| Encrelin | 2/1 | blanc, noir | Vol | 1 | à faire |
-| Pégase | 2/2 | blanc | Vol | 1 | à faire |
-| Contrat | — | blanc | Enchanter : créature · À chaque fois que la créature ench… | 1 | à faire |
+| Encrelin | 2/1 | blanc, noir | Vol | 1 | oui |
+| Pégase | 2/2 | blanc | Vol | 1 | oui |
+| Contrat | — | blanc | Enchanter : créature · À chaque fois que la créature ench… | 1 | oui |
 
 ## Encrelin — 2/1
 
@@ -19,6 +19,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc, noir
 - Texte :
   > Vol
+- Proxy : `conte-jeton-wb-2-1-inkling-flying-v01`
 - Créé par : Obstruction du forum (Forum Filibuster)
   - Obstruction du forum : « Au début de votre entretien, créez un jeton de créature 2/1 blanche et noire Encrelin avec le vol. »
 
@@ -29,6 +30,7 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Couleur : blanc
 - Texte :
   > Vol
+- Proxy : `conte-jeton-w-2-2-pegasus-flying-v01`
 - Créé par : Archonte de la grâce solaire (Archon of Sun's Grace)
   - Archonte de la grâce solaire : « Constellation — À chaque fois qu'un enchantement arrive sur le champ de bataille sous votre contrôle, créez un jeton de créature 2/2 blanche Pégase avec le vol. »
 
@@ -40,5 +42,6 @@ Pour chaque proxy de jeton : enregistrer l’aperçu dans `apercus/jeton-<nom>-v
 - Texte :
   > Enchanter : créature
   > À chaque fois que la créature enchantée attaque, elle gagne +2/+0 jusqu'à la fin du tour si elle attaque un de vos adversaires. Sinon, son contrôleur perd 2 points de vie.
+- Proxy : `conte-jeton-contract-v01`
 - Créé par : Scriv, l'obligateur (Scriv, the Obligator)
   - Scriv, l'obligateur : « À chaque fois que Scriv arrive ou attaque, créez un jeton d'enchantement blanc Aura appelé Contrat attaché à une créature ciblée qu'un adversaire contrôle. »
